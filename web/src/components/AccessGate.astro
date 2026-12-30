@@ -1,5 +1,6 @@
 ---
 import { ACCESS_EXPECTED_HASH, ACCESS_STORAGE_KEY } from '../lib/accessConfig';
+import { APP_VERSION, BUILD_STAMP } from '../lib/appVersion';
 ---
 
 <div id="access-gate" class="access-gate" role="dialog" aria-modal="true" aria-labelledby="access-gate-title">
@@ -34,6 +35,7 @@ import { ACCESS_EXPECTED_HASH, ACCESS_STORAGE_KEY } from '../lib/accessConfig';
         Acceder al archivo
       </button>
     </form>
+    <p class="access-gate__version">{APP_VERSION} · {BUILD_STAMP}</p>
   </div>
 </div>
 
@@ -351,5 +353,12 @@ import { ACCESS_EXPECTED_HASH, ACCESS_STORAGE_KEY } from '../lib/accessConfig';
     width: 100%;
     padding: 0.62rem 1rem;
     font-size: 0.92rem;
+  }
+
+  .access-gate__version {
+    margin: 1rem 0 0;
+    font-family: var(--font-mono);
+    font-size: 0.72rem;
+    color: var(--text-muted);
   }
 </style>
