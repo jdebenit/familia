@@ -56,12 +56,46 @@ export default function FamilyTreeExplorer({ persons, initialFocusId = TITULAR_I
   const handleEscape = useCallback(() => setSelectedId(null), []);
   const handleEscapeInput = useCallback(() => setSearchOpen(false), []);
 
-  const { transform, centerOnNode, fitToView, zoomIn, zoomOut, pointerHandlers } = useTreeViewport({
-    containerRef,
-    layout,
-    onEscape: handleEscape,
-    onEscapeInput: handleEscapeInput,
-  });
+  const { transform, viewportSize, centerOnNode, fitToView, zoomIn, zoomOut, pointerHandlers } =
+    useTreeViewport({
+      containerRef,
+      layout,
+      onEscape: handleEscape,
+      onEscapeInput: handleEscapeInput,
+    });
+
+  // Viewport culling: prevents giant GPU compositing layers on iPad/Android tablets when zoomed in
+  const visibleWorld = useMemo(() => {
+    if (viewportSize.width <= 0 || viewportSize.height <= 0) {
+      return null;
+    }
+    const pad = 360;
+    const invScale = 1 / Math.max(0.1, transform.scale);
+    return {
+      minX: (-transform.x - pad) * invScale,
+      maxX: (viewportSize.width - transform.x + pad) * invScale,
+      minY: (-transform.y - pad) * invScale,
+      maxY: (viewportSize.height - transform.y + pad) * invScale,
+    };
+  }, [viewportSize, transform]);
+
+  const visibleNodes = useMemo(() => {
+    if (!visibleWorld) return layout.nodes;
+    return layout.nodes.filter(
+      (n) =>
+        n.x + n.width >= visibleWorld.minX &&
+        n.x <= visibleWorld.maxX &&
+        n.y + n.height >= visibleWorld.minY &&
+        n.y <= visibleWorld.maxY
+    );
+  }, [layout.nodes, visibleWorld]);
+
+  const visibleBands = useMemo(() => {
+    if (!visibleWorld) return layout.bands;
+    return layout.bands.filter(
+      (b) => b.y + b.height >= visibleWorld.minY && b.y <= visibleWorld.maxY
+    );
+  }, [layout.bands, visibleWorld]);
 
   const highlightedIds = useMemo(() => {
     if (!selectedId) return null;
@@ -181,37 +215,20 @@ export default function FamilyTreeExplorer({ persons, initialFocusId = TITULAR_I
 
       <div className="tree-viewport-wrap">
         <div ref={containerRef} className="tree-canvas" {...pointerHandlers}>
-          <div
-            className="tree-stage"
-            style={{
-              transform: `translate(${transform.x}px, ${transform.y}px) scale(${transform.scale})`,
-            }}
-          >
-            {layout.bands.map((band) => (
-              <div
-                key={band.generacion}
-                className="tree-gen-band"
-                style={{
-                  top: band.y,
-                  left: layout.bounds.minX,
-                  width: layout.bounds.width,
-                  height: band.height,
-                }}
-              >
-                <span className="tree-gen-band__label">{band.label}</span>
-              </div>
-            ))}
+          {/* Viewport-sized SVG prevents giant-texture GPU eviction on tablets when zooming */}
+          <svg className="tree-svg" aria-hidden="true">
+            <g transform={`translate(${transform.x} ${transform.y}) scale(${transform.scale})`}>
+              {visibleBands.map((band) => (
+                <line
+                  key={`band-line-${band.generacion}`}
+                  x1={layout.bounds.minX}
+                  y1={band.y}
+                  x2={layout.bounds.maxX}
+                  y2={band.y}
+                  className="tree-gen-band__line"
+                />
+              ))}
 
-            <svg
-              className="tree-svg"
-              style={{
-                left: layout.bounds.minX,
-                top: layout.bounds.minY,
-                width: layout.bounds.width,
-                height: layout.bounds.height,
-              }}
-              viewBox={`${layout.bounds.minX} ${layout.bounds.minY} ${layout.bounds.width} ${layout.bounds.height}`}
-            >
               {layout.parentChildEdges.map((edge) => {
                 const isRelated =
                   !highlightedIds ||
@@ -249,9 +266,34 @@ export default function FamilyTreeExplorer({ persons, initialFocusId = TITULAR_I
                   </g>
                 );
               })}
-            </svg>
+            </g>
+          </svg>
 
-            {layout.nodes.map((node) => (
+          <div
+            className="tree-stage"
+            style={{
+              transform: `translate(${transform.x}px, ${transform.y}px) scale(${transform.scale})`,
+            }}
+          >
+            {visibleBands.map((band) => {
+              const bandLeft = visibleWorld
+                ? Math.max(layout.bounds.minX, visibleWorld.minX + 360)
+                : layout.bounds.minX;
+              return (
+                <div
+                  key={band.generacion}
+                  className="tree-gen-band"
+                  style={{
+                    top: band.y,
+                    left: bandLeft,
+                  }}
+                >
+                  <span className="tree-gen-band__label">{band.label}</span>
+                </div>
+              );
+            })}
+
+            {visibleNodes.map((node) => (
               <TreeNodeCard
                 key={node.person.id}
                 node={node}

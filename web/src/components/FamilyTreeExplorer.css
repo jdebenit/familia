@@ -217,6 +217,7 @@
   width: 100%;
   height: 100%;
   overflow: hidden;
+  contain: layout style;
   cursor: grab;
   touch-action: none;
   overscroll-behavior: none;
@@ -240,8 +241,14 @@
 /* Generation guide bands */
 .tree-gen-band {
   position: absolute;
-  border-top: 1px dashed color-mix(in srgb, var(--border-strong) 45%, transparent);
   pointer-events: none;
+  white-space: nowrap;
+}
+
+.tree-gen-band__line {
+  stroke: color-mix(in srgb, var(--border-strong) 45%, transparent);
+  stroke-width: 1;
+  stroke-dasharray: 5 5;
 }
 
 .tree-gen-band__label {
@@ -259,11 +266,14 @@
   border-radius: 4px;
 }
 
-/* SVG Edges */
+/* Viewport-sized SVG Edges (avoids giant GPU texture eviction on tablets) */
 .tree-svg {
   position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
   pointer-events: none;
-  overflow: visible;
+  overflow: hidden;
 }
 
 .tree-edge {

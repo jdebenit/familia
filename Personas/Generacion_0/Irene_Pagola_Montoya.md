@@ -16,9 +16,9 @@ relaciones:
     - Miguel_Angel_Pagola
     - Belen_Montoya_Sanchez
   conyuges:
-    - Andres_Pareja_de_Irene
+    - Andres_Blanco_Cantero
   hijos:
-    - Miguel_Hijo_de_Irene_Pagola
+    - Miguel_Blanco_Pagola
   hermanos: []
 ultima_actualizacion: 2026-12-30
 tags:

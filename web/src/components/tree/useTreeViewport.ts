@@ -18,8 +18,75 @@ export function useTreeViewport({
   onEscapeInput,
 }: UseTreeViewportOptions) {
   const [transform, setTransform] = useState({ x: 0, y: 0, scale: 0.72 });
+  const [viewportSize, setViewportSize] = useState({ width: 0, height: 0 });
   const transformRef = useRef(transform);
   transformRef.current = transform;
+
+  // Keep viewportSize synced via ResizeObserver (used for culling + center-zoom)
+  useEffect(() => {
+    const el = containerRef.current;
+    if (!el) return;
+    const measure = () => {
+      const rect = el.getBoundingClientRect();
+      if (rect.width > 0 && rect.height > 0) {
+        setViewportSize((prev) =>
+          Math.abs(prev.width - rect.width) > 1 || Math.abs(prev.height - rect.height) > 1
+            ? { width: rect.width, height: rect.height }
+            : prev
+        );
+      }
+    };
+    measure();
+    if (typeof ResizeObserver === 'undefined') return;
+    const ro = new ResizeObserver(measure);
+    ro.observe(el);
+    return () => ro.disconnect();
+  }, [containerRef]);
+
+  // Clamp transform so the tree can never be flung completely off-screen
+  const clampTransform = useCallback(
+    (next: { x: number; y: number; scale: number }) => {
+      const scale = Number.isFinite(next.scale)
+        ? Math.max(0.18, Math.min(2.2, next.scale))
+        : transformRef.current.scale;
+      let x = Number.isFinite(next.x) ? next.x : transformRef.current.x;
+      let y = Number.isFinite(next.y) ? next.y : transformRef.current.y;
+
+      const el = containerRef.current;
+      const { bounds } = layout;
+      if (el && bounds.width > 0 && bounds.height > 0) {
+        const rect = el.getBoundingClientRect();
+        if (rect.width > 0 && rect.height > 0) {
+          const marginX = Math.min(140, rect.width * 0.25);
+          const marginY = Math.min(120, rect.height * 0.25);
+          const minX = marginX - bounds.maxX * scale;
+          const maxX = rect.width - marginX - bounds.minX * scale;
+          const minY = marginY - bounds.maxY * scale;
+          const maxY = rect.height - marginY - bounds.minY * scale;
+
+          if (minX <= maxX) x = Math.max(minX, Math.min(maxX, x));
+          else x = (minX + maxX) / 2;
+
+          if (minY <= maxY) y = Math.max(minY, Math.min(maxY, y));
+          else y = (minY + maxY) / 2;
+        }
+      }
+
+      return { x, y, scale };
+    },
+    [containerRef, layout]
+  );
+
+  const commitTransform = useCallback(
+    (updater: { x: number; y: number; scale: number } | ((prev: { x: number; y: number; scale: number }) => { x: number; y: number; scale: number })) => {
+      const prev = transformRef.current;
+      const raw = typeof updater === 'function' ? updater(prev) : updater;
+      const clamped = clampTransform(raw);
+      transformRef.current = clamped;
+      setTransform(clamped);
+    },
+    [clampTransform]
+  );
 
   // Mouse / pen pan state
   const mousePanRef = useRef<{
@@ -42,13 +109,13 @@ export function useTreeViewport({
       const rect = el.getBoundingClientRect();
       if (rect.width <= 0 || rect.height <= 0) return;
       const s = targetScale ?? Math.max(transformRef.current.scale, 0.88);
-      setTransform({
+      commitTransform({
         x: rect.width / 2 - (node.x + node.width / 2) * s,
         y: rect.height / 2 - (node.y + node.height / 2) * s,
         scale: s,
       });
     },
-    [containerRef, layout.nodesById]
+    [containerRef, layout.nodesById, commitTransform]
   );
 
   const fitToView = useCallback(() => {
@@ -62,20 +129,37 @@ export function useTreeViewport({
       0.22,
       Math.min(1.05, Math.min((rect.width - 48) / bounds.width, (rect.height - 48) / bounds.height))
     );
-    setTransform({
+    commitTransform({
       x: rect.width / 2 - ((bounds.minX + bounds.maxX) / 2) * nextScale,
       y: rect.height / 2 - ((bounds.minY + bounds.maxY) / 2) * nextScale,
       scale: nextScale,
     });
-  }, [containerRef, layout]);
+  }, [containerRef, layout, commitTransform]);
 
-  const zoomIn = useCallback(() => {
-    setTransform((p) => ({ ...p, scale: Math.min(2.2, p.scale * 1.2) }));
-  }, []);
+  // Zoom around the center of the viewport (prevents tree jumping off-screen on + / -)
+  const zoomBy = useCallback(
+    (factor: number) => {
+      const el = containerRef.current;
+      commitTransform((prev) => {
+        const nextScale = Math.max(0.18, Math.min(2.2, prev.scale * factor));
+        if (!el) return { ...prev, scale: nextScale };
+        const rect = el.getBoundingClientRect();
+        if (rect.width <= 0 || rect.height <= 0) return { ...prev, scale: nextScale };
+        const cx = rect.width / 2;
+        const cy = rect.height / 2;
+        const ratio = nextScale / prev.scale;
+        return {
+          x: cx - (cx - prev.x) * ratio,
+          y: cy - (cy - prev.y) * ratio,
+          scale: nextScale,
+        };
+      });
+    },
+    [containerRef, commitTransform]
+  );
 
-  const zoomOut = useCallback(() => {
-    setTransform((p) => ({ ...p, scale: Math.max(0.18, p.scale * 0.82) }));
-  }, []);
+  const zoomIn = useCallback(() => zoomBy(1.2), [zoomBy]);
+  const zoomOut = useCallback(() => zoomBy(0.82), [zoomBy]);
 
   // Mouse wheel & trackpad pinch zoom around cursor
   useEffect(() => {
@@ -88,7 +172,7 @@ export function useTreeViewport({
       const mouseX = e.clientX - rect.left;
       const mouseY = e.clientY - rect.top;
       const factor = e.deltaY < 0 ? 1.12 : 0.89;
-      setTransform((prev) => {
+      commitTransform((prev) => {
         const nextScale = Math.max(0.18, Math.min(2.2, prev.scale * factor));
         const ratio = nextScale / prev.scale;
         return {
@@ -100,7 +184,7 @@ export function useTreeViewport({
     };
     el.addEventListener('wheel', handleWheel, { passive: false });
     return () => el.removeEventListener('wheel', handleWheel);
-  }, [containerRef]);
+  }, [containerRef, commitTransform]);
 
   // Native Touch Events (1-finger pan + 2-finger pinch-to-zoom) for iPadOS / iOS / Android tablets
   useEffect(() => {
@@ -178,7 +262,7 @@ export function useTreeViewport({
 
         const nextScale = Math.max(0.18, Math.min(2.2, touchPinch.scale * (dist / touchPinch.dist)));
         const ratio = nextScale / touchPinch.scale;
-        setTransform({
+        commitTransform({
           x: midX - (touchPinch.midX - touchPinch.tx) * ratio,
           y: midY - (touchPinch.midY - touchPinch.ty) * ratio,
           scale: nextScale,
@@ -193,7 +277,7 @@ export function useTreeViewport({
         }
         if (touchPan.dragging) {
           e.preventDefault();
-          setTransform((prev) => ({
+          commitTransform((prev) => ({
             ...prev,
             x: touchPan!.tx + dx,
             y: touchPan!.ty + dy,
@@ -242,6 +326,7 @@ export function useTreeViewport({
     el.addEventListener('touchcancel', onTouchEnd, { passive: true });
     el.addEventListener('gesturestart', preventSafariGesture, { passive: false });
     el.addEventListener('gesturechange', preventSafariGesture, { passive: false });
+    el.addEventListener('gestureend', preventSafariGesture, { passive: false });
     el.addEventListener('click', onClickCapture, true);
 
     return () => {
@@ -251,9 +336,10 @@ export function useTreeViewport({
       el.removeEventListener('touchcancel', onTouchEnd);
       el.removeEventListener('gesturestart', preventSafariGesture);
       el.removeEventListener('gesturechange', preventSafariGesture);
+      el.removeEventListener('gestureend', preventSafariGesture);
       el.removeEventListener('click', onClickCapture, true);
     };
-  }, [containerRef]);
+  }, [containerRef, commitTransform]);
 
   // Keyboard shortcuts
   useEffect(() => {
@@ -266,9 +352,9 @@ export function useTreeViewport({
         return;
       }
       if (e.key === '+' || e.key === '=') {
-        setTransform((p) => ({ ...p, scale: Math.min(2.2, p.scale * 1.18) }));
+        zoomBy(1.18);
       } else if (e.key === '-') {
-        setTransform((p) => ({ ...p, scale: Math.max(0.18, p.scale * 0.85) }));
+        zoomBy(0.85);
       } else if (e.key === '0') {
         fitToView();
       } else if (e.key === 'Escape') {
@@ -277,7 +363,7 @@ export function useTreeViewport({
     };
     window.addEventListener('keydown', onKeyDown);
     return () => window.removeEventListener('keydown', onKeyDown);
-  }, [fitToView, onEscape, onEscapeInput]);
+  }, [fitToView, zoomBy, onEscape, onEscapeInput]);
 
   // Mouse & stylus pan handlers (touch is handled natively above)
   const handlePointerDown = useCallback((e: React.PointerEvent<HTMLDivElement>) => {
@@ -295,31 +381,34 @@ export function useTreeViewport({
     };
   }, []);
 
-  const handlePointerMove = useCallback((e: React.PointerEvent<HTMLDivElement>) => {
-    if (e.pointerType === 'touch') return;
-    const state = mousePanRef.current;
-    if (!state || state.pointerId !== e.pointerId) return;
+  const handlePointerMove = useCallback(
+    (e: React.PointerEvent<HTMLDivElement>) => {
+      if (e.pointerType === 'touch') return;
+      const state = mousePanRef.current;
+      if (!state || state.pointerId !== e.pointerId) return;
 
-    const dx = e.clientX - state.startX;
-    const dy = e.clientY - state.startY;
-    if (!state.dragging && Math.hypot(dx, dy) > DRAG_THRESHOLD_PX) {
-      state.dragging = true;
-      try {
-        e.currentTarget.setPointerCapture(e.pointerId);
-      } catch {
-        // ignore
+      const dx = e.clientX - state.startX;
+      const dy = e.clientY - state.startY;
+      if (!state.dragging && Math.hypot(dx, dy) > DRAG_THRESHOLD_PX) {
+        state.dragging = true;
+        try {
+          e.currentTarget.setPointerCapture(e.pointerId);
+        } catch {
+          // ignore
+        }
       }
-    }
 
-    if (state.dragging) {
-      setTransform((prev) => ({
-        ...prev,
-        x: state.tx + dx,
-        y: state.ty + dy,
-      }));
-      suppressClickUntilRef.current = Date.now() + 200;
-    }
-  }, []);
+      if (state.dragging) {
+        commitTransform((prev) => ({
+          ...prev,
+          x: state.tx + dx,
+          y: state.ty + dy,
+        }));
+        suppressClickUntilRef.current = Date.now() + 200;
+      }
+    },
+    [commitTransform]
+  );
 
   const handlePointerUp = useCallback((e: React.PointerEvent<HTMLDivElement>) => {
     if (e.pointerType === 'touch') return;
@@ -337,6 +426,7 @@ export function useTreeViewport({
 
   return {
     transform,
+    viewportSize,
     centerOnNode,
     fitToView,
     zoomIn,
