@@ -5,10 +5,28 @@ rama: paterna
 fiabilidad_datos: 98
 fiabilidad_vinculo: 100
 estado_evidencia: confirmado
+vivo: false
+resumen: "Casa Mantilla / C/ Marina Escobar, 2, Valladolid (95%)."
 fecha_nacimiento: 1921-07-25
 lugar_nacimiento: Madrid
 fecha_defuncion: 2004-04-28
 lugar_defuncion: Valladolid
+relaciones:
+  padres:
+    - id: Leopoldo_Benito_Sanchez
+      fiabilidad: 98
+    - id: Isidra_Rodriguez_Garcia
+      fiabilidad: 98
+  conyuges:
+    - Maria_Teresa_Gutierrez_de_Prada
+  hijos:
+    - Justina_de_Benito_Gutierrez
+    - Julio_Francisco_de_Benito_Gutierrez
+    - Maria_del_Pilar_de_Benito_Gutierrez
+    - Maria_Teresa_de_Benito_Gutierrez
+    - Isidro_de_Benito_Gutierrez
+    - Isabel_de_Benito_Gutierrez
+  hermanos: []
 ultima_actualizacion: 2026-12-30
 tags:
   - persona

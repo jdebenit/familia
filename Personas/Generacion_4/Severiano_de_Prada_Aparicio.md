@@ -5,10 +5,22 @@ rama: paterna
 fiabilidad_datos: 88
 fiabilidad_vinculo: 88
 estado_evidencia: documentado-familiar
+vivo: false
+resumen: "Agricultor"
 fecha_nacimiento: ""
 lugar_nacimiento: "Villalpando (Zamora)"
 fecha_defuncion: ""
 lugar_defuncion: ""
+relaciones:
+  padres:
+    - Aquilino_de_Prada
+    - Maria_Aparicio
+  conyuges:
+    - Juliana_Gallego_Miranda
+  hijos:
+    - id: Pilar_de_Prada_Gallego
+      fiabilidad: 92
+  hermanos: []
 ultima_actualizacion: 2026-12-30
 tags:
   - persona

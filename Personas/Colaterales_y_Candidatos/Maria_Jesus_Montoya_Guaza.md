@@ -5,10 +5,17 @@ rama: materna-colateral
 fiabilidad_datos: 98
 fiabilidad_vinculo: 35
 estado_evidencia: candidato-colateral
+vivo: true
+resumen: ""
 fecha_nacimiento: ""
 lugar_nacimiento: ""
 fecha_defuncion: ""
 lugar_defuncion: ""
+relaciones:
+  padres: []
+  conyuges: []
+  hijos: []
+  hermanos: []
 ultima_actualizacion: 2026-12-30
 tags:
   - persona

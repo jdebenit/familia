@@ -5,10 +5,20 @@ rama: paterna
 fiabilidad_datos: 85
 fiabilidad_vinculo: 85
 estado_evidencia: documentado-familiar
+vivo: false
+resumen: "Agricultor"
 fecha_nacimiento: ""
-lugar_nacimiento: Villalpando (Zamora)
+lugar_nacimiento: "Villalpando (Zamora)"
 fecha_defuncion: ""
 lugar_defuncion: ""
+relaciones:
+  padres: []
+  conyuges:
+    - Maria_Aparicio
+  hijos:
+    - id: Severiano_de_Prada_Aparicio
+      fiabilidad: 88
+  hermanos: []
 ultima_actualizacion: 2026-12-30
 tags:
   - persona

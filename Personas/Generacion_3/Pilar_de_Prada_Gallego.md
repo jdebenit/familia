@@ -5,10 +5,22 @@ rama: paterna
 fiabilidad_datos: 92
 fiabilidad_vinculo: 92
 estado_evidencia: documentado-familiar
+vivo: false
+resumen: "Valladolid (92%)."
 fecha_nacimiento: ""
 lugar_nacimiento: Valladolid
 fecha_defuncion: ""
 lugar_defuncion: ""
+relaciones:
+  padres:
+    - Severiano_de_Prada_Aparicio
+    - Juliana_Gallego_Miranda
+  conyuges:
+    - Maximino_Gutierrez_Gutierrez
+  hijos:
+    - id: Maria_Teresa_Gutierrez_de_Prada
+      fiabilidad: 98
+  hermanos: []
 ultima_actualizacion: 2026-12-30
 tags:
   - persona

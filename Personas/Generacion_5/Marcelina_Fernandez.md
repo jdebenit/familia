@@ -5,10 +5,20 @@ rama: paterna
 fiabilidad_datos: 85
 fiabilidad_vinculo: 85
 estado_evidencia: documentado-familiar
+vivo: false
+resumen: "Arroba de los Montes (Ciudad Real)"
 fecha_nacimiento: ""
-lugar_nacimiento: Arroba de los Montes (Ciudad Real)
+lugar_nacimiento: "Arroba de los Montes (Ciudad Real)"
 fecha_defuncion: ""
 lugar_defuncion: ""
+relaciones:
+  padres: []
+  conyuges:
+    - Andres_Gutierrez
+  hijos:
+    - id: Petronilo_Gutierrez_Fernandez
+      fiabilidad: 88
+  hermanos: []
 ultima_actualizacion: 2026-12-30
 tags:
   - persona

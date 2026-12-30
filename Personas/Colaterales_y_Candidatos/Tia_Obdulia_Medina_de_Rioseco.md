@@ -5,10 +5,17 @@ rama: materna-colateral
 fiabilidad_datos: 75
 fiabilidad_vinculo: 80
 estado_evidencia: testimonio-familiar
+vivo: false
+resumen: ""
 fecha_nacimiento: ""
 lugar_nacimiento: ""
 fecha_defuncion: ""
 lugar_defuncion: ""
+relaciones:
+  padres: []
+  conyuges: []
+  hijos: []
+  hermanos: []
 ultima_actualizacion: 2026-12-30
 tags:
   - persona

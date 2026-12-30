@@ -5,10 +5,24 @@ rama: materna
 fiabilidad_datos: 98
 fiabilidad_vinculo: 100
 estado_evidencia: confirmado
+vivo: true
+resumen: "Funcionaria del Ayuntamiento de Tudela — trabajó en Secretaría (testi…"
 fecha_nacimiento: ""
 lugar_nacimiento: ""
 fecha_defuncion: ""
 lugar_defuncion: ""
+relaciones:
+  padres:
+    - Francisco_Montoya_de_Andres
+    - Marciana_Sanchez_Gonzalez
+  conyuges:
+    - Jose_Angel_Santamaria_Suso
+  hijos:
+    - Laura_Santamaria_Montoya
+    - Marina_Santamaria_Montoya
+  hermanos:
+    - Belen_Montoya_Sanchez
+    - Ana_Maria_Montoya_Sanchez
 ultima_actualizacion: 2026-12-30
 tags:
   - persona

@@ -5,10 +5,20 @@ rama: materna-colateral
 fiabilidad_datos: 98
 fiabilidad_vinculo: 100
 estado_evidencia: confirmado
+vivo: true
+resumen: "Secretaria judicial / Letrada de la Administración de Justicia (recue…"
 fecha_nacimiento: 1990-11-20
 lugar_nacimiento: "Tudela (Navarra)"
 fecha_defuncion: ""
 lugar_defuncion: ""
+relaciones:
+  padres:
+    - Jose_Angel_Santamaria_Suso
+    - Maria_del_Carmen_Montoya_Sanchez
+  conyuges: []
+  hijos: []
+  hermanos:
+    - Marina_Santamaria_Montoya
 ultima_actualizacion: 2026-12-30
 tags:
   - persona

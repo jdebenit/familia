@@ -5,10 +5,20 @@ rama: paterna
 fiabilidad_datos: 85
 fiabilidad_vinculo: 85
 estado_evidencia: documentado-familiar
+vivo: false
+resumen: "Cerecinos de Campos (Zamora)"
 fecha_nacimiento: ""
-lugar_nacimiento: Cerecinos de Campos (Zamora)
+lugar_nacimiento: "Cerecinos de Campos (Zamora)"
 fecha_defuncion: ""
 lugar_defuncion: ""
+relaciones:
+  padres: []
+  conyuges:
+    - Mateo_Gallego
+  hijos:
+    - id: Juliana_Gallego_Miranda
+      fiabilidad: 88
+  hermanos: []
 ultima_actualizacion: 2026-12-30
 tags:
   - persona

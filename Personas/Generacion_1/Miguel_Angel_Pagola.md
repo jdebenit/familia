@@ -2,13 +2,22 @@
 tipo: persona
 generacion: 1
 rama: materna-politica
-fiabilidad_datos: 98
+fiabilidad_datos: 100
 fiabilidad_vinculo: 100
 estado_evidencia: confirmado
+vivo: true
+resumen: "Fue profesor de enseñanza secundaria / FP en Tudela (Navarra) (vincul…"
 fecha_nacimiento: ""
 lugar_nacimiento: ""
 fecha_defuncion: ""
 lugar_defuncion: ""
+relaciones:
+  padres: []
+  conyuges:
+    - Belen_Montoya_Sanchez
+  hijos:
+    - Irene_Pagola_Montoya
+  hermanos: []
 ultima_actualizacion: 2026-12-30
 tags:
   - persona

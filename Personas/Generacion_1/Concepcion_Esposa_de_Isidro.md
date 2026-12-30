@@ -5,10 +5,20 @@ rama: paterna-politica
 fiabilidad_datos: 98
 fiabilidad_vinculo: 100
 estado_evidencia: documentado
+vivo: false
+resumen: "Valladolid"
 fecha_nacimiento: ""
 lugar_nacimiento: ""
 fecha_defuncion: 2022-10-12
 lugar_defuncion: Valladolid
+relaciones:
+  padres: []
+  conyuges:
+    - Isidro_de_Benito_Gutierrez
+  hijos:
+    - Ines_de_Benito
+    - Marta_de_Benito
+  hermanos: []
 ultima_actualizacion: 2026-12-30
 tags:
   - persona

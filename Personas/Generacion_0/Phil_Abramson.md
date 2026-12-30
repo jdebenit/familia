@@ -5,10 +5,18 @@ rama: paterna-politica
 fiabilidad_datos: 90
 fiabilidad_vinculo: 95
 estado_evidencia: secundario
+vivo: true
+resumen: ""
 fecha_nacimiento: ""
 lugar_nacimiento: ""
 fecha_defuncion: ""
 lugar_defuncion: ""
+relaciones:
+  padres: []
+  conyuges:
+    - Eva_Gonzalez_de_Benito
+  hijos: []
+  hermanos: []
 ultima_actualizacion: 2026-12-30
 tags:
   - persona

@@ -5,10 +5,19 @@ rama: materna
 fiabilidad_datos: 95
 fiabilidad_vinculo: 50
 estado_evidencia: hipotesis-compuesta
+vivo: false
+resumen: ""
 fecha_nacimiento: ""
 lugar_nacimiento: ""
 fecha_defuncion: ""
 lugar_defuncion: ""
+relaciones:
+  padres: []
+  conyuges: []
+  hijos:
+    - id: Nicolas_Montoya_Gutierrez
+      fiabilidad: 70
+  hermanos: []
 ultima_actualizacion: 2026-12-30
 tags:
   - persona

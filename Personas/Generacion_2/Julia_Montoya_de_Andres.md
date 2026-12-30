@@ -5,10 +5,28 @@ rama: materna-colateral
 fiabilidad_datos: 98
 fiabilidad_vinculo: 75
 estado_evidencia: probable-pendiente-partida
+vivo: false
+resumen: ""
 fecha_nacimiento: ""
 lugar_nacimiento: ""
 fecha_defuncion: ""
 lugar_defuncion: ""
+relaciones:
+  padres:
+    - id: Julio_Montoya_Fernandez
+      fiabilidad: 85
+      hipotesis: true
+    - id: Francisca_de_Andres_Herranz
+      fiabilidad: 95
+      hipotesis: true
+  conyuges: []
+  hijos: []
+  hermanos:
+    - id: Francisco_Montoya_de_Andres
+      fiabilidad: 100
+    - Jacinta_Montoya_de_Andres
+    - Margarita_Montoya_de_Andres
+    - Josefa_Montoya_de_Andres
 ultima_actualizacion: 2026-12-30
 tags:
   - persona

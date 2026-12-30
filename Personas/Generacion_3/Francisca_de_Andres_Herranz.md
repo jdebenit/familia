@@ -5,10 +5,31 @@ rama: materna
 fiabilidad_datos: 95
 fiabilidad_vinculo: 95
 estado_evidencia: confirmado-pendiente-partida
+vivo: false
+resumen: "Carbonero el Mayor (Segovia) — según testimonio de Ana Maria Montoya …"
 fecha_nacimiento: ""
 lugar_nacimiento: ""
 fecha_defuncion: ""
 lugar_defuncion: ""
+fiabilidad_apellidos_completos: 95
+relaciones:
+  padres: []
+  conyuges:
+    - id: Julio_Montoya_Fernandez
+      fiabilidad: 85
+  hijos:
+    - Francisco_Montoya_de_Andres
+    - id: Josefa_Montoya_de_Andres
+      fiabilidad: 100
+    - id: Margarita_Montoya_de_Andres
+      fiabilidad: 100
+    - id: Jacinta_Montoya_de_Andres
+      fiabilidad: 95
+      hipotesis: true
+    - id: Julia_Montoya_de_Andres
+      fiabilidad: 95
+      hipotesis: true
+  hermanos: []
 ultima_actualizacion: 2026-12-30
 tags:
   - persona
@@ -17,7 +38,6 @@ tags:
   - de-andres
   - herranz
   - carbonero-el-mayor
-fiabilidad_apellidos_completos: 95
 ---
 
 # Francisca de Andrés Herranz

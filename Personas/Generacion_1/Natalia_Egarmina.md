@@ -5,10 +5,20 @@ rama: politica-egarmin
 fiabilidad_datos: 100
 fiabilidad_vinculo: 100
 estado_evidencia: confirmado
+vivo: true
+resumen: ""
 fecha_nacimiento: ""
 lugar_nacimiento: ""
 fecha_defuncion: ""
 lugar_defuncion: ""
+relaciones:
+  padres: []
+  conyuges:
+    - Andrei_Egarmin
+  hijos:
+    - Anna_Egarmina
+    - Vladimir_Egarmin
+  hermanos: []
 ultima_actualizacion: 2026-12-30
 tags:
   - persona

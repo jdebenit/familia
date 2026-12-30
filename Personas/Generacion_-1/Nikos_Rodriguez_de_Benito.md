@@ -5,10 +5,19 @@ rama: colateral
 fiabilidad_datos: 100
 fiabilidad_vinculo: 100
 estado_evidencia: confirmado
+vivo: true
+resumen: ""
 fecha_nacimiento: 2013-06-27
 lugar_nacimiento: ""
 fecha_defuncion: ""
 lugar_defuncion: ""
+relaciones:
+  padres:
+    - Luis_Francisco_Rodriguez_Rivas
+    - Ana_de_Benito_Montoya
+  conyuges: []
+  hijos: []
+  hermanos: []
 ultima_actualizacion: 2026-12-30
 tags:
   - persona

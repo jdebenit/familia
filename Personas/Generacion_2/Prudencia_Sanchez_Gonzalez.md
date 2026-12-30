@@ -5,10 +5,21 @@ rama: materna-colateral
 fiabilidad_datos: 85
 fiabilidad_vinculo: 85
 estado_evidencia: testimonio-familiar
+vivo: false
+resumen: "Entorno de Medina de Rioseco (Valladolid) (pendiente confirmar munici…"
 fecha_nacimiento: ""
 lugar_nacimiento: ""
 fecha_defuncion: ""
 lugar_defuncion: ""
+relaciones:
+  padres:
+    - Benito_Sanchez
+    - Marciana_Madre_de_Marciana
+  conyuges: []
+  hijos: []
+  hermanos:
+    - Marciana_Sanchez_Gonzalez
+    - Pilar_Sanchez_Gonzalez
 ultima_actualizacion: 2026-12-30
 tags:
   - persona

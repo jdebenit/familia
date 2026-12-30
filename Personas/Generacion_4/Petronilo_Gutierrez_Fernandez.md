@@ -5,10 +5,22 @@ rama: paterna
 fiabilidad_datos: 88
 fiabilidad_vinculo: 88
 estado_evidencia: documentado-familiar
+vivo: false
+resumen: "Agricultor y olivarero"
 fecha_nacimiento: ""
 lugar_nacimiento: "Arroba de los Montes (Ciudad Real)"
 fecha_defuncion: ""
 lugar_defuncion: ""
+relaciones:
+  padres:
+    - Andres_Gutierrez
+    - Marcelina_Fernandez
+  conyuges:
+    - Anastasia_Gutierrez_Vito
+  hijos:
+    - id: Maximino_Gutierrez_Gutierrez
+      fiabilidad: 92
+  hermanos: []
 ultima_actualizacion: 2026-12-30
 tags:
   - persona

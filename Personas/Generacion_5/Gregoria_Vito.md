@@ -5,10 +5,20 @@ rama: paterna
 fiabilidad_datos: 85
 fiabilidad_vinculo: 85
 estado_evidencia: documentado-familiar
+vivo: false
+resumen: "Arroba de los Montes (Ciudad Real)"
 fecha_nacimiento: ""
-lugar_nacimiento: Arroba de los Montes (Ciudad Real)
+lugar_nacimiento: "Arroba de los Montes (Ciudad Real)"
 fecha_defuncion: ""
 lugar_defuncion: ""
+relaciones:
+  padres: []
+  conyuges:
+    - Sebastian_Gutierrez
+  hijos:
+    - id: Anastasia_Gutierrez_Vito
+      fiabilidad: 88
+  hermanos: []
 ultima_actualizacion: 2026-12-30
 tags:
   - persona

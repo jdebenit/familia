@@ -5,10 +5,27 @@ rama: paterna
 fiabilidad_datos: 98
 fiabilidad_vinculo: 100
 estado_evidencia: documentado
+vivo: true
+resumen: "- ATS / Enfermero del Trabajo en el Servicio de Prevención del Hospit…"
 fecha_nacimiento: 1952-10-31
 lugar_nacimiento: Valladolid
 fecha_defuncion: ""
 lugar_defuncion: ""
+relaciones:
+  padres:
+    - Isidro_de_Benito
+    - Maria_Teresa_Gutierrez_de_Prada
+  conyuges:
+    - Ana_Maria_Montoya_Sanchez
+  hijos:
+    - Jorge_Francisco_de_Benito_Montoya
+    - Ana_de_Benito_Montoya
+  hermanos:
+    - Justina_de_Benito_Gutierrez
+    - Maria_del_Pilar_de_Benito_Gutierrez
+    - Maria_Teresa_de_Benito_Gutierrez
+    - Isidro_de_Benito_Gutierrez
+    - Isabel_de_Benito_Gutierrez
 ultima_actualizacion: 2026-12-30
 tags:
   - persona

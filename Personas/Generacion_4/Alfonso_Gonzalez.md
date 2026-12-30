@@ -5,10 +5,20 @@ rama: materna
 fiabilidad_datos: 90
 fiabilidad_vinculo: 90
 estado_evidencia: testimonio-familiar
+vivo: false
+resumen: ""
 fecha_nacimiento: ""
 lugar_nacimiento: ""
 fecha_defuncion: ""
 lugar_defuncion: ""
+relaciones:
+  padres: []
+  conyuges:
+    - Patricia_Madre_de_Marciana
+  hijos:
+    - id: Marciana_Madre_de_Marciana
+      fiabilidad: 95
+  hermanos: []
 ultima_actualizacion: 2026-12-30
 tags:
   - persona

@@ -5,10 +5,22 @@ rama: paterna
 fiabilidad_datos: 98
 fiabilidad_vinculo: 98
 estado_evidencia: documentado
+vivo: false
+resumen: "Villanueva del Fresno (Badajoz); representante de máquinas de coser S…"
 fecha_nacimiento: ""
 lugar_nacimiento: "Villanueva del Fresno (Badajoz)"
 fecha_defuncion: ""
 lugar_defuncion: ""
+relaciones:
+  padres:
+    - Sabas_Rodriguez_Jares
+    - id: Concepcion_Garcia_Sanchez
+      fiabilidad: 92
+  conyuges:
+    - Leopoldo_Benito_Sanchez
+  hijos:
+    - Isidro_de_Benito
+  hermanos: []
 ultima_actualizacion: 2026-12-30
 tags:
   - persona

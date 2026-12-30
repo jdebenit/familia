@@ -5,10 +5,20 @@ rama: paterna-politica
 fiabilidad_datos: 98
 fiabilidad_vinculo: 100
 estado_evidencia: confirmado
+vivo: false
+resumen: "Valladolid"
 fecha_nacimiento: ""
 lugar_nacimiento: ""
 fecha_defuncion: 2020-04-16
 lugar_defuncion: Valladolid
+relaciones:
+  padres: []
+  conyuges:
+    - Maria_del_Pilar_de_Benito_Gutierrez
+  hijos:
+    - Javier_Gonzalez_de_Benito
+    - Monica_Gonzalez_de_Benito
+  hermanos: []
 ultima_actualizacion: 2026-12-30
 tags:
   - persona

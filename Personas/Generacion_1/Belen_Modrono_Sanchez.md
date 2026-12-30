@@ -5,10 +5,23 @@ rama: materna-colateral
 fiabilidad_datos: 100
 fiabilidad_vinculo: 100
 estado_evidencia: confirmado
+vivo: true
+resumen: "Peluquera y estilista — trayectoria previa junto a Luis Llongueras / …"
 fecha_nacimiento: ""
 lugar_nacimiento: ""
 fecha_defuncion: ""
 lugar_defuncion: ""
+relaciones:
+  padres:
+    - Blas_Modrono
+    - Pilar_Sanchez_Gonzalez
+  conyuges: []
+  hijos: []
+  hermanos:
+    - Blas_Modrono_Sanchez
+    - Oscar_Modrono_Sanchez
+    - Pilar_Modrono_Sanchez
+    - Mario_Modrono_Sanchez
 ultima_actualizacion: 2026-12-30
 tags:
   - persona

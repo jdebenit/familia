@@ -5,10 +5,21 @@ rama: titular
 fiabilidad_datos: 100
 fiabilidad_vinculo: 100
 estado_evidencia: confirmado
+vivo: true
+resumen: ""
 fecha_nacimiento: 1980-08-24
 lugar_nacimiento: ""
 fecha_defuncion: ""
 lugar_defuncion: ""
+relaciones:
+  padres:
+    - Julio_Francisco_de_Benito_Gutierrez
+    - Ana_Maria_Montoya_Sanchez
+  conyuges:
+    - Anna_Egarmina
+  hijos: []
+  hermanos:
+    - Ana_de_Benito_Montoya
 ultima_actualizacion: 2026-12-30
 tags:
   - persona

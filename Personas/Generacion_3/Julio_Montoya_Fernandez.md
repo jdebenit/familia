@@ -5,10 +5,37 @@ rama: materna
 fiabilidad_datos: 90
 fiabilidad_vinculo: 85
 estado_evidencia: probable-pendiente-partida
+vivo: false
+resumen: "Jornalero; los facsímiles de 1912 (16/08/1912) y 1915 (20/08/1915) in…"
 fecha_nacimiento: ""
 lugar_nacimiento: ""
 fecha_defuncion: ""
 lugar_defuncion: ""
+relaciones:
+  padres:
+    - id: Nicolas_Montoya_Gutierrez
+      fiabilidad: 70
+    - id: Agustina_Fernandez_Concejo
+      fiabilidad: 70
+  conyuges:
+    - id: Francisca_de_Andres_Herranz
+      fiabilidad: 85
+      hipotesis: true
+  hijos:
+    - id: Francisco_Montoya_de_Andres
+      fiabilidad: 85
+      hipotesis: true
+    - id: Jacinta_Montoya_de_Andres
+      fiabilidad: 85
+      hipotesis: true
+    - id: Josefa_Montoya_de_Andres
+      fiabilidad: 75
+    - id: Julia_Montoya_de_Andres
+      fiabilidad: 85
+      hipotesis: true
+    - id: Margarita_Montoya_de_Andres
+      fiabilidad: 70
+  hermanos: []
 ultima_actualizacion: 2026-12-30
 tags:
   - persona

@@ -5,10 +5,24 @@ rama: paterna
 fiabilidad_datos: 98
 fiabilidad_vinculo: 100
 estado_evidencia: confirmado
+vivo: true
+resumen: ""
 fecha_nacimiento: 1951-09-02
 lugar_nacimiento: ""
 fecha_defuncion: ""
 lugar_defuncion: ""
+relaciones:
+  padres:
+    - Isidro_de_Benito
+    - Maria_Teresa_Gutierrez_de_Prada
+  conyuges: []
+  hijos: []
+  hermanos:
+    - Julio_Francisco_de_Benito_Gutierrez
+    - Maria_del_Pilar_de_Benito_Gutierrez
+    - Maria_Teresa_de_Benito_Gutierrez
+    - Isidro_de_Benito_Gutierrez
+    - Isabel_de_Benito_Gutierrez
 ultima_actualizacion: 2026-12-30
 tags:
   - persona

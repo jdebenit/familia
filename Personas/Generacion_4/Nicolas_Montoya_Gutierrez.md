@@ -5,10 +5,26 @@ rama: materna
 fiabilidad_datos: 95
 fiabilidad_vinculo: 70
 estado_evidencia: hipotesis-fuerte
+vivo: false
+resumen: "Jornalero (en censos de 1899, 1911 y 1922)."
 fecha_nacimiento: ""
 lugar_nacimiento: ""
 fecha_defuncion: ""
 lugar_defuncion: ""
+relaciones:
+  padres:
+    - Tiburcio_Montoya_Marcos
+    - Maria_Cesarea_Gutierrez_Martin
+  conyuges:
+    - id: Agustina_Fernandez_Concejo
+      fiabilidad: 95
+  hijos:
+    - Julio_Montoya_Fernandez
+  hermanos:
+    - id: Casimiro_Montoya_Gutierrez
+      fiabilidad: 45
+    - id: Felix_Montoya_Gutierrez
+      fiabilidad: 45
 ultima_actualizacion: 2026-12-30
 tags:
   - persona

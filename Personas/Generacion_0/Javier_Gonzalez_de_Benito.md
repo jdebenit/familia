@@ -5,10 +5,20 @@ rama: paterna-colateral
 fiabilidad_datos: 98
 fiabilidad_vinculo: 100
 estado_evidencia: confirmado
+vivo: false
+resumen: ""
 fecha_nacimiento: 1980-02-03
 lugar_nacimiento: ""
-fecha_defuncion: "2026"
+fecha_defuncion: 2026
 lugar_defuncion: ""
+relaciones:
+  padres:
+    - Mariano_Gonzalez_de_Prada
+    - Maria_del_Pilar_de_Benito_Gutierrez
+  conyuges: []
+  hijos: []
+  hermanos:
+    - Monica_Gonzalez_de_Benito
 ultima_actualizacion: 2026-12-30
 tags:
   - persona

@@ -5,10 +5,29 @@ rama: materna-colateral
 fiabilidad_datos: 95
 fiabilidad_vinculo: 100
 estado_evidencia: confirmado
+vivo: false
+resumen: "Medina de Rioseco (Valladolid)."
 fecha_nacimiento: ""
 lugar_nacimiento: ""
 fecha_defuncion: ""
 lugar_defuncion: ""
+relaciones:
+  padres:
+    - Benito_Sanchez
+    - id: Marciana_Madre_de_Marciana
+      fiabilidad: 95
+  conyuges:
+    - Blas_Modrono
+  hijos:
+    - Belen_Modrono_Sanchez
+    - Blas_Modrono_Sanchez
+    - Oscar_Modrono_Sanchez
+    - Pilar_Modrono_Sanchez
+    - Mario_Modrono_Sanchez
+  hermanos:
+    - Marciana_Sanchez_Gonzalez
+    - id: Prudencia_Sanchez_Gonzalez
+      fiabilidad: 85
 ultima_actualizacion: 2026-12-30
 tags:
   - persona

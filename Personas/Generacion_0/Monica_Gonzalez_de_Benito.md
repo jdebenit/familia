@@ -5,10 +5,21 @@ rama: paterna-colateral
 fiabilidad_datos: 100
 fiabilidad_vinculo: 100
 estado_evidencia: confirmado
+vivo: true
+resumen: ""
 fecha_nacimiento: 1982-02-02
 lugar_nacimiento: ""
 fecha_defuncion: ""
 lugar_defuncion: ""
+relaciones:
+  padres:
+    - Mariano_Gonzalez_de_Prada
+    - Maria_del_Pilar_de_Benito_Gutierrez
+  conyuges:
+    - Fernando_Alonso_Asensio
+  hijos: []
+  hermanos:
+    - Javier_Gonzalez_de_Benito
 ultima_actualizacion: 2026-12-30
 tags:
   - persona

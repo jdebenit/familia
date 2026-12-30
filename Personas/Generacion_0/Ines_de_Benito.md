@@ -5,10 +5,20 @@ rama: paterna-colateral
 fiabilidad_datos: 100
 fiabilidad_vinculo: 100
 estado_evidencia: confirmado
+vivo: true
+resumen: ""
 fecha_nacimiento: ""
 lugar_nacimiento: ""
 fecha_defuncion: ""
 lugar_defuncion: ""
+relaciones:
+  padres:
+    - Isidro_de_Benito_Gutierrez
+    - Concepcion_Esposa_de_Isidro
+  conyuges: []
+  hijos: []
+  hermanos:
+    - Marta_de_Benito
 ultima_actualizacion: 2026-12-30
 tags:
   - persona

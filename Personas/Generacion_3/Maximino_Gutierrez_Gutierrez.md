@@ -5,10 +5,22 @@ rama: paterna
 fiabilidad_datos: 92
 fiabilidad_vinculo: 92
 estado_evidencia: documentado-familiar
+vivo: false
+resumen: "Músico militar y civil (1º clarinete). Presidente de profesores de or…"
 fecha_nacimiento: ""
 lugar_nacimiento: "Arroba de los Montes (Ciudad Real)"
 fecha_defuncion: ""
 lugar_defuncion: ""
+relaciones:
+  padres:
+    - Petronilo_Gutierrez_Fernandez
+    - Anastasia_Gutierrez_Vito
+  conyuges:
+    - Pilar_de_Prada_Gallego
+  hijos:
+    - id: Maria_Teresa_Gutierrez_de_Prada
+      fiabilidad: 98
+  hermanos: []
 ultima_actualizacion: 2026-12-30
 tags:
   - persona

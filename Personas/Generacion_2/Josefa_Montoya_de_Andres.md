@@ -5,10 +5,28 @@ rama: materna-colateral
 fiabilidad_datos: 95
 fiabilidad_vinculo: 100
 estado_evidencia: confirmado
+vivo: false
+resumen: "Tenía una panadería en Valladolid, ubicada probablemente en la calle …"
 fecha_nacimiento: ""
 lugar_nacimiento: ""
 fecha_defuncion: ""
 lugar_defuncion: ""
+relaciones:
+  padres:
+    - id: Julio_Montoya_Fernandez
+      fiabilidad: 75
+    - Francisca_de_Andres_Herranz
+  conyuges: []
+  hijos: []
+  hermanos:
+    - Francisco_Montoya_de_Andres
+    - Margarita_Montoya_de_Andres
+    - id: Jacinta_Montoya_de_Andres
+      fiabilidad: 75
+      hipotesis: true
+    - id: Julia_Montoya_de_Andres
+      fiabilidad: 75
+      hipotesis: true
 ultima_actualizacion: 2026-12-30
 tags:
   - persona

@@ -5,10 +5,24 @@ rama: materna
 fiabilidad_datos: 98
 fiabilidad_vinculo: 100
 estado_evidencia: documentado
+vivo: true
+resumen: "- Enfermera en el Hospital Clínico Universitario de Valladolid (SACYL)."
 fecha_nacimiento: 1955-07-26
 lugar_nacimiento: Valladolid
 fecha_defuncion: ""
 lugar_defuncion: ""
+relaciones:
+  padres:
+    - Francisco_Montoya_de_Andres
+    - Marciana_Sanchez_Gonzalez
+  conyuges:
+    - Julio_Francisco_de_Benito_Gutierrez
+  hijos:
+    - Jorge_Francisco_de_Benito_Montoya
+    - Ana_de_Benito_Montoya
+  hermanos:
+    - Belen_Montoya_Sanchez
+    - Maria_del_Carmen_Montoya_Sanchez
 ultima_actualizacion: 2026-12-30
 tags:
   - persona

@@ -5,10 +5,20 @@ rama: materna-politica
 fiabilidad_datos: 98
 fiabilidad_vinculo: 100
 estado_evidencia: documentado
+vivo: true
+resumen: "Fue Jefe de la Policía Municipal / Local de Tudela (Navarra) hasta su…"
 fecha_nacimiento: ""
 lugar_nacimiento: ""
 fecha_defuncion: ""
 lugar_defuncion: ""
+relaciones:
+  padres: []
+  conyuges:
+    - Maria_del_Carmen_Montoya_Sanchez
+  hijos:
+    - Laura_Santamaria_Montoya
+    - Marina_Santamaria_Montoya
+  hermanos: []
 ultima_actualizacion: 2026-12-30
 tags:
   - persona

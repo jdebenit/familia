@@ -5,10 +5,20 @@ rama: materna-colateral
 fiabilidad_datos: 85
 fiabilidad_vinculo: 20
 estado_evidencia: hipotesis-colateral
+vivo: false
+resumen: "Castillo, 3, Tariego de Cerrato (Palencia)."
 fecha_nacimiento: ""
 lugar_nacimiento: "Tariego de Cerrato (Palencia)"
 fecha_defuncion: ""
 lugar_defuncion: ""
+relaciones:
+  padres: []
+  conyuges: []
+  hijos: []
+  hermanos:
+    - id: Nicolas_Montoya_Gutierrez
+      fiabilidad: 45
+    - Casimiro_Montoya_Gutierrez
 ultima_actualizacion: 2026-12-30
 tags:
   - persona

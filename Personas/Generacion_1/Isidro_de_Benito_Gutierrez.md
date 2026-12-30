@@ -2,13 +2,30 @@
 tipo: persona
 generacion: 1
 rama: paterna
-fiabilidad_datos: 95
+fiabilidad_datos: 100
 fiabilidad_vinculo: 100
 estado_evidencia: confirmado
+vivo: true
+resumen: "Abogado (98%)."
 fecha_nacimiento: 1960-08-01
 lugar_nacimiento: Valladolid
 fecha_defuncion: ""
 lugar_defuncion: ""
+relaciones:
+  padres:
+    - Isidro_de_Benito
+    - Maria_Teresa_Gutierrez_de_Prada
+  conyuges:
+    - Concepcion_Esposa_de_Isidro
+  hijos:
+    - Ines_de_Benito
+    - Marta_de_Benito
+  hermanos:
+    - Justina_de_Benito_Gutierrez
+    - Julio_Francisco_de_Benito_Gutierrez
+    - Maria_del_Pilar_de_Benito_Gutierrez
+    - Maria_Teresa_de_Benito_Gutierrez
+    - Isabel_de_Benito_Gutierrez
 ultima_actualizacion: 2026-12-30
 tags:
   - persona

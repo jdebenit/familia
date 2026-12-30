@@ -5,10 +5,18 @@ rama: paterna-politica
 fiabilidad_datos: 95
 fiabilidad_vinculo: 100
 estado_evidencia: confirmado
+vivo: true
+resumen: ""
 fecha_nacimiento: 1978-03-17
 lugar_nacimiento: ""
 fecha_defuncion: ""
 lugar_defuncion: ""
+relaciones:
+  padres: []
+  conyuges:
+    - Monica_Gonzalez_de_Benito
+  hijos: []
+  hermanos: []
 ultima_actualizacion: 2026-12-30
 tags:
   - persona

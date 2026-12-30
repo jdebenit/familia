@@ -5,10 +5,21 @@ rama: politica-egarmin
 fiabilidad_datos: 100
 fiabilidad_vinculo: 100
 estado_evidencia: confirmado
+vivo: true
+resumen: "Ruso (testimonio familiar directo (J. F. de Benito Montoya) — 100%)"
 fecha_nacimiento: 1990-01-06
 lugar_nacimiento: "Kyshtym (Óblast de Cheliábinsk, Rusia)"
 fecha_defuncion: ""
 lugar_defuncion: ""
+relaciones:
+  padres:
+    - Andrei_Egarmin
+    - Natalia_Egarmina
+  conyuges:
+    - Jorge_Francisco_de_Benito_Montoya
+  hijos: []
+  hermanos:
+    - Vladimir_Egarmin
 ultima_actualizacion: 2026-12-30
 tags:
   - persona

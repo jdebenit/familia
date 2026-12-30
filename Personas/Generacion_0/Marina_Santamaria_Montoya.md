@@ -5,10 +5,20 @@ rama: materna-colateral
 fiabilidad_datos: 100
 fiabilidad_vinculo: 100
 estado_evidencia: confirmado
+vivo: true
+resumen: "Médica de Atención Primaria / SUE en Navarra (documentado en prensa d…"
 fecha_nacimiento: 1992-01-01
 lugar_nacimiento: "Tudela (Navarra)"
 fecha_defuncion: ""
 lugar_defuncion: ""
+relaciones:
+  padres:
+    - Jose_Angel_Santamaria_Suso
+    - Maria_del_Carmen_Montoya_Sanchez
+  conyuges: []
+  hijos: []
+  hermanos:
+    - Laura_Santamaria_Montoya
 ultima_actualizacion: 2026-12-30
 tags:
   - persona

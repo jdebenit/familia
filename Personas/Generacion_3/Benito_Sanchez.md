@@ -5,10 +5,23 @@ rama: materna
 fiabilidad_datos: 95
 fiabilidad_vinculo: 95
 estado_evidencia: testimonio-familiar
+vivo: false
+resumen: ""
 fecha_nacimiento: ""
 lugar_nacimiento: ""
 fecha_defuncion: ""
 lugar_defuncion: ""
+relaciones:
+  padres: []
+  conyuges:
+    - Marciana_Madre_de_Marciana
+  hijos:
+    - Marciana_Sanchez_Gonzalez
+    - id: Pilar_Sanchez_Gonzalez
+      fiabilidad: 100
+    - id: Prudencia_Sanchez_Gonzalez
+      fiabilidad: 85
+  hermanos: []
 ultima_actualizacion: 2026-12-30
 tags:
   - persona

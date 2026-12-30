@@ -5,10 +5,18 @@ rama: paterna-colateral
 fiabilidad_datos: 35
 fiabilidad_vinculo: 35
 estado_evidencia: candidato-colateral
+vivo: false
+resumen: ""
 fecha_nacimiento: ""
 lugar_nacimiento: ""
 fecha_defuncion: ""
 lugar_defuncion: ""
+relaciones:
+  padres: []
+  conyuges: []
+  hijos: []
+  hermanos:
+    - Maria_Teresa_Gutierrez_de_Prada
 ultima_actualizacion: 2026-12-30
 tags:
   - persona

@@ -5,10 +5,23 @@ rama: materna
 fiabilidad_datos: 98
 fiabilidad_vinculo: 100
 estado_evidencia: confirmado
+vivo: true
+resumen: "Maestra en el Colegio Público Monte San Julián de Tudela (Navarra) de…"
 fecha_nacimiento: ""
 lugar_nacimiento: ""
 fecha_defuncion: ""
 lugar_defuncion: ""
+relaciones:
+  padres:
+    - Francisco_Montoya_de_Andres
+    - Marciana_Sanchez_Gonzalez
+  conyuges:
+    - Miguel_Angel_Pagola
+  hijos:
+    - Irene_Pagola_Montoya
+  hermanos:
+    - Ana_Maria_Montoya_Sanchez
+    - Maria_del_Carmen_Montoya_Sanchez
 ultima_actualizacion: 2026-12-30
 tags:
   - persona

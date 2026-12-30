@@ -5,10 +5,23 @@ rama: paterna-colateral
 fiabilidad_datos: 98
 fiabilidad_vinculo: 100
 estado_evidencia: confirmado
+vivo: false
+resumen: "Dublín (Irlanda)"
 fecha_nacimiento: ""
 lugar_nacimiento: ""
 fecha_defuncion: ""
 lugar_defuncion: "Dublín (Irlanda)"
+relaciones:
+  padres:
+    - Jose_Luis_Gonzalez
+    - Maria_Teresa_de_Benito_Gutierrez
+  conyuges:
+    - id: Phil_Abramson
+      fiabilidad: 95
+  hijos: []
+  hermanos:
+    - Estela_Gonzalez_de_Benito
+    - Elisa_Gonzalez_de_Benito
 ultima_actualizacion: 2026-12-30
 tags:
   - persona

@@ -5,10 +5,20 @@ rama: paterna
 fiabilidad_datos: 85
 fiabilidad_vinculo: 85
 estado_evidencia: documentado-familiar
+vivo: false
+resumen: "Puente del Congosto (Salamanca)"
 fecha_nacimiento: ""
-lugar_nacimiento: Puente del Congosto (Salamanca)
+lugar_nacimiento: "Puente del Congosto (Salamanca)"
 fecha_defuncion: ""
 lugar_defuncion: ""
+relaciones:
+  padres: []
+  conyuges:
+    - Pedro_Garcia_Izquierdo
+  hijos:
+    - id: Concepcion_Garcia_Sanchez
+      fiabilidad: 88
+  hermanos: []
 ultima_actualizacion: 2026-12-30
 tags:
   - persona

@@ -5,10 +5,21 @@ rama: paterna-politica
 fiabilidad_datos: 98
 fiabilidad_vinculo: 100
 estado_evidencia: confirmado
+vivo: true
+resumen: ""
 fecha_nacimiento: ""
 lugar_nacimiento: ""
 fecha_defuncion: ""
 lugar_defuncion: ""
+relaciones:
+  padres: []
+  conyuges:
+    - Maria_Teresa_de_Benito_Gutierrez
+  hijos:
+    - Estela_Gonzalez_de_Benito
+    - Elisa_Gonzalez_de_Benito
+    - Eva_Gonzalez_de_Benito
+  hermanos: []
 ultima_actualizacion: 2026-12-30
 tags:
   - persona

@@ -5,10 +5,22 @@ rama: paterna
 fiabilidad_datos: 88
 fiabilidad_vinculo: 88
 estado_evidencia: documentado-familiar
+vivo: false
+resumen: "Cerecinos de Campos (Zamora)"
 fecha_nacimiento: ""
 lugar_nacimiento: "Cerecinos de Campos (Zamora)"
 fecha_defuncion: ""
 lugar_defuncion: ""
+relaciones:
+  padres:
+    - Mateo_Gallego
+    - Clemencia_Miranda
+  conyuges:
+    - Severiano_de_Prada_Aparicio
+  hijos:
+    - id: Pilar_de_Prada_Gallego
+      fiabilidad: 92
+  hermanos: []
 ultima_actualizacion: 2026-12-30
 tags:
   - persona

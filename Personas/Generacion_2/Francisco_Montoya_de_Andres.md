@@ -5,10 +5,33 @@ rama: materna
 fiabilidad_datos: 98
 fiabilidad_vinculo: 100
 estado_evidencia: documentado
+vivo: false
+resumen: "Trabajó en RENFE / Correos (testimonio familiar — 85%; precisar si fu…"
 fecha_nacimiento: 1923-09-07
 lugar_nacimiento: ""
 fecha_defuncion: 2008-10-09
 lugar_defuncion: Valladolid
+relaciones:
+  padres:
+    - id: Julio_Montoya_Fernandez
+      fiabilidad: 85
+    - id: Francisca_de_Andres_Herranz
+      fiabilidad: 95
+  conyuges:
+    - Marciana_Sanchez_Gonzalez
+  hijos:
+    - Belen_Montoya_Sanchez
+    - Ana_Maria_Montoya_Sanchez
+    - Maria_del_Carmen_Montoya_Sanchez
+  hermanos:
+    - Margarita_Montoya_de_Andres
+    - Josefa_Montoya_de_Andres
+    - id: Jacinta_Montoya_de_Andres
+      fiabilidad: 100
+      hipotesis: true
+    - id: Julia_Montoya_de_Andres
+      fiabilidad: 100
+      hipotesis: true
 ultima_actualizacion: 2026-12-30
 tags:
   - persona

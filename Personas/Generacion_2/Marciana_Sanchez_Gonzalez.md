@@ -5,10 +5,28 @@ rama: materna
 fiabilidad_datos: 95
 fiabilidad_vinculo: 100
 estado_evidencia: documentado
+vivo: false
+resumen: "Medina de Rioseco (Valladolid) (testimonio familiar — 75%; falta conf…"
 fecha_nacimiento: 1932-06-23
 lugar_nacimiento: ""
-fecha_defuncion: "2025"
+fecha_defuncion: 2025
 lugar_defuncion: ""
+relaciones:
+  padres:
+    - id: Benito_Sanchez
+      fiabilidad: 95
+    - id: Marciana_Madre_de_Marciana
+      fiabilidad: 95
+  conyuges:
+    - Francisco_Montoya_de_Andres
+  hijos:
+    - Belen_Montoya_Sanchez
+    - Ana_Maria_Montoya_Sanchez
+    - Maria_del_Carmen_Montoya_Sanchez
+  hermanos:
+    - Pilar_Sanchez_Gonzalez
+    - id: Prudencia_Sanchez_Gonzalez
+      fiabilidad: 85
 ultima_actualizacion: 2026-12-30
 tags:
   - persona

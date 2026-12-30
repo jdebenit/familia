@@ -5,10 +5,28 @@ rama: paterna
 fiabilidad_datos: 98
 fiabilidad_vinculo: 100
 estado_evidencia: confirmado
+vivo: true
+resumen: ""
 fecha_nacimiento: ""
 lugar_nacimiento: ""
 fecha_defuncion: ""
 lugar_defuncion: ""
+relaciones:
+  padres:
+    - Isidro_de_Benito
+    - Maria_Teresa_Gutierrez_de_Prada
+  conyuges:
+    - Jose_Luis_Gonzalez
+  hijos:
+    - Estela_Gonzalez_de_Benito
+    - Elisa_Gonzalez_de_Benito
+    - Eva_Gonzalez_de_Benito
+  hermanos:
+    - Justina_de_Benito_Gutierrez
+    - Julio_Francisco_de_Benito_Gutierrez
+    - Maria_del_Pilar_de_Benito_Gutierrez
+    - Isidro_de_Benito_Gutierrez
+    - Isabel_de_Benito_Gutierrez
 ultima_actualizacion: 2026-12-30
 tags:
   - persona

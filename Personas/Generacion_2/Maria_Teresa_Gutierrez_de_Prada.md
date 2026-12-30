@@ -5,10 +5,30 @@ rama: paterna
 fiabilidad_datos: 100
 fiabilidad_vinculo: 100
 estado_evidencia: confirmado
+vivo: false
+resumen: "Profesora de Corte y Confección (98%, Arbol Manuscrito Rama Paterna I…"
 fecha_nacimiento: 1925-09-21
 lugar_nacimiento: Valladolid
 fecha_defuncion: 2013-05-10
 lugar_defuncion: Valladolid
+relaciones:
+  padres:
+    - id: Maximino_Gutierrez_Gutierrez
+      fiabilidad: 98
+    - id: Pilar_de_Prada_Gallego
+      fiabilidad: 98
+  conyuges:
+    - Isidro_de_Benito
+  hijos:
+    - Justina_de_Benito_Gutierrez
+    - Julio_Francisco_de_Benito_Gutierrez
+    - Maria_del_Pilar_de_Benito_Gutierrez
+    - Maria_Teresa_de_Benito_Gutierrez
+    - Isidro_de_Benito_Gutierrez
+    - Isabel_de_Benito_Gutierrez
+  hermanos:
+    - id: Julio_Gutierrez_de_Prada
+      fiabilidad: 35
 ultima_actualizacion: 2026-12-30
 tags:
   - persona

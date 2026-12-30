@@ -5,10 +5,23 @@ rama: paterna
 fiabilidad_datos: 98
 fiabilidad_vinculo: 98
 estado_evidencia: documentado
+vivo: false
+resumen: "Lumbrales (Salamanca) (árbol familiar — 92%)."
 fecha_nacimiento: ""
 lugar_nacimiento: "Lumbrales (Salamanca)"
 fecha_defuncion: ""
 lugar_defuncion: ""
+relaciones:
+  padres:
+    - id: Julian_Benito_Corral
+      fiabilidad: 92
+    - id: Cristina_Sanchez_Arroyo
+      fiabilidad: 92
+  conyuges:
+    - Isidra_Rodriguez_Garcia
+  hijos:
+    - Isidro_de_Benito
+  hermanos: []
 ultima_actualizacion: 2026-12-30
 tags:
   - persona

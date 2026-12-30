@@ -5,10 +5,23 @@ rama: paterna
 fiabilidad_datos: 95
 fiabilidad_vinculo: 95
 estado_evidencia: documentado
+vivo: false
+resumen: "Viana del Bollo / Viana do Bolo (Orense) — reforzado por documentació…"
 fecha_nacimiento: ""
 lugar_nacimiento: "Viana do Bolo (Orense)"
 fecha_defuncion: ""
 lugar_defuncion: ""
+relaciones:
+  padres:
+    - Jose_Rodriguez_de_Parga
+    - Isabel_Jares_Robledo
+  conyuges:
+    - id: Concepcion_Garcia_Sanchez
+      fiabilidad: 88
+  hijos:
+    - id: Isidra_Rodriguez_Garcia
+      fiabilidad: 98
+  hermanos: []
 ultima_actualizacion: 2026-12-30
 tags:
   - persona
