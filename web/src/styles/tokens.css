@@ -1,0 +1,103 @@
+/* Design tokens — Archivo Genealógico De Benito Montoya */
+:root {
+  /* Archival parchment & warm ink palette */
+  --bg-page: #f6f2ea;
+  --bg-surface: #fffdf9;
+  --bg-surface-alt: #efe8dc;
+  --bg-canvas: #ede6d8;
+  --bg-canvas-dot: #d6cbb8;
+
+  --text-primary: #1e242b;
+  --text-secondary: #4e5660;
+  --text-muted: #767d87;
+
+  --border-subtle: #ded5c5;
+  --border-strong: #c4b7a1;
+
+  /* Branch identity colors */
+  --branch-titular: #b8862d;
+  --branch-titular-bg: #fdf6e4;
+  --branch-paterna: #2b4c7e;
+  --branch-paterna-bg: #eef3fa;
+  --branch-materna: #9b3d2e;
+  --branch-materna-bg: #fbf0ee;
+  --branch-politica: #2d6a5b;
+  --branch-politica-bg: #ecf6f3;
+  --branch-colateral: #5e5478;
+  --branch-colateral-bg: #f3f1f8;
+  --branch-candidato: #7c6f5b;
+  --branch-candidato-bg: #f5f2eb;
+
+  /* Semantic reliability colors */
+  --rel-high: #1f7a53;
+  --rel-high-bg: #e6f5ee;
+  --rel-med: #a86b12;
+  --rel-med-bg: #fdf4e3;
+  --rel-low: #a63429;
+  --rel-low-bg: #fbeceb;
+
+  /* Accents */
+  --accent-primary: #2b4c7e;
+  --accent-primary-hover: #1e375d;
+  --accent-gold: #b8862d;
+
+  /* Typography */
+  --font-serif: 'Georgia', 'Iowan Old Style', 'Palatino Linotype', 'Times New Roman', serif;
+  --font-sans: system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+  --font-mono: 'Cascadia Code', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+
+  /* Spacing & radii */
+  --radius-sm: 6px;
+  --radius-md: 10px;
+  --radius-lg: 14px;
+  --radius-pill: 9999px;
+
+  --shadow-sm: 0 1px 2px rgba(30, 36, 43, 0.06);
+  --shadow-md: 0 6px 18px rgba(30, 36, 43, 0.09);
+  --shadow-lg: 0 14px 36px rgba(30, 36, 43, 0.14);
+
+  --header-height: 64px;
+}
+
+[data-theme='dark'] {
+  --bg-page: #15181c;
+  --bg-surface: #1d2228;
+  --bg-surface-alt: #252b33;
+  --bg-canvas: #121519;
+  --bg-canvas-dot: #2a313b;
+
+  --text-primary: #eef1f5;
+  --text-secondary: #b4bcc8;
+  --text-muted: #848e9c;
+
+  --border-subtle: #2e3640;
+  --border-strong: #434e5c;
+
+  --branch-titular: #e0af52;
+  --branch-titular-bg: #2e2618;
+  --branch-paterna: #6ea0e8;
+  --branch-paterna-bg: #192536;
+  --branch-materna: #e37b6b;
+  --branch-materna-bg: #321d1a;
+  --branch-politica: #56b59d;
+  --branch-politica-bg: #172b26;
+  --branch-colateral: #a397c4;
+  --branch-colateral-bg: #242031;
+  --branch-candidato: #b3a48c;
+  --branch-candidato-bg: #26231d;
+
+  --rel-high: #4cc38a;
+  --rel-high-bg: #152e23;
+  --rel-med: #e5a93c;
+  --rel-med-bg: #312614;
+  --rel-low: #e66a5e;
+  --rel-low-bg: #351b19;
+
+  --accent-primary: #6ea0e8;
+  --accent-primary-hover: #8cb6f2;
+  --accent-gold: #e0af52;
+
+  --shadow-sm: 0 1px 3px rgba(0, 0, 0, 0.3);
+  --shadow-md: 0 8px 24px rgba(0, 0, 0, 0.4);
+  --shadow-lg: 0 16px 40px rgba(0, 0, 0, 0.55);
+}

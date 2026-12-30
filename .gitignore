@@ -1,0 +1,14 @@
+# Dependencias y build de la web Astro
+web/node_modules/
+web/dist/
+web/.astro/
+
+# Archivos temporales y paquetes zip
+*.zip
+.DS_Store
+Thumbs.db
+*.log
+
+# Estado local de ventana de Obsidian
+.obsidian/workspace.json
+.obsidian/workspace-mobile.json

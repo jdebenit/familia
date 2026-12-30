@@ -1,0 +1,37 @@
+---
+tipo: persona
+generacion: 1
+rama: paterna
+fiabilidad_datos: 98
+fiabilidad_vinculo: 100
+estado_evidencia: confirmado
+fecha_nacimiento: ""
+lugar_nacimiento: ""
+fecha_defuncion: ""
+lugar_defuncion: ""
+ultima_actualizacion: 2026-12-30
+tags:
+  - persona
+  - generacion-1
+  - rama-paterna
+  - de-benito
+  - gutierrez-de-prada
+---
+
+# María Teresa de Benito Gutiérrez
+
+> **Fiabilidad de datos:** `98%` (testimonio directo de Jorge + esquela materna de 2013)  
+> **Fiabilidad del vínculo en el árbol:** `100%` (tía paterna de Jorge)
+
+## Relaciones familiares
+- **Padres:** [[Isidro_de_Benito]] (`95%`) y [[Maria_Teresa_Gutierrez_de_Prada]] (`98%`)
+- **Cónyuge:** [[Jose_Luis_Gonzalez|José Luis González]] (`98%` testimonio directo + citado como «José Luis» en [[Esquela_Maria_Teresa_Gutierrez_2013]]).
+- **Hijas (primas hermanas de Jorge):**
+  - [[Estela_Gonzalez_de_Benito]] (`100%`)
+  - [[Elisa_Gonzalez_de_Benito]] (`100%`)
+  - [[Eva_Gonzalez_de_Benito]] *(fallecida)* (`100%`)
+- **Hermanos:** [[Justina_de_Benito_Gutierrez]], [[Julio_Francisco_de_Benito_Gutierrez]], [[Maria_del_Pilar_de_Benito_Gutierrez]], [[Isidro_de_Benito_Gutierrez]].
+
+## Fuentes y evidencias
+- [[Esquela_Maria_Teresa_Gutierrez_2013]]
+- Testimonio directo de Jorge (29/12/2026).

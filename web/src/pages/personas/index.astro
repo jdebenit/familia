@@ -1,0 +1,46 @@
+---
+import Layout from '../../layouts/Layout.astro';
+import PersonDirectory from '../../components/PersonDirectory';
+import { getVaultData } from '../../lib/vault';
+import type { TreePersonDTO } from '../../lib/treeLayout';
+
+const vault = getVaultData();
+
+const persons: TreePersonDTO[] = vault.persons.map((p) => ({
+  id: p.id,
+  slug: p.slug,
+  title: p.title,
+  shortName: p.shortName,
+  generacion: p.generacion,
+  rama: p.rama,
+  fiabilidadDatos: p.fiabilidadDatos,
+  fiabilidadVinculo: p.fiabilidadVinculo,
+  estadoEvidencia: p.estadoEvidencia,
+  fechaNacimiento: p.fechaNacimiento,
+  lugarNacimiento: p.lugarNacimiento,
+  fechaDefuncion: p.fechaDefuncion,
+  lugarDefuncion: p.lugarDefuncion,
+  lifespan: p.lifespan,
+  subtitle: p.subtitle,
+  isLiving: p.isLiving,
+  tags: p.tags,
+  parents: [],
+  spouses: [],
+  children: [],
+  siblings: [],
+  linkedFuentes: [],
+  linkedLugares: [],
+  linkedPistas: [],
+}));
+---
+
+<Layout title="Directorio de Personas">
+  <header style="margin-bottom: 1.5rem;">
+    <h1 style="margin-bottom: 0.35rem;">Directorio de Personas</h1>
+    <p style="margin: 0; color: var(--text-secondary);">
+      {vault.stats.totalPersons} fichas sincronizadas directamente desde la bóveda de Obsidian (generaciones G-1 a G5 y candidatos).
+    </p>
+  </header>
+
+  <PersonDirectory client:load persons={persons} />
+</Layout>

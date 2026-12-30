@@ -1,0 +1,65 @@
+---
+tipo: cronologia
+titulo: Cronología Consolidada Familiar
+ultima_actualizacion: 2026-12-30
+tags:
+  - cronologia
+  - linea-temporal
+---
+
+# Cronología Consolidada
+
+Todas las fechas incluyen la **certeza de la fuente** y el **porcentaje de fiabilidad del hecho en relación con el árbol de Jorge**.
+
+| Fecha / Año | Suceso | Personas implicadas | Lugar | Fuente | Fiabilidad hecho / vínculo |
+| :--- | :--- | :--- | :--- | :--- | :---: |
+| **20/05/1843** | Matrimonio en parroquia de San Miguel | [[Tiburcio_Montoya_Marcos]], [[Maria_Cesarea_Gutierrez_Martin]] | [[Tariego_de_Cerrato_Palencia]] | [[Partidas_Tariego_San_Miguel_1843_1875]] | 95% / **50%** |
+| **13/09/1845** | Bautismo en parroquia de San Miguel | [[Nicolas_Montoya_Gutierrez]] | [[Tariego_de_Cerrato_Palencia]] | [[Partidas_Tariego_San_Miguel_1843_1875]] | 95% / **70%** |
+| **03/07/1875** | Matrimonio en parroquia de San Miguel | [[Nicolas_Montoya_Gutierrez]], [[Agustina_Fernandez_Concejo]] | [[Tariego_de_Cerrato_Palencia]] | [[Partidas_Tariego_San_Miguel_1843_1875]] | 95% / **70%** |
+| **ca. 1886–1887** | Nacimiento estimado (26/27 años en 1913–1914) | [[Julio_Montoya_Fernandez]] | ¿[[Tariego_de_Cerrato_Palencia]]? | [[Censo_Tariego_de_Cerrato_1914]] | 85% / **85%** |
+| **21/07/1899** | Traslado de la Comandancia de Carabineros de Salamanca a la de Zamora | [[Sabas_Rodriguez_Jares]] | Salamanca / Zamora | [[BOE_y_Gaceta_Rama_Paterna_1899_1943]] | **100%** / **95%** |
+| **1899 / 1905** | Empadronado en censos electorales (50 y 56 años, Mulas 4) | [[Nicolas_Montoya_Gutierrez]] | [[Tariego_de_Cerrato_Palencia]] | [[Censos_Nicolas_Montoya_1899_1922]] | 95% / **70%** |
+| **1902** | Presencia documentada del apellido Montoya en censo electoral | Apellido Montoya (por investigar) | [[Carbonero_el_Mayor_Segovia]] | [[Pista_Carbonero_el_Mayor]] | 85% / **40%** |
+| **07/12/1909** | Capitán de Carabineros, haber pasivo 262,50 ptas/mes | [[Sabas_Rodriguez_Jares]] | — | [[BOE_y_Gaceta_Rama_Paterna_1899_1943]] | **100%** / **95%** |
+| **1911** | Empadronado en censo electoral (66 años, San Justo 3) | [[Nicolas_Montoya_Gutierrez]] | [[Banos_y_Venta_de_Banos_Palencia]] | [[Censos_Nicolas_Montoya_1899_1922]] | 90% / **70%** |
+| **1912–1915** | Empadronado en censos electorales (Barrio del Castillo, 8 en 1913–1914) | [[Julio_Montoya_Fernandez]] | [[Tariego_de_Cerrato_Palencia]] | [[Censo_Tariego_de_Cerrato_1914]] | 95% / **85%** |
+| **03/07/1915** | 1º Teniente de Infantería y juez instructor, Reg. Toledo n.º 35 *(y edicto en Zamora el `07/07/1915`)* | [[Leopoldo_Benito_Sanchez]] | Zamora | [[BOE_y_Gaceta_Rama_Paterna_1899_1943]] | **100%** / **98%** |
+| **29/07/1915** | Documentación tributaria en Viana (Orense) | [[Sabas_Rodriguez_Jares]] | Viana do Bolo (Orense) | [[BOE_y_Gaceta_Rama_Paterna_1899_1943]] | **100%** / **95%** |
+| **31/12/1915** | Cambio de destino desde Zamora (*Diario Oficial del Ministerio de la Guerra*) | [[Leopoldo_Benito_Sanchez]] | Zamora | [[BOE_y_Gaceta_Rama_Paterna_1899_1943]] | **95%** (ref.) / **98%** |
+| **1917–1922** | Censos electorales en Tariego (1917, 1918, 1919, 1922) | [[Nicolas_Montoya_Gutierrez]] | [[Tariego_de_Cerrato_Palencia]] | [[Censos_Nicolas_Montoya_1899_1922]] | 90% / **70%** |
+| **25/05/1919** | Documentación tributaria de Viana del Bollo (*Gaceta de Madrid*, p. 795; no prueba supervivencia) | [[Sabas_Rodriguez_Jares]] | Viana do Bolo (Orense) | [[BOE_y_Gaceta_Rama_Paterna_1899_1943]] | **95%** (ref.) / **95%** |
+| **02/10/1920** | Nombramiento como cartero de Tariego (Gaceta de Madrid n.º 276) | [[Pista_Ramas_Montoya_Tariego_y_Cevico\|Casimiro Montoya Gutiérrez]] | [[Tariego_de_Cerrato_Palencia]] | [[Pista_Ramas_Montoya_Tariego_y_Cevico]] | **100%** / **60%** |
+| **25/07/1921** | Nacimiento (C/ Tarragona) | [[Isidro_de_Benito\|Isidro de Benito Rodríguez]] | Madrid | [[Arbol_Manuscrito_Rama_Paterna_Ines]] | **98%** / **100%** |
+| **17/10/1923** | Documentación tributaria de Viana del Bollo (*Gaceta de Madrid*, p. 170; no prueba supervivencia) | [[Sabas_Rodriguez_Jares]] | Viana do Bolo (Orense) | [[BOE_y_Gaceta_Rama_Paterna_1899_1943]] | **95%** (ref.) / **95%** |
+| **07/09/1923** | Nacimiento | [[Francisco_Montoya_de_Andres]] | Desconocido (¿[[Carbonero_el_Mayor_Segovia]]?) | Testimonio familiar + [[Esquela_Francisco_Montoya_2008]] | **100%** / **100%** |
+| **21/09/1925** | Nacimiento (C/ Zapico) | [[Maria_Teresa_Gutierrez_de_Prada]] | [[Valladolid_Capital]] | [[Arbol_Manuscrito_Rama_Paterna_Ines]] + [[Esquela_Maria_Teresa_Gutierrez_2013]] | **98%** / **100%** |
+| **23/06/1932** | Nacimiento | [[Marciana_Sanchez_Gonzalez]] | ¿[[Medina_de_Rioseco_Valladolid]]? | Testimonio familiar | **100%** / **100%** |
+| **06/06/1936** | Capitán de Infantería, vinculado administrativamente a Valladolid | [[Leopoldo_Benito_Sanchez]] | [[Valladolid_Capital]] | [[BOE_y_Gaceta_Rama_Paterna_1899_1943]] | **100%** / **98%** |
+| **19/07/1937** | Fecha de efectos administrativos del ascenso póstumo a Comandante (orden `12/03/1938`) | [[Leopoldo_Benito_Sanchez]] | — | [[BOE_y_Gaceta_Rama_Paterna_1899_1943]] | **100%** / **98%** |
+| **14/03/1938** | Mención a Maximino Gutiérrez Gutiérrez en prensa oficial *(por verificar)* | [[Maximino_Gutierrez_Gutierrez]] | [[Valladolid_Capital]] | [[BOE_y_Gaceta_Rama_Paterna_1899_1943]] | **100%** / **60%** |
+| **16/03/1938** | Publicación en BOE del ascenso póstumo a Comandante | [[Leopoldo_Benito_Sanchez]] | — | [[BOE_y_Gaceta_Rama_Paterna_1899_1943]] | **100%** / **98%** |
+| **27/02/1941** | BOE identifica a Isidra Rodríguez García como viuda (Reg. San Quintín n.º 25) | [[Isidra_Rodriguez_Garcia]], [[Leopoldo_Benito_Sanchez]] | — | [[BOE_y_Gaceta_Rama_Paterna_1899_1943]] | **100%** / **98%** |
+| **14/07/1943** | BOE: documentación oficial de pensiones de guerra | [[Isidra_Rodriguez_Garcia]] | — | [[BOE_y_Gaceta_Rama_Paterna_1899_1943]] | **100%** / **98%** |
+| **31/12/1955** | Empadronados como matrimonio en Casas / G. RENFE, 4 | [[Francisco_Montoya_de_Andres]], [[Marciana_Sanchez_Gonzalez]] | [[Banos_y_Venta_de_Banos_Palencia]] | [[Censo_Banos_de_Cerrato_1955]] | **95%** / **95%** |
+| **02/09 (año pend.)** | Nacimiento (la mayor de los De Benito Gutiérrez) | [[Justina_de_Benito_Gutierrez]] | — | Testimonio directo | **100%** (día) / **100%** |
+| **31/10 (año pend.)** | Nacimiento (posible referencia 1956/57 sin confirmar) | [[Julio_Francisco_de_Benito_Gutierrez]] | [[Valladolid_Capital]] ([[Pista_Casa_Mantilla_Valladolid\|Casa Mantilla]]) | Testimonio familiar | **95%** (día) / **100%** |
+| **26/07 (año pend.)** | Nacimiento | [[Ana_Maria_Montoya_Sanchez]] | [[Valladolid_Capital]] | Testimonio familiar | **95%** (día) / **100%** |
+| **29/12 (año pend.)** | Nacimiento (la mayor de las Montoya Sánchez) | [[Belen_Montoya_Sanchez]] | — | Testimonio directo | **100%** (día) / **100%** |
+| **01/08/1960** | Nacimiento (C/ Marina Escobar, 2) | [[Isidro_de_Benito_Gutierrez]] | [[Valladolid_Capital]] | [[Arbol_Manuscrito_Rama_Paterna_Ines]] | **98%** / **100%** |
+| **1965–2020** | Registros de movimientos/asientos en sepultura `054 A / 148` | Nicolás, Julio, Francisca, Jacinta, Julia, Margarita, Josefa | [[Valladolid_Capital]] (El Carmen) | [[Pista_Sepultura_El_Carmen_054A_148]] | 95% (registro) / **70–100%** |
+| **03/02/1980** | Nacimiento | [[Javier_Gonzalez_de_Benito]] | — | Testimonio directo | **100%** / **100%** |
+| **24/08/1980** | Nacimiento | [[Jorge_Francisco_de_Benito_Montoya]] | — | Testimonio directo | **100%** / **100%** |
+| **22/09/1980** | Nacimiento | [[Irene_Pagola_Montoya]] | — | Testimonio directo | **100%** / **100%** |
+| **02/02/1982** | Nacimiento | [[Monica_Gonzalez_de_Benito]] | — | Testimonio directo | **100%** / **100%** |
+| **25/05/1982** | Nacimiento | [[Ana_de_Benito_Montoya]] | — | Testimonio directo | **98%** / **98%** |
+| **06/01/1990** | Nacimiento | [[Anna_Egarmina]] | Rusia | Testimonio directo | **100%** / **100%** |
+| **1995** | Registro funerario (cuadro `009 A`, sepultura `0065`, 2.ª clase) | [[Isabel_de_Benito_Gutierrez\|Ana Isabel de Benito Gutiérrez]] | [[Valladolid_Capital]] | Registro funerario verificado | **100%** / **100%** |
+| **28/04/2004** | Fallecimiento | [[Isidro_de_Benito\|Isidro de Benito Rodríguez]] | [[Valladolid_Capital]] | [[Arbol_Manuscrito_Rama_Paterna_Ines]] | **98%** / **100%** |
+| **09/10/2008** | Fallecimiento a los 85 años | [[Francisco_Montoya_de_Andres]] | [[Valladolid_Capital]] | [[Esquela_Francisco_Montoya_2008]] | **98%** / **98%** |
+| **11/10/2008** | Conducción al cementerio de Las Contiendas | [[Francisco_Montoya_de_Andres]] | [[Valladolid_Capital]] | [[Esquela_Francisco_Montoya_2008]] | **98%** / **98%** |
+| **10/05/2013** | Fallecimiento a los 87 años | [[Maria_Teresa_Gutierrez_de_Prada]] | [[Valladolid_Capital]] | [[Esquela_Maria_Teresa_Gutierrez_2013]] | **98%** / **98%** |
+| **11/05/2013** | Despedida y conducción al cementerio de El Carmen | [[Maria_Teresa_Gutierrez_de_Prada]] | [[Valladolid_Capital]] | [[Esquela_Maria_Teresa_Gutierrez_2013]] | **98%** / **98%** |
+| **27/06/2013** | Nacimiento | [[Nikos_Rodriguez_de_Benito\|Nikos (Rodríguez de Benito)]] | — | Testimonio directo | **100%** / **100%** |
+| **16/04/2020** | Fallecimiento (esposo de [[Maria_del_Pilar_de_Benito_Gutierrez]]) | [[Mariano_Gonzalez_de_Prada]] | [[Valladolid_Capital]] | Esquela *El Norte de Castilla* | **98%** / **100%** |
+| **2025** | Fallecimiento | [[Marciana_Sanchez_Gonzalez]] | — | Anotación familiar | **100%** / **100%** |
+| **2026** | Fallecimiento | [[Javier_Gonzalez_de_Benito]] | — | Testimonio directo | **100%** / **100%** |

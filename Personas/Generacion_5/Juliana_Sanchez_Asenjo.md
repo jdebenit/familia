@@ -1,0 +1,37 @@
+---
+tipo: persona
+generacion: 5
+rama: paterna
+fiabilidad_datos: 85
+fiabilidad_vinculo: 85
+estado_evidencia: documentado-familiar
+fecha_nacimiento: ""
+lugar_nacimiento: Puente del Congosto (Salamanca)
+fecha_defuncion: ""
+lugar_defuncion: ""
+ultima_actualizacion: 2026-12-30
+tags:
+  - persona
+  - generacion-5
+  - rama-paterna
+  - puente-del-congosto
+  - salamanca
+---
+
+# Juliana Sánchez Asenjo
+
+> **Fiabilidad de datos y vínculo:** `85%` ([[Arbol_Manuscrito_Rama_Paterna_Ines]])
+
+## Datos vitales y biográficos
+- **Nombre completo:** Juliana Sánchez Asenjo
+- **Origen:** Puente del Congosto (Salamanca)
+
+## Relaciones familiares
+- **Cónyuge:** [[Pedro_Garcia_Izquierdo]] (`85%`)
+- **Hija conocida:** [[Concepcion_Garcia_Sanchez]] (`88%` — Béjar, Salamanca)
+
+## Fuentes y evidencias
+- [[Arbol_Manuscrito_Rama_Paterna_Ines]]
+
+## Discrepancias y pendientes
+- [ ] Localizar partidas parroquiales en Puente del Congosto (Salamanca).

@@ -1,0 +1,36 @@
+---
+tipo: persona
+generacion: 2
+rama: materna-colateral-politica
+fiabilidad_datos: 95
+fiabilidad_vinculo: 100
+estado_evidencia: confirmado
+fecha_nacimiento: ""
+lugar_nacimiento: ""
+fecha_defuncion: ""
+lugar_defuncion: ""
+ultima_actualizacion: 2026-12-30
+tags:
+  - persona
+  - generacion-2
+  - rama-materna
+  - modrono
+  - barcelona
+---
+
+# Blas Modroño
+
+> **Fiabilidad de datos:** `95%` (testimonio directo de Jorge; segundo apellido y fechas pendientes)  
+> **Fiabilidad del vínculo en el árbol:** `100%` (tío abuelo político materno de Jorge)
+
+## Datos vitales y biográficos
+- **Nombre:** Blas Modroño *(segundo apellido pendiente)*
+- **Residencia:** [[Sant_Feliu_de_Llobregat_Barcelona|Barcelona / Sant Feliu de Llobregat]] (`100%`).
+
+## Relaciones familiares
+- **Cónyuge:** [[Pilar_Sanchez_Gonzalez]] (`100%`)
+- **Suegros:** [[Benito_Sanchez|Benito Sánchez]] y [[Marciana_Madre_de_Marciana|Marciana González]] (`95%`)
+- **Hijos (5):** [[Belen_Modrono_Sanchez]], [[Blas_Modrono_Sanchez]], [[Oscar_Modrono_Sanchez]], [[Pilar_Modrono_Sanchez]] y [[Mario_Modrono_Sanchez]] (`100%`).
+
+## Fuentes y evidencias
+- Testimonio directo de Jorge (29/12/2026).

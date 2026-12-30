@@ -1,0 +1,118 @@
+---
+import Layout from '../layouts/Layout.astro';
+import { getVaultData } from '../lib/vault';
+
+const vault = getVaultData();
+---
+
+<Layout title="Cronología Familiar Consolidada">
+  <header style="margin-bottom: 1.5rem;">
+    <h1 style="margin-bottom: 0.35rem;">Cronología Familiar (1843 – 2026)</h1>
+    <p style="margin: 0; color: var(--text-secondary);">
+      {vault.timeline.length} hitos extraídos directamente de <code>02_Cronologia_Consolidada.md</code>, con certeza documental y enlaces a cada ficha.
+    </p>
+  </header>
+
+  <ol class="timeline">
+    {
+      vault.timeline.map((evt) => (
+        <li class="timeline__item">
+          <div class="timeline__date">{evt.dateText}</div>
+          <div class="timeline__card card">
+            <div class="timeline__event" set:html={evt.eventHtml} />
+            <div class="timeline__meta">
+              <div>
+                <span class="timeline__label">Personas:</span>{' '}
+                <span set:html={evt.peopleHtml} />
+              </div>
+              {evt.placeHtml && evt.placeHtml !== '—' && (
+                <div>
+                  <span class="timeline__label">Lugar:</span>{' '}
+                  <span set:html={evt.placeHtml} />
+                </div>
+              )}
+              <div>
+                <span class="timeline__label">Fuente:</span>{' '}
+                <span set:html={evt.sourceHtml} />
+              </div>
+              <div class="timeline__rel">{evt.reliabilityText}</div>
+            </div>
+          </div>
+        </li>
+      ))
+    }
+  </ol>
+</Layout>
+
+<style>
+  .timeline {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    position: relative;
+    border-left: 2px solid var(--border-strong);
+    margin-left: 0.75rem;
+    padding-left: 1.5rem;
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+  }
+
+  .timeline__item {
+    position: relative;
+  }
+
+  .timeline__item::before {
+    content: '';
+    position: absolute;
+    left: -1.92rem;
+    top: 0.45rem;
+    width: 12px;
+    height: 12px;
+    border-radius: 50%;
+    background: var(--accent-gold);
+    border: 2px solid var(--bg-page);
+  }
+
+  .timeline__date {
+    font-family: var(--font-mono);
+    font-size: 0.85rem;
+    font-weight: 700;
+    color: var(--accent-primary);
+    margin-bottom: 0.3rem;
+  }
+
+  .timeline__card {
+    padding: 0.9rem 1.1rem;
+  }
+
+  .timeline__event {
+    font-weight: 600;
+    font-size: 0.98rem;
+    margin-bottom: 0.55rem;
+  }
+
+  .timeline__meta {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.45rem 1.25rem;
+    font-size: 0.84rem;
+    color: var(--text-secondary);
+    align-items: baseline;
+  }
+
+  .timeline__label {
+    font-weight: 600;
+    color: var(--text-muted);
+  }
+
+  .timeline__rel {
+    margin-left: auto;
+    font-family: var(--font-mono);
+    font-size: 0.78rem;
+    padding: 0.14rem 0.5rem;
+    border-radius: var(--radius-pill);
+    background: var(--bg-surface-alt);
+    color: var(--text-primary);
+  }
+</style>

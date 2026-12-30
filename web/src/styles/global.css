@@ -1,0 +1,307 @@
+@import './tokens.css';
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  margin: 0;
+  padding: 0;
+  background-color: var(--bg-page);
+  color: var(--text-primary);
+  font-family: var(--font-sans);
+  line-height: 1.55;
+  -webkit-font-smoothing: antialiased;
+}
+
+a {
+  color: var(--accent-primary);
+  text-decoration: none;
+}
+
+a:hover {
+  text-decoration: underline;
+}
+
+h1,
+h2,
+h3,
+h4 {
+  font-family: var(--font-serif);
+  color: var(--text-primary);
+  line-height: 1.25;
+  margin-top: 0;
+}
+
+.container {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 0 1.25rem;
+}
+
+/* Badges & pills */
+.badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.3rem;
+  font-size: 0.75rem;
+  font-weight: 600;
+  padding: 0.18rem 0.55rem;
+  border-radius: var(--radius-pill);
+  border: 1px solid transparent;
+  white-space: nowrap;
+}
+
+.badge--mono {
+  font-family: var(--font-mono);
+}
+
+.badge--titular {
+  background: var(--branch-titular-bg);
+  color: var(--branch-titular);
+  border-color: color-mix(in srgb, var(--branch-titular) 30%, transparent);
+}
+.badge--paterna {
+  background: var(--branch-paterna-bg);
+  color: var(--branch-paterna);
+  border-color: color-mix(in srgb, var(--branch-paterna) 30%, transparent);
+}
+.badge--materna {
+  background: var(--branch-materna-bg);
+  color: var(--branch-materna);
+  border-color: color-mix(in srgb, var(--branch-materna) 30%, transparent);
+}
+.badge--politica {
+  background: var(--branch-politica-bg);
+  color: var(--branch-politica);
+  border-color: color-mix(in srgb, var(--branch-politica) 30%, transparent);
+}
+.badge--colateral {
+  background: var(--branch-colateral-bg);
+  color: var(--branch-colateral);
+  border-color: color-mix(in srgb, var(--branch-colateral) 30%, transparent);
+}
+.badge--candidato {
+  background: var(--branch-candidato-bg);
+  color: var(--branch-candidato);
+  border-color: color-mix(in srgb, var(--branch-candidato) 35%, transparent);
+}
+
+.badge--rel-high {
+  background: var(--rel-high-bg);
+  color: var(--rel-high);
+}
+.badge--rel-med {
+  background: var(--rel-med-bg);
+  color: var(--rel-med);
+}
+.badge--rel-low {
+  background: var(--rel-low-bg);
+  color: var(--rel-low);
+}
+
+/* Rendered Obsidian Markdown */
+.prose {
+  font-size: 0.98rem;
+  color: var(--text-primary);
+}
+
+.prose h2 {
+  font-size: 1.35rem;
+  margin-top: 1.8rem;
+  margin-bottom: 0.7rem;
+  padding-bottom: 0.35rem;
+  border-bottom: 1px solid var(--border-subtle);
+}
+
+.prose h3 {
+  font-size: 1.1rem;
+  margin-top: 1.35rem;
+  margin-bottom: 0.5rem;
+}
+
+.prose p {
+  margin: 0.65rem 0;
+}
+
+.prose ul,
+.prose ol {
+  padding-left: 1.4rem;
+  margin: 0.6rem 0;
+}
+
+.prose li {
+  margin: 0.3rem 0;
+}
+
+.prose code {
+  font-family: var(--font-mono);
+  font-size: 0.86em;
+  background: var(--bg-surface-alt);
+  padding: 0.12rem 0.35rem;
+  border-radius: 4px;
+}
+
+.prose blockquote {
+  margin: 1rem 0;
+  padding: 0.75rem 1rem;
+  border-left: 3px solid var(--accent-gold);
+  background: var(--bg-surface-alt);
+  border-radius: 0 var(--radius-sm) var(--radius-sm) 0;
+  color: var(--text-secondary);
+}
+
+.prose blockquote p {
+  margin: 0.25rem 0;
+}
+
+.prose table {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 1rem 0;
+  font-size: 0.9rem;
+}
+
+.prose th,
+.prose td {
+  text-align: left;
+  padding: 0.6rem 0.75rem;
+  border-bottom: 1px solid var(--border-subtle);
+}
+
+.prose th {
+  background: var(--bg-surface-alt);
+  font-weight: 600;
+}
+
+/* Wikilinks */
+.wiki-link {
+  font-weight: 500;
+  padding: 0.05rem 0.25rem;
+  border-radius: 4px;
+  background: color-mix(in srgb, var(--accent-primary) 8%, transparent);
+  transition: background 0.15s ease;
+}
+
+.wiki-link:hover {
+  background: color-mix(in srgb, var(--accent-primary) 16%, transparent);
+  text-decoration: none;
+}
+
+.wiki-link--fuente {
+  color: var(--branch-politica);
+  background: color-mix(in srgb, var(--branch-politica) 10%, transparent);
+}
+
+.wiki-link--lugar {
+  color: var(--branch-titular);
+  background: color-mix(in srgb, var(--branch-titular) 11%, transparent);
+}
+
+.wiki-link--pista {
+  color: var(--branch-materna);
+  background: color-mix(in srgb, var(--branch-materna) 10%, transparent);
+}
+
+.wiki-link-unresolved {
+  color: var(--text-muted);
+  border-bottom: 1px dashed var(--border-strong);
+}
+
+/* Obsidian Callouts */
+.callout {
+  margin: 1rem 0;
+  padding: 0.85rem 1.05rem;
+  border-radius: var(--radius-md);
+  border-left: 4px solid var(--accent-primary);
+  background: var(--bg-surface-alt);
+}
+
+.callout__title {
+  font-weight: 700;
+  font-size: 0.88rem;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  margin-bottom: 0.35rem;
+}
+
+.callout__body p {
+  margin: 0.25rem 0;
+}
+
+.callout--caution,
+.callout--warning {
+  border-left-color: var(--rel-low);
+  background: var(--rel-low-bg);
+}
+
+.callout--important {
+  border-left-color: var(--accent-gold);
+  background: var(--branch-titular-bg);
+}
+
+.callout--tip {
+  border-left-color: var(--rel-high);
+  background: var(--rel-high-bg);
+}
+
+/* Cards & Buttons */
+.card {
+  background: var(--bg-surface);
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-md);
+  box-shadow: var(--shadow-sm);
+}
+
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.4rem;
+  padding: 0.48rem 0.85rem;
+  border-radius: var(--radius-sm);
+  border: 1px solid var(--border-strong);
+  background: var(--bg-surface);
+  color: var(--text-primary);
+  font-size: 0.86rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.15s ease, border-color 0.15s ease, transform 0.1s ease;
+}
+
+.btn:hover {
+  background: var(--bg-surface-alt);
+  text-decoration: none;
+}
+
+.btn--primary {
+  background: var(--accent-primary);
+  border-color: var(--accent-primary);
+  color: #ffffff;
+}
+
+.btn--primary:hover {
+  background: var(--accent-primary-hover);
+  border-color: var(--accent-primary-hover);
+}
+
+.btn--active {
+  background: var(--accent-primary);
+  border-color: var(--accent-primary);
+  color: #ffffff;
+}
+
+.btn--icon {
+  padding: 0.42rem;
+  width: 34px;
+  height: 34px;
+}
+
+@media (max-width: 768px) {
+  .container {
+    padding: 0 0.9rem;
+  }
+}

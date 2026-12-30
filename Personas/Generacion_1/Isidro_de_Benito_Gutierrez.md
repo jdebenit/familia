@@ -1,0 +1,44 @@
+---
+tipo: persona
+generacion: 1
+rama: paterna
+fiabilidad_datos: 95
+fiabilidad_vinculo: 100
+estado_evidencia: confirmado
+fecha_nacimiento: ""
+lugar_nacimiento: ""
+fecha_defuncion: ""
+lugar_defuncion: ""
+ultima_actualizacion: 2026-12-30
+tags:
+  - persona
+  - generacion-1
+  - rama-paterna
+  - de-benito
+  - gutierrez-de-prada
+  - informante-clave
+---
+
+# Isidro de Benito Gutiérrez
+
+> **Fiabilidad de datos:** `100%` (testimonio directo de Jorge + esquela 2013 + [[Arbol_Manuscrito_Rama_Paterna_Ines]])  
+> **Fiabilidad del vínculo en el árbol:** `100%` (tío paterno de Jorge)
+
+## Datos vitales y profesión
+- **Nombre completo:** Isidro de Benito Gutiérrez
+- **Nacimiento:** **1 de agosto de 1960**, en **C/ Marina Escobar, 2, [[Valladolid_Capital|Valladolid]]** (`98%`, [[Arbol_Manuscrito_Rama_Paterna_Ines]]).
+- **Profesión:** **Abogado** (`98%`).
+
+## Papel en la investigación
+- **Informante clave de la rama paterna:** A través de su hija [[Ines_de_Benito]] aportó el [[Arbol_Manuscrito_Rama_Paterna_Ines]] con 5 generaciones documentadas.
+
+## Relaciones familiares
+- **Padres:** [[Isidro_de_Benito|Isidro de Benito Rodríguez]] (`100%`) y [[Maria_Teresa_Gutierrez_de_Prada]] (`100%`)
+- **Cónyuge:** [[Concepcion_Esposa_de_Isidro|Concepción]] *(fallecida)* (`100%` confirmado por testimonio directo de Jorge el 29/12/2026; citada en [[Esquela_Maria_Teresa_Gutierrez_2013]]).
+- **Hijas:** [[Ines_de_Benito]] y [[Marta_de_Benito]] (`100%`).
+- **Hermanos:** [[Justina_de_Benito_Gutierrez]], [[Julio_Francisco_de_Benito_Gutierrez]], [[Maria_del_Pilar_de_Benito_Gutierrez]], [[Maria_Teresa_de_Benito_Gutierrez]].
+
+## Fuentes y evidencias
+- [[Arbol_Manuscrito_Rama_Paterna_Ines]]
+- [[Esquela_Maria_Teresa_Gutierrez_2013]]
+- Testimonio directo de Jorge (29/12/2026).

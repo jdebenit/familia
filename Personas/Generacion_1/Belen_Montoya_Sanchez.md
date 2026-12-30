@@ -1,0 +1,40 @@
+---
+tipo: persona
+generacion: 1
+rama: materna
+fiabilidad_datos: 98
+fiabilidad_vinculo: 100
+estado_evidencia: confirmado
+fecha_nacimiento: ""
+lugar_nacimiento: ""
+fecha_defuncion: ""
+lugar_defuncion: ""
+ultima_actualizacion: 2026-12-30
+tags:
+  - persona
+  - generacion-1
+  - rama-materna
+  - montoya
+  - sanchez-gonzalez
+---
+
+# Belén Montoya Sánchez
+
+> **Fiabilidad de datos:** `98%` (testimonio directo de Jorge + esquela paterna de 2008)  
+> **Fiabilidad del vínculo en el árbol:** `100%` (tía materna de Jorge)
+
+## Datos vitales y biográficos
+- **Nombre completo:** Belén Montoya Sánchez
+- **Nacimiento:** **29 de diciembre** *(día y mes confirmados por Jorge el 29/12/2026 — `100%`; año pendiente)*
+- **Orden de nacimiento:** La **mayor** de las tres hijas de [[Francisco_Montoya_de_Andres]] y [[Marciana_Sanchez_Gonzalez]] (`100%` testimonio directo).
+- **Trayectoria / residencia:** Maestra en el **Colegio Público Monte San Julián** de [[Tudela_Navarra|Tudela (Navarra)]] desde la apertura del centro en **1981** hasta su jubilación en **2013** *(verificado en prensa institucional de Navarra — `98%`)*. Recibió un reconocimiento oficial del Ayuntamiento de Tudela en noviembre de **2017** por su trayectoria educativa.
+
+## Relaciones familiares
+- **Padres:** [[Francisco_Montoya_de_Andres]] (`98%`) y [[Marciana_Sanchez_Gonzalez]] (`95%`)
+- **Cónyuge:** [[Miguel_Angel_Pagola|Miguel Ángel Pagola Vidaurre]] (`100%` confirmado por Jorge el 29/12/2026; citado como «Miguel Ángel» en [[Esquela_Francisco_Montoya_2008]]).
+- **Hija confirmada:** [[Irene_Pagola_Montoya]] (`22/09/1980`) (`100%`).
+- **Hermanas:** [[Ana_Maria_Montoya_Sanchez]] (mediana) y [[Maria_del_Carmen_Montoya_Sanchez]] (pequeña).
+
+## Fuentes y evidencias
+- [[Esquela_Francisco_Montoya_2008]]
+- Testimonio directo de Jorge (29/12/2026).

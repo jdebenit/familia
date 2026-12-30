@@ -1,0 +1,38 @@
+---
+tipo: persona
+generacion: 3
+rama: paterna
+fiabilidad_datos: 92
+fiabilidad_vinculo: 92
+estado_evidencia: documentado-familiar
+fecha_nacimiento: ""
+lugar_nacimiento: ""
+fecha_defuncion: ""
+lugar_defuncion: ""
+ultima_actualizacion: 2026-12-30
+tags:
+  - persona
+  - generacion-3
+  - rama-paterna
+  - de-prada
+  - valladolid
+---
+
+# Pilar de Prada Gallego
+
+> **Fiabilidad de datos:** `92%` ([[Arbol_Manuscrito_Rama_Paterna_Ines]])  
+> **Fiabilidad del vínculo en el árbol:** `92%` (bisabuela paterna de Jorge, madre de María Teresa Gutiérrez de Prada)
+
+## Datos vitales y biográficos
+- **Nombre completo:** Pilar de Prada Gallego
+- **Origen:** **[[Valladolid_Capital|Valladolid]]** (`92%`).
+- **Ocupación:** Ama de casa (`92%`).
+
+## Relaciones familiares
+- **Padre:** [[Severiano_de_Prada_Aparicio]] (`88%` — Villalpando, Zamora; agricultor)
+- **Madre:** [[Juliana_Gallego_Miranda]] (`88%` — Cerecinos de Campos, Zamora)
+- **Cónyuge:** [[Maximino_Gutierrez_Gutierrez]] (`92%`)
+- **Hija conocida:** [[Maria_Teresa_Gutierrez_de_Prada]] (`21/09/1925` – `10/05/2013`) (`98%`)
+
+## Fuentes y evidencias
+- [[Arbol_Manuscrito_Rama_Paterna_Ines]]

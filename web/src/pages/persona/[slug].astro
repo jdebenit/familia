@@ -1,0 +1,255 @@
+---
+import Layout from '../../layouts/Layout.astro';
+import { getVaultData, type PersonRecord } from '../../lib/vault';
+import { withBase } from '../../lib/url';
+
+export function getStaticPaths() {
+  const vault = getVaultData();
+  return vault.persons.map((person) => ({
+    params: { slug: person.slug },
+    props: { person },
+  }));
+}
+
+interface Props {
+  person: PersonRecord;
+}
+
+const { person } = Astro.props;
+const vault = getVaultData();
+
+const tone = person.fiabilidadVinculo >= 85 ? 'high' : person.fiabilidadVinculo >= 70 ? 'med' : 'low';
+const dataTone = person.fiabilidadDatos >= 85 ? 'high' : person.fiabilidadDatos >= 70 ? 'med' : 'low';
+
+const relGroups = [
+  { label: 'Padres', items: person.parents },
+  { label: 'Cónyuge(s)', items: person.spouses },
+  { label: 'Hijos', items: person.children },
+  { label: 'Hermanos', items: person.siblings },
+].filter((g) => g.items.length > 0);
+---
+
+<Layout title={person.title}>
+  <nav class="breadcrumb" aria-label="Ruta">
+    <a href={withBase('/')}>Árbol</a>
+    <span>/</span>
+    <a href={withBase('/personas/')}>Personas</a>
+    <span>/</span>
+    <span>{person.shortName}</span>
+  </nav>
+
+  <header class="sheet-hero card">
+    <div class="sheet-hero__main">
+      <div class="sheet-hero__badges">
+        <span class={`badge badge--${person.rama}`}>{person.rama}</span>
+        {person.generacion !== null && <span class="badge badge--mono">Generación {person.generacion}</span>}
+        <span class={`badge badge--mono badge--rel-${dataTone}`}>Datos {person.fiabilidadDatos}%</span>
+        <span class={`badge badge--mono badge--rel-${tone}`}>Vínculo {person.fiabilidadVinculo}%</span>
+        {person.estadoEvidencia && <span class="badge">{person.estadoEvidencia}</span>}
+      </div>
+      <h1>{person.title}</h1>
+      {person.lifespan && <p class="sheet-hero__dates">{person.lifespan}</p>}
+    </div>
+
+    <div class="sheet-hero__actions">
+      <a href={`${withBase('/')}?focus=${encodeURIComponent(person.id)}`} class="btn btn--primary">
+        Ver en el árbol interactivo
+      </a>
+    </div>
+  </header>
+
+  <div class="sheet-grid">
+    <article class="card sheet-article">
+      <div class="prose" set:html={person.bodyHtml} />
+    </article>
+
+    <aside class="sheet-sidebar">
+      {
+        relGroups.length > 0 && (
+          <section class="card sidebar-card">
+            <h2>Red familiar directa</h2>
+            {relGroups.map((group) => (
+              <div class="rel-group">
+                <h3>{group.label}</h3>
+                <ul>
+                  {group.items.map((rel) => {
+                    const target = vault.personsById[rel.targetId];
+                    if (!target) return null;
+                    return (
+                      <li>
+                        <a href={withBase(`/persona/${target.slug}/`)}>{target.shortName}</a>
+                        <span class="rel-pct">{rel.confidence}%</span>
+                      </li>
+                    );
+                  })}
+                </ul>
+              </div>
+            ))}
+          </section>
+        )
+      }
+
+      {
+        person.backlinks.length > 0 && (
+          <section class="card sidebar-card">
+            <h2>Referencias en la bóveda ({person.backlinks.length})</h2>
+            <ul class="backlinks-list">
+              {person.backlinks.map((b) => (
+                <li>
+                  <a href={b.href} class={`wiki-link wiki-link--${b.kind}`}>
+                    {b.title}
+                  </a>
+                </li>
+              ))}
+            </ul>
+          </section>
+        )
+      }
+
+      {
+        person.tags.length > 0 && (
+          <section class="card sidebar-card">
+            <h2>Etiquetas</h2>
+            <div class="tags-wrap">
+              {person.tags.map((t) => (
+                <span class="tag-pill">#{t}</span>
+              ))}
+            </div>
+          </section>
+        )
+      }
+    </aside>
+  </div>
+</Layout>
+
+<style>
+  .breadcrumb {
+    display: flex;
+    align-items: center;
+    gap: 0.45rem;
+    font-size: 0.84rem;
+    color: var(--text-muted);
+    margin-bottom: 1rem;
+  }
+
+  .sheet-hero {
+    padding: 1.35rem 1.5rem;
+    margin-bottom: 1.25rem;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 1rem;
+  }
+
+  .sheet-hero__badges {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.4rem;
+    margin-bottom: 0.55rem;
+  }
+
+  .sheet-hero h1 {
+    margin: 0;
+    font-size: 1.75rem;
+  }
+
+  .sheet-hero__dates {
+    margin: 0.35rem 0 0;
+    font-family: var(--font-mono);
+    font-size: 0.9rem;
+    color: var(--text-secondary);
+  }
+
+  .sheet-grid {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) 320px;
+    gap: 1.25rem;
+    align-items: start;
+  }
+
+  .sheet-article {
+    padding: 1.5rem 1.75rem;
+  }
+
+  .sheet-sidebar {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+  }
+
+  .sidebar-card {
+    padding: 1.05rem 1.15rem;
+  }
+
+  .sidebar-card h2 {
+    font-size: 1.02rem;
+    margin: 0 0 0.75rem;
+    padding-bottom: 0.4rem;
+    border-bottom: 1px solid var(--border-subtle);
+  }
+
+  .rel-group {
+    margin-bottom: 0.85rem;
+  }
+
+  .rel-group:last-child {
+    margin-bottom: 0;
+  }
+
+  .rel-group h3 {
+    font-family: var(--font-sans);
+    font-size: 0.74rem;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    color: var(--text-muted);
+    margin: 0 0 0.35rem;
+  }
+
+  .rel-group ul,
+  .backlinks-list {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 0.35rem;
+  }
+
+  .rel-group li {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    font-size: 0.88rem;
+  }
+
+  .rel-pct {
+    font-family: var(--font-mono);
+    font-size: 0.75rem;
+    color: var(--text-muted);
+  }
+
+  .tags-wrap {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.35rem;
+  }
+
+  .tag-pill {
+    font-family: var(--font-mono);
+    font-size: 0.75rem;
+    background: var(--bg-surface-alt);
+    color: var(--text-secondary);
+    padding: 0.16rem 0.48rem;
+    border-radius: 4px;
+  }
+
+  @media (max-width: 900px) {
+    .sheet-grid {
+      grid-template-columns: 1fr;
+    }
+    .sheet-article {
+      padding: 1.15rem;
+    }
+  }
+</style>

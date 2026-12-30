@@ -1,0 +1,232 @@
+---
+import '../styles/global.css';
+import GlobalSearch from '../components/GlobalSearch';
+import { getVaultData } from '../lib/vault';
+import { withBase } from '../lib/url';
+
+interface Props {
+  title: string;
+  description?: string;
+  fullBleed?: boolean;
+}
+
+const { title, description = 'Archivo genealógico interactivo De Benito Montoya', fullBleed = false } = Astro.props;
+const vault = getVaultData();
+const currentPath = Astro.url.pathname;
+
+const navLinks = [
+  { label: 'Árbol Interactivo', href: withBase('/') },
+  { label: `Personas (${vault.stats.totalPersons})`, href: withBase('/personas/') },
+  { label: 'Cronología', href: withBase('/cronologia/') },
+  { label: 'Archivo y Fuentes', href: withBase('/archivo/') },
+];
+
+const homeHref = withBase('/');
+const isActive = (href: string) => {
+  if (href === homeHref) return currentPath === homeHref || currentPath === homeHref.replace(/\/$/, '');
+  return currentPath.startsWith(href);
+};
+---
+
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="robots" content="noindex, nofollow" />
+    <meta name="description" content={description} />
+    <title>{title} · Genealogía De Benito Montoya</title>
+    <script is:inline>
+      (function () {
+        const saved = localStorage.getItem('familia-theme');
+        if (saved === 'dark') {
+          document.documentElement.setAttribute('data-theme', 'dark');
+        }
+      })();
+    </script>
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="site-header__inner">
+        <a href={homeHref} class="site-brand">
+          <span class="site-brand__crest" aria-hidden="true">❖</span>
+          <span class="site-brand__text">
+            <strong>De Benito · Montoya</strong>
+            <small>Archivo Genealógico</small>
+          </span>
+        </a>
+
+        <nav class="site-nav" aria-label="Navegación principal">
+          {
+            navLinks.map((link) => (
+              <a
+                href={link.href}
+                class:list={['site-nav__link', { 'is-active': isActive(link.href) }]}
+              >
+                {link.label}
+              </a>
+            ))
+          }
+        </nav>
+
+        <div class="site-header__actions">
+          <GlobalSearch client:idle items={vault.searchIndex} />
+          <button
+            type="button"
+            id="theme-toggle"
+            class="btn btn--icon"
+            title="Cambiar tema claro/oscuro"
+            aria-label="Cambiar tema claro u oscuro"
+          >
+            ◐
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <main class={fullBleed ? 'main-full' : 'main-contained'}>
+      {fullBleed ? <slot /> : <div class="container"><slot /></div>}
+    </main>
+
+    <script is:inline>
+      document.getElementById('theme-toggle')?.addEventListener('click', () => {
+        const isDark = document.documentElement.getAttribute('data-theme') === 'dark';
+        if (isDark) {
+          document.documentElement.removeAttribute('data-theme');
+          localStorage.setItem('familia-theme', 'light');
+        } else {
+          document.documentElement.setAttribute('data-theme', 'dark');
+          localStorage.setItem('familia-theme', 'dark');
+        }
+      });
+    </script>
+  </body>
+</html>
+
+<style>
+  .site-header {
+    height: var(--header-height);
+    background: var(--bg-surface);
+    border-bottom: 1px solid var(--border-subtle);
+    position: sticky;
+    top: 0;
+    z-index: 50;
+  }
+
+  .site-header__inner {
+    max-width: 1440px;
+    height: 100%;
+    margin: 0 auto;
+    padding: 0 1rem;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 1rem;
+  }
+
+  .site-brand {
+    display: flex;
+    align-items: center;
+    gap: 0.55rem;
+    color: var(--text-primary);
+    text-decoration: none;
+    flex-shrink: 0;
+  }
+
+  .site-brand:hover {
+    text-decoration: none;
+  }
+
+  .site-brand__crest {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 34px;
+    height: 34px;
+    border-radius: 8px;
+    background: var(--branch-titular-bg);
+    color: var(--branch-titular);
+    border: 1px solid color-mix(in srgb, var(--branch-titular) 35%, transparent);
+    font-size: 1.15rem;
+  }
+
+  .site-brand__text {
+    display: flex;
+    flex-direction: column;
+    line-height: 1.15;
+  }
+
+  .site-brand__text strong {
+    font-family: var(--font-serif);
+    font-size: 0.98rem;
+  }
+
+  .site-brand__text small {
+    font-size: 0.7rem;
+    text-transform: uppercase;
+    letter-spacing: 0.06em;
+    color: var(--text-muted);
+  }
+
+  .site-nav {
+    display: flex;
+    align-items: center;
+    gap: 0.25rem;
+  }
+
+  .site-nav__link {
+    padding: 0.4rem 0.72rem;
+    border-radius: var(--radius-sm);
+    font-size: 0.86rem;
+    font-weight: 600;
+    color: var(--text-secondary);
+    white-space: nowrap;
+  }
+
+  .site-nav__link:hover {
+    background: var(--bg-surface-alt);
+    color: var(--text-primary);
+    text-decoration: none;
+  }
+
+  .site-nav__link.is-active {
+    background: var(--bg-surface-alt);
+    color: var(--accent-primary);
+  }
+
+  .site-header__actions {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    flex: 0 1 320px;
+    justify-content: flex-end;
+  }
+
+  .main-contained {
+    padding: 1.75rem 0 3.5rem;
+    min-height: calc(100vh - var(--header-height));
+  }
+
+  .main-full {
+    padding: 0;
+  }
+
+  @media (max-width: 960px) {
+    .site-brand__text small {
+      display: none;
+    }
+    .site-header__actions {
+      flex: 0 1 200px;
+    }
+  }
+
+  @media (max-width: 720px) {
+    .site-nav {
+      overflow-x: auto;
+      scrollbar-width: none;
+    }
+    .site-header__actions :global(input) {
+      display: none;
+    }
+  }
+</style>

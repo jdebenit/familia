@@ -1,0 +1,31 @@
+---
+tipo: lugar
+provincia: Valladolid
+comunidad: Castilla y León
+pais: España
+fiabilidad_vinculo_familiar: 100
+ultima_actualizacion: 2026-12-30
+tags:
+  - lugar
+  - valladolid
+  - casa-mantilla
+  - cementerio-el-carmen
+  - cementerio-las-contiendas
+---
+
+# Valladolid (capital)
+
+> **Fiabilidad del vínculo familiar:** `100%` *(verificado por esquelas, testimonios directos y registros funerarios)*
+
+## Hechos y vínculos principales
+- **Residencia y nacimiento (G1):** [[Julio_Francisco_de_Benito_Gutierrez]] ([[Pista_Casa_Mantilla_Valladolid|Casa Mantilla]], junto al Campo Grande) y [[Ana_Maria_Montoya_Sanchez]].
+- **Residencia y fallecimiento (G2):**
+  - [[Francisco_Montoya_de_Andres]] falleció en Valladolid el `09/10/2008` y fue enterrado en el **Cementerio de Las Contiendas** ([[Esquela_Francisco_Montoya_2008]]).
+  - [[Maria_Teresa_Gutierrez_de_Prada]] falleció en Valladolid el `10/05/2013` y fue enterrada en el **Cementerio de El Carmen** ([[Esquela_Maria_Teresa_Gutierrez_2013]]).
+- **Pistas y domicilios familiares en Valladolid:**
+  - **C/ Teresa Gil:** Pensión **«Viuda de Andrés»**, regentada por [[Francisca_de_Andres_Herranz]] tras enviudar joven de Julio Montoya (`95%` testimonio familiar — clave para consultar padrones y licencias en el Archivo Municipal).
+  - **C/ Zapico:** Nacimiento de [[Maria_Teresa_Gutierrez_de_Prada]] (`21/09/1925`).
+  - **C/ Marina Escobar, 2 / Casa Mantilla:** Residencia de la familia De Benito Gutiérrez; nacimiento de [[Isidro_de_Benito_Gutierrez]] (`01/08/1960`) y [[Julio_Francisco_de_Benito_Gutierrez]].
+  - **Panadería en Valladolid** de [[Josefa_Montoya_de_Andres]].
+  - Sepultura `054 A / 148` en el Cementerio de El Carmen ([[Pista_Sepultura_El_Carmen_054A_148]]).
+  - Esquela de [[Mariano_Gonzalez_de_Prada]] (`16/04/2020`, *El Norte de Castilla*).

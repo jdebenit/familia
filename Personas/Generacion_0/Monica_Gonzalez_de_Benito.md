@@ -1,0 +1,38 @@
+---
+tipo: persona
+generacion: 0
+rama: paterna-colateral
+fiabilidad_datos: 100
+fiabilidad_vinculo: 100
+estado_evidencia: confirmado
+fecha_nacimiento: ""
+lugar_nacimiento: ""
+fecha_defuncion: ""
+lugar_defuncion: ""
+ultima_actualizacion: 2026-12-30
+tags:
+  - persona
+  - generacion-0
+  - rama-paterna
+  - prima
+  - gonzalez-de-benito
+  - vivo
+---
+
+# Mónica González de Benito
+
+> **Fiabilidad de datos:** `100%` (testimonio directo de Jorge)  
+> **Fiabilidad del vínculo en el árbol:** `100%` (prima hermana paterna de Jorge)
+
+## Datos vitales y biográficos
+- **Nombre completo:** Mónica González de Benito
+- **Nacimiento:** **2 de febrero de 1982** *(testimonio directo de Jorge — 100%)*
+
+## Relaciones familiares
+- **Padre:** [[Mariano_Gonzalez_de_Prada|Mariano González de Prada]] *(fallecido el 16/04/2020 en Valladolid — `100%`)*
+- **Madre:** [[Maria_del_Pilar_de_Benito_Gutierrez]] (`100%`)
+- **Hermano:** [[Javier_Gonzalez_de_Benito]] (03/02/1980 – 2026) (`100%`)
+- **Abuelos maternos:** [[Isidro_de_Benito]] y [[Maria_Teresa_Gutierrez_de_Prada]]
+
+## Fuentes y evidencias
+- Testimonio directo de Jorge (29/12/2026).

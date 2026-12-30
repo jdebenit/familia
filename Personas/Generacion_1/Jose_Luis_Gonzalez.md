@@ -1,0 +1,35 @@
+---
+tipo: persona
+generacion: 1
+rama: paterna-politica
+fiabilidad_datos: 98
+fiabilidad_vinculo: 100
+estado_evidencia: confirmado
+fecha_nacimiento: ""
+lugar_nacimiento: ""
+fecha_defuncion: ""
+lugar_defuncion: ""
+ultima_actualizacion: 2026-12-30
+tags:
+  - persona
+  - generacion-1
+  - rama-paterna
+  - gonzalez
+---
+
+# José Luis González
+
+> **Fiabilidad de datos:** `98%` (testimonio directo de Jorge + citado en esquela de 2013; segundo apellido pendiente)  
+> **Fiabilidad del vínculo en el árbol:** `100%` (tío político paterno de Jorge)
+
+## Relaciones familiares
+- **Cónyuge:** [[Maria_Teresa_de_Benito_Gutierrez]] (`100%`)
+- **Hijas:**
+  - [[Estela_Gonzalez_de_Benito]] (`100%`)
+  - [[Elisa_Gonzalez_de_Benito]] (`100%`)
+  - [[Eva_Gonzalez_de_Benito]] *(fallecida)* (`100%`)
+- **Suegros:** [[Isidro_de_Benito|Isidro de Benito Rodríguez]] y [[Maria_Teresa_Gutierrez_de_Prada]] (citado como «José Luis» en [[Esquela_Maria_Teresa_Gutierrez_2013]]).
+
+## Fuentes y evidencias
+- [[Esquela_Maria_Teresa_Gutierrez_2013]]
+- Testimonio directo de Jorge (29/12/2026).

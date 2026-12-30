@@ -1,0 +1,49 @@
+---
+import Layout from '../layouts/Layout.astro';
+import FamilyTreeExplorer from '../components/FamilyTreeExplorer';
+import { getVaultData } from '../lib/vault';
+import { withBase } from '../lib/url';
+import type { TreePersonDTO } from '../lib/treeLayout';
+
+const vault = getVaultData();
+
+const treePersons: TreePersonDTO[] = vault.persons.map((p) => ({
+  id: p.id,
+  slug: p.slug,
+  title: p.title,
+  shortName: p.shortName,
+  generacion: p.generacion,
+  rama: p.rama,
+  fiabilidadDatos: p.fiabilidadDatos,
+  fiabilidadVinculo: p.fiabilidadVinculo,
+  estadoEvidencia: p.estadoEvidencia,
+  fechaNacimiento: p.fechaNacimiento,
+  lugarNacimiento: p.lugarNacimiento,
+  fechaDefuncion: p.fechaDefuncion,
+  lugarDefuncion: p.lugarDefuncion,
+  lifespan: p.lifespan,
+  subtitle: p.subtitle,
+  isLiving: p.isLiving,
+  tags: p.tags,
+  parents: p.parents,
+  spouses: p.spouses,
+  children: p.children,
+  siblings: p.siblings,
+  linkedFuentes: p.linkedFuentes
+    .map((id) => vault.notesById[id])
+    .filter(Boolean)
+    .map((n) => ({ id: n.id, title: n.title, href: withBase(`/fuente/${n.slug}/`) })),
+  linkedLugares: p.linkedLugares
+    .map((id) => vault.notesById[id])
+    .filter(Boolean)
+    .map((n) => ({ id: n.id, title: n.title, href: withBase(`/lugar/${n.slug}/`) })),
+  linkedPistas: p.linkedPistas
+    .map((id) => vault.notesById[id])
+    .filter(Boolean)
+    .map((n) => ({ id: n.id, title: n.title, href: withBase(`/pista/${n.slug}/`) })),
+}));
+---
+
+<Layout title="Árbol Genealógico Interactivo" fullBleed={true}>
+  <FamilyTreeExplorer client:load persons={treePersons} />
+</Layout>

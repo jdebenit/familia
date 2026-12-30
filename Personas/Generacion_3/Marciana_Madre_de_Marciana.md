@@ -1,0 +1,33 @@
+---
+tipo: persona
+generacion: 3
+rama: materna
+fiabilidad_datos: 95
+fiabilidad_vinculo: 95
+estado_evidencia: testimonio-familiar
+fecha_nacimiento: ""
+lugar_nacimiento: ""
+fecha_defuncion: ""
+lugar_defuncion: ""
+ultima_actualizacion: 2026-12-30
+tags:
+  - persona
+  - generacion-3
+  - rama-materna
+  - sanchez-gonzalez
+  - medina-de-rioseco
+---
+
+# Marciana González *(abuela materna de Ana María / bisabuela materna de Jorge)*
+
+> **Fiabilidad de nombre, primer apellido y vínculo:** `95%` *(confirmado el 29/12/2026: madre de [[Marciana_Sanchez_Gonzalez]] y esposa de [[Benito_Sanchez|Benito Sánchez]]; segundo apellido pendiente de partida)*
+
+## Relaciones familiares
+- **Padres:** [[Alfonso_Gonzalez]] y [[Patricia_Madre_de_Marciana|Patricia]] (`90%` — Alfonso González traía de estraperlo mantones de Manila desde Portugal).
+- **Cónyuge:** [[Benito_Sanchez|Benito Sánchez]] (`95%`).
+- **Hijas conocidas:** [[Marciana_Sanchez_Gonzalez]] («Nanucha», `23/06/1932` – `2025`) (`95%`) y [[Pilar_Sanchez_Gonzalez|Pilar]] (`95%`).
+- **Entierro:** Enterrada en **[[Medina_de_Rioseco_Valladolid|Medina de Rioseco (Valladolid)]]** *(testimonio familiar del 29/12/2026 — `85%`; vía clave: consultar registros del cementerio de Medina de Rioseco)*.
+- **Nieta:** [[Ana_Maria_Montoya_Sanchez]] (`100%`).
+
+## Fuentes y evidencias
+- Testimonio familiar aportado por Jorge (29/12/2026).

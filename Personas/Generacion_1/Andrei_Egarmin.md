@@ -1,0 +1,33 @@
+---
+tipo: persona
+generacion: 1
+rama: politica-egarmin
+fiabilidad_datos: 100
+fiabilidad_vinculo: 100
+estado_evidencia: confirmado
+fecha_nacimiento: ""
+lugar_nacimiento: ""
+fecha_defuncion: ""
+lugar_defuncion: ""
+ultima_actualizacion: 2026-12-30
+tags:
+  - persona
+  - generacion-1
+  - familia-politica
+  - suegro
+  - egarmin
+  - rusia
+---
+
+# Andrei Egarmin
+
+> **Fiabilidad de datos:** `100%` (testimonio directo de Jorge)  
+> **Fiabilidad del vínculo en el árbol:** `100%` (suegro de Jorge, padre de Anna Egarmina)
+
+## Relaciones familiares
+- **Cónyuge:** [[Natalia_Egarmina|Natalia]] (`100%`)
+- **Hijos:** [[Anna_Egarmina]] y [[Vladimir_Egarmin]] (`100%`)
+- **Nieta conocida:** [[Eva_Egarmina]] (`100%`)
+
+## Fuentes y evidencias
+- Testimonio directo de Jorge (29/12/2026).
