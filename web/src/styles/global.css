@@ -187,6 +187,18 @@ h4 {
   font-weight: 600;
 }
 
+.task-check {
+  display: inline-block;
+  margin-right: 0.25rem;
+  font-size: 1.02em;
+  color: var(--text-muted);
+  vertical-align: baseline;
+}
+
+.task-check--done {
+  color: var(--rel-high);
+}
+
 /* Wikilinks */
 .wiki-link {
   font-weight: 500;

@@ -161,6 +161,16 @@ export function renderObsidianMarkdown(markdown: string, linkMap: Map<string, Li
     }
   );
 
+  // Convert Markdown task checkboxes `[ ]` and `[x]` in lists and table cells into clean visual glyphs
+  html = html.replace(
+    /(<(?:li|td)[^>]*>\s*)\[\s\]\s+/gi,
+    '$1<span class="task-check" aria-label="Pendiente">☐</span> '
+  );
+  html = html.replace(
+    /(<(?:li|td)[^>]*>\s*)\[[xX]\]\s+/gi,
+    '$1<span class="task-check task-check--done" aria-label="Completado">☑</span> '
+  );
+
   return html;
 }
 
