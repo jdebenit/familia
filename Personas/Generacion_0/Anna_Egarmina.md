@@ -5,8 +5,8 @@ rama: politica-egarmin
 fiabilidad_datos: 100
 fiabilidad_vinculo: 100
 estado_evidencia: confirmado
-fecha_nacimiento: ""
-lugar_nacimiento: ""
+fecha_nacimiento: 1990-01-06
+lugar_nacimiento: "Kyshtym (Óblast de Cheliábinsk, Rusia)"
 fecha_defuncion: ""
 lugar_defuncion: ""
 ultima_actualizacion: 2026-12-30
@@ -16,6 +16,7 @@ tags:
   - familia-politica
   - egarmin
   - rusia
+  - kyshtym
   - vivo
 ---
 
@@ -27,14 +28,16 @@ tags:
 ## Datos vitales y biográficos
 - **Nombre completo:** Anna Egarmina
 - **Nacimiento:** **6 de enero de 1990** *(testimonio directo de Jorge — `100%`)*
+- **Lugar de nacimiento:** **Kyshtym** (*Кыштым*), **Óblast de Cheliábinsk** (Rusia, región de los Urales, al sur de Ekaterimburgo) *(testimonio directo de Jorge el 30/12/2026 — `95%`; nota geográfica: Jorge recordaba el óblast en torno a Ekaterimburgo, y Kyshtym pertenece administrativamente al vecino Óblast de Cheliábinsk, a ~130 km de Ekaterimburgo)*
 - **Origen:** Ruso *(testimonio directo de Jorge — `100%`)*
+- **Matrimonio:** **7 de julio de 2023**, en el **Ayuntamiento de [[Valladolid_Capital|Valladolid]]**, con [[Jorge_Francisco_de_Benito_Montoya]] *(oficiado por el concejal Francisco Blanco; testigos: [[Luis_Francisco_Rodriguez_Rivas|Luis Francisco Rodríguez Rivas «Tito»]] y [[Ana_de_Benito_Montoya|Ana María de Benito Montoya]] — testimonio directo, `100%`)*
 
 ## Relaciones familiares
-- **Cónyuge:** [[Jorge_Francisco_de_Benito_Montoya]] (`100%`)
+- **Cónyuge:** [[Jorge_Francisco_de_Benito_Montoya]] *(matr. `07/07/2023`, Ayuntamiento de Valladolid — `100%`)*
 - **Padre:** [[Andrei_Egarmin]] (`100%`)
 - **Madre:** [[Natalia_Egarmina|Natalia]] (`100%`)
 - **Hermano:** [[Vladimir_Egarmin]] (`100%`)
 - **Sobrina:** [[Eva_Egarmina]] (`100%`)
 
 ## Fuentes y evidencias
-- Testimonio directo de Jorge (29/12/2026).
+- Testimonio directo de Jorge (29/12/2026 y 30/12/2026).

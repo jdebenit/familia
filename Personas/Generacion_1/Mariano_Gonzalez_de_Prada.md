@@ -7,8 +7,8 @@ fiabilidad_vinculo: 100
 estado_evidencia: confirmado
 fecha_nacimiento: ""
 lugar_nacimiento: ""
-fecha_defuncion: ""
-lugar_defuncion: ""
+fecha_defuncion: 2020-04-16
+lugar_defuncion: Valladolid
 ultima_actualizacion: 2026-12-30
 tags:
   - persona

@@ -5,10 +5,10 @@ rama: paterna
 fiabilidad_datos: 98
 fiabilidad_vinculo: 100
 estado_evidencia: confirmado
-fecha_nacimiento: ""
-lugar_nacimiento: ""
-fecha_defuncion: ""
-lugar_defuncion: ""
+fecha_nacimiento: 1921-07-25
+lugar_nacimiento: Madrid
+fecha_defuncion: 2004-04-28
+lugar_defuncion: Valladolid
 ultima_actualizacion: 2026-12-30
 tags:
   - persona

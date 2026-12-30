@@ -6,7 +6,7 @@ fiabilidad_datos: 98
 fiabilidad_vinculo: 98
 estado_evidencia: documentado
 fecha_nacimiento: ""
-lugar_nacimiento: ""
+lugar_nacimiento: "Villanueva del Fresno (Badajoz)"
 fecha_defuncion: ""
 lugar_defuncion: ""
 ultima_actualizacion: 2026-12-30

@@ -5,7 +5,7 @@ rama: paterna-colateral
 fiabilidad_datos: 100
 fiabilidad_vinculo: 100
 estado_evidencia: confirmado
-fecha_nacimiento: ""
+fecha_nacimiento: 1982-02-02
 lugar_nacimiento: ""
 fecha_defuncion: ""
 lugar_defuncion: ""

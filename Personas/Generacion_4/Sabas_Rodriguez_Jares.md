@@ -6,7 +6,7 @@ fiabilidad_datos: 95
 fiabilidad_vinculo: 95
 estado_evidencia: documentado
 fecha_nacimiento: ""
-lugar_nacimiento: ""
+lugar_nacimiento: "Viana do Bolo (Orense)"
 fecha_defuncion: ""
 lugar_defuncion: ""
 ultima_actualizacion: 2026-12-30

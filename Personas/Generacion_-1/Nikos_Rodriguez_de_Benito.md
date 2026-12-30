@@ -2,10 +2,10 @@
 tipo: persona
 generacion: -1
 rama: colateral
-fiabilidad_datos: 98
+fiabilidad_datos: 100
 fiabilidad_vinculo: 100
 estado_evidencia: confirmado
-fecha_nacimiento: ""
+fecha_nacimiento: 2013-06-27
 lugar_nacimiento: ""
 fecha_defuncion: ""
 lugar_defuncion: ""
@@ -17,20 +17,20 @@ tags:
   - vivo
 ---
 
-# Nikos [Rodríguez de Benito]
+# Nikos Rodríguez de Benito
 
-> **Fiabilidad de datos:** `100%` (testimonio directo de Jorge; confirmar orden registral de apellidos si se desea)  
+> **Fiabilidad de datos:** `100%` (testimonio directo de Jorge)  
 > **Fiabilidad del vínculo en el árbol:** `100%` (sobrino de Jorge, hijo de su hermana Ana María)
 
 ## Datos vitales y biográficos
-- **Nombre:** Nikos *(apellidos previsibles: Rodríguez de Benito)*
+- **Nombre completo:** Nikos Rodríguez de Benito *(confirmado por testimonio directo de Jorge el 30/12/2026 — `100%`)*
 - **Nacimiento:** **27 de junio de 2013** *(testimonio directo de Jorge — `100%`)*
 
 ## Relaciones familiares
-- **Padre:** Luis Francisco Rodríguez Rivas (`100%`)
+- **Padre:** [[Luis_Francisco_Rodriguez_Rivas|Luis Francisco Rodríguez Rivas («Tito»)]] (`100%`)
 - **Madre:** [[Ana_de_Benito_Montoya|Ana María de Benito Montoya]] (`100%`)
 - **Tío materno:** [[Jorge_Francisco_de_Benito_Montoya]] (`100%`)
 - **Abuelos maternos:** [[Julio_Francisco_de_Benito_Gutierrez]] y [[Ana_Maria_Montoya_Sanchez]] (`100%`)
 
 ## Fuentes y evidencias
-- Testimonio directo de Jorge (29/12/2026).
+- Testimonio directo de Jorge (29/12/2026 y 30/12/2026).

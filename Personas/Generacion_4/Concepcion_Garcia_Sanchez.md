@@ -6,7 +6,7 @@ fiabilidad_datos: 88
 fiabilidad_vinculo: 88
 estado_evidencia: documentado-familiar
 fecha_nacimiento: ""
-lugar_nacimiento: ""
+lugar_nacimiento: "Béjar (Salamanca)"
 fecha_defuncion: ""
 lugar_defuncion: ""
 ultima_actualizacion: 2026-12-30

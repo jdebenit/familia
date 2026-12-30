@@ -6,7 +6,7 @@ fiabilidad_datos: 95
 fiabilidad_vinculo: 100
 estado_evidencia: confirmado
 fecha_nacimiento: ""
-lugar_nacimiento: ""
+lugar_nacimiento: Valladolid
 fecha_defuncion: ""
 lugar_defuncion: ""
 ultima_actualizacion: 2026-12-30

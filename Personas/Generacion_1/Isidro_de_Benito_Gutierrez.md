@@ -5,8 +5,8 @@ rama: paterna
 fiabilidad_datos: 95
 fiabilidad_vinculo: 100
 estado_evidencia: confirmado
-fecha_nacimiento: ""
-lugar_nacimiento: ""
+fecha_nacimiento: 1960-08-01
+lugar_nacimiento: Valladolid
 fecha_defuncion: ""
 lugar_defuncion: ""
 ultima_actualizacion: 2026-12-30

@@ -5,9 +5,9 @@ rama: materna
 fiabilidad_datos: 95
 fiabilidad_vinculo: 100
 estado_evidencia: documentado
-fecha_nacimiento: ""
+fecha_nacimiento: 1932-06-23
 lugar_nacimiento: ""
-fecha_defuncion: ""
+fecha_defuncion: "2025"
 lugar_defuncion: ""
 ultima_actualizacion: 2026-12-30
 tags:

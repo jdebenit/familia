@@ -17,9 +17,14 @@ tags:
   - vivo
 ---
 
-# Luis Francisco Rodríguez Rivas
+# Luis Francisco Rodríguez Rivas («Tito»)
 
 > **Fiabilidad de datos y vínculo:** `100%` (cuñado de Jorge, esposo de su hermana Ana María)
+
+## Datos vitales y biográficos
+- **Nombre completo:** Luis Francisco Rodríguez Rivas
+- **Apodo / nombre familiar:** **«Tito»** *(testimonio directo de Jorge, 30/12/2026 — `100%`)*
+- **Notas:** Testigo en el matrimonio civil de [[Jorge_Francisco_de_Benito_Montoya]] y [[Anna_Egarmina]] (`07/07/2023`, Ayuntamiento de Valladolid).
 
 ## Relaciones familiares
 - **Cónyuge:** [[Ana_de_Benito_Montoya|Ana María de Benito Montoya]] (`100%`)
@@ -28,4 +33,4 @@ tags:
 - **Suegros:** [[Julio_Francisco_de_Benito_Gutierrez]] y [[Ana_Maria_Montoya_Sanchez]] (`100%`)
 
 ## Fuentes y evidencias
-- Testimonio directo de Jorge (29/12/2026).
+- Testimonio directo de Jorge (29/12/2026 y 30/12/2026).

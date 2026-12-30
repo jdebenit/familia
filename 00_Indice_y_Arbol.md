@@ -139,7 +139,7 @@ flowchart TB
         M_PADRES(("Padres de Jorge"))
         J["Jorge Francisco de Benito Montoya<br/>(24/08/1980) · TITULAR · 100%"]
         A["Ana María de Benito Montoya<br/>(25/05/1982)<br/>c.c. Luis Fco. Rodríguez Rivas · 100%"]
-        NIKOS["Nikos [Rodríguez de Benito]<br/>(27/06/2013) · Sobrino · 100%"]
+        NIKOS["Nikos Rodríguez de Benito<br/>(27/06/2013) · Sobrino · 100%"]
 
         M_PADRES --> J
         M_PADRES --> A
@@ -176,7 +176,7 @@ flowchart TB
 
 ```text
 GENERACIÓN -1 (Sobrinos)
-├── Nikos [Rodríguez de Benito] (n. 27/06/2013) (100%) — hijo de Ana María de Benito Montoya y Luis Fco. Rodríguez Rivas
+├── Nikos Rodríguez de Benito (n. 27/06/2013) (100%) — hijo de Ana María de Benito Montoya y Luis Fco. Rodríguez Rivas
 └── Eva Egarmina (100%) — sobrina política, hija de Vladimir Egarmin
 
 GENERACIÓN 0 (Titular, esposa, hermana, cuñados y primos)
@@ -258,7 +258,7 @@ GENERACIÓN 5 (Trastatarabuelos)
 
 | Gen. | Rama | Persona (nota atómica) | Fechas clave | Fiabilidad datos | Fiabilidad vínculo | Estado |
 | :---: | :--- | :--- | :--- | :---: | :---: | :--- |
-| G-1 | Colateral | [[Nikos_Rodriguez_de_Benito\|Nikos (Rodríguez de Benito)]] | n. 27/06/2013 | **100%** | **100%** | Confirmado (sobrino) |
+| G-1 | Colateral | [[Nikos_Rodriguez_de_Benito\|Nikos Rodríguez de Benito]] | n. 27/06/2013 | **100%** | **100%** | Confirmado (sobrino) |
 | G-1 | Política | [[Eva_Egarmina]] | — | **100%** | **100%** | Confirmado (sobrina política) |
 | G0 | Titular | [[Jorge_Francisco_de_Benito_Montoya]] | n. 24/08/1980 | **100%** | **100%** | Confirmado |
 | G0 | Política | [[Anna_Egarmina]] | n. 06/01/1990 · Origen ruso | **100%** | **100%** | Confirmado (esposa) |

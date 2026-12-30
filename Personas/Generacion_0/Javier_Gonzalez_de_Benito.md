@@ -5,9 +5,9 @@ rama: paterna-colateral
 fiabilidad_datos: 98
 fiabilidad_vinculo: 100
 estado_evidencia: confirmado
-fecha_nacimiento: ""
+fecha_nacimiento: 1980-02-03
 lugar_nacimiento: ""
-fecha_defuncion: ""
+fecha_defuncion: "2026"
 lugar_defuncion: ""
 ultima_actualizacion: 2026-12-30
 tags:

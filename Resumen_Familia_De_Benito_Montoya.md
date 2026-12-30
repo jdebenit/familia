@@ -14,7 +14,7 @@
     - **Cuñado:** **Vladimir Egarmin** → hija: **Eva Egarmina** *(sobrina política)*.
 - **Hermana:** **Ana María de Benito Montoya** — n. `25/05/1982`.
   - **Esposo:** **Luis Francisco Rodríguez Rivas**.
-  - **Hijo:** **Nikos [Rodríguez de Benito]** — n. `27/06/2013` *(sobrino)*.
+  - **Hijo:** **Nikos Rodríguez de Benito** — n. `27/06/2013` *(sobrino)*.
 
 ---
 

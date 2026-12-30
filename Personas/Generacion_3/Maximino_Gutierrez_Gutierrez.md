@@ -6,7 +6,7 @@ fiabilidad_datos: 92
 fiabilidad_vinculo: 92
 estado_evidencia: documentado-familiar
 fecha_nacimiento: ""
-lugar_nacimiento: ""
+lugar_nacimiento: "Arroba de los Montes (Ciudad Real)"
 fecha_defuncion: ""
 lugar_defuncion: ""
 ultima_actualizacion: 2026-12-30
