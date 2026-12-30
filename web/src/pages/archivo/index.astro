@@ -2,16 +2,27 @@
 import Layout from '../../layouts/Layout.astro';
 import ArchiveCard from '../../components/ArchiveCard.astro';
 import { getVaultData } from '../../lib/vault';
+import { withBase } from '../../lib/url';
 
 const vault = getVaultData();
 ---
 
 <Layout title="Archivo, Fuentes, Pistas y Lugares">
   <header class="archive-header">
-    <h1>Archivo Documental de la Bóveda</h1>
-    <p>
-      {vault.stats.totalFuentes} fuentes documentales · {vault.stats.totalPistas} pistas e hipótesis · {vault.stats.totalLugares} lugares históricos.
-    </p>
+    <div>
+      <h1>Archivo Documental de la Bóveda</h1>
+      <p>
+        {vault.stats.totalFuentes} fuentes documentales · {vault.stats.totalPistas} pistas e hipótesis · {vault.stats.totalLugares} lugares históricos.
+      </p>
+    </div>
+    <a
+      href={withBase('/arbol-de-benito-montoya.ged')}
+      download="Arbol_De_Benito_Montoya.ged"
+      class="btn"
+      title="Descargar árbol completo en formato estándar GEDCOM 5.5.1 (UTF-8)"
+    >
+      ⬇ Exportar GEDCOM (.ged)
+    </a>
   </header>
 
   <section class="archive-section">
@@ -38,6 +49,11 @@ const vault = getVaultData();
 
 <style>
   .archive-header {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: flex-end;
+    justify-content: space-between;
+    gap: 0.85rem;
     margin-bottom: 1.75rem;
   }
 

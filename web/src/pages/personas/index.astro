@@ -2,18 +2,49 @@
 import Layout from '../../layouts/Layout.astro';
 import PersonDirectory from '../../components/PersonDirectory';
 import { buildTreePersonDTOs, getVaultData } from '../../lib/vault';
+import { withBase } from '../../lib/url';
 
 const vault = getVaultData();
 const persons = buildTreePersonDTOs(vault, false);
 ---
 
 <Layout title="Directorio de Personas">
-  <header style="margin-bottom: 1.5rem;">
-    <h1 style="margin-bottom: 0.35rem;">Directorio de Personas</h1>
-    <p style="margin: 0; color: var(--text-secondary);">
-      {vault.stats.totalPersons} fichas sincronizadas directamente desde la bóveda de Obsidian (generaciones G-1 a G5 y candidatos).
-    </p>
+  <header class="dir-header">
+    <div>
+      <h1>Directorio de Personas</h1>
+      <p>
+        {vault.stats.totalPersons} fichas sincronizadas directamente desde la bóveda de Obsidian (generaciones G-1 a G5 y candidatos).
+      </p>
+    </div>
+    <a
+      href={withBase('/arbol-de-benito-montoya.ged')}
+      download="Arbol_De_Benito_Montoya.ged"
+      class="btn"
+      title="Descargar árbol completo en formato estándar GEDCOM 5.5.1 (FamilySearch, Gramps, Geneanet, MyHeritage)"
+    >
+      ⬇ Exportar GEDCOM (.ged)
+    </a>
   </header>
 
   <PersonDirectory client:load persons={persons} />
 </Layout>
+
+<style>
+  .dir-header {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: flex-end;
+    justify-content: space-between;
+    gap: 0.85rem;
+    margin-bottom: 1.5rem;
+  }
+
+  .dir-header h1 {
+    margin-bottom: 0.35rem;
+  }
+
+  .dir-header p {
+    margin: 0;
+    color: var(--text-secondary);
+  }
+</style>
