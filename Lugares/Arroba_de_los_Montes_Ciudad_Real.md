@@ -3,7 +3,17 @@ tipo: lugar
 provincia: Ciudad Real
 comunidad: Castilla-La Mancha
 pais: España
+lat: 39.1536
+lng: -4.5444
 fiabilidad_vinculo_familiar: 92
+personas:
+  - Maximino_Gutierrez_Gutierrez
+  - Petronilo_Gutierrez_Fernandez
+  - Anastasia_Gutierrez_Vito
+  - Andres_Gutierrez
+  - Marcelina_Fernandez
+  - Sebastian_Gutierrez
+  - Gregoria_Vito
 ultima_actualizacion: 2026-12-30
 tags:
   - lugar

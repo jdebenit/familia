@@ -3,7 +3,16 @@ tipo: lugar
 provincia: Valladolid
 comunidad: Castilla y León
 pais: España
+lat: 41.8831
+lng: -5.0419
 fiabilidad_vinculo_familiar: 75
+personas:
+  - Marciana_Sanchez_Gonzalez
+  - Marciana_Madre_de_Marciana
+  - Benito_Sanchez
+  - Alfonso_Gonzalez
+  - Patricia_Madre_de_Marciana
+  - Tia_Obdulia_Medina_de_Rioseco
 ultima_actualizacion: 2026-12-30
 tags:
   - lugar

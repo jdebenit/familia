@@ -78,11 +78,9 @@ export function buildMapPlaceDTOs(vault: VaultData): MapPlaceDTO[] {
     const lng = lugar.lng ?? fallback?.lng;
     if (lat === undefined || lng === undefined) continue;
 
-    // Collect all persons linked from this Lugar note OR linking to this Lugar note
+    // Use the curated linkedPersonas of the Lugar note (from YAML `personas:` when present)
+    // so informants cited in the note body are never misattributed as residents.
     const personIdSet = new Set<string>(lugar.linkedPersonas);
-    for (const b of lugar.backlinks) {
-      if (b.kind === 'persona') personIdSet.add(b.id);
-    }
 
     const persons: MapPersonSummary[] = [...personIdSet]
       .map((pid) => vault.personsById[pid])

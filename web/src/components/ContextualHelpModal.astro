@@ -1,0 +1,394 @@
+---
+import { getBasePath } from '../lib/url';
+
+interface Props {
+  currentPath: string;
+}
+
+const { currentPath } = Astro.props;
+const base = getBasePath();
+const relPath = currentPath.startsWith(base) ? '/' + currentPath.slice(base.length) : currentPath;
+
+type SectionId = 'arbol' | 'personas' | 'persona' | 'mapa' | 'cronologia' | 'archivo' | 'investigacion';
+
+function detectSection(p: string): SectionId {
+  if (p.startsWith('/mapa')) return 'mapa';
+  if (p.startsWith('/cronologia')) return 'cronologia';
+  if (p.startsWith('/investigacion')) return 'investigacion';
+  if (p.startsWith('/persona/')) return 'persona';
+  if (p.startsWith('/personas')) return 'personas';
+  if (p.startsWith('/archivo') || p.startsWith('/fuente/') || p.startsWith('/lugar/') || p.startsWith('/pista/')) {
+    return 'archivo';
+  }
+  return 'arbol';
+}
+
+const activeSection = detectSection(relPath);
+
+const sections: Array<{
+  id: SectionId;
+  tabLabel: string;
+  title: string;
+  intro: string;
+  tips: Array<{ label: string; text: string }>;
+}> = [
+  {
+    id: 'arbol',
+    tabLabel: 'Árbol',
+    title: 'Cómo usar el Árbol Interactivo',
+    intro: 'Explora las generaciones desde G-1 (sobrinos) hasta G5 (trastatarabuelos) de forma visual.',
+    tips: [
+      { label: 'Moverse y hacer zoom', text: 'Arrastra con un dedo o el ratón para desplazarte. Usa dos dedos (pellizco), la rueda del ratón o los botones + / − de abajo a la derecha. Pulsa «0» o el botón de encuadre para ver todo el árbol.' },
+      { label: 'Ver detalles rápidos', text: 'Toca cualquier tarjeta para abrir su ficha rápida con fechas, relaciones directas y documentos. Desde ahí puedes pulsar «Centrar árbol aquí» (Vista focalizada) o «Ver ficha completa».' },
+      { label: 'Colores y líneas', text: 'Dorado: Titular · Azul: Paterna · Terracota: Materna · Verde: Política · Morado: Colateral. Las líneas continuas indican vínculo consolidado (≥75%) y las discontinuas, hipótesis en estudio (<75%). La cruz ✝ señala personas fallecidas.' },
+      { label: 'Filtros y privacidad', text: 'En móvil pulsa «Filtros» junto al buscador para filtrar por rama, mostrar u ocultar hipótesis, invertir el orden vertical (G5 → G-1) o activar «Privacidad» (oculta fechas de personas vivas).' },
+      { label: 'Atajos de teclado', text: 'En ordenador: + / − para zoom, 0 para encajar todo, Escape para cerrar la ficha rápida y ? para abrir esta ayuda.' },
+    ],
+  },
+  {
+    id: 'personas',
+    tabLabel: 'Personas',
+    title: 'Directorio de Personas y Exportación',
+    intro: 'Listado completo de todas las fichas sincronizadas desde la bóveda familiar.',
+    tips: [
+      { label: 'Búsqueda sin tildes', text: 'Puedes escribir sin acentos (por ejemplo «Maria», «Ines» o «Nicolas») y buscar por nombre, lugar, profesión o etiqueta.' },
+      { label: 'Filtros combinables', text: 'Combina los selectores de Rama y Generación (G-1 a G5 y Candidatos) para localizar rápidamente a cualquier familiar.' },
+      { label: 'Exportar GEDCOM (.ged)', text: 'El botón «⬇ Exportar GEDCOM (.ged)» descarga todo el árbol en formato estándar GEDCOM 5.5.1 (UTF-8), compatible con FamilySearch, Gramps, Geneanet y MyHeritage.' },
+    ],
+  },
+  {
+    id: 'persona',
+    tabLabel: 'Ficha',
+    title: 'Cómo leer una Ficha de Persona',
+    intro: 'Cada ficha distingue con rigor entre lo documentado, el testimonio familiar y las hipótesis.',
+    tips: [
+      { label: 'Datos % vs. Vínculo %', text: '«Datos %» refleja la solidez de fechas y hechos biográficos; «Vínculo %» indica el grado de certeza del parentesco con el titular del árbol.' },
+      { label: 'Panel lateral', text: 'Muestra la red familiar directa (padres, cónyuges, hijos y hermanos), documentos PDF descargados, enlaces a fuentes originales online y otras notas de la bóveda que citan a esta persona.' },
+      { label: 'Imprimir y colaborar', text: 'Usa «🖨 Imprimir ficha» para obtener una versión limpia en papel o PDF (sin menús ni fondos oscuros). Con «Corregir o aportar dato» puedes enviar un aviso ya redactado por correo o WhatsApp.' },
+    ],
+  },
+  {
+    id: 'mapa',
+    tabLabel: 'Mapa',
+    title: 'Mapa Geográfico Familiar (España y Rusia)',
+    intro: 'Visualiza los municipios de origen, residencia y migraciones de cada rama.',
+    tips: [
+      { label: 'Vistas rápidas', text: 'Usa los botones superiores (España, Castilla y León, Rusia, Todo) para saltar al instante entre zonas.' },
+      { label: 'Pines y contadores', text: 'El número dentro de cada pin indica cuántas personas están vinculadas a esa localidad, y su color refleja la rama principal. Toca cualquier pin para ver la lista de familiares y abrir sus fichas.' },
+      { label: 'Rutas familiares', text: 'La casilla «Rutas familiares» activa o desactiva las líneas discontinuas que muestran la convergencia histórica hacia Valladolid y Tudela.' },
+    ],
+  },
+  {
+    id: 'cronologia',
+    tabLabel: 'Cronología',
+    title: 'Cronología Familiar Consolidada',
+    intro: 'Recorrido temporal desde 1843 hasta la actualidad con enlaces a personas, lugares y fuentes.',
+    tips: [
+      { label: 'Filtros y búsqueda', text: 'Filtra sin tildes por texto libre, por rama, por siglo (XIX, XX o XXI) o por certeza documental (Alta ≥90%, Media 75–89% o Hipótesis <75%).' },
+      { label: 'Orden e impresión', text: 'Pulsa el botón «1843 → 2026» para invertir el orden cronológico, y «🖨 Imprimir cronología» para generar una copia limpia en papel o PDF.' },
+    ],
+  },
+  {
+    id: 'archivo',
+    tabLabel: 'Archivo',
+    title: 'Archivo, Fuentes, Pistas y Lugares',
+    intro: 'Repositorio documental que respalda cada afirmación del árbol.',
+    tips: [
+      { label: 'Fuentes documentales', text: 'Registros verificables: censos electorales, BOE y Gaceta de Madrid, esquelas, partidas sacramentales y expedientes archivísticos (muchos con PDF descargado).' },
+      { label: 'Pistas e hipótesis', text: 'Líneas de investigación abiertas, discrepancias documentales y posibles ramas colaterales pendientes de confirmar.' },
+      { label: 'Lugares históricos', text: 'Fichas de cada localidad con sus parroquias, cementerios, archivos de referencia y personas asociadas.' },
+    ],
+  },
+  {
+    id: 'investigacion',
+    tabLabel: 'Investigación',
+    title: 'Panel de Investigación y Pendientes',
+    intro: 'Seguimiento del avance real de la genealogía y prioridades de trabajo.',
+    tips: [
+      { label: 'Completitud G1–G5', text: 'Las barras miden cuántos ancestros directos están cubiertos frente al máximo teórico (2, 4, 8, 16 y 32): verde = confirmados, ámbar = hipótesis, gris = huecos pendientes.' },
+      { label: 'Tablero priorizado', text: 'Agrupa las tareas pendientes del Nivel 1 (crítico, mayor impacto) al Nivel 4 (exploratorio), con casillas ☐ y acceso directo a las personas y fuentes implicadas.' },
+      { label: 'Plan imprimible', text: 'Usa «🖨 Imprimir plan» para llevar la lista de tareas y signaturas en papel a visitas a archivos o entrevistas familiares.' },
+    ],
+  },
+];
+---
+
+<div
+  id="contextual-help-modal"
+  class="help-modal__backdrop print-hide"
+  role="dialog"
+  aria-modal="true"
+  aria-labelledby="help-modal-title"
+  data-default-section={activeSection}
+  hidden
+>
+  <div class="card help-modal__card">
+    <div class="help-modal__header">
+      <div>
+        <span class="help-modal__eyebrow">Ayuda contextual</span>
+        <h2 id="help-modal-title" class="help-modal__title">Guía rápida de esta vista</h2>
+      </div>
+      <button type="button" id="help-modal-close" class="btn btn--icon" aria-label="Cerrar ayuda">
+        ✕
+      </button>
+    </div>
+
+    <div class="help-modal__tabs" role="tablist" aria-label="Secciones de ayuda">
+      {
+        sections.map((sec) => (
+          <button
+            type="button"
+            role="tab"
+            class:list={['help-modal__tab', { 'is-active': sec.id === activeSection }]}
+            data-help-tab={sec.id}
+            aria-selected={sec.id === activeSection ? 'true' : 'false'}
+          >
+            {sec.tabLabel}
+          </button>
+        ))
+      }
+    </div>
+
+    <div class="help-modal__body">
+      {
+        sections.map((sec) => (
+          <section
+            class="help-modal__panel"
+            data-help-panel={sec.id}
+            hidden={sec.id !== activeSection}
+          >
+            <h3 class="help-modal__panel-title">{sec.title}</h3>
+            <p class="help-modal__intro">{sec.intro}</p>
+            <ul class="help-modal__list">
+              {sec.tips.map((tip) => (
+                <li>
+                  <strong>{tip.label}:</strong> {tip.text}
+                </li>
+              ))}
+            </ul>
+          </section>
+        ))
+      }
+    </div>
+
+    <div class="help-modal__footer">
+      <span>Consejo: en cualquier página puedes usar el buscador superior sin necesidad de tildes.</span>
+      <button type="button" id="help-modal-ok" class="btn btn--primary">Entendido</button>
+    </div>
+  </div>
+</div>
+
+<script is:inline>
+  (function () {
+    const modal = document.getElementById('contextual-help-modal');
+    const openBtn = document.getElementById('help-toggle-btn');
+    const closeBtn = document.getElementById('help-modal-close');
+    const okBtn = document.getElementById('help-modal-ok');
+    if (!modal || !openBtn) return;
+
+    const tabs = modal.querySelectorAll('[data-help-tab]');
+    const panels = modal.querySelectorAll('[data-help-panel]');
+
+    const selectTab = (id) => {
+      tabs.forEach((t) => {
+        const active = t.getAttribute('data-help-tab') === id;
+        t.classList.toggle('is-active', active);
+        t.setAttribute('aria-selected', String(active));
+      });
+      panels.forEach((p) => {
+        p.hidden = p.getAttribute('data-help-panel') !== id;
+      });
+    };
+
+    const setOpen = (open) => {
+      if (open) {
+        const def = modal.getAttribute('data-default-section');
+        if (def) selectTab(def);
+      }
+      modal.hidden = !open;
+      openBtn.setAttribute('aria-expanded', String(open));
+    };
+
+    openBtn.addEventListener('click', () => setOpen(modal.hidden));
+    closeBtn?.addEventListener('click', () => setOpen(false));
+    okBtn?.addEventListener('click', () => setOpen(false));
+
+    modal.addEventListener('click', (e) => {
+      if (e.target === modal) setOpen(false);
+    });
+
+    tabs.forEach((tab) => {
+      tab.addEventListener('click', () => {
+        const id = tab.getAttribute('data-help-tab');
+        if (id) selectTab(id);
+      });
+    });
+
+    window.addEventListener('keydown', (e) => {
+      if (e.key === 'Escape' && !modal.hidden) {
+        setOpen(false);
+        return;
+      }
+      const tag = document.activeElement?.tagName;
+      if (e.key === '?' && tag !== 'INPUT' && tag !== 'TEXTAREA' && tag !== 'SELECT') {
+        e.preventDefault();
+        setOpen(modal.hidden);
+      }
+    });
+  })();
+</script>
+
+<style>
+  .help-modal__backdrop {
+    position: fixed;
+    inset: 0;
+    z-index: 900;
+    background: rgba(15, 20, 28, 0.52);
+    backdrop-filter: blur(3px);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 0.9rem;
+  }
+
+  .help-modal__backdrop[hidden] {
+    display: none;
+  }
+
+  .help-modal__card {
+    width: 100%;
+    max-width: 600px;
+    max-height: 86vh;
+    max-height: 86dvh;
+    display: flex;
+    flex-direction: column;
+    overflow: hidden;
+    box-shadow: var(--shadow-lg);
+  }
+
+  .help-modal__header {
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+    gap: 0.75rem;
+    padding: 1rem 1.25rem 0.75rem;
+    border-bottom: 1px solid var(--border-subtle);
+    flex-shrink: 0;
+  }
+
+  .help-modal__eyebrow {
+    display: block;
+    font-family: var(--font-mono);
+    font-size: 0.7rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.06em;
+    color: var(--branch-titular);
+    margin-bottom: 0.15rem;
+  }
+
+  .help-modal__title {
+    margin: 0;
+    font-size: 1.2rem;
+  }
+
+  .help-modal__tabs {
+    display: flex;
+    gap: 0.3rem;
+    padding: 0.6rem 1.25rem;
+    background: var(--bg-surface-alt);
+    border-bottom: 1px solid var(--border-subtle);
+    overflow-x: auto;
+    flex-shrink: 0;
+  }
+
+  .help-modal__tab {
+    border: 1px solid transparent;
+    background: transparent;
+    color: var(--text-secondary);
+    font-size: 0.79rem;
+    font-weight: 600;
+    padding: 0.32rem 0.65rem;
+    border-radius: var(--radius-pill);
+    cursor: pointer;
+    white-space: nowrap;
+  }
+
+  .help-modal__tab:hover {
+    color: var(--text-primary);
+    background: var(--bg-surface);
+  }
+
+  .help-modal__tab.is-active {
+    background: var(--bg-surface);
+    color: var(--accent-primary);
+    border-color: var(--border-strong);
+    box-shadow: var(--shadow-sm);
+  }
+
+  .help-modal__body {
+    flex: 1 1 auto;
+    min-height: 0;
+    overflow-y: auto;
+    -webkit-overflow-scrolling: touch;
+    overscroll-behavior: contain;
+    touch-action: pan-y;
+    padding: 1rem 1.25rem 1.15rem;
+  }
+
+  .help-modal__panel-title {
+    margin: 0 0 0.35rem;
+    font-size: 1.05rem;
+  }
+
+  .help-modal__intro {
+    margin: 0 0 0.85rem;
+    font-size: 0.88rem;
+    color: var(--text-secondary);
+  }
+
+  .help-modal__list {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 0.6rem;
+    font-size: 0.87rem;
+  }
+
+  .help-modal__list li {
+    padding: 0.55rem 0.75rem;
+    border-radius: var(--radius-sm);
+    background: var(--bg-page);
+    border: 1px solid var(--border-subtle);
+    line-height: 1.45;
+  }
+
+  .help-modal__footer {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 0.65rem;
+    padding: 0.75rem 1.25rem;
+    border-top: 1px solid var(--border-subtle);
+    background: var(--bg-surface-alt);
+    font-size: 0.78rem;
+    color: var(--text-muted);
+    flex-shrink: 0;
+  }
+
+  @media (max-width: 640px) {
+    .help-modal__header,
+    .help-modal__tabs,
+    .help-modal__body,
+    .help-modal__footer {
+      padding-left: 0.9rem;
+      padding-right: 0.9rem;
+    }
+    .help-modal__footer .btn {
+      width: 100%;
+    }
+  }
+</style>

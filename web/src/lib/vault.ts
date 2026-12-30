@@ -221,7 +221,10 @@ export function getVaultData(): VaultData {
         signatura: d.signatura ? String(d.signatura) : undefined,
         attachments: parsedAtt.items,
         externalLinks: extractExternalLinks(item.content, d.url, d.archivo_o_repositorio, item.title),
-        linkedPersonas: allLinks.filter((id) => validPersonIds.has(id)),
+        linkedPersonas:
+          item.kind === 'lugar' && Array.isArray(d.personas)
+            ? d.personas.map(String).filter((id: string) => validPersonIds.has(id))
+            : allLinks.filter((id) => validPersonIds.has(id)),
         backlinks: [],
         bodyMarkdown: item.content,
         bodyHtml: renderObsidianMarkdown(item.content, linkMap),

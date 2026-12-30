@@ -3,7 +3,16 @@ tipo: lugar
 provincia: Zamora
 comunidad: Castilla y León
 pais: España
+lat: 41.8644
+lng: -5.4125
 fiabilidad_vinculo_familiar: 88
+personas:
+  - Severiano_de_Prada_Aparicio
+  - Aquilino_de_Prada
+  - Maria_Aparicio
+  - Juliana_Gallego_Miranda
+  - Mateo_Gallego
+  - Clemencia_Miranda
 ultima_actualizacion: 2026-12-30
 tags:
   - lugar

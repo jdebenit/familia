@@ -3,7 +3,14 @@ tipo: lugar
 provincia: Óblast de Cheliábinsk
 comunidad: Urales del Sur
 pais: Rusia
+lat: 55.7094
+lng: 60.5536
 fiabilidad_vinculo_familiar: 95
+personas:
+  - Anna_Egarmina
+  - Andrei_Egarmin
+  - Natalia_Egarmina
+  - Vladimir_Egarmin
 ultima_actualizacion: 2026-12-30
 tags:
   - lugar

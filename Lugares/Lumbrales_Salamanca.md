@@ -3,7 +3,13 @@ tipo: lugar
 provincia: Salamanca
 comunidad: Castilla y León
 pais: España
+lat: 40.9347
+lng: -6.7192
 fiabilidad_vinculo_familiar: 92
+personas:
+  - Leopoldo_Benito_Sanchez
+  - Julian_Benito_Corral
+  - Cristina_Sanchez_Arroyo
 ultima_actualizacion: 2026-12-30
 tags:
   - lugar

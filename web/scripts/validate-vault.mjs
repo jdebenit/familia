@@ -203,6 +203,13 @@ for (const filePath of [...fuenteFiles, ...lugarFiles, ...pistaFiles]) {
   }
   checkAttachments(relFile, parsed.data?.adjuntos);
   checkWikiLinks(relFile, parsed.content);
+  if (Array.isArray(parsed.data?.personas)) {
+    for (const pid of parsed.data.personas) {
+      if (!validPersonIds.has(String(pid))) {
+        errors.push(`${relFile}: YAML personas apunta a persona inexistente -> ${pid}`);
+      }
+    }
+  }
 }
 
 console.log(

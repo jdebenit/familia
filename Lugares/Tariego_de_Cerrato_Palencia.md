@@ -3,7 +3,18 @@ tipo: lugar
 provincia: Palencia
 comunidad: Castilla y León
 pais: España
+lat: 41.9044
+lng: -4.4797
 fiabilidad_vinculo_familiar: 85
+personas:
+  - Tiburcio_Montoya_Marcos
+  - Maria_Cesarea_Gutierrez_Martin
+  - Nicolas_Montoya_Gutierrez
+  - Agustina_Fernandez_Concejo
+  - Julio_Montoya_Fernandez
+  - Casimiro_Montoya_Gutierrez
+  - Felix_Montoya_Gutierrez
+  - Maria_Jesus_Montoya_Guaza
 ultima_actualizacion: 2026-12-30
 tags:
   - lugar

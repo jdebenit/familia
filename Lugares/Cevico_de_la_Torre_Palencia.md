@@ -3,7 +3,11 @@ tipo: lugar
 provincia: Palencia
 comunidad: Castilla y León
 pais: España
+lat: 41.8528
+lng: -4.4106
 fiabilidad_vinculo_familiar: 30
+personas:
+  - Tiburcio_Montoya_Marcos
 ultima_actualizacion: 2026-12-30
 tags:
   - lugar

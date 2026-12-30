@@ -3,7 +3,29 @@ tipo: lugar
 provincia: Valladolid
 comunidad: Castilla y León
 pais: España
+lat: 41.6523
+lng: -4.7245
 fiabilidad_vinculo_familiar: 100
+personas:
+  - Jorge_Francisco_de_Benito_Montoya
+  - Anna_Egarmina
+  - Ana_de_Benito_Montoya
+  - Luis_Francisco_Rodriguez_Rivas
+  - Nikos_Rodriguez_de_Benito
+  - Julio_Francisco_de_Benito_Gutierrez
+  - Ana_Maria_Montoya_Sanchez
+  - Isidro_de_Benito_Gutierrez
+  - Concepcion_Esposa_de_Isidro
+  - Isabel_de_Benito_Gutierrez
+  - Mariano_Gonzalez_de_Prada
+  - Isidro_de_Benito
+  - Maria_Teresa_Gutierrez_de_Prada
+  - Francisco_Montoya_de_Andres
+  - Marciana_Sanchez_Gonzalez
+  - Francisca_de_Andres_Herranz
+  - Josefa_Montoya_de_Andres
+  - Margarita_Montoya_de_Andres
+  - Pilar_de_Prada_Gallego
 ultima_actualizacion: 2026-12-30
 tags:
   - lugar

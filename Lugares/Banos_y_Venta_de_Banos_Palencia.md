@@ -3,7 +3,13 @@ tipo: lugar
 provincia: Palencia
 comunidad: Castilla y León
 pais: España
+lat: 41.9219
+lng: -4.4944
 fiabilidad_vinculo_familiar: 95
+personas:
+  - Francisco_Montoya_de_Andres
+  - Marciana_Sanchez_Gonzalez
+  - Nicolas_Montoya_Gutierrez
 ultima_actualizacion: 2026-12-30
 tags:
   - lugar

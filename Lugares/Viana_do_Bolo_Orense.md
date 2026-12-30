@@ -3,7 +3,13 @@ tipo: lugar
 provincia: Orense
 comunidad: Galicia
 pais: España
+lat: 42.1803
+lng: -7.1136
 fiabilidad_vinculo_familiar: 95
+personas:
+  - Sabas_Rodriguez_Jares
+  - Jose_Rodriguez_de_Parga
+  - Isabel_Jares_Robledo
 ultima_actualizacion: 2026-12-30
 tags:
   - lugar

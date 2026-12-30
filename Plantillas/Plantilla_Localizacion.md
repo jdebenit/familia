@@ -6,6 +6,7 @@ pais: España
 lat: 
 lng: 
 fiabilidad_vinculo_familiar: 0
+personas: [] # IDs de personas nacidas, residentes, casadas o fallecidas aquí (NO informantes)
 ultima_actualizacion: {{date:YYYY-MM-DD}}
 tags:
   - lugar

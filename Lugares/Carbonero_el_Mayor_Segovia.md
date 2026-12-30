@@ -3,7 +3,12 @@ tipo: lugar
 provincia: Segovia
 comunidad: Castilla y León
 pais: España
+lat: 41.1233
+lng: -4.2656
 fiabilidad_vinculo_familiar: 75
+personas:
+  - Francisco_Montoya_de_Andres
+  - Francisca_de_Andres_Herranz
 ultima_actualizacion: 2026-12-30
 tags:
   - lugar

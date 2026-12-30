@@ -1,5 +1,6 @@
 ---
 import GlobalSearch from './GlobalSearch';
+import ContextualHelpModal from './ContextualHelpModal.astro';
 import { withBase } from '../lib/url';
 import { APP_VERSION, BUILD_STAMP } from '../lib/appVersion';
 
@@ -62,6 +63,17 @@ const isActive = (href: string) => {
       </div>
       <button
         type="button"
+        id="help-toggle-btn"
+        class="btn btn--icon"
+        title="Ayuda de esta vista (?)"
+        aria-label="Abrir ayuda contextual"
+        aria-expanded="false"
+        aria-controls="contextual-help-modal"
+      >
+        ?
+      </button>
+      <button
+        type="button"
         id="lock-gate-btn"
         class="btn btn--icon"
         title="Bloquear acceso"
@@ -113,6 +125,8 @@ const isActive = (href: string) => {
     </div>
   </div>
 </header>
+
+<ContextualHelpModal currentPath={currentPath} />
 
 <script is:inline>
   (function () {

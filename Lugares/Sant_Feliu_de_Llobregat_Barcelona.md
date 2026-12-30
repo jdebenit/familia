@@ -3,7 +3,17 @@ tipo: lugar
 provincia: Barcelona
 comunidad: Cataluña
 pais: España
+lat: 41.3833
+lng: 2.0439
 fiabilidad_vinculo_familiar: 100
+personas:
+  - Pilar_Sanchez_Gonzalez
+  - Blas_Modrono
+  - Belen_Modrono_Sanchez
+  - Blas_Modrono_Sanchez
+  - Oscar_Modrono_Sanchez
+  - Pilar_Modrono_Sanchez
+  - Mario_Modrono_Sanchez
 ultima_actualizacion: 2026-12-30
 tags:
   - lugar
