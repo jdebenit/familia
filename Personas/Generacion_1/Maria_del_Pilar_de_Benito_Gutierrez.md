@@ -24,7 +24,7 @@ tags:
 > **Fiabilidad del vínculo en el árbol:** `100%` (tía paterna de Jorge)
 
 ## Relaciones familiares
-- **Padres:** [[Isidro_de_Benito]] (`95%`) y [[Maria_Teresa_Gutierrez_de_Prada]] (`98%`)
+- **Padres:** [[Isidro_de_Benito]] (`100%`) y [[Maria_Teresa_Gutierrez_de_Prada]] (`100%`)
 - **Cónyuge:** [[Mariano_Gonzalez_de_Prada|Mariano González de Prada]] *(fallecido el 16/04/2020 en Valladolid)* (`100%`).
 - **Hijos conocidos:**
   - [[Javier_Gonzalez_de_Benito]] (`03/02/1980` – `2026`) (`100%`).

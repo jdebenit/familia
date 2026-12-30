@@ -19,9 +19,9 @@ tags:
   - vivo
 ---
 
-# Inés de Benito
+# Inés de Benito Rodríguez
 
-> **Fiabilidad de datos:** `100%` (testimonio directo de Jorge)  
+> **Fiabilidad de datos:** `100%` (testimonio directo de Jorge + [[Esquela_Concepcion_Rodriguez_Mayor_2022]])  
 > **Fiabilidad del vínculo en el árbol:** `100%` (prima hermana paterna de Jorge, hija de su tío Isidro)
 
 ## Papel en la investigación
@@ -29,6 +29,11 @@ tags:
 
 ## Relaciones familiares
 - **Padre:** [[Isidro_de_Benito_Gutierrez]] (`100%`)
-- **Madre:** [[Concepcion_Esposa_de_Isidro|Concepción]] *(fallecida)* (`100%`)
-- **Hermana:** [[Marta_de_Benito]] (`100%`)
+- **Madre:** [[Concepcion_Esposa_de_Isidro|Mª de la Concepción Rodríguez Mayor]] *(f. 12/10/2022)* (`100%`)
+- **Hermana:** [[Marta_de_Benito|Marta de Benito Rodríguez]] (`100%`)
 - **Abuelos paternos:** [[Isidro_de_Benito|Isidro de Benito Rodríguez]] y [[Maria_Teresa_Gutierrez_de_Prada]] (`100%`)
+- **Abuela materna:** Mª de la Concepción Mayor Macías (`98%`, [[Esquela_Concepcion_Rodriguez_Mayor_2022]])
+
+## Fuentes y evidencias
+- [[Esquela_Concepcion_Rodriguez_Mayor_2022]]
+- Testimonio directo de Jorge (29/12/2026).

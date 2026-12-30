@@ -68,7 +68,7 @@ flowchart TB
         T_JUSTI["Justina «Justi» de Benito Gutiérrez<br/>(02/09/¿?) · Mayor · Monja · 100%"]
         T_PILAR["Mª del Pilar de Benito Gutiérrez<br/>c.c. Mariano González de Prada (f. 16/04/2020) · 100%"]
         T_MTERE["Mª Teresa de Benito Gutiérrez<br/>c.c. José Luis González · 100%"]
-        T_ISIDRO["Isidro de Benito Gutiérrez<br/>(01/08/1960 · Abogado) · c.c. Concepción (f.) · 100%"]
+        T_ISIDRO["Isidro de Benito Gutiérrez<br/>(01/08/1960 · Abogado) · c.c. Mª Concepción Rodríguez Mayor (f. 12/10/2022) · 100%"]
         JF["Julio Francisco de Benito Gutiérrez<br/>(31/10/¿?) · Casa Mantilla · 100%"]
 
         P_M2 --> T_JUSTI
@@ -267,14 +267,14 @@ GENERACIÓN 5 (Trastatarabuelos)
 | G0 | Paterna | [[Javier_Gonzalez_de_Benito]] | 03/02/1980 – 2026 | **98%** | **100%** | Confirmado (primo hermano) |
 | G0 | Paterna | [[Monica_Gonzalez_de_Benito]] | n. 02/02/1982 | **100%** | **100%** | Confirmado (prima hermana) |
 | G0 | Paterna | [[Estela_Gonzalez_de_Benito]], [[Elisa_Gonzalez_de_Benito]], [[Eva_Gonzalez_de_Benito]] | Eva fallecida | **98%** | **100%** | Confirmado (primas hermanas) |
-| G0 | Paterna | [[Ines_de_Benito]], [[Marta_de_Benito]] | Hijas de Isidro y Concepción | **100%** | **100%** | Confirmado (primas hermanas · Inés aportó árbol) |
+| G0 | Paterna | [[Ines_de_Benito\|Inés]] y [[Marta_de_Benito\|Marta de Benito Rodríguez]] | Hijas de Isidro y Mª Concepción Rodríguez Mayor | **100%** | **100%** | Confirmado (primas hermanas · Inés aportó árbol) |
 | G0 | Materna | [[Irene_Pagola_Montoya]] | n. 22/09/1980 · Prof. EOI Tudela | **100%** | **100%** | Confirmado (prima hermana) |
 | G0 | Materna | [[Laura_Santamaria_Montoya]], [[Marina_Santamaria_Montoya]] | Laura (secr. jud., 80%), Marina (médico) | **95%** / **98%** | **100%** | Confirmado (primas hermanas) |
 | G1 | Paterna | [[Julio_Francisco_de_Benito_Gutierrez]] | n. 31/10 (año pend.) | **95%** | **100%** | Confirmado (padre) |
 | G1 | Paterna | [[Justina_de_Benito_Gutierrez]] | n. 02/09 (mayor, monja) | **98%** | **100%** | Confirmado (tía paterna) |
 | G1 | Paterna | [[Maria_del_Pilar_de_Benito_Gutierrez]] | c.c. Mariano González de Prada (f. 2020) | **98%** | **100%** | Confirmado (tía paterna) |
 | G1 | Paterna | [[Maria_Teresa_de_Benito_Gutierrez]] | c.c. José Luis González | **98%** | **100%** | Confirmado (tía paterna) |
-| G1 | Paterna | [[Isidro_de_Benito_Gutierrez]] | n. 01/08/1960 · Abogado · c.c. Concepción (f.) | **100%** | **100%** | Confirmado (tío paterno · informante) |
+| G1 | Paterna | [[Isidro_de_Benito_Gutierrez]] | n. 01/08/1960 · Abogado · c.c. Mª Concepción Rodríguez Mayor (f. 12/10/2022) | **100%** | **100%** | Confirmado (tío paterno · informante) |
 | G1 | Paterna | [[Isabel_de_Benito_Gutierrez\|Ana Isabel de Benito Gutiérrez]] | Pequeña · reg. 1995 (009 A / 0065) | **100%** | **100%** | Documentado (registro funerario + testimonio) |
 | G1 | Materna | [[Ana_Maria_Montoya_Sanchez]] | n. 26/07 (año pend., mediana) | **95%** | **100%** | Confirmado (madre) |
 | G1 | Materna | [[Belen_Montoya_Sanchez]] | n. 29/12 · Mayor · Prof. Tudela · c.c. [[Miguel_Angel_Pagola\|Miguel Ángel Pagola Vidaurre]] | **98%** | **100%** | Confirmado (tía materna) |
@@ -328,7 +328,7 @@ GENERACIÓN 5 (Trastatarabuelos)
 - [[Pista_Origen_Medina_de_Rioseco]] — Origen familiar de Marciana Sánchez González (**75%**; su madre Marciana González enterrada allí).
 
 ### Fuentes documentales, colaterales y lugares
-- **Fuentes:** [[BOE_y_Gaceta_Rama_Paterna_1899_1943]], [[Gaceta_Casimiro_Montoya_Correos_1920]], [[Archivo_Municipal_Expediente_Margarita_2010]], [[Signaturas_Archivo_Municipal_Valladolid_y_FamilySearch]], [[Arbol_Manuscrito_Rama_Paterna_Ines]], [[Esquela_Francisco_Montoya_2008]], [[Esquela_Maria_Teresa_Gutierrez_2013]], [[Censo_Banos_de_Cerrato_1955]], [[Censo_Tariego_de_Cerrato_1914]], [[Censos_Nicolas_Montoya_1899_1922]], [[Partidas_Tariego_San_Miguel_1843_1875]], [[Busquedas_Negativas_Palencia_Valladolid]], [[Directorio_Archivos_y_Fuentes]].
+- **Fuentes:** [[BOE_y_Gaceta_Rama_Paterna_1899_1943]], [[Gaceta_Casimiro_Montoya_Correos_1920]], [[Archivo_Municipal_Expediente_Margarita_2010]], [[Signaturas_Archivo_Municipal_Valladolid_y_FamilySearch]], [[Arbol_Manuscrito_Rama_Paterna_Ines]], [[Esquela_Francisco_Montoya_2008]], [[Esquela_Maria_Teresa_Gutierrez_2013]], [[Esquela_Concepcion_Rodriguez_Mayor_2022]], [[Censo_Banos_de_Cerrato_1955]], [[Censo_Tariego_de_Cerrato_1914]], [[Censos_Nicolas_Montoya_1899_1922]], [[Partidas_Tariego_San_Miguel_1843_1875]], [[Busquedas_Negativas_Palencia_Valladolid]], [[Directorio_Archivos_y_Fuentes]].
 - **Colaterales añadidos (G2–G1 materna):** [[Jacinta_Montoya_de_Andres]], [[Julia_Montoya_de_Andres]], [[Margarita_Montoya_de_Andres]], [[Josefa_Montoya_de_Andres]], [[Pilar_Sanchez_Gonzalez]] (c.c. [[Blas_Modrono]] → [[Belen_Modrono_Sanchez]], [[Blas_Modrono_Sanchez]], [[Oscar_Modrono_Sanchez]], [[Pilar_Modrono_Sanchez]], [[Mario_Modrono_Sanchez]]), [[Tia_Obdulia_Medina_de_Rioseco]].
 - **Cónyuges con ficha propia:** [[Luis_Francisco_Rodriguez_Rivas]], [[Mariano_Gonzalez_de_Prada]], [[Jose_Luis_Gonzalez]], [[Concepcion_Esposa_de_Isidro]], [[Miguel_Angel_Pagola]], [[Jose_Angel_Santamaria_Suso]].
 - **Candidatos / colaterales por verificar:** [[Julio_Gutierrez_de_Prada]] *(posible hermano de Mª Teresa, 35%)*, [[Hermanos_Montoya_Sepultura_El_Carmen]], [[Casimiro_y_Felix_Montoya_Gutierrez]], [[Montoya_Tariego_1914_Otros]], [[Eugenio_Montoya_Calzado_y_Tariego_1937_1955]], [[Maria_Jesus_Montoya_Guaza]].

@@ -24,7 +24,7 @@ tags:
 > **Fiabilidad del vínculo en el árbol:** `100%` (tía paterna de Jorge)
 
 ## Relaciones familiares
-- **Padres:** [[Isidro_de_Benito]] (`95%`) y [[Maria_Teresa_Gutierrez_de_Prada]] (`98%`)
+- **Padres:** [[Isidro_de_Benito]] (`100%`) y [[Maria_Teresa_Gutierrez_de_Prada]] (`100%`)
 - **Cónyuge:** [[Jose_Luis_Gonzalez|José Luis González]] (`98%` testimonio directo + citado como «José Luis» en [[Esquela_Maria_Teresa_Gutierrez_2013]]).
 - **Hijas (primas hermanas de Jorge):**
   - [[Estela_Gonzalez_de_Benito]] (`100%`)

@@ -34,11 +34,12 @@ tags:
 
 ## Relaciones familiares
 - **Padres:** [[Isidro_de_Benito|Isidro de Benito Rodríguez]] (`100%`) y [[Maria_Teresa_Gutierrez_de_Prada]] (`100%`)
-- **Cónyuge:** [[Concepcion_Esposa_de_Isidro|Concepción]] *(fallecida)* (`100%` confirmado por testimonio directo de Jorge el 29/12/2026; citada en [[Esquela_Maria_Teresa_Gutierrez_2013]]).
-- **Hijas:** [[Ines_de_Benito]] y [[Marta_de_Benito]] (`100%`).
+- **Cónyuge:** [[Concepcion_Esposa_de_Isidro|Mª de la Concepción Rodríguez Mayor]] *(f. 12/10/2022)* (`100%`, [[Esquela_Concepcion_Rodriguez_Mayor_2022]] y [[Esquela_Maria_Teresa_Gutierrez_2013]]).
+- **Hijas:** [[Ines_de_Benito|Inés de Benito Rodríguez]] y [[Marta_de_Benito|Marta de Benito Rodríguez]] (`100%`).
 - **Hermanos:** [[Justina_de_Benito_Gutierrez]], [[Julio_Francisco_de_Benito_Gutierrez]], [[Maria_del_Pilar_de_Benito_Gutierrez]], [[Maria_Teresa_de_Benito_Gutierrez]].
 
 ## Fuentes y evidencias
 - [[Arbol_Manuscrito_Rama_Paterna_Ines]]
 - [[Esquela_Maria_Teresa_Gutierrez_2013]]
+- [[Esquela_Concepcion_Rodriguez_Mayor_2022]]
 - Testimonio directo de Jorge (29/12/2026).

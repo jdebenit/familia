@@ -57,9 +57,10 @@ Todas las fechas incluyen la **certeza de la fuente** y el **porcentaje de fiabi
 | **28/04/2004** | Fallecimiento | [[Isidro_de_Benito\|Isidro de Benito Rodríguez]] | [[Valladolid_Capital]] | [[Arbol_Manuscrito_Rama_Paterna_Ines]] | **98%** / **100%** |
 | **09/10/2008** | Fallecimiento a los 85 años | [[Francisco_Montoya_de_Andres]] | [[Valladolid_Capital]] | [[Esquela_Francisco_Montoya_2008]] | **98%** / **98%** |
 | **11/10/2008** | Conducción al cementerio de Las Contiendas | [[Francisco_Montoya_de_Andres]] | [[Valladolid_Capital]] | [[Esquela_Francisco_Montoya_2008]] | **98%** / **98%** |
-| **10/05/2013** | Fallecimiento a los 87 años | [[Maria_Teresa_Gutierrez_de_Prada]] | [[Valladolid_Capital]] | [[Esquela_Maria_Teresa_Gutierrez_2013]] | **98%** / **98%** |
-| **11/05/2013** | Despedida y conducción al cementerio de El Carmen | [[Maria_Teresa_Gutierrez_de_Prada]] | [[Valladolid_Capital]] | [[Esquela_Maria_Teresa_Gutierrez_2013]] | **98%** / **98%** |
+| **10/05/2013** | Fallecimiento a los 87 años | [[Maria_Teresa_Gutierrez_de_Prada]] | [[Valladolid_Capital]] | [[Esquela_Maria_Teresa_Gutierrez_2013]] | **98%** / **100%** |
+| **11/05/2013** | Despedida y conducción al cementerio de El Carmen | [[Maria_Teresa_Gutierrez_de_Prada]] | [[Valladolid_Capital]] | [[Esquela_Maria_Teresa_Gutierrez_2013]] | **98%** / **100%** |
 | **27/06/2013** | Nacimiento | [[Nikos_Rodriguez_de_Benito\|Nikos (Rodríguez de Benito)]] | — | Testimonio directo | **100%** / **100%** |
 | **16/04/2020** | Fallecimiento (esposo de [[Maria_del_Pilar_de_Benito_Gutierrez]]) | [[Mariano_Gonzalez_de_Prada]] | [[Valladolid_Capital]] | Esquela *El Norte de Castilla* | **98%** / **100%** |
+| **12/10/2022** | Fallecimiento a los 60 años (esposa de [[Isidro_de_Benito_Gutierrez]]) | [[Concepcion_Esposa_de_Isidro|Mª de la Concepción Rodríguez Mayor]] | [[Valladolid_Capital]] | [[Esquela_Concepcion_Rodriguez_Mayor_2022]] | **98%** / **100%** |
 | **2025** | Fallecimiento | [[Marciana_Sanchez_Gonzalez]] | — | Anotación familiar | **100%** / **100%** |
 | **2026** | Fallecimiento | [[Javier_Gonzalez_de_Benito]] | — | Testimonio directo | **100%** / **100%** |

@@ -30,7 +30,7 @@ tags:
 - **Lugar de nacimiento:** [[Valladolid_Capital|Valladolid]], concretamente en la **[[Pista_Casa_Mantilla_Valladolid|Casa Mantilla]]**, junto al Campo Grande *(testimonio familiar — 80%)*.
 
 ## Relaciones familiares
-- **Padres:** [[Isidro_de_Benito]] (`95%`) y [[Maria_Teresa_Gutierrez_de_Prada]] (`98%`)
+- **Padres:** [[Isidro_de_Benito]] (`100%`) y [[Maria_Teresa_Gutierrez_de_Prada]] (`100%`)
 - **Cónyuge:** [[Ana_Maria_Montoya_Sanchez]] (`100%`)
 - **Hijos:** [[Jorge_Francisco_de_Benito_Montoya]] (`100%`) y [[Ana_de_Benito_Montoya]] (`98%`)
 - **Hermanos (según esquela materna y testimonio familiar):**

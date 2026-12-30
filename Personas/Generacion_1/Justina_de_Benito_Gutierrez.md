@@ -30,5 +30,5 @@ tags:
 - **Vocación / estado:** **Monja (religiosa)** *(confirmado por testimonio familiar y por [[Esquela_Maria_Teresa_Gutierrez_2013]])*.
 
 ## Relaciones familiares
-- **Padres:** [[Isidro_de_Benito]] (`95%`) y [[Maria_Teresa_Gutierrez_de_Prada]] (`98%`)
+- **Padres:** [[Isidro_de_Benito]] (`100%`) y [[Maria_Teresa_Gutierrez_de_Prada]] (`100%`)
 - **Hermanos:** [[Julio_Francisco_de_Benito_Gutierrez]], [[Maria_del_Pilar_de_Benito_Gutierrez]], [[Maria_Teresa_de_Benito_Gutierrez]], [[Isidro_de_Benito_Gutierrez]].

@@ -35,7 +35,7 @@ tags:
 - **Cuñados:** Luis Francisco Rodríguez Rivas (`100%`), [[Vladimir_Egarmin]] (`100%`)
 - **Sobrinos:** [[Nikos_Rodriguez_de_Benito|Nikos]] (`100%`), [[Eva_Egarmina]] *(sobrina política — `100%`)*
 - **Hermana:** [[Ana_de_Benito_Montoya|Ana María de Benito Montoya]] (`100%`)
-- **Abuelos paternos:** [[Isidro_de_Benito]] (`95%`) y [[Maria_Teresa_Gutierrez_de_Prada]] (`98%`)
+- **Abuelos paternos:** [[Isidro_de_Benito]] (`100%`) y [[Maria_Teresa_Gutierrez_de_Prada]] (`100%`)
 - **Abuelos maternos:** [[Francisco_Montoya_de_Andres]] (`98%`) y [[Marciana_Sanchez_Gonzalez]] (`95%`)
 
 ## Fuentes y evidencias
