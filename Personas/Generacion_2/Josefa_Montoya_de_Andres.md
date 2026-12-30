@@ -33,7 +33,7 @@ tags:
 ## Relaciones familiares
 - **Padres:** **Julio Montoya** (`85%` / [[Julio_Montoya_Fernandez]] `75%`) y [[Francisca_de_Andres_Herranz]] (`75%`).
 - **Hermanos confirmados (`100%`):** [[Francisco_Montoya_de_Andres]] (`07/09/1923` – `09/10/2008`) y [[Margarita_Montoya_de_Andres]].
-- **Otras posibles hermanas (sepultura `054 A / 148`):** Jacinta y Julia (ver [[Hermanos_Montoya_Sepultura_El_Carmen]]).
+- **Otras posibles hermanas (sepultura `054 A / 148`):** [[Jacinta_Montoya_de_Andres|Jacinta]] (`75%`) y [[Julia_Montoya_de_Andres|Julia]] (`75%`) (ver [[Pista_Sepultura_El_Carmen_054A_148]]).
 
 ## Fuentes y evidencias
 - Testimonio familiar directo (J. F. de Benito Montoya, 29/12/2026).

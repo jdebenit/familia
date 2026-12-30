@@ -32,10 +32,10 @@ Fuente: [[Censo_Tariego_de_Cerrato_1914]] (`diputaciondepalencia.es`).
 | **[[Julio_Montoya_Fernandez]]** | **Bisabuelo materno** *(candidato principal; nombre en NEVASA `054 A / 148`, pendiente de partida)* | **85%** |
 | **[[Casimiro_Montoya_Gutierrez\|Casimiro Montoya Gutiérrez]]** | Posible hermano de [[Nicolas_Montoya_Gutierrez]] | **45%** |
 | **[[Felix_Montoya_Gutierrez\|Félix Montoya Gutiérrez]]** | Posible hermano de [[Nicolas_Montoya_Gutierrez]] | **45%** |
-| **[[Montoya_Tariego_1914_Otros\|Anacleto Montoya Hierro]]** | Rama colateral por verificar | **30%** |
-| **[[Montoya_Tariego_1914_Otros\|Leocadio Montoya Palenzuela]]** | Rama colateral por verificar | **30%** |
-| **[[Montoya_Tariego_1914_Otros\|Casimiro Montoya Pérez]]** | Rama colateral por verificar | **30%** |
-| **[[Montoya_Tariego_1914_Otros\|Simón Montoya Pérez]]** | Rama colateral por verificar | **30%** |
+| **[[Pista_Montoya_Tariego_1914_Otros\|Anacleto Montoya Hierro]]** | Rama colateral por verificar | **30%** |
+| **[[Pista_Montoya_Tariego_1914_Otros\|Leocadio Montoya Palenzuela]]** | Rama colateral por verificar | **30%** |
+| **[[Pista_Montoya_Tariego_1914_Otros\|Casimiro Montoya Pérez]]** | Rama colateral por verificar | **30%** |
+| **[[Pista_Montoya_Tariego_1914_Otros\|Simón Montoya Pérez]]** | Rama colateral por verificar | **30%** |
 
 ---
 
@@ -43,10 +43,10 @@ Fuente: [[Censo_Tariego_de_Cerrato_1914]] (`diputaciondepalencia.es`).
 
 | Año | Persona | Datos y referencia |
 | :---: | :--- | :--- |
-| **1937** | **[[Eugenio_Montoya_Calzado_y_Tariego_1937_1955\|Marina Montoya]]** | Vecina de Tariego mencionada en *El Diario Palentino* (`prensahistorica.mcu.es`). |
-| **1955** | **[[Eugenio_Montoya_Calzado_y_Tariego_1937_1955\|Eugenio Montoya Calzado]]** | Industrial, 32 años, residente en el **Barrio del Castillo** (órdenes `103–169` — mismo barrio donde vivían Nicolás y Julio Montoya). |
-| **1955** | **[[Eugenio_Montoya_Calzado_y_Tariego_1937_1955\|Juliana Fernández Montoya]]** | 40 años, casada (órdenes `103–169`). |
-| **1955** | **[[Eugenio_Montoya_Calzado_y_Tariego_1937_1955\|Pilar Fernández Montoya]]** | 32 años, casada (órdenes `103–169`). |
+| **1937** | **[[Pista_Montoya_Tariego_1937_1955\|Marina Montoya]]** | Vecina de Tariego mencionada en *El Diario Palentino* (`prensahistorica.mcu.es`). |
+| **1955** | **[[Pista_Montoya_Tariego_1937_1955\|Eugenio Montoya Calzado]]** | Industrial, 32 años, residente en el **Barrio del Castillo** (órdenes `103–169` — mismo barrio donde vivían Nicolás y Julio Montoya). |
+| **1955** | **[[Pista_Montoya_Tariego_1937_1955\|Juliana Fernández Montoya]]** | 40 años, casada (órdenes `103–169`). |
+| **1955** | **[[Pista_Montoya_Tariego_1937_1955\|Pilar Fernández Montoya]]** | 32 años, casada (órdenes `103–169`). |
 | **2017** | **[[Maria_Jesus_Montoya_Guaza\|María Jesús Montoya Guaza]]** | Elegida **Raposilla Mayor de Honor** en las fiestas de San Miguel de Tariego de Cerrato de 2017 (con fotografía en [Programa Fiestas San Miguel 2017, pág. 3](https://tariegodecerrato.es/files/downloads/2017/04/PROGRAMA-FIESTAS-SAN-MIGUEL-2017.pdf#page=3)). Posible descendiente colateral (`35%`, sin demostrar). |
 
 ---

@@ -34,7 +34,7 @@ fiabilidad_apellidos_completos: 95
 ## Relaciones familiares
 - **Cónyuge:** [[Julio_Montoya_Fernandez]] (`85%`, pendiente de partida de matrimonio o nacimiento de Francisco).
 - **Hijos confirmados por familia:** [[Francisco_Montoya_de_Andres]] (`95%`), [[Josefa_Montoya_de_Andres]] (`100%` como hermana de Paco) y [[Margarita_Montoya_de_Andres]] (`100%` como hermana de Paco).
-- **Posibles otras hijas:** [[Jacinta_Montoya_de_Andres]] (`75%`) y [[Julia_Montoya_de_Andres]] (`75%`) — al menos una de las dos era hermana de Francisco según testimonio familiar (ver [[Hermanos_Montoya_Sepultura_El_Carmen]]).
+- **Posibles otras hijas:** [[Jacinta_Montoya_de_Andres]] (`75%`) y [[Julia_Montoya_de_Andres]] (`75%`) — al menos una de las dos era hermana de Francisco según testimonio familiar (ver [[Pista_Sepultura_El_Carmen_054A_148]]).
 
 ## Discrepancias y pendientes
 - Confirmar su nombre y apellidos completos en el certificado literal de defunción o nacimiento de [[Francisco_Montoya_de_Andres]] (o en el expediente de inhumación AMV `44956-6 / 0802005`).

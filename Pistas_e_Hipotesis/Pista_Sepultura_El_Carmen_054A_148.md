@@ -19,7 +19,7 @@ fiabilidad_vinculo_familiar: 100
 # Pista: Sepultura 054 A / 148 del Cementerio de El Carmen (Valladolid)
 
 > **Fiabilidad de los datos del buscador NEVASA:** `95%` (fuente pública oficial)  
-> **Fiabilidad de que corresponde a la familia directa de [[Francisco_Montoya_de_Andres]]:** **`100%`** *(CONFIRMADA por Jorge el 29/12/2026: la sepultura de El Carmen de [[Josefa_Montoya_de_Andres|Josefa]] (`2020`) y [[Margarita_Montoya_de_Andres|Margarita]] (`2010`) es cierta, confirmando este panteón como el de los padres y hermanas de Francisco)*
+> **Fiabilidad de que corresponde a la familia directa de [[Francisco_Montoya_de_Andres]]:** **`100%`** *(confirmada por testimonio familiar directo, J. F. de Benito Montoya, 29/12/2026: la sepultura de El Carmen de [[Josefa_Montoya_de_Andres|Josefa]] (`2020`) y [[Margarita_Montoya_de_Andres|Margarita]] (`2010`) corresponde a las hermanas de Francisco)*
 
 ## Datos recuperados en NEVASA
 - **Cementerio:** El Carmen ([[Valladolid_Capital|Valladolid]])
@@ -35,6 +35,8 @@ fiabilidad_vinculo_familiar: 100
 | **[[Julia_Montoya_de_Andres\|Julia Montoya de Andrés]]** | `1966` | **Posible tía abuela (`75%`)** — al menos una entre Jacinta y Julia era hermana de Francisco; pendiente determinar si lo eran ambas. |
 | **[[Margarita_Montoya_de_Andres\|Margarita Montoya de Andrés]]** | `2010` | **Tía abuela confirmada (`100%`)** — hermana de Francisco (expediente AMV `45988-8 / 1000043`). |
 | **[[Josefa_Montoya_de_Andres\|Josefa Montoya de Andrés]]** | `2020` | **Tía abuela confirmada (`100%`)** — hermana de Francisco (panadería en C/ Gamazo). |
+
+- **Tradición familiar asociada:** Existió un distanciamiento entre [[Francisco_Montoya_de_Andres]] y sus hermanos (`75%`, testimonio familiar), aunque en su esquela de `2008` se menciona genéricamente a «hermanos, hermanos políticos».
 
 > [!WARNING] Cautela metodológica (hipótesis reforzada el 29/12/2026)
 > 1. Los años mostrados en NEVASA representan la **fecha de registro del movimiento/enterramiento**, NO necesariamente el año de fallecimiento. Al saberse ahora que **Julio Montoya falleció cuando Francisco (n. 1923) era joven**, el bloque de 4 registros en **`1965`** (*Nicolás, Julio, Francisca y Jacinta*) encaja perfectamente con el **fallecimiento de Francisca hacia 1965** y el **traslado conjunto de restos previos** de su marido Julio, su suegro Nicolás y su hija Jacinta a la nueva sepultura familiar.

@@ -65,7 +65,7 @@ Teléfono: [TU TELÉFONO]
 
 ### Parada 3 — Barrio del Castillo y Calle Mulas (11:00–11:45)
 - Recorrer y fotografiar las dos direcciones históricas documentadas en censos:
-  - **Barrio del Castillo (especialmente n.º 8):** residencia de [[Julio_Montoya_Fernandez]] en `1914`, de [[Nicolas_Montoya_Gutierrez]] en `1922` y de [[Eugenio_Montoya_Calzado_y_Tariego_1937_1955|Eugenio Montoya Calzado]] en `1955`.
+  - **Barrio del Castillo (especialmente n.º 8):** residencia de [[Julio_Montoya_Fernandez]] en `1914`, de [[Nicolas_Montoya_Gutierrez]] en `1922` y de Eugenio Montoya Calzado en `1955` (ver [[Pista_Montoya_Tariego_1937_1955]]).
   - **Calle Mulas (n.º 4):** residencia de [[Nicolas_Montoya_Gutierrez]] en `1899`.
 - Observar si hay casas antiguas de adobe/piedra o bodegas tradicionales y preguntar a vecinos de la zona si recuerdan «la casa de los Montoya».
 
