@@ -21,7 +21,7 @@ tags:
 
 # Isidro de Benito Gutiérrez
 
-> **Fiabilidad de datos:** `100%` (testimonio directo de Jorge + esquela 2013 + [[Arbol_Manuscrito_Rama_Paterna_Ines]])  
+> **Fiabilidad de datos:** `100%` (testimonio familiar directo (J. F. de Benito Montoya) + esquela 2013 + [[Arbol_Manuscrito_Rama_Paterna_Ines]])  
 > **Fiabilidad del vínculo en el árbol:** `100%` (tío paterno de Jorge)
 
 ## Datos vitales y profesión
@@ -42,4 +42,4 @@ tags:
 - [[Arbol_Manuscrito_Rama_Paterna_Ines]]
 - [[Esquela_Maria_Teresa_Gutierrez_2013]]
 - [[Esquela_Concepcion_Rodriguez_Mayor_2022]]
-- Testimonio directo de Jorge (29/12/2026).
+- Testimonio familiar directo (J. F. de Benito Montoya, 29/12/2026).

@@ -22,13 +22,13 @@ tags:
 
 # Eva González de Benito
 
-> **Fiabilidad de datos:** `98%` (testimonio directo de Jorge; fechas pendientes)  
+> **Fiabilidad de datos:** `98%` (testimonio familiar directo (J. F. de Benito Montoya); fechas pendientes)  
 > **Fiabilidad del vínculo en el árbol:** `100%` (prima hermana paterna de Jorge)
 
 ## Datos vitales y biográficos
 - **Nombre completo:** Eva González de Benito
-- **Estado:** Fallecida en **Dublín (Irlanda)** *(testimonio directo de Jorge el `30/12/2026` — `95%`; fecha exacta pendiente)*
-- **Matrimonio:** **18 de octubre de 2004**, con [[Phil_Abramson|Phil Abramson]] *(según perfil de Facebook comunicado por Jorge el `30/12/2026` — `90%`)*
+- **Estado:** Fallecida en **Dublín (Irlanda)** *(testimonio familiar directo (J. F. de Benito Montoya, `30/12/2026`) — `95%`; fecha exacta pendiente)*
+- **Matrimonio:** **18 de octubre de 2004**, con [[Phil_Abramson|Phil Abramson]] *(según información familiar (perfil biográfico personal, aportado por J. F. de Benito Montoya el `30/12/2026`) — `90%`)*
 
 ## Relaciones familiares
 - **Padre:** [[Jose_Luis_Gonzalez|José Luis González]] (`100%`)
@@ -38,4 +38,4 @@ tags:
 - **Abuelos maternos:** [[Isidro_de_Benito]] y [[Maria_Teresa_Gutierrez_de_Prada]]
 
 ## Fuentes y evidencias
-- Testimonio directo de Jorge (29/12/2026 y 30/12/2026) y perfil de Facebook.
+- Testimonio familiar directo (J. F. de Benito Montoya, 29/12/2026 y 30/12/2026) e información familiar (perfil personal).

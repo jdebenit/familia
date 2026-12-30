@@ -31,7 +31,7 @@ tags:
 | **[[Josefa_Montoya_de_Andres\|Josefa]]** | 2020 | **Confirmada al `100%`** como hermana de Francisco (tenía una panadería en Valladolid). |
 
 ## Relato familiar relacionado
-- [[Francisco_Montoya_de_Andres]] se peleó o distanció de sus hermanos (`75%` testimonio familiar). En su esquela de 2008 sí se menciona genéricamente a «hermanos, hermanos políticos».
+- Según la tradición familiar, existió un distanciamiento entre [[Francisco_Montoya_de_Andres]] y sus hermanos (`75%` testimonio familiar). En su esquela de 2008 sí se menciona genéricamente a «hermanos, hermanos políticos».
 
 ## Discrepancias y pendientes
 - Solicitar la ficha completa de [[Pista_Sepultura_El_Carmen_054A_148|NEVASA]] para obtener los **dos apellidos** y la naturaleza de cada movimiento (inhumación vs. traslado de restos).

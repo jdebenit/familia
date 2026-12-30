@@ -22,14 +22,14 @@ tags:
 
 # Anna Andreevna Egarmina
 
-> **Fiabilidad de datos:** `100%` (testimonio directo de Jorge)  
+> **Fiabilidad de datos:** `100%` (testimonio familiar directo, J. F. de Benito Montoya)  
 > **Fiabilidad del vínculo en el árbol:** `100%` (esposa del titular)
 
 ## Datos vitales y biográficos
 - **Nombre completo:** **Anna Andreevna Egarmina** (*Анна Андреевна Егармина*; transliteración en español también *Anna Andréyevna Egarmina*; patronímico formado a partir de su padre [[Andrei_Egarmin|Andrei]] — `100%`)
-- **Nacimiento:** **6 de enero de 1990** *(testimonio directo de Jorge — `100%`)*
-- **Lugar de nacimiento:** **[[Kyshtym_Cheliabinsk_Rusia|Kyshtym]]** (*Кыштым*), **Óblast de Cheliábinsk** (Rusia, región de los Urales, al sur de Ekaterimburgo) *(testimonio directo de Jorge el 30/12/2026 — `95%`; nota geográfica: históricamente Kyshtym perteneció al Uyezd de Ekaterimburgo hasta 1919 y hoy pertenece al Óblast de Cheliábinsk)*
-- **Origen:** Ruso *(testimonio directo de Jorge — `100%`)*
+- **Nacimiento:** **6 de enero de 1990** *(testimonio familiar directo (J. F. de Benito Montoya) — `100%`)*
+- **Lugar de nacimiento:** **[[Kyshtym_Cheliabinsk_Rusia|Kyshtym]]** (*Кыштым*), **Óblast de Cheliábinsk** (Rusia, región de los Urales, al sur de Ekaterimburgo) *(testimonio familiar directo (J. F. de Benito Montoya, 30/12/2026) — `95%`; nota geográfica: históricamente Kyshtym perteneció al Uyezd de Ekaterimburgo hasta 1919 y hoy pertenece al Óblast de Cheliábinsk)*
+- **Origen:** Ruso *(testimonio familiar directo (J. F. de Benito Montoya) — `100%`)*
 - **Matrimonio:** **7 de julio de 2023**, en el **Ayuntamiento de [[Valladolid_Capital|Valladolid]]**, con [[Jorge_Francisco_de_Benito_Montoya]] *(oficiado por el concejal Francisco Blanco; testigos: [[Luis_Francisco_Rodriguez_Rivas|Luis Francisco Rodríguez Rivas «Tito»]] y [[Ana_de_Benito_Montoya|Ana María de Benito Montoya]] — testimonio directo, `100%`)*
 
 ## Relaciones familiares
@@ -40,6 +40,6 @@ tags:
 - **Sobrina:** [[Eva_Egarmina]] (`100%`)
 
 ## Fuentes y evidencias
-- Testimonio directo de Jorge (29/12/2026 y 30/12/2026).
+- Testimonio familiar directo (J. F. de Benito Montoya, 29/12/2026 y 30/12/2026).
 - [[Archivos_Kyshtym_y_Rama_Egarmin]]
 - [[Kyshtym_Cheliabinsk_Rusia]]

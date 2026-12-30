@@ -20,7 +20,7 @@ tags:
 
 # Belén Montoya Sánchez
 
-> **Fiabilidad de datos:** `98%` (testimonio directo de Jorge + esquela paterna de 2008)  
+> **Fiabilidad de datos:** `98%` (testimonio familiar directo (J. F. de Benito Montoya) + esquela paterna de 2008)  
 > **Fiabilidad del vínculo en el árbol:** `100%` (tía materna de Jorge)
 
 ## Datos vitales y biográficos
@@ -37,4 +37,4 @@ tags:
 
 ## Fuentes y evidencias
 - [[Esquela_Francisco_Montoya_2008]]
-- Testimonio directo de Jorge (29/12/2026).
+- Testimonio familiar directo (J. F. de Benito Montoya, 29/12/2026).

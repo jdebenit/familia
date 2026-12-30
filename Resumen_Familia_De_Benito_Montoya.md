@@ -21,7 +21,7 @@
 ## 2. Padres, tíos y primos hermanos (`98%–100%`)
 
 ### Rama paterna (hijos de Isidro de Benito Rodríguez y Mª Teresa Gutiérrez de Prada)
-1. **Justina («Justi») de Benito Gutiérrez** — la mayor; n. `02/09` *(año pend.)*; monja (religiosa).
+1. **Justina («Justi») de Benito Gutiérrez** — la mayor; n. `02/09` *(año pend.)*; religiosa.
 2. **Julio Francisco de Benito Gutiérrez** *(padre de Jorge)* — n. `31/10` *(año pend.)*, en Valladolid (Casa Mantilla). Casado con **Ana María Montoya Sánchez**.
 3. **María del Pilar de Benito Gutiérrez** — casada con **Mariano González de Prada** (f. `16/04/2020`, Valladolid).
    - Hijos: **Javier González de Benito** (`03/02/1980` – `2026`) y **Mónica González de Benito** (n. `02/02/1982`).

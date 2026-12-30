@@ -21,12 +21,12 @@ tags:
 
 # Irene Pagola Montoya
 
-> **Fiabilidad de datos:** `100%` (testimonio directo de Jorge + citada en esquela de su abuelo Francisco de 2008)  
+> **Fiabilidad de datos:** `100%` (testimonio familiar directo (J. F. de Benito Montoya) + citada en esquela de su abuelo Francisco de 2008)  
 > **Fiabilidad del vínculo en el árbol:** `100%` (prima hermana materna de Jorge)
 
 ## Datos vitales y biográficos
 - **Nombre completo:** Irene Pagola Montoya
-- **Nacimiento:** **22 de septiembre de 1980** *(testimonio directo de Jorge — 100%)*
+- **Nacimiento:** **22 de septiembre de 1980** *(testimonio familiar directo (J. F. de Benito Montoya) — 100%)*
 - **Profesión:** **Profesora del Departamento de Inglés** y miembro del **equipo directivo (dirección / vicedirección)** en la **Escuela Oficial de Idiomas (EOI) de [[Tudela_Navarra|Tudela (Navarra)]]** *(verificado en `navarra.es` y prensa local — `100%`)*.
 
 ## Relaciones familiares
@@ -37,4 +37,4 @@ tags:
 
 ## Fuentes y evidencias
 - [[Esquela_Francisco_Montoya_2008]] (citada como nieta «Irene»).
-- Testimonio directo de Jorge (29/12/2026).
+- Testimonio familiar directo (J. F. de Benito Montoya, 29/12/2026).

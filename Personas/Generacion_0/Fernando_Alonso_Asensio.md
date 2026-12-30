@@ -20,17 +20,17 @@ tags:
 
 # Fernando Alonso Asensio
 
-> **Fiabilidad de datos:** `95%` *(testimonio directo de Jorge + perfil de Facebook, `30/12/2026`)*  
+> **Fiabilidad de datos:** `95%` *(testimonio familiar directo (J. F. de Benito Montoya) + información familiar, `30/12/2026`)*  
 > **Fiabilidad del vínculo en el árbol:** `100%` *(esposo de [[Monica_Gonzalez_de_Benito]])*
 
 ## Datos vitales y biográficos
 - **Nombre completo:** Fernando Alonso Asensio
-- **Nacimiento:** **17 de marzo de 1978** *(según Facebook, comunicado por Jorge el `30/12/2026` — `90%`)*
-- **Matrimonio:** **22 de septiembre de 2012**, con [[Monica_Gonzalez_de_Benito]] *(según Facebook, comunicado por Jorge el `30/12/2026` — `90%`)*
+- **Nacimiento:** **17 de marzo de 1978** *(según información familiar (perfil biográfico personal, aportado por J. F. de Benito Montoya el `30/12/2026`) — `90%`)*
+- **Matrimonio:** **22 de septiembre de 2012**, con [[Monica_Gonzalez_de_Benito]] *(según información familiar (perfil biográfico personal, aportado por J. F. de Benito Montoya el `30/12/2026`) — `90%`)*
 
 ## Relaciones familiares
 - **Cónyuge:** [[Monica_Gonzalez_de_Benito]] (`100%`)
 - **Suegros:** [[Mariano_Gonzalez_de_Prada]] y [[Maria_del_Pilar_de_Benito_Gutierrez]] (`100%`)
 
 ## Fuentes y evidencias
-- Testimonio directo de Jorge y perfil de Facebook (30/12/2026).
+- Testimonio directo de Jorge e información familiar (perfil personal, 30/12/2026).

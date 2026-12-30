@@ -21,11 +21,11 @@ tags:
 
 # Elisa González de Benito
 
-> **Fiabilidad de datos:** `100%` (testimonio directo de Jorge)  
+> **Fiabilidad de datos:** `100%` (testimonio familiar directo, J. F. de Benito Montoya)  
 > **Fiabilidad del vínculo en el árbol:** `100%` (prima hermana paterna de Jorge)
 
 ## Datos vitales y biográficos
-- **Nacimiento:** **13 de agosto** *(día y mes confirmados por testimonio directo de Jorge el 30/12/2026 — `100%`; año pendiente)*
+- **Nacimiento:** **13 de agosto** *(día y mes confirmados por testimonio familiar directo (J. F. de Benito Montoya, 30/12/2026) — `100%`; año pendiente)*
 
 ## Relaciones familiares
 - **Padre:** [[Jose_Luis_Gonzalez|José Luis González]] (`100%`)

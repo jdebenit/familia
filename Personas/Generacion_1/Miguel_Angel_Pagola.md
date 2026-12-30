@@ -22,7 +22,7 @@ tags:
 
 # Miguel Ángel Pagola Vidaurre
 
-> **Fiabilidad de datos:** `100%` (testimonio directo de Jorge + registros docentes de Navarra)  
+> **Fiabilidad de datos:** `100%` (testimonio familiar directo (J. F. de Benito Montoya) + registros docentes de Navarra)  
 > **Fiabilidad del vínculo en el árbol:** `100%` (tío político materno de Jorge, esposo de Belén)
 
 ## Datos vitales y biográficos
@@ -35,5 +35,5 @@ tags:
 - **Suegros:** [[Francisco_Montoya_de_Andres]] y [[Marciana_Sanchez_Gonzalez]] (citado como hijo político «Miguel Ángel» en [[Esquela_Francisco_Montoya_2008]]).
 
 ## Fuentes y evidencias
-- Testimonio directo de Jorge (29/12/2026).
+- Testimonio familiar directo (J. F. de Benito Montoya, 29/12/2026).
 - [[Esquela_Francisco_Montoya_2008]].

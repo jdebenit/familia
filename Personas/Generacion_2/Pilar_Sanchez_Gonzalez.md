@@ -43,4 +43,4 @@ tags:
   5. [[Mario_Modrono_Sanchez]] (`100%`) — peluquero y co-director de *Modroño Creative*.
 
 ## Fuentes y evidencias
-- Testimonio directo de Jorge (29/12/2026).
+- Testimonio familiar directo (J. F. de Benito Montoya, 29/12/2026).

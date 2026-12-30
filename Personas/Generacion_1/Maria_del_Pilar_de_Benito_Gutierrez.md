@@ -20,7 +20,7 @@ tags:
 
 # María del Pilar de Benito Gutiérrez
 
-> **Fiabilidad de datos:** `98%` (testimonio directo de Jorge + esquela materna de 2013)  
+> **Fiabilidad de datos:** `98%` (testimonio familiar directo (J. F. de Benito Montoya) + esquela materna de 2013)  
 > **Fiabilidad del vínculo en el árbol:** `100%` (tía paterna de Jorge)
 
 ## Relaciones familiares
@@ -33,4 +33,4 @@ tags:
 
 ## Fuentes y evidencias
 - [[Esquela_Maria_Teresa_Gutierrez_2013]]
-- Testimonio directo de Jorge (29/12/2026).
+- Testimonio familiar directo (J. F. de Benito Montoya, 29/12/2026).

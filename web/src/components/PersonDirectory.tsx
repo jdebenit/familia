@@ -2,6 +2,7 @@ import { useMemo, useState } from 'react';
 import { Search, GitBranch } from 'lucide-react';
 import type { TreePersonDTO } from '../lib/treeLayout';
 import { withBase } from '../lib/url';
+import { getRamaLabel, getReliabilityTone, normalizeRama } from '../lib/personMeta';
 
 interface Props {
   persons: TreePersonDTO[];
@@ -24,7 +25,7 @@ export default function PersonDirectory({ persons }: Props) {
   const filtered = useMemo(() => {
     const q = query.trim().toLowerCase();
     return persons.filter((p) => {
-      if (rama !== 'todas' && p.rama !== rama) return false;
+      if (rama !== 'todas' && normalizeRama(p.rama) !== rama) return false;
       if (gen !== 'todas') {
         const gKey = p.generacion !== null ? String(p.generacion) : 'candidato';
         if (gKey !== gen) return false;
@@ -128,7 +129,8 @@ export default function PersonDirectory({ persons }: Props) {
         }}
       >
         {filtered.map((p) => {
-          const tone = p.fiabilidadVinculo >= 85 ? 'high' : p.fiabilidadVinculo >= 70 ? 'med' : 'low';
+          const baseRama = normalizeRama(p.rama);
+          const tone = getReliabilityTone(p.fiabilidadVinculo);
           return (
             <article
               key={p.id}
@@ -139,12 +141,12 @@ export default function PersonDirectory({ persons }: Props) {
                 flexDirection: 'column',
                 justifyContent: 'space-between',
                 gap: '0.65rem',
-                borderLeft: `4px solid var(--branch-${p.rama}, var(--border-strong))`,
+                borderLeft: `4px solid var(--branch-${baseRama}, var(--border-strong))`,
               }}
             >
               <div>
                 <div style={{ display: 'flex', flexWrap: 'wrap', gap: '0.35rem', marginBottom: '0.45rem' }}>
-                  <span className={`badge badge--${p.rama}`}>{p.rama}</span>
+                  <span className={`badge badge--${baseRama}`}>{getRamaLabel(p.rama)}</span>
                   <span className="badge badge--mono">
                     {p.generacion !== null ? `G${p.generacion}` : 'Cand.'}
                   </span>

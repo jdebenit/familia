@@ -44,7 +44,7 @@ Según [[Arbol_Manuscrito_Rama_Paterna_Ines]] y testimonio familiar:
 - **Madre:** [[Isidra_Rodriguez_Garcia]] (`92%`)
 - **Cónyuge:** [[Maria_Teresa_Gutierrez_de_Prada]] (`100%`)
 - **Hijos (según esquela de María Teresa y testimonio familiar):**
-  1. [[Justina_de_Benito_Gutierrez|Justina («Justi») de Benito Gutiérrez]] *(la mayor; religiosa/monja)*
+  1. [[Justina_de_Benito_Gutierrez|Justina («Justi») de Benito Gutiérrez]] *(primogénita; religiosa)*
   2. [[Julio_Francisco_de_Benito_Gutierrez]]
   3. [[Maria_del_Pilar_de_Benito_Gutierrez]]
   4. [[Maria_Teresa_de_Benito_Gutierrez]]
@@ -53,4 +53,4 @@ Según [[Arbol_Manuscrito_Rama_Paterna_Ines]] y testimonio familiar:
 
 ## Fuentes y evidencias
 - [[Arbol_Manuscrito_Rama_Paterna_Ines]]
-- Testimonio directo de Jorge.
+- Testimonio familiar directo (J. F. de Benito Montoya).

@@ -21,7 +21,7 @@ tags:
 
 # Vladimir Egarmin
 
-> **Fiabilidad de datos:** `100%` (testimonio directo de Jorge)  
+> **Fiabilidad de datos:** `100%` (testimonio familiar directo, J. F. de Benito Montoya)  
 > **Fiabilidad del vínculo en el árbol:** `100%` (cuñado de Jorge, hermano de Anna Egarmina)
 
 ## Datos vitales y biográficos
@@ -35,4 +35,4 @@ tags:
 - **Hija:** [[Eva_Egarmina]] (`30/01/2024`) (`100%`)
 
 ## Fuentes y evidencias
-- Testimonio directo de Jorge (29/12/2026 y 30/12/2026).
+- Testimonio familiar directo (J. F. de Benito Montoya, 29/12/2026 y 30/12/2026).

@@ -1,0 +1,176 @@
+---
+import type { VaultNote } from '../lib/vault';
+import { withBase } from '../lib/url';
+import { getRamaLabel, normalizeRama } from '../lib/personMeta';
+
+interface Props {
+  note: VaultNote;
+  kindLabel: string;
+  kindBadgeClass: string;
+  reliabilityPrefix?: string;
+  externalLinksHeading?: string;
+}
+
+const {
+  note,
+  kindLabel,
+  kindBadgeClass,
+  reliabilityPrefix = 'Fiabilidad',
+  externalLinksHeading = 'Enlaces a fuentes originales y servicios',
+} = Astro.props;
+
+const baseRama = note.rama ? normalizeRama(note.rama) : null;
+---
+
+<nav class="archive-note__breadcrumb" aria-label="Ruta">
+  <a href={withBase('/archivo/')}>Archivo</a> / <span>{kindLabel}</span> / <span>{note.title}</span>
+</nav>
+
+<header class="card archive-note__hero">
+  <div class="archive-note__badges">
+    <span class={`badge ${kindBadgeClass}`}>{kindLabel}</span>
+    {note.subtipo && <span class="badge">{note.subtipo}</span>}
+    {note.provincia && <span class="badge">{note.provincia}</span>}
+    {note.rama && baseRama && <span class={`badge badge--${baseRama}`}>{getRamaLabel(note.rama)}</span>}
+    {note.fiabilidad > 0 && <span class="badge badge--mono">{reliabilityPrefix} {note.fiabilidad}%</span>}
+    {note.fecha && <span class="badge badge--mono">{note.fecha}</span>}
+  </div>
+  <h1 class="archive-note__title">{note.title}</h1>
+  {
+    (note.archivo || note.signatura) && (
+      <p class="archive-note__meta">
+        {note.archivo && <strong>{note.archivo}</strong>}
+        {note.archivo && note.signatura && ' · '}
+        {note.signatura && <span>{note.signatura}</span>}
+      </p>
+    )
+  }
+</header>
+
+{
+  note.externalLinks.length > 0 && (
+    <section class="card archive-note__panel">
+      <h2 class="archive-note__panel-title">
+        {externalLinksHeading} ({note.externalLinks.length})
+      </h2>
+      <div class="archive-note__links">
+        {note.externalLinks.map((link) => (
+          <a
+            href={link.url}
+            target="_blank"
+            rel="noopener noreferrer"
+            class="btn archive-note__ext-btn"
+            title={link.url}
+          >
+            <span>↗ {link.label}</span>
+            <span class="archive-note__ext-host">({link.host})</span>
+          </a>
+        ))}
+      </div>
+    </section>
+  )
+}
+
+{
+  note.attachments.length > 0 && (
+    <section class="card archive-note__panel">
+      <h2 class="archive-note__panel-title">
+        Documentos oficiales descargados ({note.attachments.length})
+      </h2>
+      <div class="archive-note__attachments">
+        {note.attachments.map((att) => (
+          <a
+            href={att.href}
+            target="_blank"
+            rel="noopener noreferrer"
+            class="btn archive-note__att-btn"
+          >
+            <span aria-hidden="true">📄</span>
+            <span>
+              {att.title}
+              {att.page ? ` (pág. ${att.page})` : ''}
+            </span>
+          </a>
+        ))}
+      </div>
+    </section>
+  )
+}
+
+<article class="card archive-note__body">
+  <div class="prose" set:html={note.bodyHtml} />
+</article>
+
+<style>
+  .archive-note__breadcrumb {
+    font-size: 0.84rem;
+    color: var(--text-muted);
+    margin-bottom: 1rem;
+  }
+
+  .archive-note__hero {
+    padding: 1.35rem 1.5rem;
+    margin-bottom: 1.25rem;
+  }
+
+  .archive-note__badges {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.4rem;
+    margin-bottom: 0.5rem;
+  }
+
+  .archive-note__title {
+    margin: 0;
+  }
+
+  .archive-note__meta {
+    margin: 0.45rem 0 0;
+    font-size: 0.86rem;
+    color: var(--text-secondary);
+  }
+
+  .archive-note__panel {
+    padding: 1.15rem 1.5rem;
+    margin-bottom: 1.25rem;
+  }
+
+  .archive-note__panel-title {
+    font-size: 1.1rem;
+    margin: 0 0 0.75rem;
+  }
+
+  .archive-note__links {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5rem;
+  }
+
+  .archive-note__ext-btn {
+    font-weight: 500;
+    font-size: 0.82rem;
+  }
+
+  .archive-note__ext-host {
+    opacity: 0.65;
+    font-family: var(--font-mono);
+    font-size: 0.74rem;
+  }
+
+  .archive-note__attachments {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+    gap: 0.6rem;
+  }
+
+  .archive-note__att-btn {
+    justify-content: flex-start;
+    text-align: left;
+    padding: 0.6rem 0.8rem;
+    font-weight: 500;
+  }
+
+  .archive-note__body {
+    padding: 1.5rem 1.75rem;
+  }
+</style>

@@ -1,7 +1,7 @@
 ---
 import Layout from '../../layouts/Layout.astro';
+import ArchiveNoteView from '../../components/ArchiveNoteView.astro';
 import { getVaultData, type VaultNote } from '../../lib/vault';
-import { withBase } from '../../lib/url';
 
 export function getStaticPaths() {
   const vault = getVaultData();
@@ -19,20 +19,11 @@ const { note } = Astro.props;
 ---
 
 <Layout title={note.title}>
-  <nav style="font-size: 0.84rem; color: var(--text-muted); margin-bottom: 1rem;">
-    <a href={withBase('/archivo/')}>Archivo</a> / <span>Lugar</span> / <span>{note.title}</span>
-  </nav>
-
-  <header class="card" style="padding: 1.35rem 1.5rem; margin-bottom: 1.25rem;">
-    <div style="display: flex; flex-wrap: wrap; gap: 0.4rem; margin-bottom: 0.5rem;">
-      <span class="badge badge--titular">Lugar</span>
-      {note.provincia && <span class="badge">{note.provincia}</span>}
-      {note.fiabilidad > 0 && <span class="badge badge--mono">Vínculo {note.fiabilidad}%</span>}
-    </div>
-    <h1 style="margin: 0;">{note.title}</h1>
-  </header>
-
-  <article class="card" style="padding: 1.5rem 1.75rem;">
-    <div class="prose" set:html={note.bodyHtml} />
-  </article>
+  <ArchiveNoteView
+    note={note}
+    kindLabel="Lugar"
+    kindBadgeClass="badge--titular"
+    reliabilityPrefix="Vínculo"
+    externalLinksHeading="Enlaces y referencias externas"
+  />
 </Layout>

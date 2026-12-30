@@ -21,7 +21,7 @@ tags:
 
 # Estela González de Benito
 
-> **Fiabilidad de datos:** `98%` (testimonio directo de Jorge)  
+> **Fiabilidad de datos:** `98%` (testimonio familiar directo, J. F. de Benito Montoya)  
 > **Fiabilidad del vínculo en el árbol:** `100%` (prima hermana paterna de Jorge)
 
 ## Relaciones familiares

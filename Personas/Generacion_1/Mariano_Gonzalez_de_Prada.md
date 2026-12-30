@@ -20,7 +20,7 @@ tags:
 
 # Mariano González de Prada
 
-> **Fiabilidad de datos:** `98%` (testimonio directo de Jorge + esquela de *El Norte de Castilla* del 16/04/2020)  
+> **Fiabilidad de datos:** `98%` (testimonio familiar directo (J. F. de Benito Montoya) + esquela de *El Norte de Castilla* del 16/04/2020)  
 > **Fiabilidad del vínculo en el árbol:** `100%` (tío político paterno de Jorge)
 
 ## Datos vitales y biográficos
@@ -38,4 +38,4 @@ tags:
 ## Fuentes y evidencias
 - Esquela en *El Norte de Castilla* (`16/04/2020`).
 - [[Esquela_Maria_Teresa_Gutierrez_2013]]
-- Testimonio directo de Jorge (29/12/2026).
+- Testimonio familiar directo (J. F. de Benito Montoya, 29/12/2026).

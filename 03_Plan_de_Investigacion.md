@@ -24,7 +24,7 @@ Sin probar quiénes fueron los padres de Paco y dónde nació, toda la ascendenc
   - [ ] Solicitar búsqueda de bautismo (**septiembre de 1923**, nacido el **`07/09/1923`**) en el **Archivo Diocesano de Segovia** (Parroquia de San Juan Bautista de Carbonero el Mayor; ver [[Directorio_Archivos_y_Fuentes]]).
   - [ ] Preguntar a [[Ana_Maria_Montoya_Sanchez]] y a sus hermanas (Belén, María del Carmen) si recuerdan:
     - Si era la rama **Montoya**, la rama **de Andrés / Herranz**, o **ambas** la que procedía de Carbonero el Mayor.
-    - El día exacto del cumpleaños de Paco y si conservan libro de familia, DNI antiguo o papeles de jubilación de RENFE/Correos.
+    - Documentación personal disponible (libro de familia, DNI antiguo o expedientes de jubilación de RENFE/Correos) que acredite el lugar exacto de nacimiento de Francisco.
     - Si les suenan los nombres **Tariego de Cerrato**, **Baños de Cerrato**, **Julio Montoya**, **Francisca de Andrés**, **Jacinta**, **Julia**, **Margarita** o **Josefa**.
 - [ ] **Localizar inscripción de matrimonio** de Francisco y [[Marciana_Sanchez_Gonzalez]] (anterior a 31/12/1955; probable en Valladolid, Medina de Rioseco o Baños de Cerrato).
 - [ ] **Consultar expediente laboral** en el Archivo Histórico Ferroviario (RENFE) y/o Correos.

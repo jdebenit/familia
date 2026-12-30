@@ -32,4 +32,4 @@ tags:
 
 ## Fuentes y evidencias
 - [[Esquela_Concepcion_Rodriguez_Mayor_2022]]
-- Testimonio directo de Jorge (30/12/2026).
+- Testimonio familiar directo (J. F. de Benito Montoya, 30/12/2026).

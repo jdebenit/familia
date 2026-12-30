@@ -20,7 +20,7 @@ tags:
 
 # Prudencia Sánchez González
 
-> **Fiabilidad de datos:** `85%` *(testimonio familiar aportado por [[Ana_de_Benito_Montoya|Ana María de Benito Montoya]] el 30/12/2026; fechas, residencia y posible descendencia pendientes de confirmar)*  
+> **Fiabilidad de datos:** `85%` *(testimonio familiar aportado por [[Ana_de_Benito_Montoya|Ana María de Benito Montoya]] vía correo electrónico el 30/12/2026; fechas, residencia y posible descendencia pendientes de confirmar)*  
 > **Fiabilidad del vínculo en el árbol:** `85%` *(tía abuela materna de Jorge, hermana de [[Marciana_Sanchez_Gonzalez]] y [[Pilar_Sanchez_Gonzalez]])*
 
 ## Datos vitales y biográficos
@@ -34,8 +34,8 @@ tags:
 - **Hermanas:** [[Marciana_Sanchez_Gonzalez]] («Nanucha», `23/06/1932` – `2025`) (`85%`) y [[Pilar_Sanchez_Gonzalez]] (`85%`).
 
 ## Fuentes y evidencias
-- Testimonio familiar de [[Ana_de_Benito_Montoya|Ana María de Benito Montoya]] (hermana de Jorge), comunicado el `30/12/2026`.
+- Testimonio familiar de [[Ana_de_Benito_Montoya|Ana María de Benito Montoya]], remitido vía correo electrónico el `30/12/2026`.
 - *Búsqueda negativa (`30/12/2026`):* Sin resultados indexados en abierto para «Prudencia Sánchez González» en la hemeroteca/esquelas de *El Norte de Castilla* (Valladolid / Medina de Rioseco).
 
 ## Discrepancias y pendientes
-- [ ] Corroborar con [[Ana_Maria_Montoya_Sanchez]] (madre de Jorge) datos biográficos, fechas, si se casó o tuvo descendencia y dónde vivió/falleció.
+- [ ] Corroborar con [[Ana_Maria_Montoya_Sanchez]] datos biográficos, fechas, si se casó o tuvo descendencia y dónde vivió/falleció.

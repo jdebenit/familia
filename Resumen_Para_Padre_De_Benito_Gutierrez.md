@@ -17,8 +17,8 @@
 ---
 
 ## 2. Los seis hermanos, cónyuges y sobrinos
-1. **Justina («Justi») de Benito Gutiérrez** *(la mayor; cumpleaños: 2 de septiembre)* — religiosa (monja).
-2. **Julio Francisco de Benito Gutiérrez** *(tú; cumpleaños: 31 de octubre; nacido en la Casa Mantilla, Valladolid)*. Casado con **Ana María Montoya Sánchez** (26 de julio).
+1. **Justina («Justi») de Benito Gutiérrez** *(la mayor; fecha de nacimiento: 2 de septiembre)* — religiosa.
+2. **Julio Francisco de Benito Gutiérrez** *(tú; fecha de nacimiento: 31 de octubre; nacido en la Casa Mantilla, Valladolid)*. Casado con **Ana María Montoya Sánchez** (26 de julio).
    - Hijos: **Jorge Francisco** (24/08/1980, casado con **Anna Egarmina**) y **Ana María** (25/05/1982, casada con **Luis Francisco Rodríguez Rivas** → nieto: **Nikos**, 27/06/2013).
 3. **María del Pilar de Benito Gutiérrez** — casada con **Mariano González de Prada** (fallecido el 16/04/2020 en Valladolid).
    - Hijos: **Javier González de Benito** (03/02/1980 – 2026) y **Mónica González de Benito** (02/02/1982).

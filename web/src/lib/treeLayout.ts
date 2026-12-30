@@ -1,3 +1,5 @@
+import { normalizeRama } from './personMeta';
+
 export interface TreePersonDTO {
   id: string;
   slug: string;
@@ -107,7 +109,7 @@ export function getGenerationLabel(gen: number): string {
 }
 
 function getBranchSortOrder(rama: string): number {
-  switch (rama) {
+  switch (normalizeRama(rama)) {
     case 'paterna':
       return 0;
     case 'titular':
@@ -211,10 +213,14 @@ export function computeTreeLayout(
     visible = visible.filter((p) => subset.has(p.id));
   } else if (options.ramaFilter !== 'todas') {
     visible = visible.filter((p) => {
-      if (p.rama === options.ramaFilter) return true;
-      if (p.rama === 'titular') return true;
+      const base = normalizeRama(p.rama);
+      if (base === options.ramaFilter) return true;
+      if (base === 'titular') return true;
       // Keep spouses of matching branch
-      return p.spouses.some((s) => byId.get(s.targetId)?.rama === options.ramaFilter);
+      return p.spouses.some((s) => {
+        const sp = byId.get(s.targetId);
+        return sp ? normalizeRama(sp.rama) === options.ramaFilter : false;
+      });
     });
   }
 

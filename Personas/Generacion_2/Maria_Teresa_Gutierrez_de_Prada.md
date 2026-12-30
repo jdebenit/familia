@@ -35,18 +35,18 @@ tags:
 - **Posible hermano (por verificar):** [[Julio_Gutierrez_de_Prada]] (`35%` — pendiente confirmar con [[Isidro_de_Benito_Gutierrez]] o [[Ines_de_Benito]]).
 - **Cónyuge:** [[Isidro_de_Benito|Isidro de Benito Rodríguez]] (`100%`)
 - **Hijos (esquela 2013 y testimonio familiar — `100%` confirmados):**
-  - [[Justina_de_Benito_Gutierrez|Justina («Justi») de Benito Gutiérrez]] (`100%`, *la mayor; religiosa/monja*)
+  - [[Justina_de_Benito_Gutierrez|Justina («Justi») de Benito Gutiérrez]] (`100%`, *primogénita; religiosa*)
   - [[Julio_Francisco_de_Benito_Gutierrez]] (`100%`, *casado con [[Ana_Maria_Montoya_Sanchez]]*)
   - [[Maria_del_Pilar_de_Benito_Gutierrez]] (`100%`, *casada con [[Mariano_Gonzalez_de_Prada|Mariano González de Prada]], f. 16/04/2020*)
   - [[Maria_Teresa_de_Benito_Gutierrez]] (`100%`, *casada con [[Jose_Luis_Gonzalez|José Luis González]]*)
   - [[Isidro_de_Benito_Gutierrez]] (`100%`, *casado con [[Concepcion_Esposa_de_Isidro|Mª de la Concepción Rodríguez Mayor]], f. 12/10/2022*)
   - [[Isabel_de_Benito_Gutierrez|Ana Isabel de Benito Gutiérrez]] (`100%`, *la pequeña; reg. funerario `1995`, cuadro `009 A`, sepultura `0065`*)
-- **Hijos políticos citados en la esquela:** [[Ana_Maria_Montoya_Sanchez|Ana María]] (esposa de Julio Francisco — `100%`), [[Mariano_Gonzalez_de_Prada|Mariano González de Prada]] (esposo de María del Pilar, f. `16/04/2020` — `100%`), [[Jose_Luis_Gonzalez|José Luis González]] (esposo de María Teresa — `100%`) y [[Concepcion_Esposa_de_Isidro|Concepción]] (esposa de Isidro, fallecida — `100%`).
+- **Hijos políticos citados en la esquela:** [[Ana_Maria_Montoya_Sanchez|Ana María]] (esposa de Julio Francisco — `100%`), [[Mariano_Gonzalez_de_Prada|Mariano González de Prada]] (esposo de María del Pilar, f. `16/04/2020` — `100%`), [[Jose_Luis_Gonzalez|José Luis González]] (esposo de María Teresa — `100%`) y [[Concepcion_Esposa_de_Isidro|Mª de la Concepción Rodríguez Mayor]] (esposa de Isidro, f. `12/10/2022` — `100%`).
 
 ## Fuentes y evidencias
 - [[Esquela_Maria_Teresa_Gutierrez_2013]]
-- Testimonio directo de Jorge.
+- Testimonio familiar directo (J. F. de Benito Montoya).
 
 ## Discrepancias y pendientes
 - Solicitar certificado literal de defunción (10/05/2013, Valladolid).
-- Localizar partida de nacimiento/bautismo (1925–1926) para conocer los nombres de sus padres.
+- Localizar partida literal de nacimiento/bautismo (`21/09/1925`, Valladolid) para confirmar documentalmente la filiación respecto a [[Maximino_Gutierrez_Gutierrez]] y [[Pilar_de_Prada_Gallego]].

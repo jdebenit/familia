@@ -19,13 +19,13 @@ tags:
 ---
 # Javier González de Benito
 
-> **Fiabilidad de datos:** `98%` (testimonio directo de Jorge)  
+> **Fiabilidad de datos:** `98%` (testimonio familiar directo, J. F. de Benito Montoya)  
 > **Fiabilidad del vínculo en el árbol:** `100%` (primo hermano paterno de Jorge)
 
 ## Datos vitales y biográficos
 - **Nombre completo:** Javier González de Benito
-- **Nacimiento:** **3 de febrero de 1980** *(testimonio directo de Jorge — 100%)*
-- **Defunción:** **2026** *(testimonio directo de Jorge — 100%; día/mes exacto pendiente si se desea consignar)*
+- **Nacimiento:** **3 de febrero de 1980** *(testimonio familiar directo (J. F. de Benito Montoya) — 100%)*
+- **Defunción:** **2026** *(testimonio familiar directo (J. F. de Benito Montoya) — 100%; día/mes exacto pendiente si se desea consignar)*
 
 ## Relaciones familiares
 - **Padre:** [[Mariano_Gonzalez_de_Prada|Mariano González de Prada]] *(fallecido el 16/04/2020 en Valladolid — `100%`)*

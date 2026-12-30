@@ -21,7 +21,7 @@ tags:
 
 # Andrei Egarmin
 
-> **Fiabilidad de datos:** `100%` (testimonio directo de Jorge)  
+> **Fiabilidad de datos:** `100%` (testimonio familiar directo, J. F. de Benito Montoya)  
 > **Fiabilidad del vínculo en el árbol:** `100%` (suegro de Jorge, padre de Anna Egarmina)
 
 ## Relaciones familiares
@@ -30,4 +30,4 @@ tags:
 - **Nieta conocida:** [[Eva_Egarmina]] (`100%`)
 
 ## Fuentes y evidencias
-- Testimonio directo de Jorge (29/12/2026).
+- Testimonio familiar directo (J. F. de Benito Montoya, 29/12/2026).

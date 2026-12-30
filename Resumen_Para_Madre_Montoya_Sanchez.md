@@ -17,9 +17,9 @@
 ---
 
 ## 2. Las tres hermanas, hijos y nieto
-1. **Belén Montoya Sánchez** *(la mayor; cumpleaños: 29 de diciembre)* — maestra en el CP Monte San Julián de Tudela (1981–2013). Casada con **Miguel Ángel Pagola Vidaurre** (profesor de Secundaria/FP en Tudela).
+1. **Belén Montoya Sánchez** *(la mayor; fecha de nacimiento: 29 de diciembre)* — maestra en el CP Monte San Julián de Tudela (1981–2013). Casada con **Miguel Ángel Pagola Vidaurre** (profesor de Secundaria/FP en Tudela).
    - Hija: **Irene Pagola Montoya** (22/09/1980) — profesora de Inglés y equipo directivo de la EOI de Tudela.
-2. **Ana María Montoya Sánchez** *(la mediana; cumpleaños: 26 de julio)*. Casada con **Julio Francisco de Benito Gutiérrez** (31 de octubre).
+2. **Ana María Montoya Sánchez** *(la mediana; fecha de nacimiento: 26 de julio)*. Casada con **Julio Francisco de Benito Gutiérrez** (31 de octubre).
    - Hijos: **Jorge Francisco** (24/08/1980, casado con **Anna Egarmina**) y **Ana María** (25/05/1982, casada con **Luis Francisco Rodríguez Rivas** → hijo: **Nikos**, 27/06/2013).
 3. **María del Carmen («Mari Carmen») Montoya Sánchez** *(la pequeña)* — Medicina; funcionaria jubilada del Ayuntamiento de Tudela. Casada con **José Ángel Santamaría Suso** (Medicina y Derecho; Jefe de la Policía Municipal de Tudela hasta 2019).
    - Hijas: **Laura Santamaría Montoya** (Derecho, Universidad de Navarra) y **Marina Santamaría Montoya** (médica de Familia en Navarra).

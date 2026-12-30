@@ -14,7 +14,7 @@ tags:
 
 # Barcelona / Sant Feliu de Llobregat
 
-> **Fiabilidad del vínculo familiar:** `100%` *(testimonio directo de Jorge + registros públicos de Modroño Creative)*
+> **Fiabilidad del vínculo familiar:** `100%` *(testimonio familiar directo (J. F. de Benito Montoya) + registros públicos de Modroño Creative)*
 
 ## Vínculo familiar
 - Destino de [[Pilar_Sanchez_Gonzalez]] (hermana de [[Marciana_Sanchez_Gonzalez]]) tras casarse con [[Blas_Modrono]].

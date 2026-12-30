@@ -21,13 +21,13 @@ tags:
 
 # Mónica González de Benito
 
-> **Fiabilidad de datos:** `100%` (testimonio directo de Jorge)  
+> **Fiabilidad de datos:** `100%` (testimonio familiar directo, J. F. de Benito Montoya)  
 > **Fiabilidad del vínculo en el árbol:** `100%` (prima hermana paterna de Jorge)
 
 ## Datos vitales y biográficos
 - **Nombre completo:** Mónica González de Benito
-- **Nacimiento:** **2 de febrero de 1982** *(testimonio directo de Jorge — 100%)*
-- **Matrimonio:** **22 de septiembre de 2012**, con [[Fernando_Alonso_Asensio|Fernando Alonso Asensio]] *(según perfil de Facebook comunicado por Jorge el `30/12/2026` — `90%`)*
+- **Nacimiento:** **2 de febrero de 1982** *(testimonio familiar directo (J. F. de Benito Montoya) — 100%)*
+- **Matrimonio:** **22 de septiembre de 2012**, con [[Fernando_Alonso_Asensio|Fernando Alonso Asensio]] *(según información familiar (perfil biográfico personal, aportado por J. F. de Benito Montoya el `30/12/2026`) — `90%`)*
 
 ## Relaciones familiares
 - **Padre:** [[Mariano_Gonzalez_de_Prada|Mariano González de Prada]] *(fallecido el 16/04/2020 en Valladolid — `100%`)*
@@ -37,4 +37,4 @@ tags:
 - **Abuelos maternos:** [[Isidro_de_Benito]] y [[Maria_Teresa_Gutierrez_de_Prada]]
 
 ## Fuentes y evidencias
-- Testimonio directo de Jorge (29/12/2026) y perfil de Facebook comunicado por Jorge (30/12/2026).
+- Testimonio familiar directo (J. F. de Benito Montoya, 29/12/2026) y información familiar (perfil biográfico personal, J. F. de Benito Montoya, 30/12/2026).

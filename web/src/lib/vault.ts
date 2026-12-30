@@ -976,3 +976,51 @@ export function getVaultData(): VaultData {
 
   return cachedVault;
 }
+
+export function buildTreePersonDTOs(vault: VaultData, includeLinks = true) {
+  return vault.persons.map((p) => ({
+    id: p.id,
+    slug: p.slug,
+    title: p.title,
+    shortName: p.shortName,
+    generacion: p.generacion,
+    rama: p.rama,
+    fiabilidadDatos: p.fiabilidadDatos,
+    fiabilidadVinculo: p.fiabilidadVinculo,
+    estadoEvidencia: p.estadoEvidencia,
+    fechaNacimiento: p.fechaNacimiento,
+    lugarNacimiento: p.lugarNacimiento,
+    fechaDefuncion: p.fechaDefuncion,
+    lugarDefuncion: p.lugarDefuncion,
+    lifespan: p.lifespan,
+    subtitle: p.subtitle,
+    isLiving: p.isLiving,
+    fotoUrl: p.fotoUrl,
+    fotoFuente: p.fotoFuente,
+    attachments: p.attachments.map((a) => ({ title: a.title, href: a.href, kind: a.kind, page: a.page })),
+    externalLinks: includeLinks ? p.externalLinks.slice(0, 12) : [],
+    tags: p.tags,
+    parents: includeLinks ? p.parents : [],
+    spouses: includeLinks ? p.spouses : [],
+    children: includeLinks ? p.children : [],
+    siblings: includeLinks ? p.siblings : [],
+    linkedFuentes: includeLinks
+      ? p.linkedFuentes
+          .map((id) => vault.notesById[id])
+          .filter(Boolean)
+          .map((n) => ({ id: n.id, title: n.title, href: withBase(`/fuente/${n.slug}/`) }))
+      : [],
+    linkedLugares: includeLinks
+      ? p.linkedLugares
+          .map((id) => vault.notesById[id])
+          .filter(Boolean)
+          .map((n) => ({ id: n.id, title: n.title, href: withBase(`/lugar/${n.slug}/`) }))
+      : [],
+    linkedPistas: includeLinks
+      ? p.linkedPistas
+          .map((id) => vault.notesById[id])
+          .filter(Boolean)
+          .map((n) => ({ id: n.id, title: n.title, href: withBase(`/pista/${n.slug}/`) }))
+      : [],
+  }));
+}

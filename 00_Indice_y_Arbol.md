@@ -65,11 +65,11 @@ flowchart TB
         IB --> P_M2
         MT --> P_M2
 
-        T_JUSTI["Justina «Justi» de Benito Gutiérrez<br/>(02/09/¿?) · Mayor · Monja · 100%"]
+        T_JUSTI["Justina «Justi» de Benito Gutiérrez<br/>(02/09/1951) · Primogénita · Religiosa · 100%"]
         T_PILAR["Mª del Pilar de Benito Gutiérrez<br/>c.c. Mariano González de Prada (f. 16/04/2020) · 100%"]
-        T_MTERE["Mª Teresa de Benito Gutiérrez<br/>c.c. José Luis González · 100%"]
+        T_MTERE["Mª Teresa de Benito Gutiérrez<br/>(18/10) · c.c. José Luis González (1977) · 100%"]
         T_ISIDRO["Isidro de Benito Gutiérrez<br/>(01/08/1960 · Abogado) · c.c. Mª Concepción Rodríguez Mayor (f. 12/10/2022) · 100%"]
-        JF["Julio Francisco de Benito Gutiérrez<br/>(31/10/¿?) · Casa Mantilla · 100%"]
+        JF["Julio Francisco de Benito Gutiérrez<br/>(31/10/1952) · Enfermero del Trabajo · 100%"]
 
         P_M2 --> T_JUSTI
         P_M2 --> T_PILAR
@@ -121,7 +121,7 @@ flowchart TB
         MS --> M_M2
 
         T_BELEN["Belén Montoya Sánchez<br/>(29/12/¿?) · Mayor · c.c. Miguel Ángel Pagola Vidaurre · 100%"]
-        AM["Ana María Montoya Sánchez<br/>(26/07/¿?) · Mediana · 100%"]
+        AM["Ana María Montoya Sánchez<br/>(26/07/1955) · Mediana · Enfermera HCUV · 100%"]
         T_MCARMEN["Mª del Carmen «Mari Carmen» Montoya Sánchez<br/>Pequeña · Tudela · c.c. José Ángel Santamaría Suso · 100%"]
         PR_IRENE["Irene Pagola Montoya<br/>(22/09/1980) · 100%"]
         PR_SANTAMARIA["Laura y Marina<br/>Santamaría Montoya · 100%"]
@@ -198,15 +198,15 @@ GENERACIÓN 0 (Titular, esposa, hermana, cuñados y primos)
 
 GENERACIÓN 1 (Padres y tíos)
 ├── RAMA PATERNA — Hijos de Isidro de Benito y Mª Teresa Gutiérrez de Prada:
-│   ├── 1. Justina «Justi» de Benito Gutiérrez (n. 02/09, mayor, monja) [100%]
-│   ├── ★ Julio Francisco de Benito Gutiérrez (n. 31/10, año pend., Casa Mantilla) [100%]
+│   ├── 1. Justina «Justi» de Benito Gutiérrez (n. 02/09/1951, primogénita, religiosa) [100%]
+│   ├── ★ Julio Francisco de Benito Gutiérrez (n. 31/10/1952, Enfermero del Trabajo) [100%]
 │   ├── María del Pilar de Benito Gutiérrez [100%] c.c. Mariano González de Prada (f. 16/04/2020) [100%]
-│   ├── María Teresa de Benito Gutiérrez [100%] c.c. José Luis González [100%]
-│   ├── Isidro de Benito Gutiérrez (informante clave) [100%] c.c. Concepción (f.) [100%]
+│   ├── María Teresa de Benito Gutiérrez (n. 18/10) [100%] c.c. José Luis González (matr. 1977) [100%]
+│   ├── Isidro de Benito Gutiérrez (01/08/1960, informante clave) [100%] c.c. Mª Concepción Rodríguez Mayor (f. 12/10/2022) [100%]
 │   └── Ana Isabel de Benito Gutiérrez (pequeña · reg. 1995, El Carmen 009 A / 0065) [100%]
 └── RAMA MATERNA — Hijas de Francisco Montoya de Andrés y Marciana Sánchez González:
     ├── 1. Belén Montoya Sánchez (n. 29/12, mayor) [100%] c.c. Miguel Ángel Pagola Vidaurre [100%]
-    ├── 2. ★ Ana María Montoya Sánchez (n. 26/07, año pend., mediana) [100%]
+    ├── 2. ★ Ana María Montoya Sánchez (n. 26/07/1955, mediana, Enfermera HCUV) [100%]
     └── 3. María del Carmen «Mari Carmen» Montoya Sánchez (pequeña, Tudela) [100%] c.c. José Ángel Santamaría Suso [100%]
 
 GENERACIÓN 2 (Abuelos)
@@ -263,20 +263,20 @@ GENERACIÓN 5 (Trastatarabuelos)
 | G0 | Titular | [[Jorge_Francisco_de_Benito_Montoya]] | n. 24/08/1980 · matr. 07/07/2023 | **100%** | **100%** | Confirmado |
 | G0 | Política | [[Anna_Egarmina\|Anna Andreevna Egarmina]] | n. 06/01/1990 · Kyshtym (Rusia) | **100%** | **100%** | Confirmado (esposa) |
 | G0 | Política | [[Vladimir_Egarmin]] y [[Anna_Vadimovna_Tsvirenko]] | Origen ruso (padres de Eva; padres de Anna V.: [[Vadim_Tsvirenko]] y [[Olga_Tsvirenko]]) | **100%** | **100%** | Confirmado (cuñados políticos) |
-| G0 | Colateral | [[Ana_de_Benito_Montoya\|Ana María de Benito Montoya]] | n. 25/05/1982 | **100%** | **100%** | Confirmado (c.c. Luis Fco. Rodríguez Rivas) |
+| G0 | Colateral | [[Ana_de_Benito_Montoya\|Ana María de Benito Montoya]] | n. 25/05/1982 · Filología Clásica (UVa) | **100%** | **100%** | Confirmado (c.c. Luis Fco. Rodríguez Rivas) |
 | G0 | Paterna | [[Javier_Gonzalez_de_Benito]] | 03/02/1980 – 2026 | **98%** | **100%** | Confirmado (primo hermano) |
 | G0 | Paterna | [[Monica_Gonzalez_de_Benito]] | n. 02/02/1982 | **100%** | **100%** | Confirmado (prima hermana) |
 | G0 | Paterna | [[Estela_Gonzalez_de_Benito]], [[Elisa_Gonzalez_de_Benito]], [[Eva_Gonzalez_de_Benito]] | Eva fallecida | **98%** | **100%** | Confirmado (primas hermanas) |
 | G0 | Paterna | [[Ines_de_Benito\|Inés]] y [[Marta_de_Benito\|Marta de Benito Rodríguez]] | Hijas de Isidro y Mª Concepción Rodríguez Mayor | **100%** | **100%** | Confirmado (primas hermanas · Inés aportó árbol) |
 | G0 | Materna | [[Irene_Pagola_Montoya]] | n. 22/09/1980 · Prof. EOI Tudela | **100%** | **100%** | Confirmado (prima hermana) |
 | G0 | Materna | [[Laura_Santamaria_Montoya]], [[Marina_Santamaria_Montoya]] | Laura (n. 20/11/1990, Tudela), Marina (n. 01/01/1992, Tudela · médico) | **98%** / **100%** | **100%** | Confirmado (primas hermanas) |
-| G1 | Paterna | [[Julio_Francisco_de_Benito_Gutierrez]] | n. 31/10/1952 (FB) · Enfermero del Trabajo | **98%** | **100%** | Documentado (padre) |
-| G1 | Paterna | [[Justina_de_Benito_Gutierrez]] | n. 02/09/1951 (FB · mayor, monja) | **98%** | **100%** | Confirmado (tía paterna) |
+| G1 | Paterna | [[Julio_Francisco_de_Benito_Gutierrez]] | n. 31/10/1952 · Enfermero del Trabajo | **98%** | **100%** | Documentado (padre) |
+| G1 | Paterna | [[Justina_de_Benito_Gutierrez]] | n. 02/09/1951 · primogénita, religiosa | **98%** | **100%** | Confirmado (tía paterna) |
 | G1 | Paterna | [[Maria_del_Pilar_de_Benito_Gutierrez]] | c.c. Mariano González de Prada (f. 2020) | **98%** | **100%** | Confirmado (tía paterna) |
 | G1 | Paterna | [[Maria_Teresa_de_Benito_Gutierrez]] | n. 18/10 · c.c. José Luis González (1977) | **98%** | **100%** | Confirmado (tía paterna) |
 | G1 | Paterna | [[Isidro_de_Benito_Gutierrez]] | n. 01/08/1960 · Abogado · c.c. Mª Concepción Rodríguez Mayor (f. 12/10/2022) | **100%** | **100%** | Confirmado (tío paterno · informante) |
 | G1 | Paterna | [[Isabel_de_Benito_Gutierrez\|Ana Isabel de Benito Gutiérrez]] | Pequeña · reg. 1995 (009 A / 0065) | **100%** | **100%** | Documentado (registro funerario + testimonio) |
-| G1 | Materna | [[Ana_Maria_Montoya_Sanchez]] | n. 26/07/1955 (FB) · Enfermera HCUV | **98%** | **100%** | Documentado (madre) |
+| G1 | Materna | [[Ana_Maria_Montoya_Sanchez]] | n. 26/07/1955 · Enfermera HCUV | **98%** | **100%** | Documentado (madre) |
 | G1 | Materna | [[Belen_Montoya_Sanchez]] | n. 29/12 · Mayor · Prof. Tudela · c.c. [[Miguel_Angel_Pagola\|Miguel Ángel Pagola Vidaurre]] | **98%** | **100%** | Confirmado (tía materna) |
 | G1 | Materna | [[Maria_del_Carmen_Montoya_Sanchez]] | Pequeña · Tudela · c.c. [[Jose_Angel_Santamaria_Suso\|José Ángel Santamaría Suso]] | **98%** | **100%** | Confirmado (tía materna) |
 | G1 | Política | [[Andrei_Egarmin]] y [[Natalia_Egarmina\|Natalia Egarmina (Panfilova)]] | Origen ruso (Natalia adoptada) | **100%** / **100%** | **100%** | Confirmado (suegros) |

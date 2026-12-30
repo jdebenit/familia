@@ -39,7 +39,7 @@ tags:
 - **Abuelos maternos:** [[Alfonso_Gonzalez]] y [[Patricia_Madre_de_Marciana|Patricia]] (`90%` — Alfonso González traía de estraperlo mantones de Manila desde Portugal).
 - **Hermanas:**
   - [[Pilar_Sanchez_Gonzalez|Pilar Sánchez González]] (`100%` — casada con Blas Modroño, trasladada a Barcelona; 5 hijos: Belén, Blas, Óscar, Pilar y Mario).
-  - [[Prudencia_Sanchez_Gonzalez|Prudencia Sánchez González]] (`85%` — testimonio familiar de [[Ana_de_Benito_Montoya|Ana María de Benito Montoya]] el `30/12/2026`; pendiente ampliar datos con [[Ana_Maria_Montoya_Sanchez]]).
+  - [[Prudencia_Sanchez_Gonzalez|Prudencia Sánchez González]] (`85%` — testimonio familiar de [[Ana_de_Benito_Montoya|Ana María de Benito Montoya]] remitido vía correo electrónico el `30/12/2026`; pendiente ampliar datos con [[Ana_Maria_Montoya_Sanchez]]).
 - **Tía en Medina de Rioseco:** [[Tia_Obdulia_Medina_de_Rioseco|Tía Obdulia]] (`80%` testimonio familiar; apellidos y rama pendientes).
 - **Sepultura familiar recordada en Medina de Rioseco:** La familia recuerda la sepultura de su madre [[Marciana_Madre_de_Marciana|Marciana González]] y una sepultura con *Alfonso y Marciana* (pendiente comprobar mediante foto o registro del cementerio).
 - **Cónyuge:** [[Francisco_Montoya_de_Andres]] (`100%`)
@@ -50,7 +50,7 @@ tags:
 ## Fuentes y evidencias
 - [[Censo_Banos_de_Cerrato_1955]] (registro 499)
 - [[Esquela_Francisco_Montoya_2008]] (citada como «Nanucha Sánchez González»)
-- Testimonio directo de Jorge.
+- Testimonio familiar directo (J. F. de Benito Montoya).
 
 ## Discrepancias y pendientes
 - **Vía directa online:** Solicitar certificado literal de nacimiento en el Registro Civil de [[Medina_de_Rioseco_Valladolid]] (**`23/06/1932`**) vía Sede Electrónica de Justicia *(comprobado el 29/12/2026 que el Archivo Diocesano de Valladolid no muestra partidas < 100 años ni tiene libros de bautismo de Medina de Rioseco posteriores a 1900)*.

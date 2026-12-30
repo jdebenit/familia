@@ -21,12 +21,12 @@ tags:
 
 # Marina Santamaría Montoya
 
-> **Fiabilidad de datos:** `98%` (testimonio directo de Jorge + citada en esquela de su abuelo Francisco de 2008)  
+> **Fiabilidad de datos:** `98%` (testimonio familiar directo (J. F. de Benito Montoya) + citada en esquela de su abuelo Francisco de 2008)  
 > **Fiabilidad del vínculo en el árbol:** `100%` (prima hermana materna de Jorge)
 
 ## Datos vitales y biográficos
 - **Nombre completo:** Marina Santamaría Montoya
-- **Nacimiento:** **1 de enero de 1992**, en **[[Tudela_Navarra|Tudela (Navarra)]]** *(testimonio directo de Jorge, `30/12/2026` — `100%`)*
+- **Nacimiento:** **1 de enero de 1992**, en **[[Tudela_Navarra|Tudela (Navarra)]]** *(testimonio familiar directo (J. F. de Benito Montoya, `30/12/2026`) — `100%`)*
 - **Orden de nacimiento:** Hija menor de [[Maria_del_Carmen_Montoya_Sanchez]] y [[Jose_Angel_Santamaria_Suso]] (`100%`).
 - **Profesión:** **Médica especialista en Medicina Familiar y Comunitaria** (Atención Primaria en Navarra, con actividad formativa/divulgativa vinculada también a Zaragoza) *(verificado en fuentes sanitarias y prensa de Navarra — `98%`)*.
 
@@ -38,4 +38,4 @@ tags:
 
 ## Fuentes y evidencias
 - [[Esquela_Francisco_Montoya_2008]] (citada como nieta «Marina»).
-- Testimonio directo de Jorge (29/12/2026 y 30/12/2026).
+- Testimonio familiar directo (J. F. de Benito Montoya, 29/12/2026 y 30/12/2026).

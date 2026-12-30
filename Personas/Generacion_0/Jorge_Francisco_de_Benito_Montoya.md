@@ -40,5 +40,5 @@ tags:
 - **Abuelos maternos:** [[Francisco_Montoya_de_Andres]] (`98%`) y [[Marciana_Sanchez_Gonzalez]] (`95%`)
 
 ## Fuentes y evidencias
-- Testimonio directo de Jorge.
+- Testimonio familiar directo (J. F. de Benito Montoya).
 - Mencionado como nieto («Jorge») en [[Esquela_Francisco_Montoya_2008]].

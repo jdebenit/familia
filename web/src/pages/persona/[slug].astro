@@ -3,6 +3,7 @@ import Layout from '../../layouts/Layout.astro';
 import SuggestCorrectionButton from '../../components/SuggestCorrectionButton';
 import { getVaultData, type PersonRecord } from '../../lib/vault';
 import { withBase } from '../../lib/url';
+import { getRamaLabel, getReliabilityTone, normalizeRama } from '../../lib/personMeta';
 
 export function getStaticPaths() {
   const vault = getVaultData();
@@ -19,8 +20,9 @@ interface Props {
 const { person } = Astro.props;
 const vault = getVaultData();
 
-const tone = person.fiabilidadVinculo >= 85 ? 'high' : person.fiabilidadVinculo >= 70 ? 'med' : 'low';
-const dataTone = person.fiabilidadDatos >= 85 ? 'high' : person.fiabilidadDatos >= 70 ? 'med' : 'low';
+const baseRama = normalizeRama(person.rama);
+const tone = getReliabilityTone(person.fiabilidadVinculo);
+const dataTone = getReliabilityTone(person.fiabilidadDatos);
 
 const relGroups = [
   { label: 'Padres', items: person.parents },
@@ -53,7 +55,7 @@ const relGroups = [
       }
       <div>
         <div class="sheet-hero__badges">
-          <span class={`badge badge--${person.rama}`}>{person.rama}</span>
+          <span class={`badge badge--${baseRama}`}>{getRamaLabel(person.rama)}</span>
           {person.generacion !== null && <span class="badge badge--mono">Generación {person.generacion}</span>}
           {
             !person.isLiving && (

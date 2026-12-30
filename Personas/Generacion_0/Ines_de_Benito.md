@@ -21,7 +21,7 @@ tags:
 
 # Inés de Benito Rodríguez
 
-> **Fiabilidad de datos:** `100%` (testimonio directo de Jorge + [[Esquela_Concepcion_Rodriguez_Mayor_2022]])  
+> **Fiabilidad de datos:** `100%` (testimonio familiar directo (J. F. de Benito Montoya) + [[Esquela_Concepcion_Rodriguez_Mayor_2022]])  
 > **Fiabilidad del vínculo en el árbol:** `100%` (prima hermana paterna de Jorge, hija de su tío Isidro)
 
 ## Papel en la investigación
@@ -36,4 +36,4 @@ tags:
 
 ## Fuentes y evidencias
 - [[Esquela_Concepcion_Rodriguez_Mayor_2022]]
-- Testimonio directo de Jorge (29/12/2026).
+- Testimonio familiar directo (J. F. de Benito Montoya, 29/12/2026).

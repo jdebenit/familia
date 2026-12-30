@@ -21,7 +21,7 @@ tags:
 
 # Ana Isabel de Benito Gutiérrez
 
-> **Fiabilidad de datos:** `100%` (registro funerario verificado + testimonio directo de Jorge)  
+> **Fiabilidad de datos:** `100%` (registro funerario verificado + testimonio familiar directo (J. F. de Benito Montoya))  
 > **Fiabilidad del vínculo en el árbol:** `100%` (tía paterna de Jorge, la hermana pequeña de los De Benito Gutiérrez)
 
 ## Datos vitales y registro funerario verificado
@@ -43,4 +43,4 @@ tags:
 
 ## Fuentes y evidencias
 - Registro funerario verificado (`009 A / 0065`, año `1995`).
-- Testimonio directo de Jorge (30/12/2026).
+- Testimonio familiar directo (J. F. de Benito Montoya, 30/12/2026).

@@ -53,7 +53,7 @@ tags:
   3. [[Maria_del_Carmen_Montoya_Sanchez|María del Carmen («Mari Carmen») Montoya Sánchez]] *(la pequeña)*
 - **Hijos políticos citados:** [[Miguel_Angel_Pagola|Miguel Ángel Pagola Vidaurre]] (esposo de Belén — `100%`), [[Julio_Francisco_de_Benito_Gutierrez|Julio]] (esposo de Ana María — `100%`) y [[Jose_Angel_Santamaria_Suso|José Ángel Santamaría Suso]] (esposo de Mari Carmen — `100%`).
 - **Nietos citados:** [[Irene_Pagola_Montoya|Irene]] (22/09/1980, hija de Belén — `100%`), [[Jorge_Francisco_de_Benito_Montoya|Jorge]], [[Ana_de_Benito_Montoya|Ana María]], [[Laura_Santamaria_Montoya|Laura]] y [[Marina_Santamaria_Montoya|Marina]] (hijas de Mari Carmen — `100%`).
-- **Hermanos:** La esquela cita «hermanos, hermanos políticos». Relato familiar: Paco se peleó o distanció de sus hermanos (`75%` testimonio).
+- **Hermanos:** La esquela cita «hermanos, hermanos políticos». Tradición familiar: existió un distanciamiento con sus hermanos (`75%` testimonio).
   - **Hermanas confirmadas (`100%`):** [[Margarita_Montoya_de_Andres]] (expediente AMV `45988-8 / 1000043`) y [[Josefa_Montoya_de_Andres]] (`2020`, panadería en C/ Gamazo).
   - **Posibles hermanas en la sepultura `054 A / 148` (`75%`):** [[Jacinta_Montoya_de_Andres]] (`1965`) y [[Julia_Montoya_de_Andres]] (`1966`) — el testimonio familiar confirma que **al menos una** de las dos era hermana de Francisco, pendiente determinar documentalmente cuál y si lo eran ambas.
 

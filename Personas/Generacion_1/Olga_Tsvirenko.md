@@ -21,7 +21,7 @@ tags:
 
 # Olga Tsvirenko
 
-> **Fiabilidad de datos y vínculo:** `100%` (testimonio directo de Jorge, `30/12/2026` — abuela materna de [[Eva_Egarmina]])
+> **Fiabilidad de datos y vínculo:** `100%` (testimonio familiar directo (J. F. de Benito Montoya, `30/12/2026`) — abuela materna de [[Eva_Egarmina]])
 
 ## Relaciones familiares
 - **Cónyuge:** [[Vadim_Tsvirenko]] (`100%`)
@@ -29,4 +29,4 @@ tags:
 - **Nieta:** [[Eva_Egarmina]] (`30/01/2024`) (`100%`)
 
 ## Fuentes y evidencias
-- Testimonio directo de Jorge (30/12/2026).
+- Testimonio familiar directo (J. F. de Benito Montoya, 30/12/2026).

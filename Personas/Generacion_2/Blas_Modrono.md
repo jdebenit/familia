@@ -20,7 +20,7 @@ tags:
 
 # Blas Modroño
 
-> **Fiabilidad de datos:** `95%` (testimonio directo de Jorge; segundo apellido y fechas pendientes)  
+> **Fiabilidad de datos:** `95%` (testimonio familiar directo (J. F. de Benito Montoya); segundo apellido y fechas pendientes)  
 > **Fiabilidad del vínculo en el árbol:** `100%` (tío abuelo político materno de Jorge)
 
 ## Datos vitales y biográficos
@@ -33,4 +33,4 @@ tags:
 - **Hijos (5):** [[Belen_Modrono_Sanchez]], [[Blas_Modrono_Sanchez]], [[Oscar_Modrono_Sanchez]], [[Pilar_Modrono_Sanchez]] y [[Mario_Modrono_Sanchez]] (`100%`).
 
 ## Fuentes y evidencias
-- Testimonio directo de Jorge (29/12/2026).
+- Testimonio familiar directo (J. F. de Benito Montoya, 29/12/2026).

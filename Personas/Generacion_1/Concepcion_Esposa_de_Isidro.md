@@ -21,7 +21,7 @@ tags:
 
 # Mª de la Concepción Rodríguez Mayor
 
-> **Fiabilidad de datos:** `98%` ([[Esquela_Concepcion_Rodriguez_Mayor_2022]] + [[Esquela_Maria_Teresa_Gutierrez_2013]] + testimonio directo de Jorge)  
+> **Fiabilidad de datos:** `98%` ([[Esquela_Concepcion_Rodriguez_Mayor_2022]] + [[Esquela_Maria_Teresa_Gutierrez_2013]] + testimonio familiar directo (J. F. de Benito Montoya))  
 > **Fiabilidad del vínculo en el árbol:** `100%` (tía política paterna de Jorge, esposa de [[Isidro_de_Benito_Gutierrez]])
 
 ## Datos vitales y biográficos
@@ -41,7 +41,7 @@ tags:
 ## Fuentes y evidencias
 - [[Esquela_Concepcion_Rodriguez_Mayor_2022]]
 - [[Esquela_Maria_Teresa_Gutierrez_2013]]
-- Testimonio directo de Jorge (29/12/2026).
+- Testimonio familiar directo (J. F. de Benito Montoya, 29/12/2026).
 
 ## Discrepancias y pendientes
 - [ ] Precisar fecha y municipio exacto de nacimiento (`1961–1962`) y nombre completo del padre.

@@ -19,11 +19,11 @@ tags:
 
 # José Luis González
 
-> **Fiabilidad de datos:** `98%` (testimonio directo de Jorge + citado en esquela de 2013; segundo apellido pendiente)  
+> **Fiabilidad de datos:** `98%` (testimonio familiar directo (J. F. de Benito Montoya) + citado en esquela de 2013; segundo apellido pendiente)  
 > **Fiabilidad del vínculo en el árbol:** `100%` (tío político paterno de Jorge)
 
 ## Relaciones familiares
-- **Cónyuge:** [[Maria_Teresa_de_Benito_Gutierrez]] *(matr. `1977`, según Facebook — `90%` fecha / `100%` vínculo)*
+- **Cónyuge:** [[Maria_Teresa_de_Benito_Gutierrez]] *(matr. `1977`, por información familiar — `90%` fecha / `100%` vínculo)*
 - **Hijas:**
   - [[Estela_Gonzalez_de_Benito]] (`100%`)
   - [[Elisa_Gonzalez_de_Benito]] (`100%`)
@@ -32,4 +32,4 @@ tags:
 
 ## Fuentes y evidencias
 - [[Esquela_Maria_Teresa_Gutierrez_2013]]
-- Testimonio directo de Jorge (29/12/2026).
+- Testimonio familiar directo (J. F. de Benito Montoya, 29/12/2026).

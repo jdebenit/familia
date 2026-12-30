@@ -1,5 +1,5 @@
 ---
-const EXPECTED_HASH = 'f4376ef96b56f1aa22799863ea751f34';
+import { ACCESS_EXPECTED_HASH, ACCESS_STORAGE_KEY } from '../lib/accessConfig';
 ---
 
 <div id="access-gate" class="access-gate" role="dialog" aria-modal="true" aria-labelledby="access-gate-title">
@@ -37,9 +37,8 @@ const EXPECTED_HASH = 'f4376ef96b56f1aa22799863ea751f34';
   </div>
 </div>
 
-<script is:inline define:vars={{ EXPECTED_HASH }}>
+<script is:inline define:vars={{ EXPECTED_HASH: ACCESS_EXPECTED_HASH, STORAGE_KEY: ACCESS_STORAGE_KEY }}>
   (function () {
-    const STORAGE_KEY = 'familia-access-hash-v1';
 
     // RFC 1321 MD5 (UTF-8)
     function md5(str) {

@@ -22,7 +22,7 @@ tags:
 
 # Anna Vadimovna Tsvirenko
 
-> **Fiabilidad de datos:** `100%` (testimonio directo de Jorge, `30/12/2026`)  
+> **Fiabilidad de datos:** `100%` (testimonio familiar directo, J. F. de Benito Montoya)  
 > **Fiabilidad del vínculo en el árbol:** `100%` (esposa/pareja de [[Vladimir_Egarmin]] y madre de [[Eva_Egarmina]])
 
 ## Datos vitales y biográficos
@@ -36,4 +36,4 @@ tags:
 - **Hija:** [[Eva_Egarmina]] (`30/01/2024`) (`100%`)
 
 ## Fuentes y evidencias
-- Testimonio directo de Jorge (30/12/2026).
+- Testimonio familiar directo (J. F. de Benito Montoya, 30/12/2026).

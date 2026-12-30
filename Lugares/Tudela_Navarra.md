@@ -13,7 +13,7 @@ tags:
 
 # Tudela (Navarra)
 
-> **Fiabilidad del vínculo familiar:** `100%` *(testimonio directo de Jorge + registros oficiales del Ayuntamiento de Tudela)*
+> **Fiabilidad del vínculo familiar:** `100%` *(testimonio familiar directo (J. F. de Benito Montoya) + registros oficiales del Ayuntamiento de Tudela)*
 
 ## Vínculo familiar
 - **Rama Santamaría Montoya:** Residencia y trayectoria profesional de [[Maria_del_Carmen_Montoya_Sanchez]] (funcionaria del Ayuntamiento de Tudela), [[Jose_Angel_Santamaria_Suso]] (Jefe de la Policía Municipal de Tudela hasta 2019) y sus hijas [[Laura_Santamaria_Montoya]] y [[Marina_Santamaria_Montoya]].

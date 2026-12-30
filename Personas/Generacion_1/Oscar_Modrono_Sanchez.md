@@ -20,7 +20,7 @@ tags:
 
 # Óscar Modroño Sánchez
 
-> **Fiabilidad de datos y vínculo:** `100%` (primo hermano de [[Ana_Maria_Montoya_Sanchez]], testimonio directo de Jorge)
+> **Fiabilidad de datos y vínculo:** `100%` (primo hermano de [[Ana_Maria_Montoya_Sanchez]], testimonio familiar directo (J. F. de Benito Montoya))
 
 ## Relaciones familiares
 - **Padres:** [[Blas_Modrono]] y [[Pilar_Sanchez_Gonzalez]] (`100%`)

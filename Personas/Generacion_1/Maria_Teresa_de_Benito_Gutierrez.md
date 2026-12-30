@@ -20,12 +20,12 @@ tags:
 
 # María Teresa de Benito Gutiérrez
 
-> **Fiabilidad de datos:** `98%` (testimonio directo de Jorge + esquela materna de 2013 + perfil de Facebook)  
+> **Fiabilidad de datos:** `98%` (testimonio familiar directo (J. F. de Benito Montoya) + esquela materna de 2013 + información familiar)  
 > **Fiabilidad del vínculo en el árbol:** `100%` (tía paterna de Jorge)
 
 ## Datos vitales y biográficos
-- **Nacimiento:** **18 de octubre** *(según perfil de Facebook comunicado por Jorge el `30/12/2026` — `90%`; año pendiente)*
-- **Matrimonio:** Casada con [[Jose_Luis_Gonzalez|José Luis González]] **desde 1977** *(según perfil de Facebook comunicado por Jorge el `30/12/2026` — `90%`)*
+- **Nacimiento:** **18 de octubre** *(según información familiar (perfil biográfico personal, aportado por J. F. de Benito Montoya el `30/12/2026`) — `90%`; año pendiente)*
+- **Matrimonio:** Casada con [[Jose_Luis_Gonzalez|José Luis González]] **desde 1977** *(según información familiar (perfil biográfico personal, aportado por J. F. de Benito Montoya el `30/12/2026`) — `90%`)*
 
 ## Relaciones familiares
 - **Padres:** [[Isidro_de_Benito]] (`100%`) y [[Maria_Teresa_Gutierrez_de_Prada]] (`100%`)
@@ -38,4 +38,4 @@ tags:
 
 ## Fuentes y evidencias
 - [[Esquela_Maria_Teresa_Gutierrez_2013]]
-- Testimonio directo de Jorge (29/12/2026).
+- Testimonio familiar directo (J. F. de Benito Montoya, 29/12/2026).
