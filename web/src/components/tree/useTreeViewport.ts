@@ -9,6 +9,8 @@ interface UseTreeViewportOptions {
   onEscapeInput: () => void;
 }
 
+const DRAG_THRESHOLD_PX = 6;
+
 export function useTreeViewport({
   containerRef,
   layout,
@@ -19,16 +21,18 @@ export function useTreeViewport({
   const transformRef = useRef(transform);
   transformRef.current = transform;
 
-  const activePointersRef = useRef<Map<number, { x: number; y: number }>>(new Map());
-  const panStartRef = useRef({ x: 0, y: 0, tx: 0, ty: 0 });
-  const pinchStartRef = useRef<{
-    dist: number;
-    midX: number;
-    midY: number;
+  // Mouse / pen pan state
+  const mousePanRef = useRef<{
+    pointerId: number;
+    startX: number;
+    startY: number;
     tx: number;
     ty: number;
-    scale: number;
+    dragging: boolean;
   } | null>(null);
+
+  // Suppress accidental click right after a drag/pinch
+  const suppressClickUntilRef = useRef(0);
 
   const centerOnNode = useCallback(
     (nodeId: string, targetScale?: number) => {
@@ -71,11 +75,12 @@ export function useTreeViewport({
     setTransform((p) => ({ ...p, scale: Math.max(0.18, p.scale * 0.82) }));
   }, []);
 
-  // Mouse wheel zoom around cursor
+  // Mouse wheel & trackpad pinch zoom around cursor
   useEffect(() => {
     const el = containerRef.current;
     if (!el) return;
     const handleWheel = (e: WheelEvent) => {
+      if ((e.target as HTMLElement)?.closest('.tree-inspector')) return;
       e.preventDefault();
       const rect = el.getBoundingClientRect();
       const mouseX = e.clientX - rect.left;
@@ -93,6 +98,159 @@ export function useTreeViewport({
     };
     el.addEventListener('wheel', handleWheel, { passive: false });
     return () => el.removeEventListener('wheel', handleWheel);
+  }, [containerRef]);
+
+  // Native Touch Events (1-finger pan + 2-finger pinch-to-zoom) for iPadOS / iOS / Android tablets
+  useEffect(() => {
+    const el = containerRef.current;
+    if (!el) return;
+
+    let touchPan: { startX: number; startY: number; tx: number; ty: number; dragging: boolean } | null = null;
+    let touchPinch: {
+      dist: number;
+      midX: number;
+      midY: number;
+      tx: number;
+      ty: number;
+      scale: number;
+    } | null = null;
+
+    const isBlockedOverlay = (target: EventTarget | null) =>
+      Boolean((target as HTMLElement | null)?.closest('.tree-inspector, .tree-floating-controls'));
+
+    const onTouchStart = (e: TouchEvent) => {
+      if (isBlockedOverlay(e.target)) return;
+
+      if (e.touches.length === 1) {
+        touchPinch = null;
+        const t = e.touches[0];
+        touchPan = {
+          startX: t.clientX,
+          startY: t.clientY,
+          tx: transformRef.current.x,
+          ty: transformRef.current.y,
+          dragging: false,
+        };
+      } else if (e.touches.length >= 2) {
+        e.preventDefault();
+        touchPan = null;
+        const rect = el.getBoundingClientRect();
+        const t0 = e.touches[0];
+        const t1 = e.touches[1];
+        touchPinch = {
+          dist: Math.max(10, Math.hypot(t1.clientX - t0.clientX, t1.clientY - t0.clientY)),
+          midX: (t0.clientX + t1.clientX) / 2 - rect.left,
+          midY: (t0.clientY + t1.clientY) / 2 - rect.top,
+          tx: transformRef.current.x,
+          ty: transformRef.current.y,
+          scale: transformRef.current.scale,
+        };
+        suppressClickUntilRef.current = Date.now() + 300;
+      }
+    };
+
+    const onTouchMove = (e: TouchEvent) => {
+      if (isBlockedOverlay(e.target) && !touchPinch && !touchPan?.dragging) return;
+
+      if (e.touches.length >= 2) {
+        e.preventDefault();
+        const rect = el.getBoundingClientRect();
+        const t0 = e.touches[0];
+        const t1 = e.touches[1];
+        const dist = Math.max(10, Math.hypot(t1.clientX - t0.clientX, t1.clientY - t0.clientY));
+        const midX = (t0.clientX + t1.clientX) / 2 - rect.left;
+        const midY = (t0.clientY + t1.clientY) / 2 - rect.top;
+
+        if (!touchPinch) {
+          touchPinch = {
+            dist,
+            midX,
+            midY,
+            tx: transformRef.current.x,
+            ty: transformRef.current.y,
+            scale: transformRef.current.scale,
+          };
+          touchPan = null;
+          return;
+        }
+
+        const nextScale = Math.max(0.18, Math.min(2.2, touchPinch.scale * (dist / touchPinch.dist)));
+        const ratio = nextScale / touchPinch.scale;
+        setTransform({
+          x: midX - (touchPinch.midX - touchPinch.tx) * ratio,
+          y: midY - (touchPinch.midY - touchPinch.ty) * ratio,
+          scale: nextScale,
+        });
+        suppressClickUntilRef.current = Date.now() + 300;
+      } else if (e.touches.length === 1 && touchPan) {
+        const t = e.touches[0];
+        const dx = t.clientX - touchPan.startX;
+        const dy = t.clientY - touchPan.startY;
+        if (!touchPan.dragging && Math.hypot(dx, dy) > DRAG_THRESHOLD_PX) {
+          touchPan.dragging = true;
+        }
+        if (touchPan.dragging) {
+          e.preventDefault();
+          setTransform((prev) => ({
+            ...prev,
+            x: touchPan!.tx + dx,
+            y: touchPan!.ty + dy,
+          }));
+          suppressClickUntilRef.current = Date.now() + 250;
+        }
+      }
+    };
+
+    const onTouchEnd = (e: TouchEvent) => {
+      if (e.touches.length === 1) {
+        // Transition smoothly from 2-finger pinch back to 1-finger pan
+        touchPinch = null;
+        const t = e.touches[0];
+        touchPan = {
+          startX: t.clientX,
+          startY: t.clientY,
+          tx: transformRef.current.x,
+          ty: transformRef.current.y,
+          dragging: true,
+        };
+      } else if (e.touches.length === 0) {
+        touchPinch = null;
+        touchPan = null;
+      }
+    };
+
+    // Prevent Safari iPadOS page-level pinch gesture on the tree canvas
+    const preventSafariGesture = (e: Event) => {
+      if (!isBlockedOverlay(e.target)) {
+        e.preventDefault();
+      }
+    };
+
+    // Block synthetic click immediately after a pan/pinch gesture
+    const onClickCapture = (e: MouseEvent) => {
+      if (Date.now() < suppressClickUntilRef.current) {
+        e.stopPropagation();
+        e.preventDefault();
+      }
+    };
+
+    el.addEventListener('touchstart', onTouchStart, { passive: false });
+    el.addEventListener('touchmove', onTouchMove, { passive: false });
+    el.addEventListener('touchend', onTouchEnd, { passive: true });
+    el.addEventListener('touchcancel', onTouchEnd, { passive: true });
+    el.addEventListener('gesturestart', preventSafariGesture, { passive: false });
+    el.addEventListener('gesturechange', preventSafariGesture, { passive: false });
+    el.addEventListener('click', onClickCapture, true);
+
+    return () => {
+      el.removeEventListener('touchstart', onTouchStart);
+      el.removeEventListener('touchmove', onTouchMove);
+      el.removeEventListener('touchend', onTouchEnd);
+      el.removeEventListener('touchcancel', onTouchEnd);
+      el.removeEventListener('gesturestart', preventSafariGesture);
+      el.removeEventListener('gesturechange', preventSafariGesture);
+      el.removeEventListener('click', onClickCapture, true);
+    };
   }, [containerRef]);
 
   // Keyboard shortcuts
@@ -119,89 +277,60 @@ export function useTreeViewport({
     return () => window.removeEventListener('keydown', onKeyDown);
   }, [fitToView, onEscape, onEscapeInput]);
 
-  // Multi-touch pan & pinch-to-zoom pointer handlers
+  // Mouse & stylus pan handlers (touch is handled natively above)
   const handlePointerDown = useCallback((e: React.PointerEvent<HTMLDivElement>) => {
-    if ((e.target as HTMLElement).closest('.tree-node, .tree-inspector, .tree-floating-controls')) {
+    if (e.pointerType === 'touch') return;
+    if ((e.target as HTMLElement).closest('.tree-inspector, .tree-floating-controls')) {
       return;
     }
-    e.currentTarget.setPointerCapture(e.pointerId);
-    activePointersRef.current.set(e.pointerId, { x: e.clientX, y: e.clientY });
-
-    const pointers = [...activePointersRef.current.values()];
-    if (pointers.length === 1) {
-      pinchStartRef.current = null;
-      panStartRef.current = {
-        x: pointers[0].x,
-        y: pointers[0].y,
-        tx: transformRef.current.x,
-        ty: transformRef.current.y,
-      };
-    } else if (pointers.length === 2) {
-      const rect = e.currentTarget.getBoundingClientRect();
-      const dx = pointers[1].x - pointers[0].x;
-      const dy = pointers[1].y - pointers[0].y;
-      pinchStartRef.current = {
-        dist: Math.max(10, Math.hypot(dx, dy)),
-        midX: (pointers[0].x + pointers[1].x) / 2 - rect.left,
-        midY: (pointers[0].y + pointers[1].y) / 2 - rect.top,
-        tx: transformRef.current.x,
-        ty: transformRef.current.y,
-        scale: transformRef.current.scale,
-      };
-    }
+    mousePanRef.current = {
+      pointerId: e.pointerId,
+      startX: e.clientX,
+      startY: e.clientY,
+      tx: transformRef.current.x,
+      ty: transformRef.current.y,
+      dragging: false,
+    };
   }, []);
 
   const handlePointerMove = useCallback((e: React.PointerEvent<HTMLDivElement>) => {
-    if (!activePointersRef.current.has(e.pointerId)) return;
-    activePointersRef.current.set(e.pointerId, { x: e.clientX, y: e.clientY });
+    if (e.pointerType === 'touch') return;
+    const state = mousePanRef.current;
+    if (!state || state.pointerId !== e.pointerId) return;
 
-    const pointers = [...activePointersRef.current.values()];
-    if (pointers.length === 1 && !pinchStartRef.current) {
+    const dx = e.clientX - state.startX;
+    const dy = e.clientY - state.startY;
+    if (!state.dragging && Math.hypot(dx, dy) > DRAG_THRESHOLD_PX) {
+      state.dragging = true;
+      try {
+        e.currentTarget.setPointerCapture(e.pointerId);
+      } catch {
+        // ignore
+      }
+    }
+
+    if (state.dragging) {
       setTransform((prev) => ({
         ...prev,
-        x: panStartRef.current.tx + (pointers[0].x - panStartRef.current.x),
-        y: panStartRef.current.ty + (pointers[0].y - panStartRef.current.y),
+        x: state.tx + dx,
+        y: state.ty + dy,
       }));
-    } else if (pointers.length >= 2 && pinchStartRef.current) {
-      const rect = e.currentTarget.getBoundingClientRect();
-      const dx = pointers[1].x - pointers[0].x;
-      const dy = pointers[1].y - pointers[0].y;
-      const dist = Math.max(10, Math.hypot(dx, dy));
-      const midX = (pointers[0].x + pointers[1].x) / 2 - rect.left;
-      const midY = (pointers[0].y + pointers[1].y) / 2 - rect.top;
-      const start = pinchStartRef.current;
-
-      const nextScale = Math.max(0.18, Math.min(2.2, start.scale * (dist / start.dist)));
-      const ratio = nextScale / start.scale;
-      setTransform({
-        x: midX - (start.midX - start.tx) * ratio,
-        y: midY - (start.midY - start.ty) * ratio,
-        scale: nextScale,
-      });
+      suppressClickUntilRef.current = Date.now() + 200;
     }
   }, []);
 
   const handlePointerUp = useCallback((e: React.PointerEvent<HTMLDivElement>) => {
-    if (!activePointersRef.current.has(e.pointerId)) return;
-    activePointersRef.current.delete(e.pointerId);
-    try {
-      e.currentTarget.releasePointerCapture(e.pointerId);
-    } catch {
-      // ignore
+    if (e.pointerType === 'touch') return;
+    const state = mousePanRef.current;
+    if (!state || state.pointerId !== e.pointerId) return;
+    if (state.dragging) {
+      try {
+        e.currentTarget.releasePointerCapture(e.pointerId);
+      } catch {
+        // ignore
+      }
     }
-
-    const remaining = [...activePointersRef.current.values()];
-    if (remaining.length === 1) {
-      pinchStartRef.current = null;
-      panStartRef.current = {
-        x: remaining[0].x,
-        y: remaining[0].y,
-        tx: transformRef.current.x,
-        ty: transformRef.current.y,
-      };
-    } else if (remaining.length === 0) {
-      pinchStartRef.current = null;
-    }
+    mousePanRef.current = null;
   }, []);
 
   return {
