@@ -1,15 +1,15 @@
 ---
 import Layout from '../../layouts/Layout.astro';
+import ArchiveCard from '../../components/ArchiveCard.astro';
 import { getVaultData } from '../../lib/vault';
-import { withBase } from '../../lib/url';
 
 const vault = getVaultData();
 ---
 
 <Layout title="Archivo, Fuentes, Pistas y Lugares">
-  <header style="margin-bottom: 1.75rem;">
-    <h1 style="margin-bottom: 0.35rem;">Archivo Documental de la Bóveda</h1>
-    <p style="margin: 0; color: var(--text-secondary);">
+  <header class="archive-header">
+    <h1>Archivo Documental de la Bóveda</h1>
+    <p>
       {vault.stats.totalFuentes} fuentes documentales · {vault.stats.totalPistas} pistas e hipótesis · {vault.stats.totalLugares} lugares históricos.
     </p>
   </header>
@@ -17,60 +17,39 @@ const vault = getVaultData();
   <section class="archive-section">
     <h2>Pistas e Hipótesis ({vault.pistas.length})</h2>
     <div class="archive-grid">
-      {
-        vault.pistas.map((item) => (
-          <a href={withBase(`/pista/${item.slug}/`)} class="card archive-card archive-card--pista">
-            <div class="archive-card__meta">
-              {item.rama && <span class={`badge badge--${item.rama}`}>{item.rama}</span>}
-              {item.fiabilidad > 0 && <span class="badge badge--mono">{item.fiabilidad}%</span>}
-            </div>
-            <h3>{item.title}</h3>
-            <p>{item.linkedPersonas.length} personas vinculadas</p>
-          </a>
-        ))
-      }
+      {vault.pistas.map((item) => <ArchiveCard item={item} hrefPrefix="pista" countSuffix="personas vinculadas" />)}
     </div>
   </section>
 
   <section class="archive-section">
     <h2>Fuentes Documentales ({vault.fuentes.length})</h2>
     <div class="archive-grid">
-      {
-        vault.fuentes.map((item) => (
-          <a href={withBase(`/fuente/${item.slug}/`)} class="card archive-card archive-card--fuente">
-            <div class="archive-card__meta">
-              {item.subtipo && <span class="badge">{item.subtipo}</span>}
-              {item.fiabilidad > 0 && <span class="badge badge--mono">{item.fiabilidad}%</span>}
-              {item.fecha && <span class="badge badge--mono">{item.fecha}</span>}
-            </div>
-            <h3>{item.title}</h3>
-            <p>{item.linkedPersonas.length} personas citadas</p>
-          </a>
-        ))
-      }
+      {vault.fuentes.map((item) => <ArchiveCard item={item} hrefPrefix="fuente" countSuffix="personas citadas" />)}
     </div>
   </section>
 
   <section class="archive-section">
     <h2>Lugares de Origen y Residencia ({vault.lugares.length})</h2>
     <div class="archive-grid">
-      {
-        vault.lugares.map((item) => (
-          <a href={withBase(`/lugar/${item.slug}/`)} class="card archive-card archive-card--lugar">
-            <div class="archive-card__meta">
-              {item.provincia && <span class="badge">{item.provincia}</span>}
-              {item.fiabilidad > 0 && <span class="badge badge--mono">{item.fiabilidad}%</span>}
-            </div>
-            <h3>{item.title}</h3>
-            <p>{item.linkedPersonas.length} personas asociadas</p>
-          </a>
-        ))
-      }
+      {vault.lugares.map((item) => <ArchiveCard item={item} hrefPrefix="lugar" countSuffix="personas asociadas" />)}
     </div>
   </section>
 </Layout>
 
 <style>
+  .archive-header {
+    margin-bottom: 1.75rem;
+  }
+
+  .archive-header h1 {
+    margin-bottom: 0.35rem;
+  }
+
+  .archive-header p {
+    margin: 0;
+    color: var(--text-secondary);
+  }
+
   .archive-section {
     margin-bottom: 2.25rem;
   }
@@ -86,41 +65,5 @@ const vault = getVaultData();
     display: grid;
     grid-template-columns: repeat(auto-fill, minmax(min(100%, 280px), 1fr));
     gap: 0.9rem;
-  }
-
-  .archive-card {
-    padding: 1rem 1.1rem;
-    color: var(--text-primary);
-    text-decoration: none;
-    border-left: 4px solid var(--border-strong);
-    transition: transform 0.14s ease, box-shadow 0.14s ease;
-  }
-
-  .archive-card:hover {
-    text-decoration: none;
-    transform: translateY(-2px);
-    box-shadow: var(--shadow-md);
-  }
-
-  .archive-card--pista { border-left-color: var(--branch-materna); }
-  .archive-card--fuente { border-left-color: var(--branch-politica); }
-  .archive-card--lugar { border-left-color: var(--branch-titular); }
-
-  .archive-card__meta {
-    display: flex;
-    flex-wrap: wrap;
-    gap: 0.35rem;
-    margin-bottom: 0.45rem;
-  }
-
-  .archive-card h3 {
-    font-size: 1rem;
-    margin: 0 0 0.35rem;
-  }
-
-  .archive-card p {
-    margin: 0;
-    font-size: 0.8rem;
-    color: var(--text-muted);
   }
 </style>

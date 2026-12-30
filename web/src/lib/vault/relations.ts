@@ -1,0 +1,194 @@
+import type { PersonRecord, RelationLink } from './types';
+
+function extractWikiLinksWithConfidence(
+  text: string,
+  defaultConfidence: number
+): { id: string; confidence: number }[] {
+  const results: { id: string; confidence: number }[] = [];
+  const regex = /\[\[([^\]|#]+)(?:#[^\]|]+)?(?:\|[^\]]+)?\]\]/g;
+  let match: RegExpExecArray | null;
+  while ((match = regex.exec(text)) !== null) {
+    const id = match[1].trim();
+    const after = text.slice(match.index + match[0].length, match.index + match[0].length + 45);
+    const pctMatch = after.match(/(\d{1,3})%/);
+    const confidence = pctMatch ? Math.min(100, parseInt(pctMatch[1], 10)) : defaultConfidence;
+    results.push({ id, confidence });
+  }
+  return results;
+}
+
+export function detectIsLiving(
+  content: string,
+  title: string,
+  gen: number | null,
+  fechaDefRaw: string,
+  tags: string[]
+): boolean {
+  const vitalSection = content.split(/##\s+Relaciones familiares/i)[0];
+  const hasDefBullet =
+    /^-\s+\*\*(?:Defunción|Fallecimiento|Entierro|Sepultura|Registro funerario)[^:]*:\*\*\s*(?!desconocid|pendiente|viva|vivo)/im.test(
+      vitalSection
+    );
+  const hasEstadoFallecido =
+    /^-\s+\*\*Estado[^:]*:\*\*.*fallecid/im.test(vitalSection) ||
+    /\(f\.\)|fallecid[oa]\b/i.test(title);
+  const isDeceased =
+    !tags.includes('vivo') &&
+    ((gen !== null && gen >= 2) ||
+      Boolean(fechaDefRaw) ||
+      hasDefBullet ||
+      hasEstadoFallecido ||
+      tags.includes('fallecido') ||
+      tags.includes('fallecida'));
+
+  return !isDeceased;
+}
+
+export function parseRelationsSection(
+  body: string,
+  validPersonIds: Set<string>,
+  defaultConfidence: number
+): {
+  parents: RelationLink[];
+  spouses: RelationLink[];
+  children: RelationLink[];
+  siblings: RelationLink[];
+} {
+  const parents: RelationLink[] = [];
+  const spouses: RelationLink[] = [];
+  const children: RelationLink[] = [];
+  const siblings: RelationLink[] = [];
+
+  const sectionMatch = body.match(/##\s+Relaciones familiares([\s\S]*?)(?=\n##\s+|\n*$)/i);
+  if (!sectionMatch) return { parents, spouses, children, siblings };
+
+  const lines = sectionMatch[1].split('\n');
+  let currentCategory: 'parents' | 'spouses' | 'children' | 'siblings' | null = null;
+  let currentIsHyp = false;
+
+  const pushUnique = (arr: RelationLink[], item: RelationLink) => {
+    if (!validPersonIds.has(item.targetId)) return;
+    const existing = arr.find((x) => x.targetId === item.targetId);
+    if (!existing) {
+      arr.push(item);
+    } else if (item.confidence > existing.confidence) {
+      existing.confidence = item.confidence;
+      existing.isHypothesis = existing.isHypothesis && item.isHypothesis;
+    }
+  };
+
+  const getTargetArr = (cat: 'parents' | 'spouses' | 'children' | 'siblings') =>
+    cat === 'parents' ? parents : cat === 'spouses' ? spouses : cat === 'children' ? children : siblings;
+
+  for (const rawLine of lines) {
+    const topMatch = rawLine.match(/^-\s+\*\*([^*]+):\*\*(.*)$/);
+    if (topMatch) {
+      const key = topMatch[1].trim().toLowerCase();
+      const rest = topMatch[2] || '';
+      currentIsHyp = /posible|probable|provisional|hip[oó]tesis/i.test(key);
+
+      if (/^(?:padre|madre|padres)\b/.test(key)) {
+        currentCategory = 'parents';
+      } else if (/^(?:c[oó]nyuge|esposa|esposo|posible esposa|posible esposo)\b/.test(key)) {
+        currentCategory = 'spouses';
+      } else if (/^(?:hijos?|hijas?|posible hijo|posibles? otras? hijas?)\b/.test(key) && !/pol[ií]tic/.test(key)) {
+        currentCategory = 'children';
+      } else if (/^(?:hermanos?|hermanas?|posible hermano|posibles hermanos|otras posibles hermanas)\b/.test(key) && !/pol[ií]tic/.test(key)) {
+        currentCategory = 'siblings';
+      } else {
+        currentCategory = null;
+      }
+
+      if (currentCategory && rest.trim()) {
+        const cleanRest =
+          currentCategory === 'children' || currentCategory === 'siblings'
+            ? rest.replace(/\b(?:c\.c\.|espos[oa] de|casad[oa] con)\b.*$/i, '')
+            : rest;
+        for (const link of extractWikiLinksWithConfidence(cleanRest, defaultConfidence)) {
+          const isHyp = currentIsHyp || link.confidence < 75;
+          pushUnique(getTargetArr(currentCategory), {
+            targetId: link.id,
+            confidence: link.confidence,
+            isHypothesis: isHyp,
+          });
+        }
+      }
+    } else if (currentCategory && /^\s+(?:-|\d+\.)\s+/.test(rawLine)) {
+      const lineIsHyp = currentIsHyp || /posible|probable|hip[oó]tesis/i.test(rawLine);
+      const cleanLine =
+        currentCategory === 'children' || currentCategory === 'siblings'
+          ? rawLine.replace(/\b(?:c\.c\.|espos[oa] de|casad[oa] con|hija de|hijo de)\b.*$/i, '')
+          : rawLine;
+      for (const link of extractWikiLinksWithConfidence(cleanLine, defaultConfidence)) {
+        const isHyp = lineIsHyp || link.confidence < 75;
+        pushUnique(getTargetArr(currentCategory), {
+          targetId: link.id,
+          confidence: link.confidence,
+          isHypothesis: isHyp,
+        });
+      }
+    } else if (rawLine.trim() === '') {
+      currentCategory = null;
+    }
+  }
+
+  return { parents, spouses, children, siblings };
+}
+
+export function symmetrizeRelations(
+  persons: PersonRecord[],
+  personsById: Record<string, PersonRecord>
+): void {
+  const ensureLink = (arr: RelationLink[], link: RelationLink) => {
+    const existing = arr.find((x) => x.targetId === link.targetId);
+    if (!existing) {
+      arr.push({ ...link });
+    } else if (link.confidence > existing.confidence) {
+      existing.confidence = link.confidence;
+      existing.isHypothesis = existing.isHypothesis && link.isHypothesis;
+    }
+  };
+
+  for (const p of persons) {
+    for (const parent of p.parents) {
+      const target = personsById[parent.targetId];
+      if (target) {
+        ensureLink(target.children, {
+          targetId: p.id,
+          confidence: parent.confidence,
+          isHypothesis: parent.isHypothesis,
+        });
+      }
+    }
+    for (const child of p.children) {
+      const target = personsById[child.targetId];
+      if (target) {
+        ensureLink(target.parents, {
+          targetId: p.id,
+          confidence: child.confidence,
+          isHypothesis: child.isHypothesis,
+        });
+      }
+    }
+    for (const spouse of p.spouses) {
+      const target = personsById[spouse.targetId];
+      if (target) {
+        ensureLink(target.spouses, {
+          targetId: p.id,
+          confidence: spouse.confidence,
+          isHypothesis: spouse.isHypothesis,
+        });
+      }
+    }
+    for (const sib of p.siblings) {
+      const target = personsById[sib.targetId];
+      if (target) {
+        ensureLink(target.siblings, {
+          targetId: p.id,
+          confidence: sib.confidence,
+          isHypothesis: sib.isHypothesis,
+        });
+      }
+    }
+  }
+}

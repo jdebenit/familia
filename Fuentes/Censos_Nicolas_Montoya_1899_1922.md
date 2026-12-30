@@ -25,7 +25,8 @@ adjuntos:
     archivo: "Adjuntos/Fuentes/1905_Censo_Tariego_Nicolas_Casimiro.pdf"
     personas:
       - Nicolas_Montoya_Gutierrez
-      - Casimiro_y_Felix_Montoya_Gutierrez
+      - Casimiro_Montoya_Gutierrez
+      - Felix_Montoya_Gutierrez
   - titulo: "Censo Electoral de Baños de Cerrato (1911) — Nicolás Montoya Gutiérrez"
     archivo: "Adjuntos/Fuentes/1911_Censo_Banos_Nicolas_Montoya.pdf"
     pagina: 2
@@ -57,4 +58,4 @@ Colección completa: [Censos electorales de Tariego de Cerrato — Diputación d
 - Las edades de **1899** (50), **1905** (56) y **1918** (71) presentan desfases respecto a `1845`; se conservan las discrepancias.
 - Queda confirmado visualmente el domicilio **Barrio del Castillo, 30** en `1918`.
 - Su ausencia textual en `1924` abre la posibilidad de fallecimiento entre `1922` y `1924`, pero también puede deberse a traslado o baja censal; no fijar fecha de defunción ni confundir con el asiento `1965` de El Carmen.
-- En censos de Tariego aparecen también [[Casimiro_y_Felix_Montoya_Gutierrez]].
+- En censos de Tariego aparecen también [[Casimiro_Montoya_Gutierrez]] y [[Felix_Montoya_Gutierrez]].

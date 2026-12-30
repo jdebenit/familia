@@ -1,0 +1,135 @@
+.person-dir__filters {
+  padding: 0.9rem 1rem;
+  margin-bottom: 1.25rem;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+  align-items: center;
+}
+
+.person-dir__search-wrap {
+  position: relative;
+  flex: 1 1 240px;
+}
+
+.person-dir__search-icon {
+  position: absolute;
+  left: 0.7rem;
+  top: 50%;
+  transform: translateY(-50%);
+  color: var(--text-muted);
+  pointer-events: none;
+}
+
+.person-dir__search-input {
+  width: 100%;
+  padding: 0.46rem 0.75rem 0.46rem 2.1rem;
+  border-radius: 6px;
+  border: 1px solid var(--border-strong);
+  background: var(--bg-page);
+  color: var(--text-primary);
+  font-size: 0.88rem;
+}
+
+.person-dir__select {
+  flex: 1 1 160px;
+  padding: 0.46rem 0.7rem;
+  border-radius: 6px;
+  border: 1px solid var(--border-strong);
+  background: var(--bg-page);
+  color: var(--text-primary);
+  font-size: 0.86rem;
+}
+
+.person-dir__count {
+  font-size: 0.84rem;
+  color: var(--text-muted);
+  font-family: var(--font-mono);
+}
+
+.person-dir__grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, 280px), 1fr));
+  gap: 0.9rem;
+}
+
+.person-dir__card {
+  padding: 0.95rem 1rem;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 0.65rem;
+  border-left: 4px solid var(--border-strong);
+}
+
+.person-dir__card--titular { border-left-color: var(--branch-titular); }
+.person-dir__card--paterna { border-left-color: var(--branch-paterna); }
+.person-dir__card--materna { border-left-color: var(--branch-materna); }
+.person-dir__card--politica { border-left-color: var(--branch-politica); }
+.person-dir__card--colateral { border-left-color: var(--branch-colateral); }
+.person-dir__card--candidato { border-left-color: var(--branch-candidato); }
+
+.person-dir__badges {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.35rem;
+  margin-bottom: 0.45rem;
+}
+
+.person-dir__deceased {
+  background: var(--bg-surface-alt);
+  color: var(--text-secondary);
+  border-color: var(--border-strong);
+}
+
+.person-dir__head {
+  display: flex;
+  align-items: center;
+  gap: 0.65rem;
+  margin-bottom: 0.25rem;
+}
+
+.person-dir__avatar {
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 1.5px solid var(--border-strong);
+  flex-shrink: 0;
+}
+
+.person-dir__title {
+  margin: 0;
+  font-size: 1.05rem;
+}
+
+.person-dir__title a {
+  color: var(--text-primary);
+}
+
+.person-dir__dates {
+  font-family: var(--font-mono);
+  font-size: 0.78rem;
+  color: var(--text-secondary);
+}
+
+.person-dir__subtitle {
+  margin: 0.35rem 0 0;
+  font-size: 0.83rem;
+  color: var(--text-muted);
+}
+
+.person-dir__actions {
+  display: flex;
+  gap: 0.5rem;
+  margin-top: 0.2rem;
+}
+
+.person-dir__open-btn {
+  flex: 1;
+  font-size: 0.8rem;
+}
+
+.person-dir__tree-btn {
+  font-size: 0.8rem;
+}

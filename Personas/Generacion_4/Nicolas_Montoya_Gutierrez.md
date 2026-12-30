@@ -49,7 +49,7 @@ tags:
 - **Padres (provisionales):** [[Tiburcio_Montoya_Marcos]] y [[Maria_Cesarea_Gutierrez_Martin]] (`70%` enlace con Nicolás; `50%` global con Jorge).
 - **Esposa documentada:** [[Agustina_Fernandez_Concejo]] (`95%` enlace con Nicolás; `70%` global con Jorge).
 - **Posible hijo:** [[Julio_Montoya_Fernandez]] (`70%`).
-- **Posibles hermanos en Tariego:** [[Casimiro_y_Felix_Montoya_Gutierrez]] (`40%`, sin partidas comprobadas).
+- **Posibles hermanos en Tariego:** [[Casimiro_Montoya_Gutierrez]] (`45%`, sin partida comprobada) y [[Felix_Montoya_Gutierrez]] (`45%`, sin partida comprobada).
 
 ## Fuentes y evidencias
 - [[Partidas_Tariego_San_Miguel_1843_1875]]

@@ -30,5 +30,5 @@ tags:
 - **Simón Montoya Pérez**
 
 ## Contexto
-- Junto a [[Julio_Montoya_Fernandez]] y [[Casimiro_y_Felix_Montoya_Gutierrez]], suman **7 varones Montoya** en el censo electoral de [[Tariego_de_Cerrato_Palencia]] de `1914`, demostrando un arraigo múltiple y antiguo del apellido en el municipio.
+- Junto a [[Julio_Montoya_Fernandez]], [[Casimiro_Montoya_Gutierrez]] y [[Felix_Montoya_Gutierrez]], suman **7 varones Montoya** en el censo electoral de [[Tariego_de_Cerrato_Palencia]] de `1914`, demostrando un arraigo múltiple y antiguo del apellido en el municipio.
 - Ver panorama completo en [[Pista_Ramas_Montoya_Tariego_y_Cevico]] y [[06_Plan_Visita_Tariego_de_Cerrato]].

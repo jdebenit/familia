@@ -20,12 +20,12 @@ adjuntos:
     archivo: "Adjuntos/Fuentes/1920_08_21_Gaceta_Casimiro_Montoya_Correos.pdf"
     pagina: 7
     personas:
-      - Casimiro_y_Felix_Montoya_Gutierrez
+      - Casimiro_Montoya_Gutierrez
   - titulo: "Gaceta de Madrid (02/10/1920) — Nombramiento como cartero de Tariego"
     archivo: "Adjuntos/Fuentes/1920_10_02_Gaceta_Casimiro_Montoya_Correos.pdf"
     pagina: 3
     personas:
-      - Casimiro_y_Felix_Montoya_Gutierrez
+      - Casimiro_Montoya_Gutierrez
 ---
 
 # Fuente: Gaceta de Madrid (1920) — Nombramiento de Casimiro Montoya Gutiérrez como cartero de Tariego
@@ -39,7 +39,7 @@ adjuntos:
 - **Censo de Tariego de 1905:** [1905_TARIEGO.pdf](https://www.diputaciondepalencia.es/system/files/2022-07/1905_TARIEGO.pdf) — Casimiro Montoya Gutiérrez, `48 años`, domicilio `Carnicerías, 8`.
 
 ## Personas y lugares citados
-- **Personas:** [[Casimiro_y_Felix_Montoya_Gutierrez|Casimiro Montoya Gutiérrez]]
+- **Personas:** [[Casimiro_Montoya_Gutierrez|Casimiro Montoya Gutiérrez]]
 - **Lugares:** [[Tariego_de_Cerrato_Palencia]]
 
 ## Datos extraídos

@@ -30,8 +30,8 @@ Fuente: [[Censo_Tariego_de_Cerrato_1914]] (`diputaciondepalencia.es`).
 | Nombre | Posible relación con Jorge | Fiabilidad |
 | :--- | :--- | :---: |
 | **[[Julio_Montoya_Fernandez]]** | **Bisabuelo materno** *(candidato principal; nombre en NEVASA `054 A / 148`, pendiente de partida)* | **85%** |
-| **[[Casimiro_y_Felix_Montoya_Gutierrez\|Casimiro Montoya Gutiérrez]]** | Posible hermano de [[Nicolas_Montoya_Gutierrez]] | **45%** |
-| **[[Casimiro_y_Felix_Montoya_Gutierrez\|Félix Montoya Gutiérrez]]** | Posible hermano de [[Nicolas_Montoya_Gutierrez]] | **45%** |
+| **[[Casimiro_Montoya_Gutierrez\|Casimiro Montoya Gutiérrez]]** | Posible hermano de [[Nicolas_Montoya_Gutierrez]] | **45%** |
+| **[[Felix_Montoya_Gutierrez\|Félix Montoya Gutiérrez]]** | Posible hermano de [[Nicolas_Montoya_Gutierrez]] | **45%** |
 | **[[Montoya_Tariego_1914_Otros\|Anacleto Montoya Hierro]]** | Rama colateral por verificar | **30%** |
 | **[[Montoya_Tariego_1914_Otros\|Leocadio Montoya Palenzuela]]** | Rama colateral por verificar | **30%** |
 | **[[Montoya_Tariego_1914_Otros\|Casimiro Montoya Pérez]]** | Rama colateral por verificar | **30%** |

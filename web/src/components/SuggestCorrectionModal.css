@@ -1,0 +1,121 @@
+.suggest-btn--compact {
+  font-size: 0.8rem;
+  padding: 0.42rem 0.6rem;
+}
+
+.suggest-modal__backdrop {
+  position: fixed;
+  inset: 0;
+  z-index: 1000;
+  background: rgba(15, 20, 28, 0.55);
+  backdrop-filter: blur(3px);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0.85rem;
+}
+
+.suggest-modal__card {
+  width: 100%;
+  max-width: 500px;
+  padding: 1.35rem 1.45rem;
+  box-shadow: var(--shadow-lg);
+  max-height: 90vh;
+  max-height: 90dvh;
+  overflow-y: auto;
+}
+
+.suggest-modal__header {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 0.75rem;
+  margin-bottom: 0.9rem;
+  padding-bottom: 0.65rem;
+  border-bottom: 1px solid var(--border-subtle);
+}
+
+.suggest-modal__title {
+  margin: 0;
+  font-size: 1.15rem;
+}
+
+.suggest-modal__subtitle {
+  margin: 0.2rem 0 0;
+  font-size: 0.83rem;
+  color: var(--text-secondary);
+}
+
+.suggest-modal__form {
+  display: flex;
+  flex-direction: column;
+  gap: 0.8rem;
+}
+
+.suggest-modal__field {
+  display: flex;
+  flex-direction: column;
+  gap: 0.3rem;
+  font-size: 0.83rem;
+}
+
+.suggest-modal__label {
+  font-weight: 600;
+  color: var(--text-secondary);
+}
+
+.suggest-modal__input {
+  padding: 0.5rem 0.65rem;
+  border-radius: 6px;
+  border: 1px solid var(--border-strong);
+  background: var(--bg-page);
+  color: var(--text-primary);
+  font-size: 0.88rem;
+  font-family: inherit;
+}
+
+.suggest-modal__textarea {
+  resize: vertical;
+}
+
+.suggest-modal__error {
+  margin: 0;
+  padding: 0.5rem 0.7rem;
+  border-radius: 6px;
+  background: var(--rel-low-bg);
+  color: var(--rel-low);
+  font-size: 0.82rem;
+}
+
+.suggest-modal__hint {
+  margin: 0.1rem 0 0;
+  font-size: 0.78rem;
+  color: var(--text-muted);
+}
+
+.suggest-modal__channels {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 0.5rem;
+}
+
+.suggest-modal__whatsapp {
+  background: #1f7a53;
+  border-color: #1f7a53;
+  color: #ffffff;
+}
+
+.suggest-modal__whatsapp:hover {
+  background: #196444;
+  border-color: #196444;
+  color: #ffffff;
+}
+
+@media (max-width: 480px) {
+  .suggest-modal__card {
+    padding: 1rem 1.05rem;
+  }
+  .suggest-modal__channels {
+    grid-template-columns: 1fr;
+  }
+}
