@@ -1,5 +1,5 @@
-import { useState, type FormEvent } from 'react';
-import { MessageSquarePlus, X, Send, Mail, CheckCircle2 } from 'lucide-react';
+import { useState } from 'react';
+import { MessageSquarePlus, X, Send, Mail, CheckCircle2, Copy, Check } from 'lucide-react';
 
 interface Props {
   personId: string;
@@ -11,12 +11,13 @@ const TARGET_EMAIL = ['jf.benito', 'gmail.com'].join('@');
 
 export default function SuggestCorrectionButton({ personId, personName, compact = false }: Props) {
   const [open, setOpen] = useState(false);
-  const [kind, setKind] = useState('Corregir un dato');
+  const [kind, setKind] = useState('Corregir un dato existente');
   const [senderName, setSenderName] = useState('');
   const [details, setDetails] = useState('');
   const [sourceNote, setSourceNote] = useState('');
   const [status, setStatus] = useState<'idle' | 'sending' | 'sent' | 'error'>('idle');
-  const [errorMsg, setErrorMsg] = useState('');
+  const [statusMessage, setStatusMessage] = useState('');
+  const [copied, setCopied] = useState(false);
 
   const buildSubject = () => `[Genealogía] ${kind}: ${personName}`;
 
@@ -37,39 +38,57 @@ export default function SuggestCorrectionButton({ personId, personName, compact 
       .join('\n');
   };
 
-  const handleSubmit = async (e: FormEvent) => {
+  const handleSubmit = async (e: { preventDefault: () => void }) => {
     e.preventDefault();
     if (!details.trim()) return;
     setStatus('sending');
-    setErrorMsg('');
+    setStatusMessage('');
+
+    const controller = new AbortController();
+    const timer = window.setTimeout(() => controller.abort(), 8000);
 
     try {
+      const formData = new FormData();
+      formData.append('_subject', buildSubject());
+      formData.append('_captcha', 'false');
+      formData.append('_template', 'table');
+      formData.append('persona', `${personName} (${personId})`);
+      formData.append('tipo', kind);
+      formData.append('enviado_por', senderName.trim() || 'Familiar (sin especificar)');
+      formData.append('detalle', details.trim());
+      formData.append('fuente', sourceNote.trim() || 'No especificada');
+      formData.append('url', typeof window !== 'undefined' ? window.location.href : '');
+
       const res = await fetch(`https://formsubmit.co/ajax/${TARGET_EMAIL}`, {
         method: 'POST',
-        headers: {
-          'Content-Type': 'application/json',
-          Accept: 'application/json',
-        },
-        body: JSON.stringify({
-          _subject: buildSubject(),
-          _template: 'table',
-          persona: `${personName} (${personId})`,
-          tipo: kind,
-          enviado_por: senderName.trim() || 'Familiar (sin especificar)',
-          detalle: details.trim(),
-          fuente: sourceNote.trim() || 'No especificada',
-          url: typeof window !== 'undefined' ? window.location.href : '',
-        }),
+        headers: { Accept: 'application/json' },
+        body: formData,
+        signal: controller.signal,
       });
 
-      if (!res.ok) {
-        throw new Error(`HTTP ${res.status}`);
+      window.clearTimeout(timer);
+
+      const data = await res.json().catch(() => ({}));
+      const ok = res.ok && (data.success === true || data.success === 'true');
+
+      if (ok) {
+        setStatus('sent');
+        setStatusMessage(
+          'Se ha enviado tu mensaje a Jorge para revisarlo e incorporarlo al árbol familiar.'
+        );
+      } else if (typeof data.message === 'string' && /activate|confirm/i.test(data.message)) {
+        setStatus('error');
+        setStatusMessage(
+          `Primera vez en este dominio: FormSubmit ha enviado un correo de activación a ${TARGET_EMAIL}. Ábrelo y pulsa «Activate Form» una sola vez; mientras tanto puedes usar «Abrir en Gmail» o «Abrir en mi correo».`
+        );
+      } else {
+        throw new Error(data.message || `HTTP ${res.status}`);
       }
-      setStatus('sent');
     } catch {
+      window.clearTimeout(timer);
       setStatus('error');
-      setErrorMsg(
-        'No se pudo enviar automáticamente desde el navegador. Puedes pulsar «Abrir en mi correo» para enviarlo directamente.'
+      setStatusMessage(
+        'El envío automático ha tardado demasiado o está bloqueado por el navegador/bloqueador. Usa «Abrir en Gmail», «Abrir en mi correo» o «Copiar texto» para enviarlo al instante.'
       );
     }
   };
@@ -78,6 +97,26 @@ export default function SuggestCorrectionButton({ personId, personName, compact 
     const subject = encodeURIComponent(buildSubject());
     const body = encodeURIComponent(buildPlainBody());
     window.location.href = `mailto:${TARGET_EMAIL}?subject=${subject}&body=${body}`;
+  };
+
+  const openGmailWeb = () => {
+    const subject = encodeURIComponent(buildSubject());
+    const body = encodeURIComponent(buildPlainBody());
+    window.open(
+      `https://mail.google.com/mail/?view=cm&fs=1&to=${encodeURIComponent(TARGET_EMAIL)}&su=${subject}&body=${body}`,
+      '_blank',
+      'noopener,noreferrer'
+    );
+  };
+
+  const copyText = async () => {
+    try {
+      await navigator.clipboard.writeText(`${buildSubject()}\n\n${buildPlainBody()}`);
+      setCopied(true);
+      setTimeout(() => setCopied(false), 2500);
+    } catch {
+      // ignore clipboard errors
+    }
   };
 
   const resetAndClose = () => {
@@ -96,7 +135,7 @@ export default function SuggestCorrectionButton({ personId, personName, compact 
         className="btn"
         onClick={() => {
           setStatus('idle');
-          setErrorMsg('');
+          setStatusMessage('');
           setOpen(true);
         }}
         title="Sugerir una corrección o aportar un dato sobre esta persona"
@@ -130,7 +169,7 @@ export default function SuggestCorrectionButton({ personId, personName, compact 
             className="card"
             style={{
               width: '100%',
-              maxWidth: '480px',
+              maxWidth: '500px',
               padding: '1.35rem 1.45rem',
               boxShadow: 'var(--shadow-lg)',
               maxHeight: '92vh',
@@ -174,7 +213,7 @@ export default function SuggestCorrectionButton({ personId, personName, compact 
                 />
                 <h3 style={{ margin: '0 0 0.4rem', fontSize: '1.08rem' }}>¡Aportación enviada!</h3>
                 <p style={{ margin: '0 0 1.1rem', fontSize: '0.87rem', color: 'var(--text-secondary)' }}>
-                  Se ha enviado tu mensaje a Jorge para revisarlo e incorporarlo al árbol familiar.
+                  {statusMessage}
                 </p>
                 <button type="button" className="btn btn--primary" onClick={resetAndClose}>
                   Cerrar
@@ -199,7 +238,7 @@ export default function SuggestCorrectionButton({ personId, personName, compact 
                       fontSize: '0.88rem',
                     }}
                   >
-                    <option value="Corregir un dato">Corregir un dato existente</option>
+                    <option value="Corregir un dato existente">Corregir un dato existente</option>
                     <option value="Aportar fecha o lugar">Aportar fecha o lugar</option>
                     <option value="Añadir familiar o relación">Añadir familiar o relación</option>
                     <option value="Aportar foto o documento">Avisar de foto o documento disponible</option>
@@ -270,28 +309,29 @@ export default function SuggestCorrectionButton({ personId, personName, compact 
                   />
                 </label>
 
-                {errorMsg && (
+                {statusMessage && (
                   <p
                     role="alert"
                     style={{
                       margin: 0,
-                      padding: '0.5rem 0.7rem',
+                      padding: '0.55rem 0.75rem',
                       borderRadius: '6px',
-                      background: 'var(--rel-low-bg)',
-                      color: 'var(--rel-low)',
+                      background: 'var(--rel-med-bg)',
+                      color: 'var(--rel-med)',
                       fontSize: '0.82rem',
+                      lineHeight: 1.4,
                     }}
                   >
-                    {errorMsg}
+                    {statusMessage}
                   </p>
                 )}
 
-                <div style={{ display: 'flex', flexWrap: 'wrap', gap: '0.5rem', marginTop: '0.25rem' }}>
+                <div style={{ display: 'flex', flexWrap: 'wrap', gap: '0.45rem', marginTop: '0.25rem' }}>
                   <button
                     type="submit"
                     className="btn btn--primary"
                     disabled={status === 'sending'}
-                    style={{ flex: 1 }}
+                    style={{ flex: '1 1 160px' }}
                   >
                     <Send size={15} />
                     <span>{status === 'sending' ? 'Enviando…' : 'Enviar aportación'}</span>
@@ -299,11 +339,28 @@ export default function SuggestCorrectionButton({ personId, personName, compact 
                   <button
                     type="button"
                     className="btn"
-                    onClick={openMailto}
-                    title="Abrir tu aplicación de correo con el mensaje ya rellenado"
+                    onClick={openGmailWeb}
+                    title="Abrir redacción en Gmail web ya rellenada"
                   >
                     <Mail size={15} />
-                    <span>Abrir en mi correo</span>
+                    <span>Gmail</span>
+                  </button>
+                  <button
+                    type="button"
+                    className="btn"
+                    onClick={openMailto}
+                    title="Abrir tu aplicación de correo predeterminada"
+                  >
+                    <span>App correo</span>
+                  </button>
+                  <button
+                    type="button"
+                    className="btn"
+                    onClick={copyText}
+                    title="Copiar el mensaje al portapapeles"
+                  >
+                    {copied ? <Check size={15} /> : <Copy size={15} />}
+                    <span>{copied ? 'Copiado' : 'Copiar'}</span>
                   </button>
                 </div>
               </form>
