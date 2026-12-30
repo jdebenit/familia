@@ -153,7 +153,7 @@ flowchart TB
     subgraph EGARMIN["Familia Política: Rama Egarmin (Origen ruso)"]
         direction TB
         ANDREI["Andrei Egarmin · 100%"]
-        NATALIA["Natalia [ap. pend.] · 98%"]
+        NATALIA["Natalia Egarmina (Panfilova, adoptada) · 100%"]
         M_EG(("Matrimonio Egarmin"))
         ANDREI --> M_EG
         NATALIA --> M_EG
@@ -183,7 +183,7 @@ GENERACIÓN 0 (Titular, esposa, hermana, cuñados y primos)
 ├── ★ Jorge Francisco de Benito Montoya (n. 24/08/1980) [100%]
 │   └── c.c. Anna Egarmina (n. 06/01/1990, origen ruso) [100%]
 │       ├── Suegro: Andrei Egarmin [100%]
-│       ├── Suegra: Natalia [ap. pend.] [98%]
+│       ├── Suegra: Natalia Egarmina (soltera Panfilova, adoptada) [100%]
 │       └── Cuñado: Vladimir Egarmin [100%] ──> Eva Egarmina [100%]
 ├── Hermana: Ana María de Benito Montoya (n. 25/05/1982) [100%]
 │   └── c.c. Luis Francisco Rodríguez Rivas [100%] ──> Nikos [100%]
@@ -279,7 +279,7 @@ GENERACIÓN 5 (Trastatarabuelos)
 | G1 | Materna | [[Ana_Maria_Montoya_Sanchez]] | n. 26/07 (año pend., mediana) | **95%** | **100%** | Confirmado (madre) |
 | G1 | Materna | [[Belen_Montoya_Sanchez]] | n. 29/12 · Mayor · Prof. Tudela · c.c. [[Miguel_Angel_Pagola\|Miguel Ángel Pagola Vidaurre]] | **98%** | **100%** | Confirmado (tía materna) |
 | G1 | Materna | [[Maria_del_Carmen_Montoya_Sanchez]] | Pequeña · Tudela · c.c. [[Jose_Angel_Santamaria_Suso\|José Ángel Santamaría Suso]] | **98%** | **100%** | Confirmado (tía materna) |
-| G1 | Política | [[Andrei_Egarmin]] y [[Natalia_Egarmina\|Natalia]] | Origen ruso | **100%** / **98%** | **100%** | Confirmado (suegros) |
+| G1 | Política | [[Andrei_Egarmin]] y [[Natalia_Egarmina\|Natalia Egarmina (Panfilova)]] | Origen ruso (Natalia adoptada) | **100%** / **100%** | **100%** | Confirmado (suegros) |
 | G2 | Paterna | [[Isidro_de_Benito\|Isidro de Benito Rodríguez]] | 25/07/1921 – 28/04/2004 | **98%** | **100%** | Confirmado (árbol familiar + testimonio) |
 | G2 | Paterna | [[Maria_Teresa_Gutierrez_de_Prada]] | 21/09/1925 – 10/05/2013 | **100%** | **100%** | Documentado (esquela + árbol familiar) |
 | G2 | Materna | [[Francisco_Montoya_de_Andres]] | 07/09/1923 – 09/10/2008 | **98%** | **100%** | Confirmado (esquela + censo + testimonio) |
@@ -328,11 +328,11 @@ GENERACIÓN 5 (Trastatarabuelos)
 - [[Pista_Origen_Medina_de_Rioseco]] — Origen familiar de Marciana Sánchez González (**75%**; su madre Marciana González enterrada allí).
 
 ### Fuentes documentales, colaterales y lugares
-- **Fuentes:** [[BOE_y_Gaceta_Rama_Paterna_1899_1943]], [[Gaceta_Casimiro_Montoya_Correos_1920]], [[Archivo_Municipal_Expediente_Margarita_2010]], [[Signaturas_Archivo_Municipal_Valladolid_y_FamilySearch]], [[Arbol_Manuscrito_Rama_Paterna_Ines]], [[Esquela_Francisco_Montoya_2008]], [[Esquela_Maria_Teresa_Gutierrez_2013]], [[Esquela_Concepcion_Rodriguez_Mayor_2022]], [[Censo_Banos_de_Cerrato_1955]], [[Censo_Tariego_de_Cerrato_1914]], [[Censos_Nicolas_Montoya_1899_1922]], [[Partidas_Tariego_San_Miguel_1843_1875]], [[Busquedas_Negativas_Palencia_Valladolid]], [[Directorio_Archivos_y_Fuentes]].
+- **Fuentes:** [[BOE_y_Gaceta_Rama_Paterna_1899_1943]], [[Gaceta_Casimiro_Montoya_Correos_1920]], [[Archivo_Municipal_Expediente_Margarita_2010]], [[Signaturas_Archivo_Municipal_Valladolid_y_FamilySearch]], [[Arbol_Manuscrito_Rama_Paterna_Ines]], [[Esquela_Francisco_Montoya_2008]], [[Esquela_Maria_Teresa_Gutierrez_2013]], [[Esquela_Concepcion_Rodriguez_Mayor_2022]], [[Archivos_Kyshtym_y_Rama_Egarmin]], [[Censo_Banos_de_Cerrato_1955]], [[Censo_Tariego_de_Cerrato_1914]], [[Censos_Nicolas_Montoya_1899_1922]], [[Partidas_Tariego_San_Miguel_1843_1875]], [[Busquedas_Negativas_Palencia_Valladolid]], [[Directorio_Archivos_y_Fuentes]].
 - **Colaterales añadidos (G2–G1 materna):** [[Jacinta_Montoya_de_Andres]], [[Julia_Montoya_de_Andres]], [[Margarita_Montoya_de_Andres]], [[Josefa_Montoya_de_Andres]], [[Pilar_Sanchez_Gonzalez]] (c.c. [[Blas_Modrono]] → [[Belen_Modrono_Sanchez]], [[Blas_Modrono_Sanchez]], [[Oscar_Modrono_Sanchez]], [[Pilar_Modrono_Sanchez]], [[Mario_Modrono_Sanchez]]), [[Prudencia_Sanchez_Gonzalez]], [[Tia_Obdulia_Medina_de_Rioseco]].
 - **Cónyuges con ficha propia:** [[Luis_Francisco_Rodriguez_Rivas]], [[Mariano_Gonzalez_de_Prada]], [[Jose_Luis_Gonzalez]], [[Concepcion_Esposa_de_Isidro]], [[Miguel_Angel_Pagola]], [[Jose_Angel_Santamaria_Suso]].
 - **Candidatos / colaterales por verificar:** [[Julio_Gutierrez_de_Prada]] *(posible hermano de Mª Teresa, 35%)*, [[Hermanos_Montoya_Sepultura_El_Carmen]], [[Casimiro_y_Felix_Montoya_Gutierrez]], [[Montoya_Tariego_1914_Otros]], [[Eugenio_Montoya_Calzado_y_Tariego_1937_1955]], [[Maria_Jesus_Montoya_Guaza]].
-- **Lugares:** [[Carbonero_el_Mayor_Segovia]], [[Valladolid_Capital]], [[Banos_y_Venta_de_Banos_Palencia]], [[Tariego_de_Cerrato_Palencia]], [[Cevico_de_la_Torre_Palencia]], [[Medina_de_Rioseco_Valladolid]], [[Tudela_Navarra]], [[Sant_Feliu_de_Llobregat_Barcelona]], [[Lumbrales_Salamanca]], [[Arroba_de_los_Montes_Ciudad_Real]], [[Viana_do_Bolo_Orense]], [[Villalpando_y_Cerecinos_Zamora]].
+- **Lugares:** [[Carbonero_el_Mayor_Segovia]], [[Valladolid_Capital]], [[Banos_y_Venta_de_Banos_Palencia]], [[Tariego_de_Cerrato_Palencia]], [[Cevico_de_la_Torre_Palencia]], [[Medina_de_Rioseco_Valladolid]], [[Tudela_Navarra]], [[Sant_Feliu_de_Llobregat_Barcelona]], [[Lumbrales_Salamanca]], [[Arroba_de_los_Montes_Ciudad_Real]], [[Viana_do_Bolo_Orense]], [[Villalpando_y_Cerecinos_Zamora]], [[Kyshtym_Cheliabinsk_Rusia]].
 
 ---
 

@@ -28,7 +28,7 @@ tags:
 ## Datos vitales y biográficos
 - **Nombre completo:** Anna Egarmina
 - **Nacimiento:** **6 de enero de 1990** *(testimonio directo de Jorge — `100%`)*
-- **Lugar de nacimiento:** **Kyshtym** (*Кыштым*), **Óblast de Cheliábinsk** (Rusia, región de los Urales, al sur de Ekaterimburgo) *(testimonio directo de Jorge el 30/12/2026 — `95%`; nota geográfica: Jorge recordaba el óblast en torno a Ekaterimburgo, y Kyshtym pertenece administrativamente al vecino Óblast de Cheliábinsk, a ~130 km de Ekaterimburgo)*
+- **Lugar de nacimiento:** **[[Kyshtym_Cheliabinsk_Rusia|Kyshtym]]** (*Кыштым*), **Óblast de Cheliábinsk** (Rusia, región de los Urales, al sur de Ekaterimburgo) *(testimonio directo de Jorge el 30/12/2026 — `95%`; nota geográfica: históricamente Kyshtym perteneció al Uyezd de Ekaterimburgo hasta 1919 y hoy pertenece al Óblast de Cheliábinsk)*
 - **Origen:** Ruso *(testimonio directo de Jorge — `100%`)*
 - **Matrimonio:** **7 de julio de 2023**, en el **Ayuntamiento de [[Valladolid_Capital|Valladolid]]**, con [[Jorge_Francisco_de_Benito_Montoya]] *(oficiado por el concejal Francisco Blanco; testigos: [[Luis_Francisco_Rodriguez_Rivas|Luis Francisco Rodríguez Rivas «Tito»]] y [[Ana_de_Benito_Montoya|Ana María de Benito Montoya]] — testimonio directo, `100%`)*
 
@@ -41,3 +41,5 @@ tags:
 
 ## Fuentes y evidencias
 - Testimonio directo de Jorge (29/12/2026 y 30/12/2026).
+- [[Archivos_Kyshtym_y_Rama_Egarmin]]
+- [[Kyshtym_Cheliabinsk_Rusia]]
