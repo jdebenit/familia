@@ -738,6 +738,7 @@
     order: initial;
     max-width: none;
     flex: 1 1 auto;
+    min-width: 0;
   }
 
   .tree-toolbar__filter-btn {
@@ -785,7 +786,10 @@
 @media (max-width: 768px) {
   .tree-floating-controls {
     bottom: max(0.75rem, env(safe-area-inset-bottom));
-    right: 0.75rem;
+    right: 0.65rem;
+    max-width: calc(100vw - 1.3rem);
+    padding: 0.25rem;
+    gap: 0.2rem;
   }
 
   .tree-inspector {
