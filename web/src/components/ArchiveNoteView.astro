@@ -27,15 +27,27 @@ const baseRama = note.rama ? normalizeRama(note.rama) : null;
 </nav>
 
 <header class="card archive-note__hero">
-  <div class="archive-note__badges">
-    <span class={`badge ${kindBadgeClass}`}>{kindLabel}</span>
-    {note.subtipo && <span class="badge">{note.subtipo}</span>}
-    {note.provincia && <span class="badge">{note.provincia}</span>}
-    {note.rama && baseRama && <span class={`badge badge--${baseRama}`}>{getRamaLabel(note.rama)}</span>}
-    {note.fiabilidad > 0 && <span class="badge badge--mono">{reliabilityPrefix} {note.fiabilidad}%</span>}
-    {note.fecha && <span class="badge badge--mono">{note.fecha}</span>}
+  <div class="archive-note__hero-top">
+    <div>
+      <div class="archive-note__badges">
+        <span class={`badge ${kindBadgeClass}`}>{kindLabel}</span>
+        {note.subtipo && <span class="badge">{note.subtipo}</span>}
+        {note.provincia && <span class="badge">{note.provincia}</span>}
+        {note.rama && baseRama && <span class={`badge badge--${baseRama}`}>{getRamaLabel(note.rama)}</span>}
+        {note.fiabilidad > 0 && <span class="badge badge--mono">{reliabilityPrefix} {note.fiabilidad}%</span>}
+        {note.fecha && <span class="badge badge--mono">{note.fecha}</span>}
+      </div>
+      <h1 class="archive-note__title">{note.title}</h1>
+    </div>
+    <button
+      type="button"
+      class="btn print-hide archive-note__print-btn"
+      onclick="window.print()"
+      title="Imprimir o guardar esta nota en PDF"
+    >
+      🖨 Imprimir
+    </button>
   </div>
-  <h1 class="archive-note__title">{note.title}</h1>
   {
     (note.archivo || note.signatura) && (
       <p class="archive-note__meta">
@@ -111,6 +123,18 @@ const baseRama = note.rama ? normalizeRama(note.rama) : null;
   .archive-note__hero {
     padding: 1.35rem 1.5rem;
     margin-bottom: 1.25rem;
+  }
+
+  .archive-note__hero-top {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: flex-start;
+    justify-content: space-between;
+    gap: 0.75rem;
+  }
+
+  .archive-note__print-btn {
+    flex-shrink: 0;
   }
 
   .archive-note__badges {

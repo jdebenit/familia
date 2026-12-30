@@ -6,11 +6,21 @@ const vault = getVaultData();
 ---
 
 <Layout title="Cronología Familiar Consolidada">
-  <header style="margin-bottom: 1.5rem;">
-    <h1 style="margin-bottom: 0.35rem;">Cronología Familiar (1843 – 2026)</h1>
-    <p style="margin: 0; color: var(--text-secondary);">
-      {vault.timeline.length} hitos extraídos directamente de <code>02_Cronologia_Consolidada.md</code>, con certeza documental y enlaces a cada ficha.
-    </p>
+  <header class="timeline-header">
+    <div>
+      <h1 style="margin-bottom: 0.35rem;">Cronología Familiar (1843 – 2026)</h1>
+      <p style="margin: 0; color: var(--text-secondary);">
+        {vault.timeline.length} hitos extraídos directamente de <code>02_Cronologia_Consolidada.md</code>, con certeza documental y enlaces a cada ficha.
+      </p>
+    </div>
+    <button
+      type="button"
+      class="btn print-hide"
+      onclick="window.print()"
+      title="Imprimir o guardar la cronología en PDF"
+    >
+      🖨 Imprimir cronología
+    </button>
   </header>
 
   <ol class="timeline">
@@ -45,6 +55,15 @@ const vault = getVaultData();
 </Layout>
 
 <style>
+  .timeline-header {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: flex-end;
+    justify-content: space-between;
+    gap: 0.85rem;
+    margin-bottom: 1.5rem;
+  }
+
   .timeline {
     list-style: none;
     padding: 0;

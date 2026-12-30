@@ -349,3 +349,115 @@ h4 {
     height: 40px;
   }
 }
+
+/* Clean archival print layout */
+@media print {
+  @page {
+    margin: 14mm 12mm;
+  }
+
+  :root,
+  [data-theme='dark'] {
+    --bg-page: #ffffff;
+    --bg-surface: #ffffff;
+    --bg-surface-alt: #f5f5f5;
+    --text-primary: #111111;
+    --text-secondary: #333333;
+    --text-muted: #555555;
+    --border-subtle: #d4d4d4;
+    --border-strong: #999999;
+    --accent-primary: #1b365d;
+    --shadow-sm: none;
+    --shadow-md: none;
+    --shadow-lg: none;
+  }
+
+  html,
+  body {
+    background: #ffffff !important;
+    color: #111111 !important;
+    font-size: 11pt;
+    line-height: 1.45;
+  }
+
+  .site-header,
+  .mobile-drawer,
+  .access-gate,
+  .breadcrumb,
+  .archive-note__breadcrumb,
+  .sheet-hero__actions,
+  .person-dir__filters,
+  .person-dir__actions,
+  .suggest-modal__backdrop,
+  .print-hide {
+    display: none !important;
+  }
+
+  .main-contained {
+    padding: 0 !important;
+    min-height: 0 !important;
+  }
+
+  .container {
+    max-width: 100% !important;
+    padding: 0 !important;
+  }
+
+  .card {
+    box-shadow: none !important;
+    border-color: #d0d0d0 !important;
+    background: #ffffff !important;
+  }
+
+  .sheet-grid {
+    display: block !important;
+  }
+
+  .sheet-article {
+    padding: 0.75rem 0 !important;
+    border: none !important;
+  }
+
+  .sheet-sidebar {
+    margin-top: 1rem;
+  }
+
+  .sidebar-card,
+  .callout,
+  .timeline__item,
+  .archive-note__panel {
+    break-inside: avoid;
+    page-break-inside: avoid;
+  }
+
+  h1,
+  h2,
+  h3 {
+    break-after: avoid;
+    page-break-after: avoid;
+  }
+
+  .prose table {
+    display: table !important;
+    overflow: visible !important;
+    white-space: normal !important;
+    width: 100% !important;
+  }
+
+  a {
+    color: #111111 !important;
+    text-decoration: none !important;
+  }
+
+  .wiki-link {
+    background: transparent !important;
+    padding: 0 !important;
+    font-weight: 600;
+  }
+
+  .badge {
+    border: 1px solid #bbbbbb !important;
+    background: #f5f5f5 !important;
+    color: #222222 !important;
+  }
+}
