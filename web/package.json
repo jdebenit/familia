@@ -4,6 +4,7 @@
   "version": "0.2.4",
   "private": true,
   "scripts": {
+    "validate:vault": "node scripts/validate-vault.mjs",
     "sync:adjuntos": "node scripts/sync-adjuntos.mjs",
     "predev": "node scripts/sync-adjuntos.mjs",
     "dev": "astro dev",

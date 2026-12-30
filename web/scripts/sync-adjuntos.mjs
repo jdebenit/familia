@@ -20,7 +20,7 @@ function copyRecursive(from, to) {
     if (entry.isDirectory()) {
       fs.mkdirSync(dstPath, { recursive: true });
       copyRecursive(srcPath, dstPath);
-    } else if (!entry.name.startsWith('.')) {
+    } else if (!entry.name.startsWith('.') && !entry.name.toLowerCase().endsWith('.md')) {
       fs.copyFileSync(srcPath, dstPath);
       count++;
     }

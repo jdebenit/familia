@@ -1,6 +1,7 @@
 import { useEffect, useMemo, useRef, useState } from 'react';
 import { Search, X, User, FileText, MapPin, Lightbulb } from 'lucide-react';
 import type { SearchItem } from '../lib/vault';
+import { normalizeSearchText } from '../lib/text';
 
 interface Props {
   items: SearchItem[];
@@ -22,14 +23,14 @@ export default function GlobalSearch({ items }: Props) {
   }, []);
 
   const results = useMemo(() => {
-    const q = query.trim().toLowerCase();
+    const q = normalizeSearchText(query.trim());
     if (!q) return [];
     return items
       .filter(
         (item) =>
-          item.title.toLowerCase().includes(q) ||
-          item.subtitle.toLowerCase().includes(q) ||
-          item.tags.some((t) => t.toLowerCase().includes(q))
+          normalizeSearchText(item.title).includes(q) ||
+          normalizeSearchText(item.subtitle).includes(q) ||
+          item.tags.some((t) => normalizeSearchText(t).includes(q))
       )
       .slice(0, 12);
   }, [query, items]);
@@ -61,21 +62,13 @@ export default function GlobalSearch({ items }: Props) {
         />
         <input
           type="search"
+          className="global-search__input"
           value={query}
           placeholder="Buscar en toda la bóveda…"
           onFocus={() => setOpen(true)}
           onChange={(e) => {
             setQuery(e.target.value);
             setOpen(true);
-          }}
-          style={{
-            width: '100%',
-            padding: '0.4rem 1.7rem 0.4rem 2rem',
-            borderRadius: '9999px',
-            border: '1px solid var(--border-strong)',
-            background: 'var(--bg-page)',
-            color: 'var(--text-primary)',
-            fontSize: '0.83rem',
           }}
         />
         {query && (

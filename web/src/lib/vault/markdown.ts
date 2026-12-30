@@ -128,7 +128,7 @@ export function extractSubtitle(
 
 export function extractAllWikiLinks(text: string): string[] {
   const matches = [...text.matchAll(/\[\[([^\]|#]+)(?:#[^\]|]+)?(?:\|[^\]]+)?\]\]/g)];
-  return [...new Set(matches.map((m) => m[1].trim()))];
+  return [...new Set(matches.map((m) => m[1].replace(/\\+$/, '').trim()))];
 }
 
 export function renderObsidianMarkdown(markdown: string, linkMap: Map<string, LinkEntry>): string {
@@ -137,7 +137,7 @@ export function renderObsidianMarkdown(markdown: string, linkMap: Map<string, Li
   const withLinks = withoutH1.replace(
     /\[\[([^\]|#]+)(?:#([^\]|]+))?(?:\|([^\]]+))?\]\]/g,
     (_, rawTarget: string, _anchor: string, rawLabel: string) => {
-      const target = rawTarget.trim();
+      const target = rawTarget.replace(/\\+$/, '').trim();
       const entry = linkMap.get(target);
       const label = rawLabel ? rawLabel.trim() : entry?.title || target.replace(/_/g, ' ');
       if (entry) {
@@ -179,7 +179,7 @@ export function parseTimeline(
     const withLinks = cell.replace(
       /\[\[([^\]|#]+)(?:#[^\]|]+)?(?:\|([^\]]+))?\]\]/g,
       (_, rawTarget: string, rawLabel: string) => {
-        const target = rawTarget.trim();
+        const target = rawTarget.replace(/\\+$/, '').trim();
         const entry = linkMap.get(target);
         const label = rawLabel ? rawLabel.trim() : entry?.title || target.replace(/_/g, ' ');
         if (entry) {

@@ -3,6 +3,7 @@ import { Search, GitBranch } from 'lucide-react';
 import type { TreePersonDTO } from '../lib/treeLayout';
 import { withBase } from '../lib/url';
 import { getRamaLabel, getReliabilityTone, normalizeRama } from '../lib/personMeta';
+import { normalizeSearchText } from '../lib/text';
 import './PersonDirectory.css';
 
 interface Props {
@@ -24,7 +25,7 @@ export default function PersonDirectory({ persons }: Props) {
   }, [persons]);
 
   const filtered = useMemo(() => {
-    const q = query.trim().toLowerCase();
+    const q = normalizeSearchText(query.trim());
     return persons.filter((p) => {
       if (rama !== 'todas' && normalizeRama(p.rama) !== rama) return false;
       if (gen !== 'todas') {
@@ -32,7 +33,7 @@ export default function PersonDirectory({ persons }: Props) {
         if (gKey !== gen) return false;
       }
       if (q) {
-        const hay = `${p.title} ${p.subtitle} ${p.lifespan} ${p.tags.join(' ')}`.toLowerCase();
+        const hay = normalizeSearchText(`${p.title} ${p.subtitle} ${p.lifespan} ${p.tags.join(' ')}`);
         if (!hay.includes(q)) return false;
       }
       return true;

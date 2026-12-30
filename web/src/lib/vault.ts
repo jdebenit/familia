@@ -55,7 +55,8 @@ function walkMarkdownFiles(dir: string): string[] {
 let cachedVault: VaultData | null = null;
 
 export function getVaultData(): VaultData {
-  if (cachedVault) return cachedVault;
+  const isDev = Boolean(typeof import.meta !== 'undefined' && import.meta.env && import.meta.env.DEV);
+  if (!isDev && cachedVault) return cachedVault;
 
   const personFiles = walkMarkdownFiles(path.join(VAULT_ROOT, 'Personas'));
   const fuenteFiles = walkMarkdownFiles(path.join(VAULT_ROOT, 'Fuentes'));
@@ -328,7 +329,7 @@ export function getVaultData(): VaultData {
     (a, b) => a - b
   );
 
-  cachedVault = {
+  const result: VaultData = {
     persons,
     personsById,
     fuentes,
@@ -346,7 +347,11 @@ export function getVaultData(): VaultData {
     },
   };
 
-  return cachedVault;
+  if (!isDev) {
+    cachedVault = result;
+  }
+
+  return result;
 }
 
 export function buildTreePersonDTOs(vault: VaultData, includeLinks = true) {

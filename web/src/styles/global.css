@@ -310,6 +310,21 @@ h4 {
   height: 34px;
 }
 
+.global-search__input {
+  width: 100%;
+  padding: 0.4rem 1.7rem 0.4rem 2rem;
+  border-radius: 9999px;
+  border: 1px solid var(--border-strong);
+  background: var(--bg-page);
+  color: var(--text-primary);
+  font-size: 0.83rem;
+}
+
+.global-search__input:focus {
+  outline: 2px solid color-mix(in srgb, var(--accent-primary) 35%, transparent);
+  border-color: var(--accent-primary);
+}
+
 @media (max-width: 768px) {
   .container {
     padding: 0 0.85rem;
@@ -319,6 +334,9 @@ h4 {
   }
   .prose h2 {
     font-size: 1.2rem;
+  }
+  .global-search__input {
+    font-size: 16px;
   }
 }
 

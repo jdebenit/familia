@@ -1,5 +1,6 @@
 import { useCallback, useEffect, useMemo, useRef, useState } from 'react';
 import { computeTreeLayout, type TreePersonDTO } from '../lib/treeLayout';
+import { normalizeSearchText } from '../lib/text';
 import TreeToolbar from './tree/TreeToolbar';
 import TreeNodeCard from './tree/TreeNodeCard';
 import TreeInspector from './tree/TreeInspector';
@@ -117,14 +118,14 @@ export default function FamilyTreeExplorer({ persons, initialFocusId = TITULAR_I
   }, [mode, focusId, ramaFilter, ancestorsOnTop]);
 
   const searchResults = useMemo(() => {
-    const q = searchQuery.trim().toLowerCase();
+    const q = normalizeSearchText(searchQuery.trim());
     if (!q) return [];
     return persons
       .filter(
         (p) =>
-          p.title.toLowerCase().includes(q) ||
-          p.subtitle.toLowerCase().includes(q) ||
-          p.tags.some((t) => t.toLowerCase().includes(q))
+          normalizeSearchText(p.title).includes(q) ||
+          normalizeSearchText(p.subtitle).includes(q) ||
+          p.tags.some((t) => normalizeSearchText(t).includes(q))
       )
       .slice(0, 10);
   }, [searchQuery, persons]);

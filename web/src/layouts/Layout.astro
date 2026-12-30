@@ -4,6 +4,7 @@ import AccessGate from '../components/AccessGate.astro';
 import Navbar from '../components/Navbar.astro';
 import { getVaultData } from '../lib/vault';
 import { ACCESS_EXPECTED_HASH, ACCESS_STORAGE_KEY } from '../lib/accessConfig';
+import { withBase } from '../lib/url';
 
 interface Props {
   title: string;
@@ -23,6 +24,8 @@ const currentPath = Astro.url.pathname;
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <meta name="robots" content="noindex, nofollow" />
     <meta name="description" content={description} />
+    <link rel="icon" type="image/svg+xml" href={withBase('/favicon.svg')} />
+    <link rel="apple-touch-icon" href={withBase('/favicon.svg')} />
     <title>{title} · Genealogía De Benito Montoya</title>
     <script is:inline define:vars={{ ACCESS_STORAGE_KEY, ACCESS_EXPECTED_HASH }}>
       (function () {
