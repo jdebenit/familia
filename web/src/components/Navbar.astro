@@ -15,11 +15,12 @@ const { totalPersons, searchIndex, currentPath } = Astro.props;
 
 const homeHref = withBase('/');
 const navLinks = [
-  { label: 'Árbol Interactivo', href: homeHref },
+  { label: 'Árbol', href: homeHref },
   { label: `Personas (${totalPersons})`, href: withBase('/personas/') },
   { label: 'Mapa', href: withBase('/mapa/') },
   { label: 'Cronología', href: withBase('/cronologia/') },
-  { label: 'Archivo y Fuentes', href: withBase('/archivo/') },
+  { label: 'Archivo', href: withBase('/archivo/') },
+  { label: 'Investigación', href: withBase('/investigacion/') },
 ];
 
 const isActive = (href: string) => {

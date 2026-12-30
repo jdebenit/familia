@@ -1,0 +1,351 @@
+---
+import Layout from '../layouts/Layout.astro';
+import { getVaultData, type PersonRecord } from '../lib/vault';
+import { withBase } from '../lib/url';
+import { getRamaLabel, normalizeRama } from '../lib/personMeta';
+
+const vault = getVaultData();
+const TITULAR_ID = 'Jorge_Francisco_de_Benito_Montoya';
+
+// Walk direct ancestors from titular (G1..G5)
+const directAncestorsByGen: Record<number, { person: PersonRecord; isHyp: boolean }[]> = {
+  1: [],
+  2: [],
+  3: [],
+  4: [],
+  5: [],
+};
+const seenAncestors = new Set<string>();
+
+function walkAncestors(personId: string, depth: number, pathIsHyp: boolean) {
+  if (depth > 5) return;
+  const p = vault.personsById[personId];
+  if (!p) return;
+  for (const parentRel of p.parents) {
+    const parent = vault.personsById[parentRel.targetId];
+    if (!parent) continue;
+    const isHyp = pathIsHyp || parentRel.isHypothesis || parent.fiabilidadVinculo < 75;
+    if (!seenAncestors.has(parent.id)) {
+      seenAncestors.add(parent.id);
+      if (directAncestorsByGen[depth]) {
+        directAncestorsByGen[depth].push({ person: parent, isHyp });
+      }
+      walkAncestors(parent.id, depth + 1, isHyp);
+    }
+  }
+}
+
+walkAncestors(TITULAR_ID, 1, false);
+
+const genStats = [1, 2, 3, 4, 5].map((gen) => {
+  const expected = Math.pow(2, gen);
+  const found = directAncestorsByGen[gen];
+  const confirmed = found.filter((x) => !x.isHyp).length;
+  const hypothesis = found.filter((x) => x.isHyp).length;
+  const missing = Math.max(0, expected - found.length);
+  const pctConfirmed = Math.round((confirmed / expected) * 100);
+  const pctTotal = Math.round((found.length / expected) * 100);
+  const labels: Record<number, string> = {
+    1: 'G1 · Padres',
+    2: 'G2 · Abuelos',
+    3: 'G3 · Bisabuelos',
+    4: 'G4 · Tatarabuelos',
+    5: 'G5 · Trastatarabuelos',
+  };
+  return { gen, label: labels[gen], expected, found: found.length, confirmed, hypothesis, missing, pctConfirmed, pctTotal };
+});
+
+const totalWithBirth = vault.persons.filter((p) => Boolean(p.fechaNacimiento)).length;
+const totalWithPhoto = vault.persons.filter((p) => Boolean(p.fotoUrl)).length;
+const totalWithPdf = vault.persons.filter((p) => p.attachments.length > 0).length;
+const openHypotheses = vault.persons
+  .filter((p) => p.fiabilidadVinculo < 75 || /hipotesis|candidato/i.test(p.estadoEvidencia))
+  .sort((a, b) => (a.generacion ?? 99) - (b.generacion ?? 99) || b.fiabilidadVinculo - a.fiabilidadVinculo);
+
+const directMissingBirth = [1, 2, 3, 4, 5]
+  .flatMap((g) => directAncestorsByGen[g].map((x) => ({ ...x, gen: g })))
+  .filter((x) => !x.person.fechaNacimiento || !x.person.lugarNacimiento);
+---
+
+<Layout title="Panel de Investigación y Pendientes">
+  <header class="inv-header">
+    <div>
+      <h1>Panel de Investigación y Pendientes</h1>
+      <p>
+        Progreso del árbol directo (G1–G5), hipótesis abiertas y tablero priorizado sincronizado desde <code>07_Tablero_Tareas_Investigacion.md</code>.
+      </p>
+    </div>
+    <button
+      type="button"
+      class="btn print-hide"
+      onclick="window.print()"
+      title="Imprimir o guardar el panel de investigación en PDF"
+    >
+      🖨 Imprimir plan
+    </button>
+  </header>
+
+  <section class="inv-kpis" aria-label="Resumen numérico">
+    <div class="card inv-kpi">
+      <span class="inv-kpi__num">{vault.stats.totalPersons}</span>
+      <span class="inv-kpi__label">Personas en bóveda</span>
+    </div>
+    <div class="card inv-kpi">
+      <span class="inv-kpi__num">{totalWithBirth}/{vault.stats.totalPersons}</span>
+      <span class="inv-kpi__label">Con fecha de nacimiento</span>
+    </div>
+    <div class="card inv-kpi">
+      <span class="inv-kpi__num">{vault.stats.totalFuentes}</span>
+      <span class="inv-kpi__label">Fuentes documentales</span>
+    </div>
+    <div class="card inv-kpi">
+      <span class="inv-kpi__num">{openHypotheses.length}</span>
+      <span class="inv-kpi__label">Hipótesis / candidatos</span>
+    </div>
+    <div class="card inv-kpi">
+      <span class="inv-kpi__num">{totalWithPdf}</span>
+      <span class="inv-kpi__label">Fichas con PDF oficial</span>
+    </div>
+    <div class="card inv-kpi">
+      <span class="inv-kpi__num">{totalWithPhoto}</span>
+      <span class="inv-kpi__label">Fichas con fotografía</span>
+    </div>
+  </section>
+
+  <section class="card inv-section">
+    <h2>Completitud de ancestros directos (G1 – G5)</h2>
+    <div class="inv-bars">
+      {
+        genStats.map((g) => (
+          <div class="inv-bar-row">
+            <div class="inv-bar-row__top">
+              <strong>{g.label}</strong>
+              <span class="inv-bar-row__meta">
+                <strong>{g.confirmed}</strong> confirmados
+                {g.hypothesis > 0 && <> · <span class="text-hyp">{g.hypothesis} hipótesis</span></>}
+                {g.missing > 0 && <> · <span class="text-muted">{g.missing} pendientes</span></>}
+                {' '}de {g.expected} ({g.pctTotal}%)
+              </span>
+            </div>
+            <div class="inv-progress" role="progressbar" aria-valuenow={g.pctTotal} aria-valuemin={0} aria-valuemax={100}>
+              <div class="inv-progress__confirmed" style={`width: ${g.pctConfirmed}%`} />
+              <div
+                class="inv-progress__hyp"
+                style={`width: ${Math.max(0, g.pctTotal - g.pctConfirmed)}%`}
+              />
+            </div>
+          </div>
+        ))
+      }
+    </div>
+  </section>
+
+  <div class="inv-two-col">
+    <section class="card inv-section">
+      <h2>Hipótesis y candidatos abiertos ({openHypotheses.length})</h2>
+      <ul class="inv-list">
+        {
+          openHypotheses.map((p) => (
+            <li>
+              <a href={withBase(`/persona/${p.slug}/`)} class="inv-list__name">
+                {p.shortName}
+              </a>
+              <span class="inv-list__badges">
+                <span class={`badge badge--${normalizeRama(p.rama)}`}>{getRamaLabel(p.rama)}</span>
+                <span class="badge badge--mono">{p.generacion !== null ? `G${p.generacion}` : 'Cand.'}</span>
+                <span class="badge badge--mono badge--rel-med">{p.fiabilidadVinculo}%</span>
+              </span>
+            </li>
+          ))
+        }
+      </ul>
+    </section>
+
+    <section class="card inv-section">
+      <h2>Ancestros directos con fecha o lugar pendiente ({directMissingBirth.length})</h2>
+      <ul class="inv-list">
+        {
+          directMissingBirth.slice(0, 18).map(({ person: p, gen }) => (
+            <li>
+              <a href={withBase(`/persona/${p.slug}/`)} class="inv-list__name">
+                {p.shortName}
+              </a>
+              <span class="inv-list__badges">
+                <span class="badge badge--mono">G{gen}</span>
+                {!p.fechaNacimiento && <span class="badge">Sin fecha nac.</span>}
+                {!p.lugarNacimiento && <span class="badge">Sin lugar nac.</span>}
+              </span>
+            </li>
+          ))
+        }
+      </ul>
+      {
+        directMissingBirth.length > 18 && (
+          <p class="inv-more">… y {directMissingBirth.length - 18} ancestros más en G4–G5.</p>
+        )
+      }
+    </section>
+  </div>
+
+  <article class="card inv-section inv-board">
+    <div class="prose" set:html={vault.researchBoardHtml} />
+  </article>
+</Layout>
+
+<style>
+  .inv-header {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: flex-end;
+    justify-content: space-between;
+    gap: 0.85rem;
+    margin-bottom: 1.5rem;
+  }
+
+  .inv-header h1 {
+    margin-bottom: 0.35rem;
+  }
+
+  .inv-header p {
+    margin: 0;
+    color: var(--text-secondary);
+  }
+
+  .inv-kpis {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+    gap: 0.75rem;
+    margin-bottom: 1.25rem;
+  }
+
+  .inv-kpi {
+    padding: 0.9rem 1rem;
+    display: flex;
+    flex-direction: column;
+    gap: 0.2rem;
+  }
+
+  .inv-kpi__num {
+    font-family: var(--font-mono);
+    font-size: 1.45rem;
+    font-weight: 700;
+    color: var(--accent-primary);
+  }
+
+  .inv-kpi__label {
+    font-size: 0.8rem;
+    color: var(--text-secondary);
+  }
+
+  .inv-section {
+    padding: 1.25rem 1.4rem;
+    margin-bottom: 1.25rem;
+  }
+
+  .inv-section h2 {
+    font-size: 1.2rem;
+    margin: 0 0 0.9rem;
+    padding-bottom: 0.35rem;
+    border-bottom: 1px solid var(--border-subtle);
+  }
+
+  .inv-bars {
+    display: flex;
+    flex-direction: column;
+    gap: 0.85rem;
+  }
+
+  .inv-bar-row__top {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    gap: 0.4rem;
+    font-size: 0.88rem;
+    margin-bottom: 0.35rem;
+  }
+
+  .inv-bar-row__meta {
+    font-size: 0.82rem;
+    color: var(--text-secondary);
+  }
+
+  .text-hyp {
+    color: var(--rel-med);
+    font-weight: 600;
+  }
+
+  .text-muted {
+    color: var(--text-muted);
+  }
+
+  .inv-progress {
+    height: 11px;
+    border-radius: var(--radius-pill);
+    background: var(--bg-surface-alt);
+    overflow: hidden;
+    display: flex;
+  }
+
+  .inv-progress__confirmed {
+    background: var(--rel-high);
+    height: 100%;
+  }
+
+  .inv-progress__hyp {
+    background: var(--rel-med);
+    height: 100%;
+  }
+
+  .inv-two-col {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 1.25rem;
+  }
+
+  .inv-list {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 0.45rem;
+  }
+
+  .inv-list li {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 0.45rem;
+    padding: 0.42rem 0.6rem;
+    border-radius: var(--radius-sm);
+    background: var(--bg-page);
+    border: 1px solid var(--border-subtle);
+  }
+
+  .inv-list__name {
+    font-weight: 600;
+    font-size: 0.86rem;
+  }
+
+  .inv-list__badges {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.3rem;
+  }
+
+  .inv-more {
+    margin: 0.7rem 0 0;
+    font-size: 0.82rem;
+    color: var(--text-muted);
+  }
+
+  @media (max-width: 900px) {
+    .inv-two-col {
+      grid-template-columns: minmax(0, 1fr);
+    }
+    .inv-section {
+      padding: 1rem;
+    }
+  }
+</style>

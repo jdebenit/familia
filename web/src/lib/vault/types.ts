@@ -126,6 +126,7 @@ export interface VaultData {
   pistas: VaultNote[];
   notesById: Record<string, VaultNote>;
   timeline: TimelineEvent[];
+  researchBoardHtml: string;
   searchIndex: SearchItem[];
   stats: {
     totalPersons: number;

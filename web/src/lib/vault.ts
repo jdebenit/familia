@@ -289,6 +289,11 @@ export function getVaultData(): VaultData {
 
   const timeline = parseTimeline(VAULT_ROOT, linkMap, validPersonIds);
 
+  const boardFile = path.join(VAULT_ROOT, '07_Tablero_Tareas_Investigacion.md');
+  const researchBoardHtml = fs.existsSync(boardFile)
+    ? renderObsidianMarkdown(matter(fs.readFileSync(boardFile, 'utf8')).content, linkMap)
+    : '';
+
   const searchIndex: SearchItem[] = [
     ...persons.map((p) => ({
       id: p.id,
@@ -340,6 +345,7 @@ export function getVaultData(): VaultData {
     pistas,
     notesById,
     timeline,
+    researchBoardHtml,
     searchIndex,
     stats: {
       totalPersons: persons.length,
