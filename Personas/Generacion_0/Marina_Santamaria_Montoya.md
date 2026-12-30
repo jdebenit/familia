@@ -21,14 +21,14 @@ tags:
 
 # Marina Santamaría Montoya
 
-> **Fiabilidad de datos:** `98%` (testimonio familiar directo (J. F. de Benito Montoya) + citada en esquela de su abuelo Francisco de 2008)  
+> **Fiabilidad de datos:** `100%` (testimonio familiar directo de J. F. de Benito Montoya + esquela de su abuelo Francisco de 2008 + prensa de Navarra de 2026)  
 > **Fiabilidad del vínculo en el árbol:** `100%` (prima hermana materna de Jorge)
 
 ## Datos vitales y biográficos
 - **Nombre completo:** Marina Santamaría Montoya
 - **Nacimiento:** **1 de enero de 1992**, en **[[Tudela_Navarra|Tudela (Navarra)]]** *(testimonio familiar directo (J. F. de Benito Montoya, `30/12/2026`) — `100%`)*
 - **Orden de nacimiento:** Hija menor de [[Maria_del_Carmen_Montoya_Sanchez]] y [[Jose_Angel_Santamaria_Suso]] (`100%`).
-- **Profesión:** **Médica especialista en Medicina Familiar y Comunitaria** (Atención Primaria en Navarra, con actividad formativa/divulgativa vinculada también a Zaragoza) *(verificado en fuentes sanitarias y prensa de Navarra — `98%`)*.
+- **Profesión:** **Médica de Atención Primaria / SUE en Navarra** *(documentado en prensa de Navarra, `02/05/2026` — `100%`)*.
 
 ## Relaciones familiares
 - **Padre:** [[Jose_Angel_Santamaria_Suso]] (`100%`)
@@ -36,6 +36,24 @@ tags:
 - **Hermana:** [[Laura_Santamaria_Montoya]] (`100%`)
 - **Abuelos maternos:** [[Francisco_Montoya_de_Andres]] y [[Marciana_Sanchez_Gonzalez]] (`100%`)
 
+## Referencias en prensa
+
+### 2 de mayo de 2026 — Diario de Navarra
+
+Marina Santamaría Montoya figura como firmante número **259** de una carta abierta suscrita por 296 médicos de Atención Primaria y del Servicio de Urgencias Extrahospitalarias (SUE), dirigida al consejero de Salud de Navarra.
+
+El escrito denuncia la saturación del sistema sanitario, el deterioro de las condiciones laborales y la sobrecarga asistencial de los profesionales médicos, reivindicando mejoras en la sanidad pública navarra.
+
+- **Medio:** Diario de Navarra.
+- **Fecha:** 02/05/2026.
+- **Sección:** Opinión.
+- **Título:** Carta abierta de 296 médicos de Atención Primaria-SUE al consejero de Salud de Navarra.
+- **Participación:** Firmante número 259 de 296.
+- **Ámbito:** Profesional y reivindicativo sanitario.
+- **Fuente:** [Diario de Navarra — Artículo original](https://www.diariodenavarra.es/contenidos/opinion/2026/05/02/carta-abierta-296-medicos-atencion-primaria-sue-consejero-salud-navarra.html).
+- **Fiabilidad documental:** Alta. Coincidencia de nombre completo, profesión y ámbito geográfico.
+
 ## Fuentes y evidencias
+- [Diario de Navarra (02/05/2026)](https://www.diariodenavarra.es/contenidos/opinion/2026/05/02/carta-abierta-296-medicos-atencion-primaria-sue-consejero-salud-navarra.html) — Carta abierta de 296 médicos de Atención Primaria-SUE al consejero de Salud de Navarra (firmante n.º 259).
 - [[Esquela_Francisco_Montoya_2008]] (citada como nieta «Marina»).
 - Testimonio familiar directo (J. F. de Benito Montoya, 29/12/2026 y 30/12/2026).
