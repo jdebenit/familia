@@ -5,13 +5,23 @@ rama: paterna | materna | politica | colateral
 fiabilidad_datos: 0
 fiabilidad_vinculo: 0
 estado_evidencia: confirmado | documentado | testimonio-familiar | hipotesis | candidato
-fecha_nacimiento: ""
+vivo: false
+resumen: "" # Opcional: subtítulo breve para el árbol (profesión u oficio)
+fecha_nacimiento: "" # ISO (YYYY-MM-DD) o aproximada ("ca. 1890")
 lugar_nacimiento: ""
 fecha_defuncion: ""
 lugar_defuncion: ""
 foto: ""
 foto_verificada: false
 foto_fuente: ""
+# Opcional: si se rellena, la web usa estas relaciones directamente en el árbol
+# en lugar de deducirlas del texto libre de "Relaciones familiares".
+# Acepta IDs simples ("Nombre_Apellido") u objetos { id, fiabilidad, hipotesis }.
+relaciones:
+  padres: []
+  conyuges: []
+  hijos: []
+  hermanos: []
 ultima_actualizacion: {{date:YYYY-MM-DD}}
 tags:
   - persona

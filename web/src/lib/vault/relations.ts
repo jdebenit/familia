@@ -22,8 +22,11 @@ export function detectIsLiving(
   title: string,
   gen: number | null,
   fechaDefRaw: string,
-  tags: string[]
+  tags: string[],
+  yamlVivo?: unknown
 ): boolean {
+  if (typeof yamlVivo === 'boolean') return yamlVivo;
+
   const vitalSection = content.split(/##\s+Relaciones familiares/i)[0];
   const hasDefBullet =
     /^-\s+\*\*(?:Defunción|Fallecimiento|Entierro|Sepultura|Registro funerario)[^:]*:\*\*\s*(?!desconocid|pendiente|viva|vivo)/im.test(
@@ -144,6 +147,89 @@ export function parseRelationsSection(
   }
 
   return { parents, spouses, children, siblings };
+}
+
+function normalizeYamlPersonId(raw: string): string {
+  const trimmed = raw.trim();
+  const wiki = trimmed.match(/^\[\[([^\]|#]+)(?:#[^\]|]+)?(?:\|[^\]]+)?\]\]$/);
+  return (wiki ? wiki[1] : trimmed).trim();
+}
+
+function parseYamlRelationList(
+  entries: unknown,
+  validPersonIds: Set<string>,
+  defaultConfidence: number
+): RelationLink[] {
+  if (!Array.isArray(entries)) return [];
+  const results: RelationLink[] = [];
+
+  for (const entry of entries) {
+    let rawId = '';
+    let confidence = defaultConfidence;
+    let explicitHyp: boolean | undefined;
+
+    if (typeof entry === 'string') {
+      rawId = entry;
+    } else if (entry && typeof entry === 'object') {
+      const obj = entry as Record<string, unknown>;
+      rawId = String(obj.id ?? obj.persona ?? obj.targetId ?? '');
+      const rawConf = obj.fiabilidad ?? obj.confidence;
+      if (rawConf !== undefined && rawConf !== '' && !Number.isNaN(Number(rawConf))) {
+        confidence = Math.max(0, Math.min(100, Number(rawConf)));
+      }
+      if (typeof obj.hipotesis === 'boolean') explicitHyp = obj.hipotesis;
+      else if (typeof obj.isHypothesis === 'boolean') explicitHyp = obj.isHypothesis;
+    }
+
+    const id = normalizeYamlPersonId(rawId);
+    if (!id || !validPersonIds.has(id)) continue;
+
+    const isHypothesis = explicitHyp ?? confidence < 75;
+    const existing = results.find((x) => x.targetId === id);
+    if (!existing) {
+      results.push({ targetId: id, confidence, isHypothesis });
+    } else if (confidence > existing.confidence) {
+      existing.confidence = confidence;
+      existing.isHypothesis = existing.isHypothesis && isHypothesis;
+    }
+  }
+
+  return results;
+}
+
+/**
+ * Resolves family relations with priority for structured YAML `relaciones:`
+ * (padres, conyuges, hijos, hermanos). Falls back to parsing the Markdown
+ * `## Relaciones familiares` section when YAML `relaciones` is omitted or empty.
+ */
+export function resolvePersonRelations(
+  rawRelaciones: unknown,
+  body: string,
+  validPersonIds: Set<string>,
+  defaultConfidence: number
+): {
+  parents: RelationLink[];
+  spouses: RelationLink[];
+  children: RelationLink[];
+  siblings: RelationLink[];
+} {
+  if (rawRelaciones && typeof rawRelaciones === 'object' && !Array.isArray(rawRelaciones)) {
+    const rel = rawRelaciones as Record<string, unknown>;
+    const parents = parseYamlRelationList(rel.padres ?? rel.parents, validPersonIds, defaultConfidence);
+    const spouses = parseYamlRelationList(
+      rel.conyuges ?? rel.cónyuges ?? rel.spouses,
+      validPersonIds,
+      defaultConfidence
+    );
+    const children = parseYamlRelationList(rel.hijos ?? rel.children, validPersonIds, defaultConfidence);
+    const siblings = parseYamlRelationList(rel.hermanos ?? rel.siblings, validPersonIds, defaultConfidence);
+
+    if (parents.length + spouses.length + children.length + siblings.length > 0) {
+      return { parents, spouses, children, siblings };
+    }
+  }
+
+  return parseRelationsSection(body, validPersonIds, defaultConfidence);
 }
 
 export function symmetrizeRelations(

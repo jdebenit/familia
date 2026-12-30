@@ -88,11 +88,15 @@ export function buildLifespan(
 
   const yNac = extractYearFromText(nac);
   const yDef = extractYearFromText(def);
+  const nacApprox = /^(?:ca\.|hacia\b)/i.test(nac);
+  const defApprox = /^(?:ca\.|hacia\b)/i.test(def);
+  const yNacLabel = yNac ? (nacApprox ? `ca. ${yNac}` : yNac) : '';
+  const yDefLabel = yDef ? (defApprox ? `ca. ${yDef}` : yDef) : '';
 
   let lifespan = '';
-  if (yNac && yDef) lifespan = `${yNac} – ${yDef}`;
-  else if (yNac) lifespan = `n. ${yNac}`;
-  else if (yDef) lifespan = `f. ${yDef}`;
+  if (yNacLabel && yDefLabel) lifespan = `${yNacLabel} – ${yDefLabel}`;
+  else if (yNacLabel) lifespan = nacApprox ? yNacLabel : `n. ${yNacLabel}`;
+  else if (yDefLabel) lifespan = defApprox ? `f. ${yDefLabel}` : `f. ${yDefLabel}`;
   else {
     const caMatch = body.match(/(?:ca\.|hacia|baut\.)\s*(1[789]\d{2}(?:[–\/]\d{2,4})?)/i);
     if (caMatch) lifespan = caMatch[0];
@@ -101,7 +105,16 @@ export function buildLifespan(
   return { lifespan, nacText: nac, defText: def };
 }
 
-export function extractSubtitle(body: string, lugarNac: string, lugarDef: string): string {
+export function extractSubtitle(
+  body: string,
+  lugarNac: string,
+  lugarDef: string,
+  yamlSubtitle?: string
+): string {
+  const cleanYaml = (yamlSubtitle || '').trim();
+  if (cleanYaml.length > 0) {
+    return cleanYaml.length > 72 ? cleanYaml.slice(0, 69) + '…' : cleanYaml;
+  }
   const prof = extractBodyField(body, /^-\s+\*\*(?:Profesión|Oficio|Trayectoria|Cargo)[^:]*:\*\*\s*(.+)$/im);
   if (prof && prof.length > 2) {
     return prof.length > 72 ? prof.slice(0, 69) + '…' : prof;

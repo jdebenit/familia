@@ -22,7 +22,7 @@ import {
   toSlug,
 } from './vault/markdown';
 import { extractExternalLinks, parseAttachments, resolveVerifiedPhoto } from './vault/media';
-import { detectIsLiving, parseRelationsSection, symmetrizeRelations } from './vault/relations';
+import { detectIsLiving, resolvePersonRelations, symmetrizeRelations } from './vault/relations';
 
 export type {
   AttachmentItem,
@@ -123,8 +123,13 @@ export function getVaultData(): VaultData {
     const lugarDef = String(d.lugar_defuncion || '').trim();
 
     const { lifespan, nacText, defText } = buildLifespan(fechaNacRaw, fechaDefRaw, item.content);
-    const isLiving = detectIsLiving(item.content, item.title, gen, fechaDefRaw, tags);
-    const rels = parseRelationsSection(item.content, validPersonIds, fiabVinculo || 85);
+    const isLiving = detectIsLiving(item.content, item.title, gen, fechaDefRaw, tags, d.vivo);
+    const rels = resolvePersonRelations(d.relaciones, item.content, validPersonIds, fiabVinculo || 85);
+    const yamlSubtitle = typeof d.resumen === 'string' && d.resumen.trim()
+      ? d.resumen
+      : typeof d.profesion === 'string'
+        ? d.profesion
+        : undefined;
 
     const allLinks = extractAllWikiLinks(item.content);
     const photoInfo = resolveVerifiedPhoto(VAULT_ROOT, item.id, d);
@@ -147,7 +152,7 @@ export function getVaultData(): VaultData {
       fechaDefuncion: defText,
       lugarDefuncion: lugarDef,
       lifespan,
-      subtitle: extractSubtitle(item.content, lugarNac, lugarDef),
+      subtitle: extractSubtitle(item.content, lugarNac, lugarDef, yamlSubtitle),
       isLiving,
       fotoUrl: photoInfo.fotoUrl,
       fotoFuente: photoInfo.fotoFuente,
