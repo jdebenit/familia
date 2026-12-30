@@ -11,6 +11,12 @@ url: ""
 ultima_actualizacion: {{date:YYYY-MM-DD}}
 tags:
   - fuente
+adjuntos:
+  # - titulo: "Descripción del documento"
+  #   archivo: "Adjuntos/Fuentes/Nombre_Archivo.pdf"
+  #   pagina: 1
+  #   personas:
+  #     - ID_Persona
 ---
 
 # Fuente: {{title}}

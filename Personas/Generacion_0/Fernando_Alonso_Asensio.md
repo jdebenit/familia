@@ -1,0 +1,36 @@
+---
+tipo: persona
+generacion: 0
+rama: paterna-politica
+fiabilidad_datos: 95
+fiabilidad_vinculo: 100
+estado_evidencia: confirmado
+fecha_nacimiento: 1978-03-17
+lugar_nacimiento: ""
+fecha_defuncion: ""
+lugar_defuncion: ""
+ultima_actualizacion: 2026-12-30
+tags:
+  - persona
+  - generacion-0
+  - familia-politica
+  - rama-paterna
+  - vivo
+---
+
+# Fernando Alonso Asensio
+
+> **Fiabilidad de datos:** `95%` *(testimonio directo de Jorge + perfil de Facebook, `30/12/2026`)*  
+> **Fiabilidad del vínculo en el árbol:** `100%` *(esposo de [[Monica_Gonzalez_de_Benito]])*
+
+## Datos vitales y biográficos
+- **Nombre completo:** Fernando Alonso Asensio
+- **Nacimiento:** **17 de marzo de 1978** *(según Facebook, comunicado por Jorge el `30/12/2026` — `90%`)*
+- **Matrimonio:** **22 de septiembre de 2012**, con [[Monica_Gonzalez_de_Benito]] *(según Facebook, comunicado por Jorge el `30/12/2026` — `90%`)*
+
+## Relaciones familiares
+- **Cónyuge:** [[Monica_Gonzalez_de_Benito]] (`100%`)
+- **Suegros:** [[Mariano_Gonzalez_de_Prada]] y [[Maria_del_Pilar_de_Benito_Gutierrez]] (`100%`)
+
+## Fuentes y evidencias
+- Testimonio directo de Jorge y perfil de Facebook (30/12/2026).

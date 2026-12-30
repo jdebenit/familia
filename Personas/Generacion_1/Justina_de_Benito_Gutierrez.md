@@ -5,7 +5,7 @@ rama: paterna
 fiabilidad_datos: 98
 fiabilidad_vinculo: 100
 estado_evidencia: confirmado
-fecha_nacimiento: ""
+fecha_nacimiento: 1951-09-02
 lugar_nacimiento: ""
 fecha_defuncion: ""
 lugar_defuncion: ""
@@ -25,7 +25,7 @@ tags:
 
 ## Datos vitales y biográficos
 - **Nombre completo:** Justina de Benito Gutiérrez (conocida como *«Justi»*)
-- **Nacimiento:** **2 de septiembre** *(día y mes confirmados por Jorge el 29/12/2026 — `100%`; año pendiente)*
+- **Nacimiento:** **2 de septiembre de 1951** *(día y mes confirmados — `100%`; año `1951` según perfil de Facebook comunicado por Jorge el `30/12/2026` — `90%`, coherente con ser la mayor de los 6 hermanos)*
 - **Orden de nacimiento:** La **mayor** de los hijos de [[Isidro_de_Benito]] y [[Maria_Teresa_Gutierrez_de_Prada]] (`95%` testimonio familiar).
 - **Vocación / estado:** **Monja (religiosa)** *(confirmado por testimonio familiar y por [[Esquela_Maria_Teresa_Gutierrez_2013]])*.
 

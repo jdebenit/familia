@@ -2,10 +2,10 @@
 tipo: persona
 generacion: 1
 rama: materna
-fiabilidad_datos: 95
+fiabilidad_datos: 98
 fiabilidad_vinculo: 100
-estado_evidencia: confirmado
-fecha_nacimiento: ""
+estado_evidencia: documentado
+fecha_nacimiento: 1955-07-26
 lugar_nacimiento: Valladolid
 fecha_defuncion: ""
 lugar_defuncion: ""
@@ -16,6 +16,9 @@ tags:
   - rama-materna
   - montoya
   - sanchez-gonzalez
+  - enfermeria
+  - sacyl
+  - vivo
 ---
 
 # Ana María Montoya Sánchez
@@ -25,8 +28,12 @@ tags:
 
 ## Datos vitales y biográficos
 - **Nombre completo:** Ana María Montoya Sánchez
-- **Nacimiento:** 26 de julio *(día y mes confirmados — 95%; año pendiente)*
+- **Nacimiento:** **26 de julio de 1955** *(día y mes confirmados — `100%`; año `1955` según perfil de Facebook comunicado por Jorge el `30/12/2026` — `90%`)*
 - **Origen:** [[Valladolid_Capital|Valladolid]] *(testimonio familiar — 90%)*
+- **Profesión / trayectoria documentada ([[Trayectoria_Profesional_Ana_Maria_Montoya_SACYL_2020]]):**
+  - **Enfermera** en el **Hospital Clínico Universitario de Valladolid** (SACYL).
+  - **2020 (`22/09/2020` y `17/11/2020`):** Evaluación favorable de méritos y reconocimiento del **Grado IV de carrera profesional** en SACYL (convocatoria de `2011`).
+  - **Publicación técnica:** Citada como *Ana Montoya Sánchez* en el grupo de trabajo del *Manual de Procedimientos de Enfermería* (Fundación Signo; atribución muy probable por centro y apellidos).
 
 ## Relaciones familiares
 - **Padres:** [[Francisco_Montoya_de_Andres]] (`98%`) y [[Marciana_Sanchez_Gonzalez]] (`95%`)
@@ -41,6 +48,7 @@ tags:
 - **29/12/2026:** Aporta el testimonio oral clave de que **la familia de su padre, Francisco Montoya de Andrés, era de [[Carbonero_el_Mayor_Segovia|Carbonero el Mayor (Segovia)]]** (ver [[Pista_Carbonero_el_Mayor]]).
 
 ## Fuentes y evidencias
+- [[Trayectoria_Profesional_Ana_Maria_Montoya_SACYL_2020]] *(SACYL 2020 y Manual de Procedimientos de Enfermería)*.
 - Figura como hija («Ana») en [[Esquela_Francisco_Montoya_2008]].
 - Figura como hija política («Ana María») en [[Esquela_Maria_Teresa_Gutierrez_2013]].
 - Testimonio directo de Jorge.

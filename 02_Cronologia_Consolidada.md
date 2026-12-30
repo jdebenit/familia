@@ -40,13 +40,16 @@ Todas las fechas incluyen la **certeza de la fuente** y el **porcentaje de fiabi
 | **16/03/1938** | Publicación en BOE del ascenso póstumo a Comandante | [[Leopoldo_Benito_Sanchez]] | — | [[BOE_y_Gaceta_Rama_Paterna_1899_1943]] | **100%** / **98%** |
 | **27/02/1941** | BOE identifica a Isidra Rodríguez García como viuda (Reg. San Quintín n.º 25) | [[Isidra_Rodriguez_Garcia]], [[Leopoldo_Benito_Sanchez]] | — | [[BOE_y_Gaceta_Rama_Paterna_1899_1943]] | **100%** / **98%** |
 | **14/07/1943** | BOE: documentación oficial de pensiones de guerra | [[Isidra_Rodriguez_Garcia]] | — | [[BOE_y_Gaceta_Rama_Paterna_1899_1943]] | **100%** / **98%** |
+| **02/09/1951** | Nacimiento (la mayor de los De Benito Gutiérrez) | [[Justina_de_Benito_Gutierrez]] | — | Testimonio directo + Facebook (`30/12/2026`) | **90%** (año) / **100%** |
+| **31/10/1952** | Nacimiento | [[Julio_Francisco_de_Benito_Gutierrez]] | [[Valladolid_Capital]] ([[Pista_Casa_Mantilla_Valladolid\|Casa Mantilla]]) | Testimonio familiar + Facebook (`30/12/2026`) | **90%** (año) / **100%** |
+| **26/07/1955** | Nacimiento | [[Ana_Maria_Montoya_Sanchez]] | [[Valladolid_Capital]] | Testimonio familiar + Facebook (`30/12/2026`) | **90%** (año) / **100%** |
 | **31/12/1955** | Empadronados como matrimonio en Casas / G. RENFE, 4 | [[Francisco_Montoya_de_Andres]], [[Marciana_Sanchez_Gonzalez]] | [[Banos_y_Venta_de_Banos_Palencia]] | [[Censo_Banos_de_Cerrato_1955]] | **95%** / **95%** |
-| **02/09 (año pend.)** | Nacimiento (la mayor de los De Benito Gutiérrez) | [[Justina_de_Benito_Gutierrez]] | — | Testimonio directo | **100%** (día) / **100%** |
-| **31/10 (año pend.)** | Nacimiento (posible referencia 1956/57 sin confirmar) | [[Julio_Francisco_de_Benito_Gutierrez]] | [[Valladolid_Capital]] ([[Pista_Casa_Mantilla_Valladolid\|Casa Mantilla]]) | Testimonio familiar | **95%** (día) / **100%** |
-| **26/07 (año pend.)** | Nacimiento | [[Ana_Maria_Montoya_Sanchez]] | [[Valladolid_Capital]] | Testimonio familiar | **95%** (día) / **100%** |
 | **29/12 (año pend.)** | Nacimiento (la mayor de las Montoya Sánchez) | [[Belen_Montoya_Sanchez]] | — | Testimonio directo | **100%** (día) / **100%** |
 | **01/08/1960** | Nacimiento (C/ Marina Escobar, 2) | [[Isidro_de_Benito_Gutierrez]] | [[Valladolid_Capital]] | [[Arbol_Manuscrito_Rama_Paterna_Ines]] | **98%** / **100%** |
 | **1965–2020** | Registros de movimientos/asientos en sepultura `054 A / 148` | Nicolás, Julio, Francisca, Jacinta, Julia, Margarita, Josefa | [[Valladolid_Capital]] (El Carmen) | [[Pista_Sepultura_El_Carmen_054A_148]] | 95% (registro) / **70–100%** |
+| **1977** | Matrimonio | [[Maria_Teresa_de_Benito_Gutierrez]], [[Jose_Luis_Gonzalez]] | — | Facebook (`30/12/2026`) | **90%** / **100%** |
+| **1977–1978** | Vicepresidente segundo de la Comisión Nacional de ATS y vocal suplente en tribunal del M.º de Asuntos Exteriores (orden `28/12/1977`, BOE `30/01/1978`) | [[Julio_Francisco_de_Benito_Gutierrez]] | Madrid / [[Valladolid_Capital]] | [[Trayectoria_Profesional_Julio_Francisco_de_Benito_1977_2016]] | **100%** / **98%** |
+| **17/03/1978** | Nacimiento | [[Fernando_Alonso_Asensio]] | — | Facebook (`30/12/2026`) | **90%** / **100%** |
 | **03/02/1980** | Nacimiento | [[Javier_Gonzalez_de_Benito]] | — | Testimonio directo | **100%** / **100%** |
 | **24/08/1980** | Nacimiento | [[Jorge_Francisco_de_Benito_Montoya]] | — | Testimonio directo | **100%** / **100%** |
 | **22/09/1980** | Nacimiento | [[Irene_Pagola_Montoya]] | — | Testimonio directo | **100%** / **100%** |
@@ -54,14 +57,20 @@ Todas las fechas incluyen la **certeza de la fuente** y el **porcentaje de fiabi
 | **02/02/1982** | Nacimiento | [[Monica_Gonzalez_de_Benito]] | — | Testimonio directo | **100%** / **100%** |
 | **25/05/1982** | Nacimiento | [[Ana_de_Benito_Montoya]] | — | Testimonio directo | **98%** / **98%** |
 | **06/01/1990** | Nacimiento | [[Anna_Egarmina]] | Kyshtym (Óblast de Cheliábinsk, Rusia) | Testimonio directo | **100%** / **100%** |
+| **20/11/1990** | Nacimiento | [[Laura_Santamaria_Montoya]] | [[Tudela_Navarra]] | Testimonio directo (`30/12/2026`) | **100%** / **100%** |
+| **01/01/1992** | Nacimiento | [[Marina_Santamaria_Montoya]] | [[Tudela_Navarra]] | Testimonio directo (`30/12/2026`) | **100%** / **100%** |
 | **1995** | Registro funerario (cuadro `009 A`, sepultura `0065`, 2.ª clase) | [[Isabel_de_Benito_Gutierrez\|Ana Isabel de Benito Gutiérrez]] | [[Valladolid_Capital]] | Registro funerario verificado | **100%** / **100%** |
 | **28/04/2004** | Fallecimiento | [[Isidro_de_Benito\|Isidro de Benito Rodríguez]] | [[Valladolid_Capital]] | [[Arbol_Manuscrito_Rama_Paterna_Ines]] | **98%** / **100%** |
+| **18/10/2004** | Matrimonio | [[Eva_Gonzalez_de_Benito]], [[Phil_Abramson]] | — | Facebook (`30/12/2026`) | **90%** / **95%** |
 | **09/10/2008** | Fallecimiento a los 85 años | [[Francisco_Montoya_de_Andres]] | [[Valladolid_Capital]] | [[Esquela_Francisco_Montoya_2008]] | **98%** / **98%** |
 | **11/10/2008** | Conducción al cementerio de Las Contiendas | [[Francisco_Montoya_de_Andres]] | [[Valladolid_Capital]] | [[Esquela_Francisco_Montoya_2008]] | **98%** / **98%** |
+| **2011 y 2016** | Acreditación y reacreditación como tutor de Enfermería del Trabajo (SACYL); enfermero del trabajo en el Hospital Clínico Universitario de Valladolid | [[Julio_Francisco_de_Benito_Gutierrez]] | [[Valladolid_Capital]] | [[Trayectoria_Profesional_Julio_Francisco_de_Benito_1977_2016]] | **100%** / **98%** |
+| **22/09/2012** | Matrimonio | [[Monica_Gonzalez_de_Benito]], [[Fernando_Alonso_Asensio]] | — | Facebook (`30/12/2026`) | **90%** / **100%** |
 | **10/05/2013** | Fallecimiento a los 87 años | [[Maria_Teresa_Gutierrez_de_Prada]] | [[Valladolid_Capital]] | [[Esquela_Maria_Teresa_Gutierrez_2013]] | **98%** / **100%** |
 | **11/05/2013** | Despedida y conducción al cementerio de El Carmen | [[Maria_Teresa_Gutierrez_de_Prada]] | [[Valladolid_Capital]] | [[Esquela_Maria_Teresa_Gutierrez_2013]] | **98%** / **100%** |
 | **27/06/2013** | Nacimiento | [[Nikos_Rodriguez_de_Benito\|Nikos Rodríguez de Benito]] | — | Testimonio directo | **100%** / **100%** |
 | **16/04/2020** | Fallecimiento (esposo de [[Maria_del_Pilar_de_Benito_Gutierrez]]) | [[Mariano_Gonzalez_de_Prada]] | [[Valladolid_Capital]] | Esquela *El Norte de Castilla* | **98%** / **100%** |
+| **17/11/2020** | Reconocimiento del Grado IV de carrera profesional (enfermera, Hospital Clínico Universitario de Valladolid; evaluación `22/09/2020`) | [[Ana_Maria_Montoya_Sanchez]] | [[Valladolid_Capital]] | [[Trayectoria_Profesional_Ana_Maria_Montoya_SACYL_2020]] | **100%** / **98%** |
 | **12/10/2022** | Fallecimiento a los 60 años (esposa de [[Isidro_de_Benito_Gutierrez]]) | [[Concepcion_Esposa_de_Isidro|Mª de la Concepción Rodríguez Mayor]] | [[Valladolid_Capital]] | [[Esquela_Concepcion_Rodriguez_Mayor_2022]] | **98%** / **100%** |
 | **07/07/2023** | Matrimonio civil en el Ayuntamiento de Valladolid (oficiado por el concejal Francisco Blanco; testigos: [[Luis_Francisco_Rodriguez_Rivas|Luis Francisco Rodríguez Rivas «Tito»]] y [[Ana_de_Benito_Montoya|Ana María de Benito Montoya]]) | [[Jorge_Francisco_de_Benito_Montoya]], [[Anna_Egarmina]] | [[Valladolid_Capital]] | Testimonio directo | **100%** / **100%** |
 | **30/01/2024** | Nacimiento | [[Eva_Egarmina]] | — | Testimonio directo | **100%** / **100%** |

@@ -8,7 +8,7 @@ estado_evidencia: confirmado
 fecha_nacimiento: ""
 lugar_nacimiento: ""
 fecha_defuncion: ""
-lugar_defuncion: ""
+lugar_defuncion: "Dublín (Irlanda)"
 ultima_actualizacion: 2026-12-30
 tags:
   - persona
@@ -16,6 +16,8 @@ tags:
   - rama-paterna
   - prima
   - gonzalez-de-benito
+  - dublin
+  - fallecido
 ---
 
 # Eva González de Benito
@@ -25,10 +27,15 @@ tags:
 
 ## Datos vitales y biográficos
 - **Nombre completo:** Eva González de Benito
-- **Estado:** Fallecida *(testimonio directo de Jorge — 100%; fechas exactas pendientes)*
+- **Estado:** Fallecida en **Dublín (Irlanda)** *(testimonio directo de Jorge el `30/12/2026` — `95%`; fecha exacta pendiente)*
+- **Matrimonio:** **18 de octubre de 2004**, con [[Phil_Abramson|Phil Abramson]] *(según perfil de Facebook comunicado por Jorge el `30/12/2026` — `90%`)*
 
 ## Relaciones familiares
-- **Padre:** José Luis González (`98%`)
+- **Padre:** [[Jose_Luis_Gonzalez|José Luis González]] (`100%`)
 - **Madre:** [[Maria_Teresa_de_Benito_Gutierrez]] (`100%`)
+- **Cónyuge:** [[Phil_Abramson|Phil Abramson]] *(matr. `18/10/2004` — `95%`)*
 - **Hermanas:** [[Estela_Gonzalez_de_Benito]], [[Elisa_Gonzalez_de_Benito]]
 - **Abuelos maternos:** [[Isidro_de_Benito]] y [[Maria_Teresa_Gutierrez_de_Prada]]
+
+## Fuentes y evidencias
+- Testimonio directo de Jorge (29/12/2026 y 30/12/2026) y perfil de Facebook.

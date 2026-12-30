@@ -9,6 +9,9 @@ fecha_nacimiento: ""
 lugar_nacimiento: ""
 fecha_defuncion: ""
 lugar_defuncion: ""
+foto: ""
+foto_verificada: false
+foto_fuente: ""
 ultima_actualizacion: {{date:YYYY-MM-DD}}
 tags:
   - persona

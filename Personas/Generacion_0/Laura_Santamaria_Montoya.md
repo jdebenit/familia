@@ -2,11 +2,11 @@
 tipo: persona
 generacion: 0
 rama: materna-colateral
-fiabilidad_datos: 95
+fiabilidad_datos: 98
 fiabilidad_vinculo: 100
 estado_evidencia: confirmado
-fecha_nacimiento: ""
-lugar_nacimiento: ""
+fecha_nacimiento: 1990-11-20
+lugar_nacimiento: "Tudela (Navarra)"
 fecha_defuncion: ""
 lugar_defuncion: ""
 ultima_actualizacion: 2026-12-30
@@ -26,6 +26,7 @@ tags:
 
 ## Datos vitales y biográficos
 - **Nombre completo:** Laura Santamaría Montoya
+- **Nacimiento:** **20 de noviembre de 1990**, en **[[Tudela_Navarra|Tudela (Navarra)]]** *(testimonio directo de Jorge, `30/12/2026` — `100%`)*
 - **Orden de nacimiento:** Hija mayor de [[Maria_del_Carmen_Montoya_Sanchez]] y [[Jose_Angel_Santamaria_Suso]] (`100%`).
 - **Formación y reconocimientos:** Titulada en **Derecho por la Universidad de Navarra** (LVII promoción) y galardonada con el **VIII Premio del Aula de Derecho Parlamentario** en el Parlamento de Navarra *(verificado en `unav.edu` y prensa de Navarra — `98%`)*.
 - **Profesión:** Secretaria judicial / Letrada de la Administración de Justicia *(recuerdo familiar de Jorge — `80%`, pendiente de confirmación exacta)*.
@@ -38,4 +39,4 @@ tags:
 
 ## Fuentes y evidencias
 - [[Esquela_Francisco_Montoya_2008]] (citada como nieta «Laura»).
-- Testimonio directo de Jorge (29/12/2026).
+- Testimonio directo de Jorge (29/12/2026 y 30/12/2026).

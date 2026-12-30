@@ -23,7 +23,7 @@ tags:
 > **Fiabilidad del vínculo en el árbol:** `100%` (tío político paterno de Jorge)
 
 ## Relaciones familiares
-- **Cónyuge:** [[Maria_Teresa_de_Benito_Gutierrez]] (`100%`)
+- **Cónyuge:** [[Maria_Teresa_de_Benito_Gutierrez]] *(matr. `1977`, según Facebook — `90%` fecha / `100%` vínculo)*
 - **Hijas:**
   - [[Estela_Gonzalez_de_Benito]] (`100%`)
   - [[Elisa_Gonzalez_de_Benito]] (`100%`)
