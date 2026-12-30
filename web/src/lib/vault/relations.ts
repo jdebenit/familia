@@ -50,10 +50,10 @@ export function detectIsLiving(
  * or "(casado con [[...]])") without removing legitimate person links like "(85% / [[Julio_Montoya_Fernandez]] 75%)".
  */
 function stripExplanatoryNotes(text: string, category: 'parents' | 'spouses' | 'children' | 'siblings'): string {
-  // Remove parentheticals containing commentary/attribution/spouse keywords
+  // Remove [[wikilinks]] inside explanatory parentheticals while preserving confidence percentages (e.g. 85%, 35%)
   let cleaned = text.replace(
     /\([^)]*(?:testimonio|confirmar|pendiente|ampliar|informante|aportad|remitid|citad|casad[oa]\s+con|c\.c\.|espos[oa]\s+de|hij[oa]\s+de|prim[oa]s?\s+herman[oa]s?)[^)]*\)/gi,
-    ''
+    (match) => match.replace(/\[\[[^\]]+\]\]/g, '')
   );
   if (category === 'children' || category === 'siblings') {
     cleaned = cleaned.replace(/\b(?:c\.c\.|espos[oa] de|casad[oa] con|hija de|hijo de)\b.*$/i, '');
