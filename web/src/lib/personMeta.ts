@@ -17,8 +17,11 @@ export function getRamaLabel(rama: string): string {
     paterna: 'Paterna',
     'paterna-colateral': 'Paterna (colateral)',
     'paterna-politica': 'Paterna (política)',
+    'paterna-colateral-politica': 'Paterna (política)',
     materna: 'Materna',
     'materna-colateral': 'Materna (colateral)',
+    'materna-politica': 'Materna (política)',
+    'materna-colateral-politica': 'Materna (política)',
     politica: 'Política',
     'politica-egarmin': 'Política (Egarmin)',
     colateral: 'Colateral',
@@ -26,6 +29,28 @@ export function getRamaLabel(rama: string): string {
     candidato: 'Candidato',
   };
   return exact[r] || rama;
+}
+
+export function getSubtipoLabel(subtipo: string): string {
+  const s = (subtipo || '').toLowerCase().trim();
+  const exact: Record<string, string> = {
+    'arbol-manuscrito-familiar': 'Árbol manuscrito',
+    'archivo-municipal': 'Archivo municipal',
+    'archivos-y-referencias': 'Archivos y referencias',
+    'boe-colegial-sanidad': 'BOE / Sanidad',
+    'boe-gaceta': 'BOE / Gaceta',
+    'boe-gaceta-prensa': 'BOE / Gaceta y prensa',
+    'busqueda-negativa': 'Búsqueda negativa',
+    'catalogo-signaturas': 'Catálogo y signaturas',
+    'censo-electoral': 'Censo electoral',
+    documento: 'Documento',
+    esquela: 'Esquela',
+    'indice-sacramental': 'Índice sacramental',
+    'sanidad-sacyl': 'Sanidad (SACYL)',
+  };
+  if (exact[s]) return exact[s];
+  const readable = s.replace(/[-_]+/g, ' ').trim();
+  return readable ? readable.charAt(0).toUpperCase() + readable.slice(1) : subtipo;
 }
 
 export function getReliabilityTone(val: number): 'high' | 'med' | 'low' {

@@ -28,21 +28,48 @@ const vault = getVaultData();
   <section class="archive-section">
     <h2>Pistas e Hipótesis ({vault.pistas.length})</h2>
     <div class="archive-grid">
-      {vault.pistas.map((item) => <ArchiveCard item={item} hrefPrefix="pista" countSuffix="personas vinculadas" />)}
+      {
+        vault.pistas.map((item) => (
+          <ArchiveCard
+            item={item}
+            hrefPrefix="pista"
+            countSingular="persona vinculada"
+            countPlural="personas vinculadas"
+          />
+        ))
+      }
     </div>
   </section>
 
   <section class="archive-section">
     <h2>Fuentes Documentales ({vault.fuentes.length})</h2>
     <div class="archive-grid">
-      {vault.fuentes.map((item) => <ArchiveCard item={item} hrefPrefix="fuente" countSuffix="personas citadas" />)}
+      {
+        vault.fuentes.map((item) => (
+          <ArchiveCard
+            item={item}
+            hrefPrefix="fuente"
+            countSingular="persona citada"
+            countPlural="personas citadas"
+          />
+        ))
+      }
     </div>
   </section>
 
   <section class="archive-section">
     <h2>Lugares de Origen y Residencia ({vault.lugares.length})</h2>
     <div class="archive-grid">
-      {vault.lugares.map((item) => <ArchiveCard item={item} hrefPrefix="lugar" countSuffix="personas asociadas" />)}
+      {
+        vault.lugares.map((item) => (
+          <ArchiveCard
+            item={item}
+            hrefPrefix="lugar"
+            countSingular="persona asociada"
+            countPlural="personas asociadas"
+          />
+        ))
+      }
     </div>
   </section>
 </Layout>

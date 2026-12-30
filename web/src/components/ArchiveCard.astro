@@ -1,28 +1,31 @@
 ---
 import type { VaultNote } from '../lib/vault';
 import { withBase } from '../lib/url';
-import { getRamaLabel, normalizeRama } from '../lib/personMeta';
+import { getRamaLabel, getSubtipoLabel, normalizeRama } from '../lib/personMeta';
 
 interface Props {
   item: VaultNote;
   hrefPrefix: 'pista' | 'fuente' | 'lugar';
-  countSuffix: string;
+  countSingular: string;
+  countPlural: string;
 }
 
-const { item, hrefPrefix, countSuffix } = Astro.props;
+const { item, hrefPrefix, countSingular, countPlural } = Astro.props;
 const baseRama = item.rama ? normalizeRama(item.rama) : null;
+const count = item.linkedPersonas.length;
+const countLabel = count === 1 ? countSingular : countPlural;
 ---
 
 <a href={withBase(`/${hrefPrefix}/${item.slug}/`)} class={`card archive-card archive-card--${hrefPrefix}`}>
   <div class="archive-card__meta">
     {item.rama && baseRama && <span class={`badge badge--${baseRama}`}>{getRamaLabel(item.rama)}</span>}
-    {item.subtipo && <span class="badge">{item.subtipo}</span>}
+    {item.subtipo && <span class="badge">{getSubtipoLabel(item.subtipo)}</span>}
     {item.provincia && <span class="badge">{item.provincia}</span>}
     {item.fiabilidad > 0 && <span class="badge badge--mono">{item.fiabilidad}%</span>}
     {item.fecha && <span class="badge badge--mono">{item.fecha}</span>}
   </div>
   <h3>{item.title}</h3>
-  <p>{item.linkedPersonas.length} {countSuffix}</p>
+  <p>{count} {countLabel}</p>
 </a>
 
 <style>
