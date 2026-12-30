@@ -23,6 +23,7 @@ import {
   type PositionedNode,
 } from '../lib/treeLayout';
 import { withBase } from '../lib/url';
+import SuggestCorrectionButton from './SuggestCorrectionButton';
 import './FamilyTreeExplorer.css';
 
 interface Props {
@@ -702,6 +703,11 @@ export default function FamilyTreeExplorer({ persons, initialFocusId = TITULAR_I
                 <ExternalLink size={15} />
                 Ver ficha completa
               </a>
+              <SuggestCorrectionButton
+                personId={selectedPerson.id}
+                personName={selectedPerson.title}
+                compact={true}
+              />
             </div>
 
             <div className="tree-inspector__body">

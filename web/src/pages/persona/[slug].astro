@@ -1,5 +1,6 @@
 ---
 import Layout from '../../layouts/Layout.astro';
+import SuggestCorrectionButton from '../../components/SuggestCorrectionButton';
 import { getVaultData, type PersonRecord } from '../../lib/vault';
 import { withBase } from '../../lib/url';
 
@@ -78,6 +79,7 @@ const relGroups = [
       <a href={`${withBase('/')}?focus=${encodeURIComponent(person.id)}`} class="btn btn--primary">
         Ver en el árbol interactivo
       </a>
+      <SuggestCorrectionButton client:load personId={person.id} personName={person.title} />
     </div>
   </header>
 
@@ -213,6 +215,13 @@ const relGroups = [
     align-items: center;
     justify-content: space-between;
     gap: 1rem;
+  }
+
+  .sheet-hero__actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5rem;
+    align-items: center;
   }
 
   .sheet-hero__main {

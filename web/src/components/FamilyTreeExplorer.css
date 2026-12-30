@@ -560,7 +560,8 @@
 
 .tree-inspector__actions {
   display: flex;
-  gap: 0.5rem;
+  flex-wrap: wrap;
+  gap: 0.45rem;
   padding: 0.65rem 1rem;
   background: var(--bg-surface-alt);
   border-bottom: 1px solid var(--border-subtle);
