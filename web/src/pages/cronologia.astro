@@ -115,4 +115,20 @@ const vault = getVaultData();
     background: var(--bg-surface-alt);
     color: var(--text-primary);
   }
+
+  @media (max-width: 640px) {
+    .timeline {
+      margin-left: 0.35rem;
+      padding-left: 1rem;
+    }
+    .timeline__item::before {
+      left: -1.42rem;
+    }
+    .timeline__card {
+      padding: 0.8rem 0.9rem;
+    }
+    .timeline__rel {
+      margin-left: 0;
+    }
+  }
 </style>

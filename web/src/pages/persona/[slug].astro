@@ -379,4 +379,30 @@ const relGroups = [
       padding: 1.15rem;
     }
   }
+
+  @media (max-width: 640px) {
+    .sheet-hero {
+      padding: 1rem;
+    }
+    .sheet-hero__main {
+      align-items: flex-start;
+      gap: 0.8rem;
+    }
+    .sheet-hero__avatar {
+      width: 62px;
+      height: 62px;
+    }
+    .sheet-hero h1 {
+      font-size: 1.38rem;
+    }
+    .sheet-hero__actions {
+      width: 100%;
+    }
+    .sheet-hero__actions > * {
+      flex: 1 1 160px;
+    }
+    .breadcrumb {
+      flex-wrap: wrap;
+    }
+  }
 </style>

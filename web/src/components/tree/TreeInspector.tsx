@@ -29,6 +29,7 @@ export default function TreeInspector({
 
   return (
     <aside className="tree-inspector" aria-label="Detalle de persona">
+      <div className="tree-inspector__handle" aria-hidden="true" />
       <div className="tree-inspector__header">
         <div className="tree-inspector__head-row">
           {person.fotoUrl && !hidePrivate && (

@@ -33,8 +33,19 @@ export default function FamilyTreeExplorer({ persons, initialFocusId = TITULAR_I
   const [searchOpen, setSearchOpen] = useState<boolean>(false);
 
   const [transform, setTransform] = useState({ x: 0, y: 0, scale: 0.72 });
-  const isPanningRef = useRef(false);
+  const transformRef = useRef(transform);
+  transformRef.current = transform;
+
+  const activePointersRef = useRef<Map<number, { x: number; y: number }>>(new Map());
   const panStartRef = useRef({ x: 0, y: 0, tx: 0, ty: 0 });
+  const pinchStartRef = useRef<{
+    dist: number;
+    midX: number;
+    midY: number;
+    tx: number;
+    ty: number;
+    scale: number;
+  } | null>(null);
   const hasAutoCenteredRef = useRef(false);
 
   const personsById = useMemo(
@@ -105,6 +116,9 @@ export default function FamilyTreeExplorer({ persons, initialFocusId = TITULAR_I
       if (qFocus && personsById[qFocus]) {
         setFocusId(qFocus);
         setSelectedId(qFocus);
+      } else if (window.innerWidth <= 768) {
+        // On mobile, start with the inspector closed so the tree is immediately visible
+        setSelectedId(null);
       }
     }
   }, [personsById]);
@@ -174,28 +188,84 @@ export default function FamilyTreeExplorer({ persons, initialFocusId = TITULAR_I
     if ((e.target as HTMLElement).closest('.tree-node, .tree-inspector, .tree-floating-controls')) {
       return;
     }
-    isPanningRef.current = true;
-    panStartRef.current = { x: e.clientX, y: e.clientY, tx: transform.x, ty: transform.y };
     e.currentTarget.setPointerCapture(e.pointerId);
+    activePointersRef.current.set(e.pointerId, { x: e.clientX, y: e.clientY });
+
+    const pointers = [...activePointersRef.current.values()];
+    if (pointers.length === 1) {
+      pinchStartRef.current = null;
+      panStartRef.current = {
+        x: pointers[0].x,
+        y: pointers[0].y,
+        tx: transformRef.current.x,
+        ty: transformRef.current.y,
+      };
+    } else if (pointers.length === 2) {
+      const rect = e.currentTarget.getBoundingClientRect();
+      const dx = pointers[1].x - pointers[0].x;
+      const dy = pointers[1].y - pointers[0].y;
+      pinchStartRef.current = {
+        dist: Math.max(10, Math.hypot(dx, dy)),
+        midX: (pointers[0].x + pointers[1].x) / 2 - rect.left,
+        midY: (pointers[0].y + pointers[1].y) / 2 - rect.top,
+        tx: transformRef.current.x,
+        ty: transformRef.current.y,
+        scale: transformRef.current.scale,
+      };
+    }
   };
 
   const handlePointerMove = (e: React.PointerEvent<HTMLDivElement>) => {
-    if (!isPanningRef.current) return;
-    setTransform((prev) => ({
-      ...prev,
-      x: panStartRef.current.tx + (e.clientX - panStartRef.current.x),
-      y: panStartRef.current.ty + (e.clientY - panStartRef.current.y),
-    }));
+    if (!activePointersRef.current.has(e.pointerId)) return;
+    activePointersRef.current.set(e.pointerId, { x: e.clientX, y: e.clientY });
+
+    const pointers = [...activePointersRef.current.values()];
+    if (pointers.length === 1 && !pinchStartRef.current) {
+      setTransform((prev) => ({
+        ...prev,
+        x: panStartRef.current.tx + (pointers[0].x - panStartRef.current.x),
+        y: panStartRef.current.ty + (pointers[0].y - panStartRef.current.y),
+      }));
+    } else if (pointers.length >= 2 && pinchStartRef.current) {
+      const rect = e.currentTarget.getBoundingClientRect();
+      const dx = pointers[1].x - pointers[0].x;
+      const dy = pointers[1].y - pointers[0].y;
+      const dist = Math.max(10, Math.hypot(dx, dy));
+      const midX = (pointers[0].x + pointers[1].x) / 2 - rect.left;
+      const midY = (pointers[0].y + pointers[1].y) / 2 - rect.top;
+      const start = pinchStartRef.current;
+
+      const nextScale = Math.max(0.18, Math.min(2.2, start.scale * (dist / start.dist)));
+      const ratio = nextScale / start.scale;
+      setTransform({
+        x: midX - (start.midX - start.tx) * ratio,
+        y: midY - (start.midY - start.ty) * ratio,
+        scale: nextScale,
+      });
+    }
   };
 
   const handlePointerUp = (e: React.PointerEvent<HTMLDivElement>) => {
-    if (isPanningRef.current) {
-      isPanningRef.current = false;
-      try {
-        e.currentTarget.releasePointerCapture(e.pointerId);
-      } catch {
-        // ignore
-      }
+    if (!activePointersRef.current.has(e.pointerId)) return;
+    activePointersRef.current.delete(e.pointerId);
+    try {
+      e.currentTarget.releasePointerCapture(e.pointerId);
+    } catch {
+      // ignore
+    }
+
+    const remaining = [...activePointersRef.current.values()];
+    if (remaining.length === 1) {
+      // Seamlessly transition from pinch back to 1-finger pan
+      pinchStartRef.current = null;
+      panStartRef.current = {
+        x: remaining[0].x,
+        y: remaining[0].y,
+        tx: transformRef.current.x,
+        ty: transformRef.current.y,
+      };
+    } else if (remaining.length === 0) {
+      pinchStartRef.current = null;
     }
   };
 

@@ -78,6 +78,7 @@ export default function PersonDirectory({ persons }: Props) {
           onChange={(e) => setRama(e.target.value)}
           aria-label="Rama"
           style={{
+            flex: '1 1 160px',
             padding: '0.46rem 0.7rem',
             borderRadius: '6px',
             border: '1px solid var(--border-strong)',
@@ -100,6 +101,7 @@ export default function PersonDirectory({ persons }: Props) {
           onChange={(e) => setGen(e.target.value)}
           aria-label="Generación"
           style={{
+            flex: '1 1 160px',
             padding: '0.46rem 0.7rem',
             borderRadius: '6px',
             border: '1px solid var(--border-strong)',
@@ -124,7 +126,7 @@ export default function PersonDirectory({ persons }: Props) {
       <div
         style={{
           display: 'grid',
-          gridTemplateColumns: 'repeat(auto-fill, minmax(290px, 1fr))',
+          gridTemplateColumns: 'repeat(auto-fill, minmax(min(100%, 280px), 1fr))',
           gap: '0.9rem',
         }}
       >

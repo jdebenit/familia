@@ -50,7 +50,9 @@ const isActive = (href: string) => {
     </nav>
 
     <div class="site-header__actions">
-      <GlobalSearch client:idle items={searchIndex} />
+      <div class="site-header__search-desktop">
+        <GlobalSearch client:idle items={searchIndex} />
+      </div>
       <button
         type="button"
         id="lock-gate-btn"
@@ -69,9 +71,64 @@ const isActive = (href: string) => {
       >
         ◐
       </button>
+      <button
+        type="button"
+        id="mobile-menu-toggle"
+        class="btn btn--icon site-header__menu-btn"
+        title="Abrir menú y buscador"
+        aria-label="Abrir menú de navegación"
+        aria-expanded="false"
+        aria-controls="mobile-nav-drawer"
+      >
+        ☰
+      </button>
     </div>
   </div>
+
+  <div id="mobile-nav-drawer" class="mobile-drawer" hidden>
+    <div class="mobile-drawer__search">
+      <GlobalSearch client:idle items={searchIndex} />
+    </div>
+    <nav class="mobile-drawer__nav" aria-label="Navegación móvil">
+      {
+        navLinks.map((link) => (
+          <a
+            href={link.href}
+            class:list={['mobile-drawer__link', { 'is-active': isActive(link.href) }]}
+          >
+            {link.label}
+          </a>
+        ))
+      }
+    </nav>
+  </div>
 </header>
+
+<script is:inline>
+  (function () {
+    const btn = document.getElementById('mobile-menu-toggle');
+    const drawer = document.getElementById('mobile-nav-drawer');
+    if (!btn || !drawer) return;
+
+    const setOpen = (open) => {
+      drawer.hidden = !open;
+      btn.setAttribute('aria-expanded', String(open));
+      btn.textContent = open ? '✕' : '☰';
+    };
+
+    btn.addEventListener('click', () => {
+      setOpen(drawer.hidden);
+    });
+
+    drawer.querySelectorAll('a').forEach((link) => {
+      link.addEventListener('click', () => setOpen(false));
+    });
+
+    window.addEventListener('keydown', (e) => {
+      if (e.key === 'Escape' && !drawer.hidden) setOpen(false);
+    });
+  })();
+</script>
 
 <style>
   .site-header {
@@ -91,7 +148,7 @@ const isActive = (href: string) => {
     display: flex;
     align-items: center;
     justify-content: space-between;
-    gap: 1rem;
+    gap: 0.75rem;
   }
 
   .site-brand {
@@ -101,6 +158,7 @@ const isActive = (href: string) => {
     color: var(--text-primary);
     text-decoration: none;
     flex-shrink: 0;
+    min-width: 0;
   }
 
   .site-brand:hover {
@@ -118,17 +176,20 @@ const isActive = (href: string) => {
     color: var(--branch-titular);
     border: 1px solid color-mix(in srgb, var(--branch-titular) 35%, transparent);
     font-size: 1.15rem;
+    flex-shrink: 0;
   }
 
   .site-brand__text {
     display: flex;
     flex-direction: column;
     line-height: 1.15;
+    min-width: 0;
   }
 
   .site-brand__text strong {
     font-family: var(--font-serif);
     font-size: 0.98rem;
+    white-space: nowrap;
   }
 
   .site-brand__text small {
@@ -167,27 +228,103 @@ const isActive = (href: string) => {
   .site-header__actions {
     display: flex;
     align-items: center;
-    gap: 0.5rem;
+    gap: 0.45rem;
     flex: 0 1 320px;
     justify-content: flex-end;
   }
 
-  @media (max-width: 960px) {
+  .site-header__search-desktop {
+    flex: 1 1 200px;
+    min-width: 0;
+  }
+
+  .site-header__menu-btn {
+    display: none;
+    font-size: 1.05rem;
+  }
+
+  .mobile-drawer {
+    position: absolute;
+    top: var(--header-height);
+    left: 0;
+    right: 0;
+    background: var(--bg-surface);
+    border-bottom: 1px solid var(--border-strong);
+    box-shadow: var(--shadow-lg);
+    padding: 0.85rem 1rem 1rem;
+    z-index: 60;
+  }
+
+  .mobile-drawer[hidden] {
+    display: none;
+  }
+
+  .mobile-drawer__search {
+    margin-bottom: 0.75rem;
+  }
+
+  .mobile-drawer__nav {
+    display: flex;
+    flex-direction: column;
+    gap: 0.25rem;
+  }
+
+  .mobile-drawer__link {
+    display: flex;
+    align-items: center;
+    min-height: 44px;
+    padding: 0.55rem 0.8rem;
+    border-radius: var(--radius-sm);
+    font-size: 0.95rem;
+    font-weight: 600;
+    color: var(--text-secondary);
+  }
+
+  .mobile-drawer__link:hover {
+    background: var(--bg-surface-alt);
+    color: var(--text-primary);
+    text-decoration: none;
+  }
+
+  .mobile-drawer__link.is-active {
+    background: var(--bg-surface-alt);
+    color: var(--accent-primary);
+  }
+
+  @media (max-width: 1080px) {
     .site-brand__text small {
       display: none;
     }
     .site-header__actions {
-      flex: 0 1 200px;
+      flex: 0 1 220px;
     }
   }
 
-  @media (max-width: 720px) {
-    .site-nav {
-      overflow-x: auto;
-      scrollbar-width: none;
-    }
-    .site-header__actions :global(input) {
+  @media (max-width: 860px) {
+    .site-nav,
+    .site-header__search-desktop {
       display: none;
+    }
+    .site-header__actions {
+      flex: 0 0 auto;
+    }
+    .site-header__menu-btn {
+      display: inline-flex;
+    }
+  }
+
+  @media (max-width: 420px) {
+    .site-header__inner {
+      padding: 0 0.65rem;
+      gap: 0.4rem;
+    }
+    .site-brand__text strong {
+      font-size: 0.88rem;
+    }
+    .site-brand__crest {
+      width: 30px;
+      height: 30px;
+      font-size: 1rem;
     }
   }
 </style>

@@ -15,6 +15,7 @@ body {
   font-family: var(--font-sans);
   line-height: 1.55;
   -webkit-font-smoothing: antialiased;
+  overflow-x: clip;
 }
 
 a {
@@ -107,6 +108,7 @@ h4 {
 .prose {
   font-size: 0.98rem;
   color: var(--text-primary);
+  overflow-wrap: break-word;
 }
 
 .prose h2 {
@@ -163,6 +165,15 @@ h4 {
   border-collapse: collapse;
   margin: 1rem 0;
   font-size: 0.9rem;
+}
+
+@media (max-width: 768px) {
+  .prose table {
+    display: block;
+    overflow-x: auto;
+    -webkit-overflow-scrolling: touch;
+    white-space: nowrap;
+  }
 }
 
 .prose th,
@@ -302,6 +313,22 @@ h4 {
 
 @media (max-width: 768px) {
   .container {
-    padding: 0 0.9rem;
+    padding: 0 0.85rem;
+  }
+  .prose {
+    font-size: 0.94rem;
+  }
+  .prose h2 {
+    font-size: 1.2rem;
+  }
+}
+
+@media (pointer: coarse) {
+  .btn {
+    min-height: 40px;
+  }
+  .btn--icon {
+    width: 40px;
+    height: 40px;
   }
 }

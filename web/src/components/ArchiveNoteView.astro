@@ -159,7 +159,7 @@ const baseRama = note.rama ? normalizeRama(note.rama) : null;
 
   .archive-note__attachments {
     display: grid;
-    grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+    grid-template-columns: repeat(auto-fill, minmax(min(100%, 260px), 1fr));
     gap: 0.6rem;
   }
 
@@ -172,5 +172,16 @@ const baseRama = note.rama ? normalizeRama(note.rama) : null;
 
   .archive-note__body {
     padding: 1.5rem 1.75rem;
+  }
+
+  @media (max-width: 640px) {
+    .archive-note__hero,
+    .archive-note__panel,
+    .archive-note__body {
+      padding: 1rem;
+    }
+    .archive-note__title {
+      font-size: 1.4rem;
+    }
   }
 </style>
