@@ -40,12 +40,15 @@ export function extractTitle(body: string, fallbackId: string): string {
 }
 
 export function makeShortName(title: string): string {
-  let s = title.split(' / ')[0].trim();
-  s = s
+  let s = title
     .replace(/\s*\(«[^»]+»\)/g, '')
     .replace(/\s*«[^»]+»/g, '')
-    .replace(/\s*\([^)]*(?:candidat|madre de|padre de|posibles?|esposa de|esposo de)[^)]*\)/gi, '')
+    .replace(
+      /\s*\([^)]*(?:candidat|madre de|padre de|abuel[oa]|posibles?|esposa de|esposo de|pareja de|hij[oa] de)[^)]*\)/gi,
+      ''
+    )
     .trim();
+  s = s.split(' / ')[0].trim();
   return s;
 }
 
@@ -191,13 +194,45 @@ export function parseTimeline(
     return md.renderInline(withLinks);
   };
 
+  const splitTableRow = (line: string): string[] => {
+    const cells: string[] = [];
+    let current = '';
+    let inWiki = false;
+    for (let i = 0; i < line.length; i++) {
+      const ch = line[i];
+      const next = line[i + 1];
+      if (ch === '[' && next === '[') {
+        inWiki = true;
+        current += '[[';
+        i++;
+        continue;
+      }
+      if (ch === ']' && next === ']') {
+        inWiki = false;
+        current += ']]';
+        i++;
+        continue;
+      }
+      if (ch === '\\' && next === '|') {
+        current += '\\|';
+        i++;
+        continue;
+      }
+      if (ch === '|' && !inWiki) {
+        cells.push(current.trim());
+        current = '';
+        continue;
+      }
+      current += ch;
+    }
+    cells.push(current.trim());
+    return cells.slice(1, -1);
+  };
+
   for (const line of lines) {
     if (!line.startsWith('|')) continue;
     if (/^\|\s*(?:Fecha|:---)/i.test(line)) continue;
-    const cols = line
-      .split('|')
-      .slice(1, -1)
-      .map((c) => c.trim());
+    const cols = splitTableRow(line);
     if (cols.length < 6) continue;
 
     const [dateRaw, eventRaw, peopleRaw, placeRaw, sourceRaw, relRaw] = cols;

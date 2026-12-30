@@ -6,9 +6,9 @@ fiabilidad_datos: 100
 fiabilidad_vinculo: 100
 estado_evidencia: confirmado
 vivo: true
-resumen: ""
+resumen: "Valladolid"
 fecha_nacimiento: 1980-08-24
-lugar_nacimiento: ""
+lugar_nacimiento: Valladolid
 fecha_defuncion: ""
 lugar_defuncion: ""
 relaciones:
@@ -34,8 +34,8 @@ tags:
 
 ## Datos vitales y biográficos
 - **Nombre completo:** Jorge Francisco de Benito Montoya
-- **Nacimiento:** 24 de agosto de 1980 *(testimonio directo — 100%)*
-- **Lugar de nacimiento:** Pendiente de consignar
+- **Nacimiento:** **24 de agosto de 1980**, en **[[Valladolid_Capital|Valladolid]]** *(testimonio directo — `100%`)*
+- **Residencia actual:** **[[Valladolid_Capital|Valladolid]]** *(testimonio directo — `100%`)*
 - **Matrimonio:** **7 de julio de 2023**, en el **Ayuntamiento de [[Valladolid_Capital|Valladolid]]**, con [[Anna_Egarmina]] *(oficiado por el concejal Francisco Blanco; testigos: [[Luis_Francisco_Rodriguez_Rivas|Luis Francisco Rodríguez Rivas «Tito»]] y [[Ana_de_Benito_Montoya|Ana María de Benito Montoya]] — testimonio directo, `100%`)*
 
 ## Relaciones familiares

@@ -51,7 +51,7 @@ Todas las fechas incluyen la **certeza de la fuente** y el **porcentaje de fiabi
 | **1977–1978** | Vicepresidente segundo de la Comisión Nacional de ATS y vocal suplente en tribunal del M.º de Asuntos Exteriores (orden `28/12/1977`, BOE `30/01/1978`) | [[Julio_Francisco_de_Benito_Gutierrez]] | Madrid / [[Valladolid_Capital]] | [[Trayectoria_Profesional_Julio_Francisco_de_Benito_1977_2016]] | **100%** / **98%** |
 | **17/03/1978** | Nacimiento | [[Fernando_Alonso_Asensio]] | — | Información familiar (perfil personal, `30/12/2026`) | **90%** / **100%** |
 | **03/02/1980** | Nacimiento | [[Javier_Gonzalez_de_Benito]] | — | Testimonio directo | **100%** / **100%** |
-| **24/08/1980** | Nacimiento | [[Jorge_Francisco_de_Benito_Montoya]] | — | Testimonio directo | **100%** / **100%** |
+| **24/08/1980** | Nacimiento | [[Jorge_Francisco_de_Benito_Montoya]] | [[Valladolid_Capital]] | Testimonio directo | **100%** / **100%** |
 | **22/09/1980** | Nacimiento | [[Irene_Pagola_Montoya]] | — | Testimonio directo | **100%** / **100%** |
 | **25/08/1981** | Nacimiento | [[Luis_Francisco_Rodriguez_Rivas|Luis Francisco Rodríguez Rivas («Tito»)]] | — | Testimonio directo | **100%** / **100%** |
 | **02/02/1982** | Nacimiento | [[Monica_Gonzalez_de_Benito]] | — | Testimonio directo | **100%** / **100%** |

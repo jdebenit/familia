@@ -19,4 +19,4 @@ tags:
 > **Fiabilidad del vínculo familiar:** `100%` *(testimonio familiar directo de [[Jorge_Francisco_de_Benito_Montoya|J. F. de Benito Montoya]], `30/12/2026`)*
 
 ## Vínculo familiar
-- **Rama Santamaría Montoya:** Residencia actual de [[Laura_Santamaria_Montoya]] y su esposo [[David_Perello_Duarte]].
+- **Rama Santamaría Montoya:** Residencia actual de [[Laura_Santamaria_Montoya]], su esposo [[David_Perello_Duarte]] y sus hijas [[Coralina_Perello_Santamaria]] y [[Almudena_Perello_Santamaria]].

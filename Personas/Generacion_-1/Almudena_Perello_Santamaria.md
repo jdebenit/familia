@@ -36,6 +36,7 @@ tags:
 ## Datos vitales y biográficos
 - **Nombre de pila:** Almudena *(apellidos «Perelló Santamaría» por filiación paterna/materna, orden pendiente de confirmar)*.
 - **Nacimiento:** **3 de abril de 2022** *(testimonio familiar directo ([[Jorge_Francisco_de_Benito_Montoya|J. F. de Benito Montoya]], `30/12/2026`) — `100%`)*.
+- **Residencia actual:** **[[Lardero_Logrono_La_Rioja|Lardero (Logroño, La Rioja)]]** *(junto a sus padres [[Laura_Santamaria_Montoya]] y [[David_Perello_Duarte]]; testimonio familiar directo de [[Jorge_Francisco_de_Benito_Montoya|J. F. de Benito Montoya]], `30/12/2026`)*.
 
 ## Relaciones familiares
 - **Abuelos maternos:** [[Jose_Angel_Santamaria_Suso]] y [[Maria_del_Carmen_Montoya_Sanchez]] (`100%`)
