@@ -15,7 +15,9 @@ relaciones:
   padres: []
   conyuges:
     - Monica_Gonzalez_de_Benito
-  hijos: []
+  hijos:
+    - Cesar_Alonso_Gonzalez
+    - Celia_Alonso_Gonzalez
   hermanos: []
 ultima_actualizacion: 2026-12-30
 tags:

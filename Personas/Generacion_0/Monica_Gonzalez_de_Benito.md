@@ -17,7 +17,9 @@ relaciones:
     - Maria_del_Pilar_de_Benito_Gutierrez
   conyuges:
     - Fernando_Alonso_Asensio
-  hijos: []
+  hijos:
+    - Cesar_Alonso_Gonzalez
+    - Celia_Alonso_Gonzalez
   hermanos:
     - Javier_Gonzalez_de_Benito
 ultima_actualizacion: 2026-12-30
@@ -42,7 +44,7 @@ tags:
 ## Relaciones familiares
 - **Padre:** [[Mariano_Gonzalez_de_Prada|Mariano González de Prada]] *(fallecido el 16/04/2020 en Valladolid — `100%`)*
 - **Cónyuge:** [[Fernando_Alonso_Asensio|Fernando Alonso Asensio]] (`17/03/1978`, matr. `22/09/2012` — `100%`)
-- **Hermano:** [[Javier_Gonzalez_de_Benito]] (03/02/1980 – 2026) (`100%`)
+- **Hermano:** [[Javier_Gonzalez_de_Benito]] (03/02/1980 – 09/07/2026) (`100%`)
 - **Abuelos maternos:** [[Isidro_de_Benito]] y [[Maria_Teresa_Gutierrez_de_Prada]]
 
 ## Fuentes y evidencias

@@ -37,6 +37,7 @@ tags:
 ## Datos vitales y biográficos
 - **Nombre completo:** Ana María de Benito Montoya *(confirmado el segundo nombre «María» el 29/12/2026)*
 - **Nacimiento:** 25 de mayo de 1982 *(testimonio familiar directo, [[Jorge_Francisco_de_Benito_Montoya|J. F. de Benito Montoya]] — `100%`)*
+- **Matrimonio:** **25 de septiembre de 2010**, con [[Luis_Francisco_Rodriguez_Rivas|Luis Francisco Rodríguez Rivas («Tito»)]] *(testimonio familiar directo, [[Jorge_Francisco_de_Benito_Montoya|J. F. de Benito Montoya]], `30/12/2026` — `100%`)*
 - **Notas:** Testigo en el matrimonio civil de [[Jorge_Francisco_de_Benito_Montoya]] y [[Anna_Egarmina]] (`07/07/2023`, Ayuntamiento de Valladolid).
 
 ## Formación e idiomas

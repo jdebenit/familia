@@ -15,8 +15,10 @@ relaciones:
   padres:
     - Miguel_Angel_Pagola
     - Belen_Montoya_Sanchez
-  conyuges: []
-  hijos: []
+  conyuges:
+    - Andres_Pareja_de_Irene
+  hijos:
+    - Miguel_Hijo_de_Irene_Pagola
   hermanos: []
 ultima_actualizacion: 2026-12-30
 tags:

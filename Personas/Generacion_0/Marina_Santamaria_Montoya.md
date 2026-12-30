@@ -15,7 +15,8 @@ relaciones:
   padres:
     - Jose_Angel_Santamaria_Suso
     - Maria_del_Carmen_Montoya_Sanchez
-  conyuges: []
+  conyuges:
+    - Diego_Esposo_de_Marina
   hijos: []
   hermanos:
     - Laura_Santamaria_Montoya
@@ -41,6 +42,14 @@ tags:
 
 ## Relaciones familiares
 - **Abuelos maternos:** [[Francisco_Montoya_de_Andres]] y [[Marciana_Sanchez_Gonzalez]] (`100%`)
+
+## Matrimonio
+- **Cónyuge:** [[Diego_Esposo_de_Marina|Diego]] *(apellidos pendientes de confirmar)*.
+- **Fecha:** **5 de julio de 2025** (sábado).
+- **Lugar:** Ayuntamiento de **[[Tudela_Navarra|Tudela (Navarra)]]**.
+- **Tipo de matrimonio:** Civil.
+- **Fuente:** Testimonio familiar directo ([[Jorge_Francisco_de_Benito_Montoya|J. F. de Benito Montoya]], `30/12/2026`).
+- **Estado de verificación:** Fecha, lugar y nombre de pila confirmados por la familia.
 
 ## Referencias en prensa
 

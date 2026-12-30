@@ -33,6 +33,7 @@ tags:
 - **Nombre completo:** Luis Francisco Rodríguez Rivas
 - **Apodo / nombre familiar:** **«Tito»** *(testimonio familiar directo ([[Jorge_Francisco_de_Benito_Montoya|J. F. de Benito Montoya]], 30/12/2026) — `100%`)*
 - **Nacimiento:** **25 de agosto de 1981** *(testimonio familiar directo ([[Jorge_Francisco_de_Benito_Montoya|J. F. de Benito Montoya]], 30/12/2026) — `100%`)*
+- **Matrimonio:** **25 de septiembre de 2010**, con [[Ana_de_Benito_Montoya|Ana María de Benito Montoya]] *(testimonio familiar directo ([[Jorge_Francisco_de_Benito_Montoya|J. F. de Benito Montoya]], 30/12/2026) — `100%`)*
 - **Notas:** Testigo en el matrimonio civil de [[Jorge_Francisco_de_Benito_Montoya]] y [[Anna_Egarmina]] (`07/07/2023`, Ayuntamiento de Valladolid).
 
 ## Relaciones familiares
