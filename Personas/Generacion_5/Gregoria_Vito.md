@@ -36,10 +36,6 @@ tags:
 - **Nombre conocido:** Gregoria Vito *(segundo apellido pendiente)*
 - **Origen:** [[Arroba_de_los_Montes_Ciudad_Real|Arroba de los Montes (Ciudad Real)]]
 
-## Relaciones familiares
-- **Cónyuge:** [[Sebastian_Gutierrez]] (`85%`)
-- **Hija conocida:** [[Anastasia_Gutierrez_Vito]] (`88%`)
-
 ## Fuentes y evidencias
 - [[Arbol_Manuscrito_Rama_Paterna_Ines]]
 

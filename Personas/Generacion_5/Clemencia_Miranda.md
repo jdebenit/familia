@@ -37,7 +37,6 @@ tags:
 - **Origen:** [[Villalpando_y_Cerecinos_Zamora|Cerecinos de Campos (Zamora)]]
 
 ## Relaciones familiares
-- **Cónyuge:** [[Mateo_Gallego]] (`85%`)
 - **Hija conocida:** [[Juliana_Gallego_Miranda]] (`88%` — Cerecinos de Campos, Zamora)
 
 ## Fuentes y evidencias

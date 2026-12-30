@@ -40,8 +40,6 @@ tags:
 
 ## Relaciones familiares
 - **Padres:** [[Mateo_Gallego]] y [[Clemencia_Miranda]] (`85%` — Cerecinos de Campos, Zamora)
-- **Cónyuge:** [[Severiano_de_Prada_Aparicio]] (`88%`)
-- **Hija conocida:** [[Pilar_de_Prada_Gallego]] (`92%`)
 
 ## Fuentes y evidencias
 - [[Arbol_Manuscrito_Rama_Paterna_Ines]]

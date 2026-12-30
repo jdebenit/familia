@@ -27,16 +27,13 @@ tags:
   - rama-paterna
   - prima
   - gonzalez-de-benito
-  - vivo
 ---
 
 # Estela González de Benito
 
-> **Fiabilidad de datos:** `98%` (testimonio familiar directo, J. F. de Benito Montoya)  
-> **Fiabilidad del vínculo en el árbol:** `100%` (prima hermana paterna de Jorge)
+> **Base de datos:** testimonio familiar directo, [[Jorge_Francisco_de_Benito_Montoya|J. F. de Benito Montoya]]
+> **Vínculo en el árbol:** prima hermana paterna de Jorge
 
 ## Relaciones familiares
-- **Padre:** [[Jose_Luis_Gonzalez|José Luis González]] (`100%`)
-- **Madre:** [[Maria_Teresa_de_Benito_Gutierrez]] (`100%`)
 - **Hermanas:** [[Elisa_Gonzalez_de_Benito]], [[Eva_Gonzalez_de_Benito]] *(fallecida)*
 - **Abuelos maternos:** [[Isidro_de_Benito]] y [[Maria_Teresa_Gutierrez_de_Prada]]

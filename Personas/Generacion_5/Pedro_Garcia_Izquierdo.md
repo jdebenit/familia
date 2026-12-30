@@ -37,7 +37,6 @@ tags:
 - **Origen:** Puente del Congosto (Salamanca)
 
 ## Relaciones familiares
-- **Cónyuge:** [[Juliana_Sanchez_Asenjo]] (`85%`)
 - **Hija conocida:** [[Concepcion_Garcia_Sanchez]] (`88%` — Béjar, Salamanca)
 
 ## Fuentes y evidencias

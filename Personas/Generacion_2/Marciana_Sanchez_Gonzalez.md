@@ -38,8 +38,8 @@ tags:
 
 # Marciana Sánchez González («Nanucha»)
 
-> **Fiabilidad de datos:** `95%` (censo 1955 + esquela 2008 + testimonio familiar; pendiente de partida literal)  
-> **Fiabilidad del vínculo en el árbol:** `100%` (abuela materna confirmada por testimonio directo, censo y esquela)
+> **Base de datos:** censo 1955 + esquela 2008 + testimonio familiar; pendiente de partida literal
+> **Vínculo en el árbol:** abuela materna confirmada por testimonio directo, censo y esquela
 
 ## Datos vitales y biográficos
 - **Nombre completo:** Marciana Sánchez González (conocida familiarmente como *«Nanucha»*)
@@ -60,7 +60,6 @@ tags:
   - [[Prudencia_Sanchez_Gonzalez|Prudencia Sánchez González]] (`85%` — testimonio familiar de [[Ana_de_Benito_Montoya|Ana María de Benito Montoya]] remitido vía correo electrónico el `30/12/2026`; pendiente ampliar datos con [[Ana_Maria_Montoya_Sanchez]]).
 - **Tía en Medina de Rioseco:** [[Tia_Obdulia_Medina_de_Rioseco|Tía Obdulia]] (`80%` testimonio familiar; apellidos y rama pendientes).
 - **Sepultura familiar recordada en Medina de Rioseco:** La familia recuerda la sepultura de su madre [[Marciana_Madre_de_Marciana|Marciana González]] y una sepultura con *Alfonso y Marciana* (pendiente comprobar mediante foto o registro del cementerio).
-- **Cónyuge:** [[Francisco_Montoya_de_Andres]] (`100%`)
 - **Tradición oral familiar:** La familia era conocida en [[Medina_de_Rioseco_Valladolid]] por un apodo que podría ser **«La Mona»**, **«La Maja»** o **«La Maña»** (`70%`).
 - **Nota de cautela sobre 1931 vs. 1932:** Se conserva **`23/06/1932`** por testimonio familiar, manteniendo abierta la comprobación con la partida literal ya que los 24 años del censo de 31/12/1955 darían `23/06/1931` si no hubo desfase de +1 año.
 - **Hijas (por orden de nacimiento):** [[Belen_Montoya_Sanchez|Belén]] (mayor), [[Ana_Maria_Montoya_Sanchez|Ana María]] (mediana) y [[Maria_del_Carmen_Montoya_Sanchez|María del Carmen («Mari Carmen»)]] (pequeña) (`100%`).
@@ -68,7 +67,7 @@ tags:
 ## Fuentes y evidencias
 - [[Censo_Banos_de_Cerrato_1955]] (registro 499)
 - [[Esquela_Francisco_Montoya_2008]] (citada como «Nanucha Sánchez González»)
-- Testimonio familiar directo (J. F. de Benito Montoya).
+- Testimonio familiar directo ([[Jorge_Francisco_de_Benito_Montoya|J. F. de Benito Montoya]]).
 
 ## Discrepancias y pendientes
 - **Vía directa online:** Solicitar certificado literal de nacimiento en el Registro Civil de [[Medina_de_Rioseco_Valladolid]] (**`23/06/1932`**) vía Sede Electrónica de Justicia *(comprobado el 29/12/2026 que el Archivo Diocesano de Valladolid no muestra partidas < 100 años ni tiene libros de bautismo de Medina de Rioseco posteriores a 1900)*.

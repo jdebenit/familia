@@ -38,8 +38,8 @@ tags:
 
 # Isidro de Benito Gutiérrez
 
-> **Fiabilidad de datos:** `100%` (testimonio familiar directo (J. F. de Benito Montoya) + esquela 2013 + [[Arbol_Manuscrito_Rama_Paterna_Ines]])  
-> **Fiabilidad del vínculo en el árbol:** `100%` (tío paterno de Jorge)
+> **Base de datos:** testimonio familiar directo ([[Jorge_Francisco_de_Benito_Montoya|J. F. de Benito Montoya]]) + esquela 2013 + [[Arbol_Manuscrito_Rama_Paterna_Ines]]
+> **Vínculo en el árbol:** tío paterno de Jorge
 
 ## Datos vitales y profesión
 - **Nombre completo:** Isidro de Benito Gutiérrez
@@ -50,13 +50,10 @@ tags:
 - **Informante clave de la rama paterna:** A través de su hija [[Ines_de_Benito]] aportó el [[Arbol_Manuscrito_Rama_Paterna_Ines]] con 5 generaciones documentadas.
 
 ## Relaciones familiares
-- **Padres:** [[Isidro_de_Benito|Isidro de Benito Rodríguez]] (`100%`) y [[Maria_Teresa_Gutierrez_de_Prada]] (`100%`)
 - **Cónyuge:** [[Concepcion_Esposa_de_Isidro|Mª de la Concepción Rodríguez Mayor]] *(f. 12/10/2022)* (`100%`, [[Esquela_Concepcion_Rodriguez_Mayor_2022]] y [[Esquela_Maria_Teresa_Gutierrez_2013]]).
-- **Hijas:** [[Ines_de_Benito|Inés de Benito Rodríguez]] y [[Marta_de_Benito|Marta de Benito Rodríguez]] (`100%`).
-- **Hermanos:** [[Justina_de_Benito_Gutierrez]], [[Julio_Francisco_de_Benito_Gutierrez]], [[Maria_del_Pilar_de_Benito_Gutierrez]], [[Maria_Teresa_de_Benito_Gutierrez]].
 
 ## Fuentes y evidencias
 - [[Arbol_Manuscrito_Rama_Paterna_Ines]]
 - [[Esquela_Maria_Teresa_Gutierrez_2013]]
 - [[Esquela_Concepcion_Rodriguez_Mayor_2022]]
-- Testimonio familiar directo (J. F. de Benito Montoya, 29/12/2026).
+- Testimonio familiar directo ([[Jorge_Francisco_de_Benito_Montoya|J. F. de Benito Montoya]], 29/12/2026).

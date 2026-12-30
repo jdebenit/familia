@@ -30,8 +30,8 @@ tags:
 
 # Mariano González de Prada
 
-> **Fiabilidad de datos:** `98%` (testimonio familiar directo (J. F. de Benito Montoya) + esquela de *El Norte de Castilla* del 16/04/2020)  
-> **Fiabilidad del vínculo en el árbol:** `100%` (tío político paterno de Jorge)
+> **Base de datos:** testimonio familiar directo ([[Jorge_Francisco_de_Benito_Montoya|J. F. de Benito Montoya]]) + esquela de *El Norte de Castilla* del 16/04/2020
+> **Vínculo en el árbol:** tío político paterno de Jorge
 
 ## Datos vitales y biográficos
 - **Nombre completo:** Mariano González de Prada
@@ -39,7 +39,6 @@ tags:
 - *Nota de investigación:* Coincide su segundo apellido (*de Prada*) con el de su suegra [[Maria_Teresa_Gutierrez_de_Prada]]; sin comprobar si existía parentesco lejano previo o coincidencia en Valladolid.
 
 ## Relaciones familiares
-- **Cónyuge:** [[Maria_del_Pilar_de_Benito_Gutierrez]] (`100%`)
 - **Hijos:**
   - [[Javier_Gonzalez_de_Benito]] (`03/02/1980` – `2026`) (`100%`)
   - [[Monica_Gonzalez_de_Benito]] (`02/02/1982`) (`100%`)
@@ -48,4 +47,4 @@ tags:
 ## Fuentes y evidencias
 - Esquela en *El Norte de Castilla* (`16/04/2020`).
 - [[Esquela_Maria_Teresa_Gutierrez_2013]]
-- Testimonio familiar directo (J. F. de Benito Montoya, 29/12/2026).
+- Testimonio familiar directo ([[Jorge_Francisco_de_Benito_Montoya|J. F. de Benito Montoya]], 29/12/2026).

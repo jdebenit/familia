@@ -40,8 +40,6 @@ tags:
 
 ## Relaciones familiares
 - **Padres:** [[Pedro_Garcia_Izquierdo]] y [[Juliana_Sanchez_Asenjo]] (`85%` — Puente del Congosto, Salamanca)
-- **Cónyuge:** [[Sabas_Rodriguez_Jares]] (`88%`)
-- **Hija conocida:** [[Isidra_Rodriguez_Garcia]] (`92%`)
 
 ## Fuentes y evidencias
 - [[Arbol_Manuscrito_Rama_Paterna_Ines]]

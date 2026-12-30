@@ -38,7 +38,6 @@ tags:
 - **Profesión:** Agricultor
 
 ## Relaciones familiares
-- **Cónyuge:** [[Clemencia_Miranda]] (`85%`)
 - **Hija conocida:** [[Juliana_Gallego_Miranda]] (`88%` — Cerecinos de Campos, Zamora)
 
 ## Fuentes y evidencias

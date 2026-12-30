@@ -35,8 +35,8 @@ tags:
 
 # Ana Isabel de Benito Gutiérrez
 
-> **Fiabilidad de datos:** `100%` (registro funerario verificado + testimonio familiar directo (J. F. de Benito Montoya))  
-> **Fiabilidad del vínculo en el árbol:** `100%` (tía paterna de Jorge, la hermana pequeña de los De Benito Gutiérrez)
+> **Base de datos:** registro funerario verificado + testimonio familiar directo ([[Jorge_Francisco_de_Benito_Montoya|J. F. de Benito Montoya]])
+> **Vínculo en el árbol:** tía paterna de Jorge, la hermana pequeña de los De Benito Gutiérrez
 
 ## Datos vitales y registro funerario verificado
 - **Nombre completo:** **Ana Isabel de Benito Gutiérrez**
@@ -51,10 +51,6 @@ tags:
 | **Tipo** | Sepultura de segunda clase |
 | **Parentesco** | Tía paterna |
 
-## Relaciones familiares
-- **Padres:** [[Isidro_de_Benito|Isidro de Benito Rodríguez]] y [[Maria_Teresa_Gutierrez_de_Prada]] (`100%`).
-- **Hermanos:** [[Justina_de_Benito_Gutierrez]], [[Julio_Francisco_de_Benito_Gutierrez]], [[Maria_del_Pilar_de_Benito_Gutierrez]], [[Maria_Teresa_de_Benito_Gutierrez]] e [[Isidro_de_Benito_Gutierrez]].
-
 ## Fuentes y evidencias
 - Registro funerario verificado (`009 A / 0065`, año `1995`).
-- Testimonio familiar directo (J. F. de Benito Montoya, 30/12/2026).
+- Testimonio familiar directo ([[Jorge_Francisco_de_Benito_Montoya|J. F. de Benito Montoya]], 30/12/2026).

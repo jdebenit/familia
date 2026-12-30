@@ -37,10 +37,6 @@ tags:
 - **Origen:** [[Arroba_de_los_Montes_Ciudad_Real|Arroba de los Montes (Ciudad Real)]]
 - **Profesión:** Agricultor
 
-## Relaciones familiares
-- **Cónyuge:** [[Gregoria_Vito]] (`85%`)
-- **Hija conocida:** [[Anastasia_Gutierrez_Vito]] (`88%`)
-
 ## Fuentes y evidencias
 - [[Arbol_Manuscrito_Rama_Paterna_Ines]]
 

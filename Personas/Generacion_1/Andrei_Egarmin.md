@@ -31,13 +31,11 @@ tags:
 
 # Andrei Egarmin
 
-> **Fiabilidad de datos:** `100%` (testimonio familiar directo, J. F. de Benito Montoya)  
-> **Fiabilidad del vínculo en el árbol:** `100%` (suegro de Jorge, padre de Anna Egarmina)
+> **Base de datos:** testimonio familiar directo, [[Jorge_Francisco_de_Benito_Montoya|J. F. de Benito Montoya]]
+> **Vínculo en el árbol:** suegro de Jorge, padre de Anna Egarmina
 
 ## Relaciones familiares
-- **Cónyuge:** [[Natalia_Egarmina|Natalia]] (`100%`)
-- **Hijos:** [[Anna_Egarmina]] y [[Vladimir_Egarmin]] (`100%`)
 - **Nieta conocida:** [[Eva_Egarmina]] (`100%`)
 
 ## Fuentes y evidencias
-- Testimonio familiar directo (J. F. de Benito Montoya, 29/12/2026).
+- Testimonio familiar directo ([[Jorge_Francisco_de_Benito_Montoya|J. F. de Benito Montoya]], 29/12/2026).

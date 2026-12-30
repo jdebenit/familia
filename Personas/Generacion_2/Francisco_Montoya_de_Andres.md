@@ -46,8 +46,8 @@ tags:
 
 # Francisco Montoya de Andrés («Paco»)
 
-> **Fiabilidad de datos:** `98%` (esquela 2008 + censo electoral 1955 + testimonio familiar)  
-> **Fiabilidad del vínculo en el árbol:** `100%` (abuelo materno confirmado por testimonio y esquela)  
+> **Base de datos:** esquela 2008 + censo electoral 1955 + testimonio familiar
+> **Vínculo en el árbol:** abuelo materno confirmado por testimonio y esquela
 > **Fiabilidad de su filiación (padres):** **`85%`** [[Julio_Montoya_Fernandez]] / **`95%`** [[Francisca_de_Andres_Herranz]] *(fuerte indicio por sepultura El Carmen `054 A / 148`, pero pendiente de partida literal de nacimiento/matrimonio para prueba documental directa)*
 
 ## Datos vitales y biográficos

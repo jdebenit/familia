@@ -41,8 +41,6 @@ tags:
 
 ## Relaciones familiares
 - **Padres:** [[Andres_Gutierrez]] y [[Marcelina_Fernandez]] (`85%` — Arroba de los Montes, Ciudad Real)
-- **Cónyuge:** [[Anastasia_Gutierrez_Vito]] (`88%`)
-- **Hijo conocido:** [[Maximino_Gutierrez_Gutierrez]] (`92%`)
 
 ## Fuentes y evidencias
 - [[Arbol_Manuscrito_Rama_Paterna_Ines]]

@@ -23,21 +23,19 @@ tags:
   - generacion-0
   - familia-politica
   - rama-paterna
-  - vivo
 ---
 
 # Fernando Alonso Asensio
 
-> **Fiabilidad de datos:** `95%` *(testimonio familiar directo (J. F. de Benito Montoya) + información familiar, `30/12/2026`)*  
-> **Fiabilidad del vínculo en el árbol:** `100%` *(esposo de [[Monica_Gonzalez_de_Benito]])*
+> **Base de datos:** (testimonio familiar directo ([[Jorge_Francisco_de_Benito_Montoya|J. F. de Benito Montoya]]) + información familiar, `30/12/2026`)
+> **Vínculo en el árbol:** (esposo de [[Monica_Gonzalez_de_Benito]])
 
 ## Datos vitales y biográficos
 - **Nombre completo:** Fernando Alonso Asensio
-- **Nacimiento:** **17 de marzo de 1978** *(según información familiar (perfil biográfico personal, aportado por J. F. de Benito Montoya el `30/12/2026`) — `90%`)*
-- **Matrimonio:** **22 de septiembre de 2012**, con [[Monica_Gonzalez_de_Benito]] *(según información familiar (perfil biográfico personal, aportado por J. F. de Benito Montoya el `30/12/2026`) — `90%`)*
+- **Nacimiento:** **17 de marzo de 1978** *(según información familiar (perfil biográfico personal, aportado por [[Jorge_Francisco_de_Benito_Montoya|J. F. de Benito Montoya]] el `30/12/2026`) — `90%`)*
+- **Matrimonio:** **22 de septiembre de 2012**, con [[Monica_Gonzalez_de_Benito]] *(según información familiar (perfil biográfico personal, aportado por [[Jorge_Francisco_de_Benito_Montoya|J. F. de Benito Montoya]] el `30/12/2026`) — `90%`)*
 
 ## Relaciones familiares
-- **Cónyuge:** [[Monica_Gonzalez_de_Benito]] (`100%`)
 - **Suegros:** [[Mariano_Gonzalez_de_Prada]] y [[Maria_del_Pilar_de_Benito_Gutierrez]] (`100%`)
 
 ## Fuentes y evidencias

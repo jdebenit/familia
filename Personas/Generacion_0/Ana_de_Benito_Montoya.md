@@ -25,19 +25,18 @@ ultima_actualizacion: 2026-12-30
 tags:
   - persona
   - generacion-0
-  - vivo
   - filologia-clasica
   - valladolid
 ---
 
 # Ana María de Benito Montoya
 
-> **Fiabilidad de datos:** `100%` (testimonio familiar directo, J. F. de Benito Montoya; perfil profesional público con identificación muy probable por coincidencia de nombre completo y vinculación con Valladolid)  
-> **Fiabilidad del vínculo en el árbol:** `100%` (hermana del titular, corroborada en esquela)
+> **Base de datos:** testimonio familiar directo, [[Jorge_Francisco_de_Benito_Montoya|J. F. de Benito Montoya]]; perfil profesional público con identificación muy probable por coincidencia de nombre completo y vinculación con Valladolid
+> **Vínculo en el árbol:** hermana del titular, corroborada en esquela
 
 ## Datos vitales y biográficos
 - **Nombre completo:** Ana María de Benito Montoya *(confirmado el segundo nombre «María» el 29/12/2026)*
-- **Nacimiento:** 25 de mayo de 1982 *(testimonio familiar directo, J. F. de Benito Montoya — `100%`)*
+- **Nacimiento:** 25 de mayo de 1982 *(testimonio familiar directo, [[Jorge_Francisco_de_Benito_Montoya|J. F. de Benito Montoya]] — `100%`)*
 - **Notas:** Testigo en el matrimonio civil de [[Jorge_Francisco_de_Benito_Montoya]] y [[Anna_Egarmina]] (`07/07/2023`, Ayuntamiento de Valladolid).
 
 ## Formación e idiomas
@@ -54,14 +53,10 @@ tags:
 - **SIETE Distribución:** Comunicó su incorporación como **gestora del punto de venta de Valladolid** tras varios años en el comercio minorista ([anuncio profesional público](https://es.linkedin.com/posts/ana-mar%C3%ADa-de-benito-montoya-07796745_despu%C3%A9s-de-muchos-a%C3%B1os-creciendo-y-aprendiendo-activity-7516407536418222095-XMtq); no consta la duración del puesto).
 
 ## Relaciones familiares
-- **Padre:** [[Julio_Francisco_de_Benito_Gutierrez]] (`100%`)
-- **Madre:** [[Ana_Maria_Montoya_Sanchez]] (`100%`)
-- **Hermano:** [[Jorge_Francisco_de_Benito_Montoya]] (`100%`)
-- **Cónyuge:** [[Luis_Francisco_Rodriguez_Rivas|Luis Francisco Rodríguez Rivas («Tito»)]] (`100%`)
 - **Hijo:** [[Nikos_Rodriguez_de_Benito|Nikos]] (`27/06/2013`) (`100%`)
 
 ## Fuentes y evidencias
-- Testimonio familiar directo (J. F. de Benito Montoya).
+- Testimonio familiar directo ([[Jorge_Francisco_de_Benito_Montoya|J. F. de Benito Montoya]]).
 - Mencionada como nieta («Ana») junto a Jorge en [[Esquela_Francisco_Montoya_2008]].
 - [Perfil profesional público de Ana María de Benito Montoya](https://es.linkedin.com/in/ana-mar%C3%ADa-de-benito-montoya-07796745) *(identificación profesional probable por coincidencia de nombre completo y Valladolid)*.
 - [Publicación profesional sobre SIETE Distribución](https://es.linkedin.com/posts/ana-mar%C3%ADa-de-benito-montoya-07796745_despu%C3%A9s-de-muchos-a%C3%B1os-creciendo-y-aprendiendo-activity-7516407536418222095-XMtq).

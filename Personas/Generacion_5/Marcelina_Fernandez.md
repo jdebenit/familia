@@ -37,7 +37,6 @@ tags:
 - **Origen:** [[Arroba_de_los_Montes_Ciudad_Real|Arroba de los Montes (Ciudad Real)]]
 
 ## Relaciones familiares
-- **Cónyuge:** [[Andres_Gutierrez]] (`85%`)
 - **Hijo conocido:** [[Petronilo_Gutierrez_Fernandez]] (`88%` — agricultor y olivarero)
 
 ## Fuentes y evidencias

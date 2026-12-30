@@ -33,10 +33,8 @@ tags:
 
 # Óscar Modroño Sánchez
 
-> **Fiabilidad de datos y vínculo:** `100%` (primo hermano de [[Ana_Maria_Montoya_Sanchez]], testimonio familiar directo (J. F. de Benito Montoya))
+> **Fiabilidad de datos y vínculo:** `100%` (primo hermano de [[Ana_Maria_Montoya_Sanchez]], testimonio familiar directo ([[Jorge_Francisco_de_Benito_Montoya|J. F. de Benito Montoya]]))
 
 ## Relaciones familiares
-- **Padres:** [[Blas_Modrono]] y [[Pilar_Sanchez_Gonzalez]] (`100%`)
-- **Hermanos:** [[Belen_Modrono_Sanchez]], [[Blas_Modrono_Sanchez]], [[Pilar_Modrono_Sanchez]] y [[Mario_Modrono_Sanchez]] (`100%`)
 - **Abuelos maternos:** [[Benito_Sanchez|Benito Sánchez]] y [[Marciana_Madre_de_Marciana|Marciana González]] (`95%`)
 - **Residencia familiar:** [[Sant_Feliu_de_Llobregat_Barcelona|Barcelona / Sant Feliu de Llobregat]]

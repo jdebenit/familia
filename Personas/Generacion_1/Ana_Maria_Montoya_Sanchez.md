@@ -32,17 +32,16 @@ tags:
   - sanchez-gonzalez
   - enfermeria
   - sacyl
-  - vivo
 ---
 
 # Ana María Montoya Sánchez
 
-> **Fiabilidad de datos:** `98%` (testimonio directo + esquelas 2008/2013 + SACYL 2020 + año 1955 por información familiar — perfil personal)  
-> **Fiabilidad del vínculo en el árbol:** `100%` (madre del titular, corroborada en dos esquelas)
+> **Base de datos:** testimonio directo + esquelas 2008/2013 + SACYL 2020 + año 1955 por información familiar — perfil personal
+> **Vínculo en el árbol:** madre del titular, corroborada en dos esquelas
 
 ## Datos vitales y biográficos
 - **Nombre completo:** Ana María Montoya Sánchez
-- **Nacimiento:** **26 de julio de 1955** *(día y mes confirmados — `100%`; año `1955` según información familiar (perfil biográfico personal, aportado por J. F. de Benito Montoya el `30/12/2026`) — `90%`)*
+- **Nacimiento:** **26 de julio de 1955** *(día y mes confirmados — `100%`; año `1955` según información familiar (perfil biográfico personal, aportado por [[Jorge_Francisco_de_Benito_Montoya|J. F. de Benito Montoya]] el `30/12/2026`) — `90%`)*
 - **Origen:** [[Valladolid_Capital|Valladolid]] *(testimonio familiar — 90%)*
 - **Profesión / trayectoria documentada ([[Trayectoria_Profesional_Ana_Maria_Montoya_SACYL_2020]]):**
   - **Enfermera** en el **Hospital Clínico Universitario de Valladolid** (SACYL).
@@ -50,9 +49,6 @@ tags:
   - **Publicación técnica:** Citada como *Ana Montoya Sánchez* en el grupo de trabajo del *Manual de Procedimientos de Enfermería* (Fundación Signo; atribución muy probable por centro y apellidos).
 
 ## Relaciones familiares
-- **Padres:** [[Francisco_Montoya_de_Andres]] (`98%`) y [[Marciana_Sanchez_Gonzalez]] (`95%`)
-- **Cónyuge:** [[Julio_Francisco_de_Benito_Gutierrez]] (`100%`)
-- **Hijos:** [[Jorge_Francisco_de_Benito_Montoya]] (`100%`) y [[Ana_de_Benito_Montoya]] (`98%`)
 - **Orden de nacimiento:** La **mediana** de las tres hijas (`100%` — Belén es la mayor y Mari Carmen la pequeña).
 - **Hermanas (según esquela paterna y testimonio familiar):**
   - [[Belen_Montoya_Sanchez|Belén Montoya Sánchez]] *(la mayor)*
@@ -65,7 +61,7 @@ tags:
 - [[Trayectoria_Profesional_Ana_Maria_Montoya_SACYL_2020]] *(SACYL 2020 y Manual de Procedimientos de Enfermería)*.
 - Figura como hija («Ana») en [[Esquela_Francisco_Montoya_2008]].
 - Figura como hija política («Ana María») en [[Esquela_Maria_Teresa_Gutierrez_2013]].
-- Testimonio familiar directo (J. F. de Benito Montoya).
+- Testimonio familiar directo ([[Jorge_Francisco_de_Benito_Montoya|J. F. de Benito Montoya]]).
 
 ## Discrepancias y pendientes
 - Preguntar detalles sobre [[Pista_Carbonero_el_Mayor]], [[Prudencia_Sanchez_Gonzalez]], [[Jacinta_Montoya_de_Andres]] / [[Julia_Montoya_de_Andres]] y segundos apellidos de [[Benito_Sanchez]] y [[Marciana_Madre_de_Marciana]].

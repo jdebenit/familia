@@ -34,19 +34,18 @@ tags:
 
 # María del Carmen («Mari Carmen») Montoya Sánchez
 
-> **Fiabilidad de datos:** `98%` (testimonio familiar directo (J. F. de Benito Montoya) + esquela paterna de 2008)  
-> **Fiabilidad del vínculo en el árbol:** `100%` (tía materna de Jorge)
+> **Base de datos:** testimonio familiar directo ([[Jorge_Francisco_de_Benito_Montoya|J. F. de Benito Montoya]]) + esquela paterna de 2008
+> **Vínculo en el árbol:** tía materna de Jorge
 
 ## Datos vitales y biográficos
 - **Nombre completo:** María del Carmen Montoya Sánchez (conocida como *«Mari Carmen»*)
 - **Orden de nacimiento:** La **pequeña** de las tres hijas de [[Francisco_Montoya_de_Andres]] y [[Marciana_Sanchez_Gonzalez]] (`100%` testimonio directo).
 - **Residencia:** [[Tudela_Navarra|Tudela (Navarra)]] (`100%`).
-- **Formación académica:** Cursó la carrera de **Medicina** (no ejerció) *(testimonio familiar directo (J. F. de Benito Montoya) — `100%`)*.
+- **Formación académica:** Cursó la carrera de **Medicina** (no ejerció) *(testimonio familiar directo ([[Jorge_Francisco_de_Benito_Montoya|J. F. de Benito Montoya]]) — `100%`)*.
 - **Trayectoria profesional:** Funcionaria del **Ayuntamiento de Tudela** — trabajó en Secretaría *(testimonio familiar)* y como **Técnica de Grado Medio del Área de Bienestar Social / Servicios Sociales** (consta en documentación oficial del Portal de Contratación de Navarra y del Ayuntamiento de Tudela, donde fue homenajeada por su jubilación — `98%`).
 
 ## Relaciones familiares
-- **Padres:** [[Francisco_Montoya_de_Andres]] (`98%`) y [[Marciana_Sanchez_Gonzalez]] (`95%`)
-- **Cónyuge:** [[Jose_Angel_Santamaria_Suso|José Ángel Santamaría Suso]] (`100%` confirmado por testimonio familiar directo (J. F. de Benito Montoya, 29/12/2026); citado como «José Ángel» en [[Esquela_Francisco_Montoya_2008]]).
+- **Cónyuge:** [[Jose_Angel_Santamaria_Suso|José Ángel Santamaría Suso]] (`100%` confirmado por testimonio familiar directo ([[Jorge_Francisco_de_Benito_Montoya|J. F. de Benito Montoya]], 29/12/2026); citado como «José Ángel» en [[Esquela_Francisco_Montoya_2008]]).
 - **Hijas:**
   1. [[Laura_Santamaria_Montoya]] *(mayor; secretaria judicial — `80%`)* (`100%`)
   2. [[Marina_Santamaria_Montoya]] *(menor; médico)* (`100%`)
@@ -54,5 +53,5 @@ tags:
 
 ## Fuentes y evidencias
 - [[Esquela_Francisco_Montoya_2008]]
-- Testimonio familiar directo (J. F. de Benito Montoya, 29/12/2026).
+- Testimonio familiar directo ([[Jorge_Francisco_de_Benito_Montoya|J. F. de Benito Montoya]], 29/12/2026).
 - Registros públicos institucionales del Ayuntamiento de Tudela (`tudela.es`) y Gobierno de Navarra (`navarra.es`).

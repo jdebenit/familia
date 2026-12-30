@@ -37,7 +37,6 @@ tags:
 - **Origen:** [[Viana_do_Bolo_Orense|Viana do Bolo (Orense)]]
 
 ## Relaciones familiares
-- **Cónyuge:** [[Jose_Rodriguez_de_Parga]] (`85%`)
 - **Hijo conocido:** [[Sabas_Rodriguez_Jares]] (`95%` — Capitán de Carabineros)
 
 ## Fuentes y evidencias

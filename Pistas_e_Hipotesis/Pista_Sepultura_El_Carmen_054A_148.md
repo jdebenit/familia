@@ -19,7 +19,7 @@ fiabilidad_vinculo_familiar: 100
 # Pista: Sepultura 054 A / 148 del Cementerio de El Carmen (Valladolid)
 
 > **Fiabilidad de los datos del buscador NEVASA:** `95%` (fuente pública oficial)  
-> **Fiabilidad de que corresponde a la familia directa de [[Francisco_Montoya_de_Andres]]:** **`100%`** *(confirmada por testimonio familiar directo, J. F. de Benito Montoya, 29/12/2026: la sepultura de El Carmen de [[Josefa_Montoya_de_Andres|Josefa]] (`2020`) y [[Margarita_Montoya_de_Andres|Margarita]] (`2010`) corresponde a las hermanas de Francisco)*
+> **Fiabilidad de que corresponde a la familia directa de [[Francisco_Montoya_de_Andres]]:** **`100%`** *(confirmada por testimonio familiar directo, [[Jorge_Francisco_de_Benito_Montoya|J. F. de Benito Montoya]], 29/12/2026: la sepultura de El Carmen de [[Josefa_Montoya_de_Andres|Josefa]] (`2020`) y [[Margarita_Montoya_de_Andres|Margarita]] (`2010`) corresponde a las hermanas de Francisco)*
 
 ## Datos recuperados en NEVASA
 - **Cementerio:** El Carmen ([[Valladolid_Capital|Valladolid]])

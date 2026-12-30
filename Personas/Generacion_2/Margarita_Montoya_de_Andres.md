@@ -40,8 +40,8 @@ tags:
 
 # Margarita Montoya de Andrés
 
-> **Fiabilidad de datos:** `95%` (testimonio familiar directo (J. F. de Benito Montoya) + probable registro `2010` en sepultura El Carmen `054 A / 148`)  
-> **Fiabilidad del vínculo en el árbol:** `100%` (tía abuela materna de Jorge, hermana de Francisco Montoya de Andrés)
+> **Base de datos:** testimonio familiar directo ([[Jorge_Francisco_de_Benito_Montoya|J. F. de Benito Montoya]]) + probable registro `2010` en sepultura El Carmen `054 A / 148`
+> **Vínculo en el árbol:** tía abuela materna de Jorge, hermana de Francisco Montoya de Andrés
 
 ## Datos vitales y biográficos
 - **Nombre completo:** Margarita Montoya de Andrés
@@ -54,5 +54,5 @@ tags:
 - **Otras posibles hermanas (sepultura `054 A / 148`):** [[Jacinta_Montoya_de_Andres|Jacinta]] (`75%`) y [[Julia_Montoya_de_Andres|Julia]] (`75%`) (ver [[Pista_Sepultura_El_Carmen_054A_148]]).
 
 ## Fuentes y evidencias
-- Testimonio familiar directo (J. F. de Benito Montoya, 29/12/2026).
+- Testimonio familiar directo ([[Jorge_Francisco_de_Benito_Montoya|J. F. de Benito Montoya]], 29/12/2026).
 - [[Pista_Sepultura_El_Carmen_054A_148]].

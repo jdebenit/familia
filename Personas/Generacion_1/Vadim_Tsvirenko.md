@@ -25,17 +25,14 @@ tags:
   - familia-politica
   - tsvirenko
   - rusia
-  - vivo
 ---
 
 # Vadim Tsvirenko
 
-> **Fiabilidad de datos y vínculo:** `100%` (testimonio familiar directo (J. F. de Benito Montoya, `30/12/2026`) — abuelo materno de [[Eva_Egarmina]])
+> **Fiabilidad de datos y vínculo:** `100%` (testimonio familiar directo ([[Jorge_Francisco_de_Benito_Montoya|J. F. de Benito Montoya]], `30/12/2026`) — abuelo materno de [[Eva_Egarmina]])
 
 ## Relaciones familiares
-- **Cónyuge:** [[Olga_Tsvirenko]] (`100%`)
-- **Hija:** [[Anna_Vadimovna_Tsvirenko]] (`100%`)
 - **Nieta:** [[Eva_Egarmina]] (`30/01/2024`) (`100%`)
 
 ## Fuentes y evidencias
-- Testimonio familiar directo (J. F. de Benito Montoya, 30/12/2026).
+- Testimonio familiar directo ([[Jorge_Francisco_de_Benito_Montoya|J. F. de Benito Montoya]], 30/12/2026).

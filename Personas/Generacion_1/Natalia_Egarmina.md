@@ -29,24 +29,21 @@ tags:
   - panfilova
   - adopcion
   - rusia
-  - vivo
 ---
 
 # Natalia Egarmina (Panfilova)
 
-> **Fiabilidad de datos:** `100%` (testimonio familiar directo (J. F. de Benito Montoya, `29/12/2026`) y `30/12/2026`)  
-> **Fiabilidad del vínculo en el árbol:** `100%` (suegra de Jorge, madre de [[Anna_Egarmina]])
+> **Base de datos:** testimonio familiar directo ([[Jorge_Francisco_de_Benito_Montoya|J. F. de Benito Montoya]], `29/12/2026`) y `30/12/2026`
+> **Vínculo en el árbol:** suegra de Jorge, madre de [[Anna_Egarmina]]
 
 ## Datos vitales y biográficos
 - **Nombre:** Natalia Egarmina *(apellido de casada)*
-- **Apellido de soltera:** **Panfilova** (*Панфилова* — testimonio familiar directo (J. F. de Benito Montoya, `30/12/2026`), `100%`).
-- **Nota sobre filiación:** Es **adoptada** *(testimonio familiar directo (J. F. de Benito Montoya, `30/12/2026`) — `100%`; distinguir en investigación futura entre su familia legal/adoptiva **Panfilov / Panfilova** y su filiación biológica)*.
+- **Apellido de soltera:** **Panfilova** (*Панфилова* — testimonio familiar directo ([[Jorge_Francisco_de_Benito_Montoya|J. F. de Benito Montoya]], `30/12/2026`), `100%`).
+- **Nota sobre filiación:** Es **adoptada** *(testimonio familiar directo ([[Jorge_Francisco_de_Benito_Montoya|J. F. de Benito Montoya]], `30/12/2026`) — `100%`; distinguir en investigación futura entre su familia legal/adoptiva **Panfilov / Panfilova** y su filiación biológica)*.
 
 ## Relaciones familiares
-- **Cónyuge:** [[Andrei_Egarmin]] (`100%`)
-- **Hijos:** [[Anna_Egarmina]] y [[Vladimir_Egarmin]] (`100%`)
 - **Nieta conocida:** [[Eva_Egarmina]] (`100%`)
 
 ## Fuentes y evidencias
-- Testimonio familiar directo (J. F. de Benito Montoya, 29/12/2026 y 30/12/2026).
+- Testimonio familiar directo ([[Jorge_Francisco_de_Benito_Montoya|J. F. de Benito Montoya]], 29/12/2026 y 30/12/2026).
 - [[Archivos_Kyshtym_y_Rama_Egarmin]]

@@ -36,9 +36,5 @@ tags:
 ## Datos vitales y biográficos
 - **Origen:** **Lumbrales (Salamanca)**
 
-## Relaciones familiares
-- **Cónyuge:** [[Julian_Benito_Corral]] (`88%`)
-- **Hijo conocido:** [[Leopoldo_Benito_Sanchez]] (`92%`)
-
 ## Fuentes y evidencias
 - [[Arbol_Manuscrito_Rama_Paterna_Ines]]

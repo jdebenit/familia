@@ -26,24 +26,21 @@ tags:
   - sobrina
   - egarmin
   - rusia
-  - vivo
 ---
 
 # Eva Egarmina
 
-> **Fiabilidad de datos:** `100%` (testimonio familiar directo (J. F. de Benito Montoya, `29/12/2026`) y `30/12/2026`)  
-> **Fiabilidad del vínculo en el árbol:** `100%` (sobrina política de Jorge, hija de [[Vladimir_Egarmin]] y [[Anna_Vadimovna_Tsvirenko]])
+> **Base de datos:** testimonio familiar directo ([[Jorge_Francisco_de_Benito_Montoya|J. F. de Benito Montoya]], `29/12/2026`) y `30/12/2026`
+> **Vínculo en el árbol:** sobrina política de Jorge, hija de [[Vladimir_Egarmin]] y [[Anna_Vadimovna_Tsvirenko]]
 
 ## Datos vitales y biográficos
 - **Nombre:** Eva Egarmina *(patronímico ruso correspondiente por su padre Vladimir: **Vladímirovna** / Владимировна)*
-- **Nacimiento:** **30 de enero de 2024** *(testimonio familiar directo (J. F. de Benito Montoya, 30/12/2026) — `100%`)*
+- **Nacimiento:** **30 de enero de 2024** *(testimonio familiar directo ([[Jorge_Francisco_de_Benito_Montoya|J. F. de Benito Montoya]], 30/12/2026) — `100%`)*
 
 ## Relaciones familiares
-- **Padre:** [[Vladimir_Egarmin]] (`100%`)
-- **Madre:** [[Anna_Vadimovna_Tsvirenko]] (`100%`)
 - **Tía paterna:** [[Anna_Egarmina]] (`100%`)
 - **Abuelos paternos:** [[Andrei_Egarmin]] y [[Natalia_Egarmina|Natalia Egarmina (Panfilova)]] (`100%`)
 - **Abuelos maternos:** [[Vadim_Tsvirenko]] y [[Olga_Tsvirenko]] (`100%`)
 
 ## Fuentes y evidencias
-- Testimonio familiar directo (J. F. de Benito Montoya, 29/12/2026 y 30/12/2026).
+- Testimonio familiar directo ([[Jorge_Francisco_de_Benito_Montoya|J. F. de Benito Montoya]], 29/12/2026 y 30/12/2026).

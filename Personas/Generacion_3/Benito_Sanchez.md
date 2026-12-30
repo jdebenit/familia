@@ -36,7 +36,6 @@ tags:
 > **Fiabilidad del nombre, primer apellido y vínculo:** `95%` *(confirmado el 29/12/2026: padre de [[Marciana_Sanchez_Gonzalez]] y esposo de [[Marciana_Madre_de_Marciana|Marciana González]]; segundo apellido pendiente de partida)*
 
 ## Relaciones familiares
-- **Cónyuge:** [[Marciana_Madre_de_Marciana|Marciana González]] (`95%`)
 - **Suegros:** [[Alfonso_Gonzalez]] y [[Patricia_Madre_de_Marciana|Patricia]] (`90%`)
 - **Hijas conocidas:** [[Marciana_Sanchez_Gonzalez]] («Nanucha», `23/06/1932` – `2025`) (`95%`), [[Pilar_Sanchez_Gonzalez|Pilar]] (`95%`) y [[Prudencia_Sanchez_Gonzalez|Prudencia]] (`85%`, testimonio familiar del `30/12/2026`)
 - **Nieta:** [[Ana_Maria_Montoya_Sanchez]] (`100%`)

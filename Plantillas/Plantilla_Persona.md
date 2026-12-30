@@ -30,25 +30,19 @@ tags:
 
 # {{title}}
 
-> **Fiabilidad de datos:** `XX%` *(fuente principal)*  
-> **Fiabilidad del vínculo en el árbol:** `XX%` *(justificación breve)*
+> **Base de datos:** *(fuente principal)*  
+> **Vínculo en el árbol:** *(justificación breve)*
 
 ## Datos vitales y biográficos
 - **Nombre completo:** 
 - **Apodo / nombre familiar:** 
-- **Nacimiento:** *(fecha, lugar y fuente)*
-- **Defunción / entierro:** *(fecha, lugar, cementerio / sepultura)*
+- **Nacimiento:** *(detalle y fuente si amplía el YAML)*
+- **Defunción / entierro:** *(cementerio / sepultura y fuente)*
 - **Profesión / trayectoria:** 
 - **Domicilios conocidos:** 
 
 ## Relaciones familiares
-- **Padre:** [[]] (`XX%`)
-- **Madre:** [[]] (`XX%`)
-- **Cónyuge:** [[]] (`XX%`)
-- **Hijos:**
-  - [[]]
-- **Hermanos:**
-  - [[]]
+*(Solo notas de contexto, parentescos ampliados —suegros, abuelos, primos— o hipótesis con fuente; padres, cónyuges, hijos y hermanos directos van en `relaciones:` del YAML.)*
 
 ## Fuentes y evidencias
 - [[]]

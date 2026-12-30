@@ -41,8 +41,8 @@ tags:
 
 # Isidro de Benito Rodríguez
 
-> **Fiabilidad de datos:** `98%` ([[Arbol_Manuscrito_Rama_Paterna_Ines]] + testimonio familiar)  
-> **Fiabilidad del vínculo en el árbol:** `100%` (abuelo paterno de Jorge)
+> **Base de datos:** [[Arbol_Manuscrito_Rama_Paterna_Ines]] + testimonio familiar
+> **Vínculo en el árbol:** abuelo paterno de Jorge
 
 ## Datos vitales y biográficos
 - **Nombre completo:** Isidro de Benito Rodríguez
@@ -58,9 +58,6 @@ Según [[Arbol_Manuscrito_Rama_Paterna_Ines]] y testimonio familiar:
 - **Contable**
 
 ## Relaciones familiares
-- **Padre:** [[Leopoldo_Benito_Sanchez]] (`92%`)
-- **Madre:** [[Isidra_Rodriguez_Garcia]] (`92%`)
-- **Cónyuge:** [[Maria_Teresa_Gutierrez_de_Prada]] (`100%`)
 - **Hijos (según esquela de María Teresa y testimonio familiar):**
   1. [[Justina_de_Benito_Gutierrez|Justina («Justi») de Benito Gutiérrez]] *(primogénita; religiosa)*
   2. [[Julio_Francisco_de_Benito_Gutierrez]]
@@ -71,4 +68,4 @@ Según [[Arbol_Manuscrito_Rama_Paterna_Ines]] y testimonio familiar:
 
 ## Fuentes y evidencias
 - [[Arbol_Manuscrito_Rama_Paterna_Ines]]
-- Testimonio familiar directo (J. F. de Benito Montoya).
+- Testimonio familiar directo ([[Jorge_Francisco_de_Benito_Montoya|J. F. de Benito Montoya]]).

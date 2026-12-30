@@ -32,8 +32,8 @@ tags:
 
 # Pilar de Prada Gallego
 
-> **Fiabilidad de datos:** `92%` ([[Arbol_Manuscrito_Rama_Paterna_Ines]])  
-> **Fiabilidad del vínculo en el árbol:** `92%` (bisabuela paterna de Jorge, madre de María Teresa Gutiérrez de Prada)
+> **Base de datos:** [[Arbol_Manuscrito_Rama_Paterna_Ines]]
+> **Vínculo en el árbol:** bisabuela paterna de Jorge, madre de María Teresa Gutiérrez de Prada
 
 ## Datos vitales y biográficos
 - **Nombre completo:** Pilar de Prada Gallego
@@ -43,7 +43,6 @@ tags:
 ## Relaciones familiares
 - **Padre:** [[Severiano_de_Prada_Aparicio]] (`88%` — Villalpando, Zamora; agricultor)
 - **Madre:** [[Juliana_Gallego_Miranda]] (`88%` — Cerecinos de Campos, Zamora)
-- **Cónyuge:** [[Maximino_Gutierrez_Gutierrez]] (`92%`)
 - **Hija conocida:** [[Maria_Teresa_Gutierrez_de_Prada]] (`21/09/1925` – `10/05/2013`) (`98%`)
 
 ## Fuentes y evidencias

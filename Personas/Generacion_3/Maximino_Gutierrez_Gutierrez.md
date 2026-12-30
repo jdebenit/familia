@@ -34,8 +34,8 @@ tags:
 
 # Maximino Gutiérrez Gutiérrez
 
-> **Fiabilidad de datos:** `92%` ([[Arbol_Manuscrito_Rama_Paterna_Ines]])  
-> **Fiabilidad del vínculo en el árbol:** `92%` (bisabuelo paterno de Jorge, padre de María Teresa Gutiérrez de Prada)
+> **Base de datos:** [[Arbol_Manuscrito_Rama_Paterna_Ines]]
+> **Vínculo en el árbol:** bisabuelo paterno de Jorge, padre de María Teresa Gutiérrez de Prada
 
 ## Datos vitales y biográficos
 - **Nombre completo:** Maximino Gutiérrez Gutiérrez
@@ -45,7 +45,6 @@ tags:
 ## Relaciones familiares
 - **Padre:** [[Petronilo_Gutierrez_Fernandez]] (`88%` — Arroba de los Montes, Ciudad Real; agricultor y olivarero)
 - **Madre:** [[Anastasia_Gutierrez_Vito]] (`88%` — Arroba de los Montes, Ciudad Real)
-- **Cónyuge:** [[Pilar_de_Prada_Gallego]] (`92%`)
 - **Hija conocida:** [[Maria_Teresa_Gutierrez_de_Prada]] (`21/09/1925` – `10/05/2013`) (`98%`)
 
 ## Pista documental en prensa (por verificar)

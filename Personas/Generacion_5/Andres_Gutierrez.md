@@ -38,7 +38,6 @@ tags:
 - **Profesión:** Agricultor
 
 ## Relaciones familiares
-- **Cónyuge:** [[Marcelina_Fernandez]] (`85%`)
 - **Hijo conocido:** [[Petronilo_Gutierrez_Fernandez]] (`88%` — agricultor y olivarero)
 
 ## Fuentes y evidencias

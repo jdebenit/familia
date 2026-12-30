@@ -39,8 +39,8 @@ tags:
 
 # María Teresa Gutiérrez de Prada
 
-> **Fiabilidad de datos:** `100%` (esquela de defunción de 2013 + [[Arbol_Manuscrito_Rama_Paterna_Ines]])  
-> **Fiabilidad del vínculo en el árbol:** `100%` (abuela paterna de Jorge)
+> **Base de datos:** esquela de defunción de 2013 + [[Arbol_Manuscrito_Rama_Paterna_Ines]]
+> **Vínculo en el árbol:** abuela paterna de Jorge
 
 ## Datos vitales y biográficos
 - **Nombre completo:** María Teresa Gutiérrez de Prada
@@ -53,7 +53,6 @@ tags:
 - **Padre:** [[Maximino_Gutierrez_Gutierrez]] (`92%` — Arroba de los Montes, Ciudad Real; músico militar y civil, 1º clarinete).
 - **Madre:** [[Pilar_de_Prada_Gallego]] (`92%` — Valladolid; ama de casa).
 - **Posible hermano (por verificar):** [[Julio_Gutierrez_de_Prada]] (`35%` — pendiente confirmar con [[Isidro_de_Benito_Gutierrez]] o [[Ines_de_Benito]]).
-- **Cónyuge:** [[Isidro_de_Benito|Isidro de Benito Rodríguez]] (`100%`)
 - **Hijos (esquela 2013 y testimonio familiar — `100%` confirmados):**
   - [[Justina_de_Benito_Gutierrez|Justina («Justi») de Benito Gutiérrez]] (`100%`, *primogénita; religiosa*)
   - [[Julio_Francisco_de_Benito_Gutierrez]] (`100%`, *casado con [[Ana_Maria_Montoya_Sanchez]]*)
@@ -65,7 +64,7 @@ tags:
 
 ## Fuentes y evidencias
 - [[Esquela_Maria_Teresa_Gutierrez_2013]]
-- Testimonio familiar directo (J. F. de Benito Montoya).
+- Testimonio familiar directo ([[Jorge_Francisco_de_Benito_Montoya|J. F. de Benito Montoya]]).
 
 ## Discrepancias y pendientes
 - Solicitar certificado literal de defunción (10/05/2013, Valladolid).

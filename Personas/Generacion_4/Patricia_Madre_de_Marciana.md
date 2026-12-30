@@ -35,13 +35,11 @@ tags:
 - **Nombre conocido:** Patricia *(apellidos pendientes)*
 
 ## Relaciones familiares
-- **Cónyuge:** [[Alfonso_Gonzalez|Alfonso González]] (`90%`)
-- **Hija conocida:** [[Marciana_Madre_de_Marciana|Marciana González]] (`95%`)
 - **Yerno:** [[Benito_Sanchez|Benito Sánchez]] (`95%`)
 - **Nietas conocidas:** [[Marciana_Sanchez_Gonzalez]] («Nanucha») y [[Pilar_Sanchez_Gonzalez]] (`95%`)
 
 ## Fuentes y evidencias
-- Testimonio familiar directo (J. F. de Benito Montoya, 29/12/2026).
+- Testimonio familiar directo ([[Jorge_Francisco_de_Benito_Montoya|J. F. de Benito Montoya]], 29/12/2026).
 
 ## Discrepancias y pendientes
 - [ ] Localizar apellidos completos mediante la partida de nacimiento de [[Marciana_Sanchez_Gonzalez]] (`1932`/`1931`) o el matrimonio de [[Benito_Sanchez|Benito Sánchez]] y [[Marciana_Madre_de_Marciana|Marciana González]].

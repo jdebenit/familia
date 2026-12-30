@@ -40,8 +40,6 @@ tags:
 
 ## Relaciones familiares
 - **Padres:** [[Sebastian_Gutierrez]] y [[Gregoria_Vito]] (`85%` — Arroba de los Montes, Ciudad Real)
-- **Cónyuge:** [[Petronilo_Gutierrez_Fernandez]] (`88%`)
-- **Hijo conocido:** [[Maximino_Gutierrez_Gutierrez]] (`92%`)
 
 ## Fuentes y evidencias
 - [[Arbol_Manuscrito_Rama_Paterna_Ines]]

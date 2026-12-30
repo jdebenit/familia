@@ -41,8 +41,6 @@ tags:
 
 ## Relaciones familiares
 - **Padres:** [[Aquilino_de_Prada]] y [[Maria_Aparicio]] (`85%` — Villalpando, Zamora)
-- **Cónyuge:** [[Juliana_Gallego_Miranda]] (`88%`)
-- **Hija conocida:** [[Pilar_de_Prada_Gallego]] (`92%`)
 
 ## Fuentes y evidencias
 - [[Arbol_Manuscrito_Rama_Paterna_Ines]]

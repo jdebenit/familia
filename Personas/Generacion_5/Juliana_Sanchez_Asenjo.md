@@ -37,7 +37,6 @@ tags:
 - **Origen:** Puente del Congosto (Salamanca)
 
 ## Relaciones familiares
-- **Cónyuge:** [[Pedro_Garcia_Izquierdo]] (`85%`)
 - **Hija conocida:** [[Concepcion_Garcia_Sanchez]] (`88%` — Béjar, Salamanca)
 
 ## Fuentes y evidencias

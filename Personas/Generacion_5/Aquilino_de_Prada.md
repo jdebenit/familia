@@ -38,7 +38,6 @@ tags:
 - **Profesión:** Agricultor
 
 ## Relaciones familiares
-- **Cónyuge:** [[Maria_Aparicio]] (`85%`)
 - **Hijo conocido:** [[Severiano_de_Prada_Aparicio]] (`88%` — Villalpando, Zamora; agricultor)
 
 ## Fuentes y evidencias

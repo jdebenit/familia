@@ -31,18 +31,17 @@ tags:
 
 # Miguel Ángel Pagola Vidaurre
 
-> **Fiabilidad de datos:** `100%` (testimonio familiar directo (J. F. de Benito Montoya) + registros docentes de Navarra)  
-> **Fiabilidad del vínculo en el árbol:** `100%` (tío político materno de Jorge, esposo de Belén)
+> **Base de datos:** testimonio familiar directo ([[Jorge_Francisco_de_Benito_Montoya|J. F. de Benito Montoya]]) + registros docentes de Navarra
+> **Vínculo en el árbol:** tío político materno de Jorge, esposo de Belén
 
 ## Datos vitales y biográficos
 - **Nombre completo:** Miguel Ángel Pagola Vidaurre *(segundo apellido «Vidaurre» confirmado por Jorge el 29/12/2026 — `100%`)*
 - **Residencia / trayectoria:** Fue **profesor de enseñanza secundaria / FP en [[Tudela_Navarra|Tudela (Navarra)]]** *(vinculado a módulos de mantenimiento y automatización y elaboración de materiales docentes — `100%`)*.
 
 ## Relaciones familiares
-- **Cónyuge:** [[Belen_Montoya_Sanchez]] (`100%`)
 - **Hija:** [[Irene_Pagola_Montoya]] (`22/09/1980`) (`100%`)
 - **Suegros:** [[Francisco_Montoya_de_Andres]] y [[Marciana_Sanchez_Gonzalez]] (citado como hijo político «Miguel Ángel» en [[Esquela_Francisco_Montoya_2008]]).
 
 ## Fuentes y evidencias
-- Testimonio familiar directo (J. F. de Benito Montoya, 29/12/2026).
+- Testimonio familiar directo ([[Jorge_Francisco_de_Benito_Montoya|J. F. de Benito Montoya]], 29/12/2026).
 - [[Esquela_Francisco_Montoya_2008]].

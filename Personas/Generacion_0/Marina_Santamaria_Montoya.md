@@ -26,24 +26,20 @@ tags:
   - rama-materna
   - prima
   - santamaria-montoya
-  - vivo
 ---
 
 # Marina Santamaría Montoya
 
-> **Fiabilidad de datos:** `100%` (testimonio familiar directo de J. F. de Benito Montoya + esquela de su abuelo Francisco de 2008 + prensa de Navarra de 2026)  
-> **Fiabilidad del vínculo en el árbol:** `100%` (prima hermana materna de Jorge)
+> **Base de datos:** testimonio familiar directo de [[Jorge_Francisco_de_Benito_Montoya|J. F. de Benito Montoya]] + esquela de su abuelo Francisco de 2008 + prensa de Navarra de 2026
+> **Vínculo en el árbol:** prima hermana materna de Jorge
 
 ## Datos vitales y biográficos
 - **Nombre completo:** Marina Santamaría Montoya
-- **Nacimiento:** **1 de enero de 1992**, en **[[Tudela_Navarra|Tudela (Navarra)]]** *(testimonio familiar directo (J. F. de Benito Montoya, `30/12/2026`) — `100%`)*
+- **Nacimiento:** **1 de enero de 1992**, en **[[Tudela_Navarra|Tudela (Navarra)]]** *(testimonio familiar directo ([[Jorge_Francisco_de_Benito_Montoya|J. F. de Benito Montoya]], `30/12/2026`) — `100%`)*
 - **Orden de nacimiento:** Hija menor de [[Maria_del_Carmen_Montoya_Sanchez]] y [[Jose_Angel_Santamaria_Suso]] (`100%`).
 - **Profesión:** **Médica de Atención Primaria / SUE en Navarra** *(documentado en prensa de Navarra, `02/05/2026` — `100%`)*.
 
 ## Relaciones familiares
-- **Padre:** [[Jose_Angel_Santamaria_Suso]] (`100%`)
-- **Madre:** [[Maria_del_Carmen_Montoya_Sanchez]] (`100%`)
-- **Hermana:** [[Laura_Santamaria_Montoya]] (`100%`)
 - **Abuelos maternos:** [[Francisco_Montoya_de_Andres]] y [[Marciana_Sanchez_Gonzalez]] (`100%`)
 
 ## Referencias en prensa
@@ -66,4 +62,4 @@ El escrito denuncia la saturación del sistema sanitario, el deterioro de las co
 ## Fuentes y evidencias
 - [Diario de Navarra (02/05/2026)](https://www.diariodenavarra.es/contenidos/opinion/2026/05/02/carta-abierta-296-medicos-atencion-primaria-sue-consejero-salud-navarra.html) — Carta abierta de 296 médicos de Atención Primaria-SUE al consejero de Salud de Navarra (firmante n.º 259).
 - [[Esquela_Francisco_Montoya_2008]] (citada como nieta «Marina»).
-- Testimonio familiar directo (J. F. de Benito Montoya, 29/12/2026 y 30/12/2026).
+- Testimonio familiar directo ([[Jorge_Francisco_de_Benito_Montoya|J. F. de Benito Montoya]], 29/12/2026 y 30/12/2026).

@@ -35,8 +35,8 @@ tags:
 
 # Sabas Rodríguez Jares
 
-> **Fiabilidad de datos:** `95%` (confirmado en Diario Oficial del Ministerio de la Guerra 1899 y Gaceta de Madrid 1909 y 1915 + [[Arbol_Manuscrito_Rama_Paterna_Ines]])  
-> **Fiabilidad del vínculo en el árbol:** `95%` (tatarabuelo paterno de Jorge)
+> **Base de datos:** confirmado en Diario Oficial del Ministerio de la Guerra 1899 y Gaceta de Madrid 1909 y 1915 + [[Arbol_Manuscrito_Rama_Paterna_Ines]]
+> **Vínculo en el árbol:** tatarabuelo paterno de Jorge
 
 ## Datos documentados en fuentes oficiales ([[BOE_y_Gaceta_Rama_Paterna_1899_1943]])
 - **Origen:** **Viana del Bollo / Viana do Bolo (Orense)** — reforzado por documentación tributaria de Viana (Orense) en la Gaceta de Madrid (`1915`, `1919`, `1923` y posible mención en `1917`), aunque estas menciones fiscales **no prueban por sí solas su lugar de nacimiento ni que siguiera vivo** en 1919–1923 (las fincas o apremios podían mantenerse a nombre de un fallecido o heredero).
@@ -47,8 +47,6 @@ tags:
 
 ## Relaciones familiares
 - **Padres:** [[Jose_Rodriguez_de_Parga]] e [[Isabel_Jares_Robledo]] (`85%` — Viana del Bollo, Orense)
-- **Cónyuge:** [[Concepcion_Garcia_Sanchez]] (`88%`)
-- **Hija conocida:** [[Isidra_Rodriguez_Garcia]] (`98%`)
 
 ## Fuentes y evidencias
 - [[BOE_y_Gaceta_Rama_Paterna_1899_1943]]

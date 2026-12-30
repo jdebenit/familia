@@ -31,8 +31,8 @@ tags:
 
 # Prudencia Sánchez González
 
-> **Fiabilidad de datos:** `85%` *(testimonio familiar aportado por [[Ana_de_Benito_Montoya|Ana María de Benito Montoya]] vía correo electrónico el 30/12/2026; fechas, residencia y posible descendencia pendientes de confirmar)*  
-> **Fiabilidad del vínculo en el árbol:** `85%` *(tía abuela materna de Jorge, hermana de [[Marciana_Sanchez_Gonzalez]] y [[Pilar_Sanchez_Gonzalez]])*
+> **Base de datos:** (testimonio familiar aportado por [[Ana_de_Benito_Montoya|Ana María de Benito Montoya]] vía correo electrónico el 30/12/2026; fechas, residencia y posible descendencia pendientes de confirmar)
+> **Vínculo en el árbol:** (tía abuela materna de Jorge, hermana de [[Marciana_Sanchez_Gonzalez]] y [[Pilar_Sanchez_Gonzalez]])
 
 ## Datos vitales y biográficos
 - **Nombre completo:** Prudencia Sánchez González *(nombre aportado por testimonio familiar; apellidos deducidos de sus padres Benito Sánchez y Marciana González)*
@@ -40,7 +40,6 @@ tags:
 - **Fechas de nacimiento y defunción:** Pendientes de documentar.
 
 ## Relaciones familiares
-- **Padres:** [[Benito_Sanchez|Benito Sánchez]] y [[Marciana_Madre_de_Marciana|Marciana González]] (`85%`).
 - **Abuelos maternos:** [[Alfonso_Gonzalez]] y [[Patricia_Madre_de_Marciana|Patricia]] (`85%`).
 - **Hermanas:** [[Marciana_Sanchez_Gonzalez]] («Nanucha», `23/06/1932` – `2025`) (`85%`) y [[Pilar_Sanchez_Gonzalez]] (`85%`).
 

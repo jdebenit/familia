@@ -28,23 +28,19 @@ tags:
   - tsvirenko
   - egarmin
   - rusia
-  - vivo
 ---
 
 # Anna Vadimovna Tsvirenko
 
-> **Fiabilidad de datos:** `100%` (testimonio familiar directo, J. F. de Benito Montoya)  
-> **Fiabilidad del vínculo en el árbol:** `100%` (esposa/pareja de [[Vladimir_Egarmin]] y madre de [[Eva_Egarmina]])
+> **Base de datos:** testimonio familiar directo, [[Jorge_Francisco_de_Benito_Montoya|J. F. de Benito Montoya]]
+> **Vínculo en el árbol:** esposa/pareja de [[Vladimir_Egarmin]] y madre de [[Eva_Egarmina]]
 
 ## Datos vitales y biográficos
 - **Nombre completo:** Anna Vadimovna Tsvirenko (*Анна Вадимовна Цвиренко*)
 - **Patronímico:** **Vadimovna** (*Вадимовна*, hija de Vadim).
 
 ## Relaciones familiares
-- **Padre:** [[Vadim_Tsvirenko]] (`100%`)
-- **Madre:** [[Olga_Tsvirenko]] (`100%`)
-- **Cónyuge:** [[Vladimir_Egarmin]] (`100%`)
 - **Hija:** [[Eva_Egarmina]] (`30/01/2024`) (`100%`)
 
 ## Fuentes y evidencias
-- Testimonio familiar directo (J. F. de Benito Montoya, 30/12/2026).
+- Testimonio familiar directo ([[Jorge_Francisco_de_Benito_Montoya|J. F. de Benito Montoya]], 30/12/2026).

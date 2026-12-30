@@ -37,7 +37,6 @@ tags:
 - **Origen:** [[Villalpando_y_Cerecinos_Zamora|Villalpando (Zamora)]]
 
 ## Relaciones familiares
-- **Cónyuge:** [[Aquilino_de_Prada]] (`85%`)
 - **Hijo conocido:** [[Severiano_de_Prada_Aparicio]] (`88%` — Villalpando, Zamora; agricultor)
 
 ## Fuentes y evidencias

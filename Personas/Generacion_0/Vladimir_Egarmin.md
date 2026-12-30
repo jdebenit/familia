@@ -28,23 +28,18 @@ tags:
   - familia-politica
   - egarmin
   - rusia
-  - vivo
 ---
 
 # Vladimir Egarmin
 
-> **Fiabilidad de datos:** `100%` (testimonio familiar directo, J. F. de Benito Montoya)  
-> **Fiabilidad del vínculo en el árbol:** `100%` (cuñado de Jorge, hermano de Anna Egarmina)
+> **Base de datos:** testimonio familiar directo, [[Jorge_Francisco_de_Benito_Montoya|J. F. de Benito Montoya]]
+> **Vínculo en el árbol:** cuñado de Jorge, hermano de Anna Egarmina
 
 ## Datos vitales y biográficos
 - **Nombre:** Vladimir Egarmin *(patronímico ruso correspondiente por su padre Andrei: **Andréyevich** / Андреевич)*
 
 ## Relaciones familiares
-- **Padre:** [[Andrei_Egarmin]] (`100%`)
-- **Madre:** [[Natalia_Egarmina|Natalia Egarmina (Panfilova)]] (`100%`)
-- **Hermana:** [[Anna_Egarmina]] (`100%`)
-- **Cónyuge:** [[Anna_Vadimovna_Tsvirenko]] (`100%`)
 - **Hija:** [[Eva_Egarmina]] (`30/01/2024`) (`100%`)
 
 ## Fuentes y evidencias
-- Testimonio familiar directo (J. F. de Benito Montoya, 29/12/2026 y 30/12/2026).
+- Testimonio familiar directo ([[Jorge_Francisco_de_Benito_Montoya|J. F. de Benito Montoya]], 29/12/2026 y 30/12/2026).

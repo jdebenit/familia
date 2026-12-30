@@ -34,8 +34,8 @@ tags:
 
 # Isidra Rodríguez García
 
-> **Fiabilidad de datos:** `98%` (matrimonio y viudez corroborados por BOE de `27/02/1941` y `14/07/1943` + [[Arbol_Manuscrito_Rama_Paterna_Ines]])  
-> **Fiabilidad del vínculo en el árbol:** `98%` (bisabuela paterna de Jorge)
+> **Base de datos:** matrimonio y viudez corroborados por BOE de `27/02/1941` y `14/07/1943` + [[Arbol_Manuscrito_Rama_Paterna_Ines]]
+> **Vínculo en el árbol:** bisabuela paterna de Jorge
 
 ## Datos vitales y biográficos
 - **Nombre completo:** Isidra Rodríguez García
@@ -45,7 +45,6 @@ tags:
 ## Relaciones familiares
 - **Padre:** [[Sabas_Rodriguez_Jares]] (`88%` — Viana del Bollo, Orense; Capitán de Carabineros)
 - **Madre:** [[Concepcion_Garcia_Sanchez]] (`88%` — Béjar, Salamanca)
-- **Cónyuge:** [[Leopoldo_Benito_Sanchez]] (`92%`)
 - **Hijo conocido:** [[Isidro_de_Benito|Isidro de Benito Rodríguez]] (`25/07/1921` – `28/04/2004`) (`98%`)
 
 ## Fuentes y evidencias

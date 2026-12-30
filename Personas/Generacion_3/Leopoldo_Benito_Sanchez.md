@@ -36,8 +36,8 @@ tags:
 
 # Leopoldo Benito Sánchez / Leopoldo de Benito Sánchez
 
-> **Fiabilidad de datos:** `98%` (confirmado en 5 boletines oficiales 1915–1943 + listado nominal del Valle de los Caídos + [[Arbol_Manuscrito_Rama_Paterna_Ines]])  
-> **Fiabilidad del vínculo en el árbol:** `98%` (bisabuelo paterno-paterno de Jorge)
+> **Base de datos:** confirmado en 5 boletines oficiales 1915–1943 + listado nominal del Valle de los Caídos + [[Arbol_Manuscrito_Rama_Paterna_Ines]]
+> **Vínculo en el árbol:** bisabuelo paterno-paterno de Jorge
 
 ## Datos documentados en fuentes oficiales ([[BOE_y_Gaceta_Rama_Paterna_1899_1943]])
 - **Nombre y variante:** Consta como **Leopoldo Benito Sánchez** en la Gaceta/BOE y como **Leopoldo de Benito Sánchez** en el listado del Valle de los Caídos *(documenta históricamente la variante «de Benito»)*.

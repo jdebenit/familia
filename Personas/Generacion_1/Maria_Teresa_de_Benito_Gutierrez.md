@@ -38,22 +38,20 @@ tags:
 
 # María Teresa de Benito Gutiérrez
 
-> **Fiabilidad de datos:** `98%` (testimonio familiar directo (J. F. de Benito Montoya) + esquela materna de 2013 + información familiar)  
-> **Fiabilidad del vínculo en el árbol:** `100%` (tía paterna de Jorge)
+> **Base de datos:** testimonio familiar directo ([[Jorge_Francisco_de_Benito_Montoya|J. F. de Benito Montoya]]) + esquela materna de 2013 + información familiar
+> **Vínculo en el árbol:** tía paterna de Jorge
 
 ## Datos vitales y biográficos
-- **Nacimiento:** **18 de octubre** *(según información familiar (perfil biográfico personal, aportado por J. F. de Benito Montoya el `30/12/2026`) — `90%`; año pendiente)*
-- **Matrimonio:** Casada con [[Jose_Luis_Gonzalez|José Luis González]] **desde 1977** *(según información familiar (perfil biográfico personal, aportado por J. F. de Benito Montoya el `30/12/2026`) — `90%`)*
+- **Nacimiento:** **18 de octubre** *(según información familiar (perfil biográfico personal, aportado por [[Jorge_Francisco_de_Benito_Montoya|J. F. de Benito Montoya]] el `30/12/2026`) — `90%`; año pendiente)*
+- **Matrimonio:** Casada con [[Jose_Luis_Gonzalez|José Luis González]] **desde 1977** *(según información familiar (perfil biográfico personal, aportado por [[Jorge_Francisco_de_Benito_Montoya|J. F. de Benito Montoya]] el `30/12/2026`) — `90%`)*
 
 ## Relaciones familiares
-- **Padres:** [[Isidro_de_Benito]] (`100%`) y [[Maria_Teresa_Gutierrez_de_Prada]] (`100%`)
 - **Cónyuge:** [[Jose_Luis_Gonzalez|José Luis González]] (`98%` testimonio directo + citado como «José Luis» en [[Esquela_Maria_Teresa_Gutierrez_2013]]).
 - **Hijas (primas hermanas de Jorge):**
   - [[Estela_Gonzalez_de_Benito]] (`100%`)
   - [[Elisa_Gonzalez_de_Benito]] (`100%`)
   - [[Eva_Gonzalez_de_Benito]] *(fallecida)* (`100%`)
-- **Hermanos:** [[Justina_de_Benito_Gutierrez]], [[Julio_Francisco_de_Benito_Gutierrez]], [[Maria_del_Pilar_de_Benito_Gutierrez]], [[Isidro_de_Benito_Gutierrez]].
 
 ## Fuentes y evidencias
 - [[Esquela_Maria_Teresa_Gutierrez_2013]]
-- Testimonio familiar directo (J. F. de Benito Montoya, 29/12/2026).
+- Testimonio familiar directo ([[Jorge_Francisco_de_Benito_Montoya|J. F. de Benito Montoya]], 29/12/2026).

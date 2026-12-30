@@ -23,7 +23,6 @@ tags:
   - persona
   - generacion-0
   - familia-politica
-  - vivo
 ---
 
 # Luis Francisco Rodríguez Rivas («Tito»)
@@ -32,15 +31,14 @@ tags:
 
 ## Datos vitales y biográficos
 - **Nombre completo:** Luis Francisco Rodríguez Rivas
-- **Apodo / nombre familiar:** **«Tito»** *(testimonio familiar directo (J. F. de Benito Montoya, 30/12/2026) — `100%`)*
-- **Nacimiento:** **25 de agosto de 1981** *(testimonio familiar directo (J. F. de Benito Montoya, 30/12/2026) — `100%`)*
+- **Apodo / nombre familiar:** **«Tito»** *(testimonio familiar directo ([[Jorge_Francisco_de_Benito_Montoya|J. F. de Benito Montoya]], 30/12/2026) — `100%`)*
+- **Nacimiento:** **25 de agosto de 1981** *(testimonio familiar directo ([[Jorge_Francisco_de_Benito_Montoya|J. F. de Benito Montoya]], 30/12/2026) — `100%`)*
 - **Notas:** Testigo en el matrimonio civil de [[Jorge_Francisco_de_Benito_Montoya]] y [[Anna_Egarmina]] (`07/07/2023`, Ayuntamiento de Valladolid).
 
 ## Relaciones familiares
-- **Cónyuge:** [[Ana_de_Benito_Montoya|Ana María de Benito Montoya]] (`100%`)
 - **Hijo:** [[Nikos_Rodriguez_de_Benito|Nikos]] (`27/06/2013`) (`100%`)
 - **Cuñado:** [[Jorge_Francisco_de_Benito_Montoya]] (`100%`)
 - **Suegros:** [[Julio_Francisco_de_Benito_Gutierrez]] y [[Ana_Maria_Montoya_Sanchez]] (`100%`)
 
 ## Fuentes y evidencias
-- Testimonio familiar directo (J. F. de Benito Montoya, 29/12/2026 y 30/12/2026).
+- Testimonio familiar directo ([[Jorge_Francisco_de_Benito_Montoya|J. F. de Benito Montoya]], 29/12/2026 y 30/12/2026).
