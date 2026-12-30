@@ -33,7 +33,7 @@ tags:
 ## Relaciones familiares
 - **Padres:** [[Benito_Sanchez|Benito Sánchez]] y [[Marciana_Madre_de_Marciana|Marciana González]] (`95%`).
 - **Abuelos maternos:** [[Alfonso_Gonzalez]] y [[Patricia_Madre_de_Marciana|Patricia]] (`90%`).
-- **Hermana:** [[Marciana_Sanchez_Gonzalez]] («Nanucha», `23/06/1932` – `2025`) (`100%`).
+- **Hermanas:** [[Marciana_Sanchez_Gonzalez]] («Nanucha», `23/06/1932` – `2025`) (`100%`) y [[Prudencia_Sanchez_Gonzalez|Prudencia Sánchez González]] (`85%`, testimonio familiar del `30/12/2026`).
 - **Cónyuge:** [[Blas_Modrono|Blas Modroño]] (`100%`).
 - **Hijos (5 hijos — primos hermanos de [[Ana_Maria_Montoya_Sanchez]], G1):**
   1. [[Belen_Modrono_Sanchez]] — peluquera (experiencia previa con Luis Llongueras / L'Oréal; co-directora de *Modroño Creative* en [[Sant_Feliu_de_Llobregat_Barcelona|Sant Feliu de Llobregat]], fundado en `1993` — `100%`).

@@ -37,7 +37,9 @@ tags:
 - **Padre:** [[Benito_Sanchez|Benito Sánchez]] (`95%` confirmado el 29/12/2026).
 - **Madre:** [[Marciana_Madre_de_Marciana|Marciana González]] (`95%` confirmado — llevaba el mismo nombre que su hija; enterrada en [[Medina_de_Rioseco_Valladolid]]).
 - **Abuelos maternos:** [[Alfonso_Gonzalez]] y [[Patricia_Madre_de_Marciana|Patricia]] (`90%` — Alfonso González traía de estraperlo mantones de Manila desde Portugal).
-- **Hermana confirmada:** [[Pilar_Sanchez_Gonzalez|Pilar Sánchez González]] (`100%` — casada con Blas Modroño, trasladada a Barcelona; 5 hijos: Belén, Blas, Óscar, Pilar y Mario).
+- **Hermanas:**
+  - [[Pilar_Sanchez_Gonzalez|Pilar Sánchez González]] (`100%` — casada con Blas Modroño, trasladada a Barcelona; 5 hijos: Belén, Blas, Óscar, Pilar y Mario).
+  - [[Prudencia_Sanchez_Gonzalez|Prudencia Sánchez González]] (`85%` — testimonio familiar de [[Ana_de_Benito_Montoya|Ana María de Benito Montoya]] el `30/12/2026`; pendiente ampliar datos con [[Ana_Maria_Montoya_Sanchez]]).
 - **Tía en Medina de Rioseco:** [[Tia_Obdulia_Medina_de_Rioseco|Tía Obdulia]] (`80%` testimonio familiar; apellidos y rama pendientes).
 - **Sepultura familiar recordada en Medina de Rioseco:** La familia recuerda la sepultura de su madre [[Marciana_Madre_de_Marciana|Marciana González]] y una sepultura con *Alfonso y Marciana* (pendiente comprobar mediante foto o registro del cementerio).
 - **Cónyuge:** [[Francisco_Montoya_de_Andres]] (`100%`)
