@@ -40,6 +40,7 @@ export function useTreeViewport({
       const node = layout.nodesById[nodeId];
       if (!el || !node) return;
       const rect = el.getBoundingClientRect();
+      if (rect.width <= 0 || rect.height <= 0) return;
       const s = targetScale ?? Math.max(transformRef.current.scale, 0.88);
       setTransform({
         x: rect.width / 2 - (node.x + node.width / 2) * s,
@@ -54,6 +55,7 @@ export function useTreeViewport({
     const el = containerRef.current;
     if (!el) return;
     const rect = el.getBoundingClientRect();
+    if (rect.width <= 0 || rect.height <= 0) return;
     const { bounds } = layout;
     if (bounds.width <= 0 || bounds.height <= 0) return;
     const nextScale = Math.max(

@@ -86,11 +86,27 @@ export default function FamilyTreeExplorer({ persons, initialFocusId = TITULAR_I
   }, [personsById]);
 
   useEffect(() => {
-    if (!hasAutoCenteredRef.current && layout.nodes.length > 0) {
+    const el = containerRef.current;
+    if (!el || hasAutoCenteredRef.current || layout.nodes.length === 0) return;
+
+    const tryCenter = () => {
+      if (hasAutoCenteredRef.current) return;
+      const rect = el.getBoundingClientRect();
+      if (rect.width <= 0 || rect.height <= 0) return;
       hasAutoCenteredRef.current = true;
       if (layout.nodesById[focusId]) centerOnNode(focusId, 0.78);
       else fitToView();
-    }
+    };
+
+    tryCenter();
+    if (hasAutoCenteredRef.current || typeof ResizeObserver === 'undefined') return;
+
+    const ro = new ResizeObserver(() => {
+      tryCenter();
+      if (hasAutoCenteredRef.current) ro.disconnect();
+    });
+    ro.observe(el);
+    return () => ro.disconnect();
   }, [layout, focusId, centerOnNode, fitToView]);
 
   useEffect(() => {
@@ -131,6 +147,9 @@ export default function FamilyTreeExplorer({ persons, initialFocusId = TITULAR_I
   const focusOnPerson = (personId: string) => {
     setFocusId(personId);
     setMode('focus');
+    if (typeof window !== 'undefined' && window.innerWidth <= 768) {
+      setSelectedId(null);
+    }
   };
 
   const selectedPerson = selectedId ? personsById[selectedId] : null;
@@ -159,89 +178,91 @@ export default function FamilyTreeExplorer({ persons, initialFocusId = TITULAR_I
         onSelectSearchResult={jumpToPerson}
       />
 
-      <div ref={containerRef} className="tree-canvas" {...pointerHandlers}>
-        <div
-          className="tree-stage"
-          style={{
-            transform: `translate(${transform.x}px, ${transform.y}px) scale(${transform.scale})`,
-          }}
-        >
-          {layout.bands.map((band) => (
-            <div
-              key={band.generacion}
-              className="tree-gen-band"
-              style={{
-                top: band.y,
-                left: layout.bounds.minX,
-                width: layout.bounds.width,
-                height: band.height,
-              }}
-            >
-              <span className="tree-gen-band__label">{band.label}</span>
-            </div>
-          ))}
-
-          <svg
-            className="tree-svg"
+      <div className="tree-viewport-wrap">
+        <div ref={containerRef} className="tree-canvas" {...pointerHandlers}>
+          <div
+            className="tree-stage"
             style={{
-              left: layout.bounds.minX,
-              top: layout.bounds.minY,
-              width: layout.bounds.width,
-              height: layout.bounds.height,
+              transform: `translate(${transform.x}px, ${transform.y}px) scale(${transform.scale})`,
             }}
-            viewBox={`${layout.bounds.minX} ${layout.bounds.minY} ${layout.bounds.width} ${layout.bounds.height}`}
           >
-            {layout.parentChildEdges.map((edge) => {
-              const isRelated =
-                !highlightedIds ||
-                (highlightedIds.has(edge.childId) &&
-                  edge.parentIds.some((pid) => highlightedIds.has(pid)));
-              return (
-                <path
-                  key={edge.id}
-                  d={buildElbowPath(edge.fromX, edge.fromY, edge.toX, edge.toY)}
-                  className={`tree-edge ${edge.isHypothesis ? 'tree-edge--hyp' : ''} ${
-                    highlightedIds ? (isRelated ? 'tree-edge--highlight' : 'tree-edge--dim') : ''
-                  }`}
-                />
-              );
-            })}
+            {layout.bands.map((band) => (
+              <div
+                key={band.generacion}
+                className="tree-gen-band"
+                style={{
+                  top: band.y,
+                  left: layout.bounds.minX,
+                  width: layout.bounds.width,
+                  height: band.height,
+                }}
+              >
+                <span className="tree-gen-band__label">{band.label}</span>
+              </div>
+            ))}
 
-            {layout.marriages.map((m) => {
-              const isRelated =
-                !highlightedIds || (highlightedIds.has(m.sourceId) && highlightedIds.has(m.targetId));
-              return (
-                <g
-                  key={m.id}
-                  className={
-                    highlightedIds ? (isRelated ? 'tree-marriage--highlight' : 'tree-edge--dim') : ''
-                  }
-                >
-                  <line
-                    x1={m.x1}
-                    y1={m.y1}
-                    x2={m.x2}
-                    y2={m.y2}
-                    className={`tree-marriage-line ${m.isHypothesis ? 'tree-edge--hyp' : ''}`}
+            <svg
+              className="tree-svg"
+              style={{
+                left: layout.bounds.minX,
+                top: layout.bounds.minY,
+                width: layout.bounds.width,
+                height: layout.bounds.height,
+              }}
+              viewBox={`${layout.bounds.minX} ${layout.bounds.minY} ${layout.bounds.width} ${layout.bounds.height}`}
+            >
+              {layout.parentChildEdges.map((edge) => {
+                const isRelated =
+                  !highlightedIds ||
+                  (highlightedIds.has(edge.childId) &&
+                    edge.parentIds.some((pid) => highlightedIds.has(pid)));
+                return (
+                  <path
+                    key={edge.id}
+                    d={buildElbowPath(edge.fromX, edge.fromY, edge.toX, edge.toY)}
+                    className={`tree-edge ${edge.isHypothesis ? 'tree-edge--hyp' : ''} ${
+                      highlightedIds ? (isRelated ? 'tree-edge--highlight' : 'tree-edge--dim') : ''
+                    }`}
                   />
-                  <circle cx={m.midX} cy={m.midY} r={4.5} className="tree-marriage-dot" />
-                </g>
-              );
-            })}
-          </svg>
+                );
+              })}
 
-          {layout.nodes.map((node) => (
-            <TreeNodeCard
-              key={node.person.id}
-              node={node}
-              isSelected={selectedId === node.person.id}
-              isFocused={mode === 'focus' && focusId === node.person.id}
-              isDimmed={highlightedIds !== null && !highlightedIds.has(node.person.id)}
-              privacyMode={privacyMode}
-              onSelect={setSelectedId}
-              onFocus={focusOnPerson}
-            />
-          ))}
+              {layout.marriages.map((m) => {
+                const isRelated =
+                  !highlightedIds || (highlightedIds.has(m.sourceId) && highlightedIds.has(m.targetId));
+                return (
+                  <g
+                    key={m.id}
+                    className={
+                      highlightedIds ? (isRelated ? 'tree-marriage--highlight' : 'tree-edge--dim') : ''
+                    }
+                  >
+                    <line
+                      x1={m.x1}
+                      y1={m.y1}
+                      x2={m.x2}
+                      y2={m.y2}
+                      className={`tree-marriage-line ${m.isHypothesis ? 'tree-edge--hyp' : ''}`}
+                    />
+                    <circle cx={m.midX} cy={m.midY} r={4.5} className="tree-marriage-dot" />
+                  </g>
+                );
+              })}
+            </svg>
+
+            {layout.nodes.map((node) => (
+              <TreeNodeCard
+                key={node.person.id}
+                node={node}
+                isSelected={selectedId === node.person.id}
+                isFocused={mode === 'focus' && focusId === node.person.id}
+                isDimmed={highlightedIds !== null && !highlightedIds.has(node.person.id)}
+                privacyMode={privacyMode}
+                onSelect={setSelectedId}
+                onFocus={focusOnPerson}
+              />
+            ))}
+          </div>
         </div>
 
         <TreeControls
