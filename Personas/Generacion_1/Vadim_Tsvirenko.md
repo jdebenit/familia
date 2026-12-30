@@ -1,0 +1,32 @@
+---
+tipo: persona
+generacion: 1
+rama: politica-egarmin
+fiabilidad_datos: 100
+fiabilidad_vinculo: 100
+estado_evidencia: confirmado
+fecha_nacimiento: ""
+lugar_nacimiento: ""
+fecha_defuncion: ""
+lugar_defuncion: ""
+ultima_actualizacion: 2026-12-30
+tags:
+  - persona
+  - generacion-1
+  - familia-politica
+  - tsvirenko
+  - rusia
+  - vivo
+---
+
+# Vadim Tsvirenko
+
+> **Fiabilidad de datos y vínculo:** `100%` (testimonio directo de Jorge, `30/12/2026` — abuelo materno de [[Eva_Egarmina]])
+
+## Relaciones familiares
+- **Cónyuge:** [[Olga_Tsvirenko]] (`100%`)
+- **Hija:** [[Anna_Vadimovna_Tsvirenko]] (`100%`)
+- **Nieta:** [[Eva_Egarmina]] (`30/01/2024`) (`100%`)
+
+## Fuentes y evidencias
+- Testimonio directo de Jorge (30/12/2026).

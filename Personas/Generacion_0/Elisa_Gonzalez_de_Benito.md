@@ -21,11 +21,14 @@ tags:
 
 # Elisa González de Benito
 
-> **Fiabilidad de datos:** `98%` (testimonio directo de Jorge)  
+> **Fiabilidad de datos:** `100%` (testimonio directo de Jorge)  
 > **Fiabilidad del vínculo en el árbol:** `100%` (prima hermana paterna de Jorge)
 
+## Datos vitales y biográficos
+- **Nacimiento:** **13 de agosto** *(día y mes confirmados por testimonio directo de Jorge el 30/12/2026 — `100%`; año pendiente)*
+
 ## Relaciones familiares
-- **Padre:** José Luis González (`98%`)
+- **Padre:** [[Jose_Luis_Gonzalez|José Luis González]] (`100%`)
 - **Madre:** [[Maria_Teresa_de_Benito_Gutierrez]] (`100%`)
 - **Hermanas:** [[Estela_Gonzalez_de_Benito]], [[Eva_Gonzalez_de_Benito]] *(fallecida)*
 - **Abuelos maternos:** [[Isidro_de_Benito]] y [[Maria_Teresa_Gutierrez_de_Prada]]

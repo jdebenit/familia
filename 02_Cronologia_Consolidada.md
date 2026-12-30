@@ -50,6 +50,7 @@ Todas las fechas incluyen la **certeza de la fuente** y el **porcentaje de fiabi
 | **03/02/1980** | Nacimiento | [[Javier_Gonzalez_de_Benito]] | — | Testimonio directo | **100%** / **100%** |
 | **24/08/1980** | Nacimiento | [[Jorge_Francisco_de_Benito_Montoya]] | — | Testimonio directo | **100%** / **100%** |
 | **22/09/1980** | Nacimiento | [[Irene_Pagola_Montoya]] | — | Testimonio directo | **100%** / **100%** |
+| **25/08/1981** | Nacimiento | [[Luis_Francisco_Rodriguez_Rivas|Luis Francisco Rodríguez Rivas («Tito»)]] | — | Testimonio directo | **100%** / **100%** |
 | **02/02/1982** | Nacimiento | [[Monica_Gonzalez_de_Benito]] | — | Testimonio directo | **100%** / **100%** |
 | **25/05/1982** | Nacimiento | [[Ana_de_Benito_Montoya]] | — | Testimonio directo | **98%** / **98%** |
 | **06/01/1990** | Nacimiento | [[Anna_Egarmina]] | Kyshtym (Óblast de Cheliábinsk, Rusia) | Testimonio directo | **100%** / **100%** |
@@ -63,5 +64,6 @@ Todas las fechas incluyen la **certeza de la fuente** y el **porcentaje de fiabi
 | **16/04/2020** | Fallecimiento (esposo de [[Maria_del_Pilar_de_Benito_Gutierrez]]) | [[Mariano_Gonzalez_de_Prada]] | [[Valladolid_Capital]] | Esquela *El Norte de Castilla* | **98%** / **100%** |
 | **12/10/2022** | Fallecimiento a los 60 años (esposa de [[Isidro_de_Benito_Gutierrez]]) | [[Concepcion_Esposa_de_Isidro|Mª de la Concepción Rodríguez Mayor]] | [[Valladolid_Capital]] | [[Esquela_Concepcion_Rodriguez_Mayor_2022]] | **98%** / **100%** |
 | **07/07/2023** | Matrimonio civil en el Ayuntamiento de Valladolid (oficiado por el concejal Francisco Blanco; testigos: [[Luis_Francisco_Rodriguez_Rivas|Luis Francisco Rodríguez Rivas «Tito»]] y [[Ana_de_Benito_Montoya|Ana María de Benito Montoya]]) | [[Jorge_Francisco_de_Benito_Montoya]], [[Anna_Egarmina]] | [[Valladolid_Capital]] | Testimonio directo | **100%** / **100%** |
+| **30/01/2024** | Nacimiento | [[Eva_Egarmina]] | — | Testimonio directo | **100%** / **100%** |
 | **2025** | Fallecimiento | [[Marciana_Sanchez_Gonzalez]] | — | Anotación familiar | **100%** / **100%** |
 | **2026** | Fallecimiento | [[Javier_Gonzalez_de_Benito]] | — | Testimonio directo | **100%** / **100%** |

@@ -158,9 +158,9 @@ flowchart TB
         ANDREI --> M_EG
         NATALIA --> M_EG
 
-        ANNA["Anna Egarmina<br/>(06/01/1990) · Esposa de Jorge · 100%"]
-        VLAD["Vladimir Egarmin<br/>Cuñado · 100%"]
-        EVA_E["Eva Egarmina<br/>Sobrina política · 100%"]
+        ANNA["Anna Andreevna Egarmina<br/>(06/01/1990 · Kyshtym) · Esposa de Jorge · 100%"]
+        VLAD["Vladimir Egarmin<br/>Cuñado · c.c. Anna Vadimovna Tsvirenko · 100%"]
+        EVA_E["Eva Egarmina<br/>(30/01/2024) · Sobrina política · 100%"]
 
         M_EG --> ANNA
         M_EG --> VLAD
@@ -259,10 +259,10 @@ GENERACIÓN 5 (Trastatarabuelos)
 | Gen. | Rama | Persona (nota atómica) | Fechas clave | Fiabilidad datos | Fiabilidad vínculo | Estado |
 | :---: | :--- | :--- | :--- | :---: | :---: | :--- |
 | G-1 | Colateral | [[Nikos_Rodriguez_de_Benito\|Nikos Rodríguez de Benito]] | n. 27/06/2013 | **100%** | **100%** | Confirmado (sobrino) |
-| G-1 | Política | [[Eva_Egarmina]] | — | **100%** | **100%** | Confirmado (sobrina política) |
-| G0 | Titular | [[Jorge_Francisco_de_Benito_Montoya]] | n. 24/08/1980 | **100%** | **100%** | Confirmado |
-| G0 | Política | [[Anna_Egarmina]] | n. 06/01/1990 · Origen ruso | **100%** | **100%** | Confirmado (esposa) |
-| G0 | Política | [[Vladimir_Egarmin]] | Origen ruso | **100%** | **100%** | Confirmado (cuñado) |
+| G-1 | Política | [[Eva_Egarmina]] | n. 30/01/2024 · Hija de Vladimir y [[Anna_Vadimovna_Tsvirenko]] | **100%** | **100%** | Confirmado (sobrina política) |
+| G0 | Titular | [[Jorge_Francisco_de_Benito_Montoya]] | n. 24/08/1980 · matr. 07/07/2023 | **100%** | **100%** | Confirmado |
+| G0 | Política | [[Anna_Egarmina\|Anna Andreevna Egarmina]] | n. 06/01/1990 · Kyshtym (Rusia) | **100%** | **100%** | Confirmado (esposa) |
+| G0 | Política | [[Vladimir_Egarmin]] y [[Anna_Vadimovna_Tsvirenko]] | Origen ruso (padres de Eva; padres de Anna V.: [[Vadim_Tsvirenko]] y [[Olga_Tsvirenko]]) | **100%** | **100%** | Confirmado (cuñados políticos) |
 | G0 | Colateral | [[Ana_de_Benito_Montoya\|Ana María de Benito Montoya]] | n. 25/05/1982 | **100%** | **100%** | Confirmado (c.c. Luis Fco. Rodríguez Rivas) |
 | G0 | Paterna | [[Javier_Gonzalez_de_Benito]] | 03/02/1980 – 2026 | **98%** | **100%** | Confirmado (primo hermano) |
 | G0 | Paterna | [[Monica_Gonzalez_de_Benito]] | n. 02/02/1982 | **100%** | **100%** | Confirmado (prima hermana) |

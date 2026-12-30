@@ -20,13 +20,13 @@ tags:
   - vivo
 ---
 
-# Anna Egarmina
+# Anna Andreevna Egarmina
 
 > **Fiabilidad de datos:** `100%` (testimonio directo de Jorge)  
 > **Fiabilidad del vínculo en el árbol:** `100%` (esposa del titular)
 
 ## Datos vitales y biográficos
-- **Nombre completo:** Anna Egarmina
+- **Nombre completo:** **Anna Andreevna Egarmina** (*Анна Андреевна Егармина*; transliteración en español también *Anna Andréyevna Egarmina*; patronímico formado a partir de su padre [[Andrei_Egarmin|Andrei]] — `100%`)
 - **Nacimiento:** **6 de enero de 1990** *(testimonio directo de Jorge — `100%`)*
 - **Lugar de nacimiento:** **[[Kyshtym_Cheliabinsk_Rusia|Kyshtym]]** (*Кыштым*), **Óblast de Cheliábinsk** (Rusia, región de los Urales, al sur de Ekaterimburgo) *(testimonio directo de Jorge el 30/12/2026 — `95%`; nota geográfica: históricamente Kyshtym perteneció al Uyezd de Ekaterimburgo hasta 1919 y hoy pertenece al Óblast de Cheliábinsk)*
 - **Origen:** Ruso *(testimonio directo de Jorge — `100%`)*

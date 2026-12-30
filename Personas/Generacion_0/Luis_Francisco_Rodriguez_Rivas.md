@@ -5,7 +5,7 @@ rama: colateral-politica
 fiabilidad_datos: 100
 fiabilidad_vinculo: 100
 estado_evidencia: confirmado
-fecha_nacimiento: ""
+fecha_nacimiento: 1981-08-25
 lugar_nacimiento: ""
 fecha_defuncion: ""
 lugar_defuncion: ""
@@ -24,6 +24,7 @@ tags:
 ## Datos vitales y biográficos
 - **Nombre completo:** Luis Francisco Rodríguez Rivas
 - **Apodo / nombre familiar:** **«Tito»** *(testimonio directo de Jorge, 30/12/2026 — `100%`)*
+- **Nacimiento:** **25 de agosto de 1981** *(testimonio directo de Jorge, 30/12/2026 — `100%`)*
 - **Notas:** Testigo en el matrimonio civil de [[Jorge_Francisco_de_Benito_Montoya]] y [[Anna_Egarmina]] (`07/07/2023`, Ayuntamiento de Valladolid).
 
 ## Relaciones familiares
