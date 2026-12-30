@@ -44,6 +44,23 @@ export function detectIsLiving(
   return !isDeceased;
 }
 
+/**
+ * Strips explanatory parenthetical notes that mention other relatives/informants
+ * (e.g. "(testimonio familiar de [[Ana_de_Benito_Montoya]]; pendiente confirmar con [[...]])"
+ * or "(casado con [[...]])") without removing legitimate person links like "(85% / [[Julio_Montoya_Fernandez]] 75%)".
+ */
+function stripExplanatoryNotes(text: string, category: 'parents' | 'spouses' | 'children' | 'siblings'): string {
+  // Remove parentheticals containing commentary/attribution/spouse keywords
+  let cleaned = text.replace(
+    /\([^)]*(?:testimonio|confirmar|pendiente|ampliar|informante|aportad|remitid|citad|casad[oa]\s+con|c\.c\.|espos[oa]\s+de|hij[oa]\s+de|prim[oa]s?\s+herman[oa]s?)[^)]*\)/gi,
+    ''
+  );
+  if (category === 'children' || category === 'siblings') {
+    cleaned = cleaned.replace(/\b(?:c\.c\.|espos[oa] de|casad[oa] con|hija de|hijo de)\b.*$/i, '');
+  }
+  return cleaned;
+}
+
 export function parseRelationsSection(
   body: string,
   validPersonIds: Set<string>,
@@ -100,10 +117,7 @@ export function parseRelationsSection(
       }
 
       if (currentCategory && rest.trim()) {
-        const cleanRest =
-          currentCategory === 'children' || currentCategory === 'siblings'
-            ? rest.replace(/\b(?:c\.c\.|espos[oa] de|casad[oa] con)\b.*$/i, '')
-            : rest;
+        const cleanRest = stripExplanatoryNotes(rest, currentCategory);
         for (const link of extractWikiLinksWithConfidence(cleanRest, defaultConfidence)) {
           const isHyp = currentIsHyp || link.confidence < 75;
           pushUnique(getTargetArr(currentCategory), {
@@ -115,10 +129,7 @@ export function parseRelationsSection(
       }
     } else if (currentCategory && /^\s+(?:-|\d+\.)\s+/.test(rawLine)) {
       const lineIsHyp = currentIsHyp || /posible|probable|hip[oó]tesis/i.test(rawLine);
-      const cleanLine =
-        currentCategory === 'children' || currentCategory === 'siblings'
-          ? rawLine.replace(/\b(?:c\.c\.|espos[oa] de|casad[oa] con|hija de|hijo de)\b.*$/i, '')
-          : rawLine;
+      const cleanLine = stripExplanatoryNotes(rawLine, currentCategory);
       for (const link of extractWikiLinksWithConfidence(cleanLine, defaultConfidence)) {
         const isHyp = lineIsHyp || link.confidence < 75;
         pushUnique(getTargetArr(currentCategory), {
@@ -139,6 +150,30 @@ export function symmetrizeRelations(
   persons: PersonRecord[],
   personsById: Record<string, PersonRecord>
 ): void {
+  // First, filter out any generation-impossible or role-conflicting links
+  for (const p of persons) {
+    if (p.generacion !== null) {
+      p.parents = p.parents.filter((r) => {
+        const t = personsById[r.targetId];
+        return t && (t.generacion === null || t.generacion > p.generacion!);
+      });
+      p.children = p.children.filter((r) => {
+        const t = personsById[r.targetId];
+        return t && (t.generacion === null || t.generacion < p.generacion!);
+      });
+      p.siblings = p.siblings.filter((r) => {
+        const t = personsById[r.targetId];
+        return t && (t.generacion === null || t.generacion === p.generacion!);
+      });
+      p.spouses = p.spouses.filter((r) => {
+        const t = personsById[r.targetId];
+        return t && (t.generacion === null || Math.abs(t.generacion - p.generacion!) <= 1);
+      });
+    }
+    const directVertical = new Set([...p.parents.map((r) => r.targetId), ...p.children.map((r) => r.targetId)]);
+    p.siblings = p.siblings.filter((r) => !directVertical.has(r.targetId));
+  }
+
   const ensureLink = (arr: RelationLink[], link: RelationLink) => {
     const existing = arr.find((x) => x.targetId === link.targetId);
     if (!existing) {
