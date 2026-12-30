@@ -1,6 +1,7 @@
 ---
 import '../styles/global.css';
 import GlobalSearch from '../components/GlobalSearch';
+import AccessGate from '../components/AccessGate.astro';
 import { getVaultData } from '../lib/vault';
 import { withBase } from '../lib/url';
 
@@ -42,10 +43,16 @@ const isActive = (href: string) => {
         if (saved === 'dark') {
           document.documentElement.setAttribute('data-theme', 'dark');
         }
+        const k = 'familia-access-hash-v1';
+        const expected = 'f4376ef96b56f1aa22799863ea751f34';
+        if (localStorage.getItem(k) !== expected && sessionStorage.getItem(k) !== expected) {
+          document.documentElement.setAttribute('data-locked', 'true');
+        }
       })();
     </script>
   </head>
   <body>
+    <AccessGate />
     <header class="site-header">
       <div class="site-header__inner">
         <a href={homeHref} class="site-brand">
@@ -73,6 +80,15 @@ const isActive = (href: string) => {
           <GlobalSearch client:idle items={vault.searchIndex} />
           <button
             type="button"
+            id="lock-gate-btn"
+            class="btn btn--icon"
+            title="Bloquear acceso"
+            aria-label="Bloquear acceso"
+          >
+            🔒
+          </button>
+          <button
+            type="button"
             id="theme-toggle"
             class="btn btn--icon"
             title="Cambiar tema claro/oscuro"
@@ -89,6 +105,11 @@ const isActive = (href: string) => {
     </main>
 
     <script is:inline>
+      document.getElementById('lock-gate-btn')?.addEventListener('click', () => {
+        if (typeof window.__lockFamiliaGate === 'function') {
+          window.__lockFamiliaGate();
+        }
+      });
       document.getElementById('theme-toggle')?.addEventListener('click', () => {
         const isDark = document.documentElement.getAttribute('data-theme') === 'dark';
         if (isDark) {
