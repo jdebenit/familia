@@ -1,8 +1,62 @@
 ---
 import Layout from '../layouts/Layout.astro';
+import TimelineExplorer, { type TimelineItemDTO } from '../components/TimelineExplorer';
 import { getVaultData } from '../lib/vault';
+import { normalizeRama } from '../lib/personMeta';
+import { normalizeSearchText } from '../lib/text';
 
 const vault = getVaultData();
+
+function stripHtml(html: string): string {
+  return html.replace(/<[^>]+>/g, ' ').replace(/\s+/g, ' ').trim();
+}
+
+function classifyCertainty(relText: string): 'alta' | 'media' | 'hipotesis' {
+  const nums = [...relText.matchAll(/(\d{1,3})%/g)].map((m) => parseInt(m[1], 10));
+  if (/hip[oó]tesis/i.test(relText)) return 'hipotesis';
+  if (nums.length === 0) return 'media';
+  const minVal = Math.min(...nums);
+  if (minVal >= 90) return 'alta';
+  if (minVal >= 75) return 'media';
+  return 'hipotesis';
+}
+
+const timelineItems: TimelineItemDTO[] = vault.timeline.map((evt) => {
+  const branchSet = new Set<string>();
+  for (const pid of evt.peopleIds) {
+    const p = vault.personsById[pid];
+    if (p) branchSet.add(normalizeRama(p.rama));
+  }
+
+  const century: TimelineItemDTO['century'] =
+    evt.year === null ? 'otro' : evt.year < 1900 ? 'xix' : evt.year < 2000 ? 'xx' : 'xxi';
+
+  const searchText = normalizeSearchText(
+    [
+      evt.dateText,
+      stripHtml(evt.eventHtml),
+      stripHtml(evt.peopleHtml),
+      stripHtml(evt.placeHtml),
+      stripHtml(evt.sourceHtml),
+      evt.reliabilityText,
+    ].join(' ')
+  );
+
+  return {
+    id: evt.id,
+    dateText: evt.dateText,
+    year: evt.year,
+    century,
+    certainty: classifyCertainty(evt.reliabilityText),
+    branches: [...branchSet],
+    searchText,
+    eventHtml: evt.eventHtml,
+    peopleHtml: evt.peopleHtml,
+    placeHtml: evt.placeHtml,
+    sourceHtml: evt.sourceHtml,
+    reliabilityText: evt.reliabilityText,
+  };
+});
 ---
 
 <Layout title="Cronología Familiar Consolidada">
@@ -23,35 +77,7 @@ const vault = getVaultData();
     </button>
   </header>
 
-  <ol class="timeline">
-    {
-      vault.timeline.map((evt) => (
-        <li class="timeline__item">
-          <div class="timeline__date">{evt.dateText}</div>
-          <div class="timeline__card card">
-            <div class="timeline__event" set:html={evt.eventHtml} />
-            <div class="timeline__meta">
-              <div>
-                <span class="timeline__label">Personas:</span>{' '}
-                <span set:html={evt.peopleHtml} />
-              </div>
-              {evt.placeHtml && evt.placeHtml !== '—' && (
-                <div>
-                  <span class="timeline__label">Lugar:</span>{' '}
-                  <span set:html={evt.placeHtml} />
-                </div>
-              )}
-              <div>
-                <span class="timeline__label">Fuente:</span>{' '}
-                <span set:html={evt.sourceHtml} />
-              </div>
-              <div class="timeline__rel">{evt.reliabilityText}</div>
-            </div>
-          </div>
-        </li>
-      ))
-    }
-  </ol>
+  <TimelineExplorer client:load items={timelineItems} />
 </Layout>
 
 <style>
@@ -62,92 +88,5 @@ const vault = getVaultData();
     justify-content: space-between;
     gap: 0.85rem;
     margin-bottom: 1.5rem;
-  }
-
-  .timeline {
-    list-style: none;
-    padding: 0;
-    margin: 0;
-    position: relative;
-    border-left: 2px solid var(--border-strong);
-    margin-left: 0.75rem;
-    padding-left: 1.5rem;
-    display: flex;
-    flex-direction: column;
-    gap: 1rem;
-  }
-
-  .timeline__item {
-    position: relative;
-  }
-
-  .timeline__item::before {
-    content: '';
-    position: absolute;
-    left: -1.92rem;
-    top: 0.45rem;
-    width: 12px;
-    height: 12px;
-    border-radius: 50%;
-    background: var(--accent-gold);
-    border: 2px solid var(--bg-page);
-  }
-
-  .timeline__date {
-    font-family: var(--font-mono);
-    font-size: 0.85rem;
-    font-weight: 700;
-    color: var(--accent-primary);
-    margin-bottom: 0.3rem;
-  }
-
-  .timeline__card {
-    padding: 0.9rem 1.1rem;
-  }
-
-  .timeline__event {
-    font-weight: 600;
-    font-size: 0.98rem;
-    margin-bottom: 0.55rem;
-  }
-
-  .timeline__meta {
-    display: flex;
-    flex-wrap: wrap;
-    gap: 0.45rem 1.25rem;
-    font-size: 0.84rem;
-    color: var(--text-secondary);
-    align-items: baseline;
-  }
-
-  .timeline__label {
-    font-weight: 600;
-    color: var(--text-muted);
-  }
-
-  .timeline__rel {
-    margin-left: auto;
-    font-family: var(--font-mono);
-    font-size: 0.78rem;
-    padding: 0.14rem 0.5rem;
-    border-radius: var(--radius-pill);
-    background: var(--bg-surface-alt);
-    color: var(--text-primary);
-  }
-
-  @media (max-width: 640px) {
-    .timeline {
-      margin-left: 0.35rem;
-      padding-left: 1rem;
-    }
-    .timeline__item::before {
-      left: -1.42rem;
-    }
-    .timeline__card {
-      padding: 0.8rem 0.9rem;
-    }
-    .timeline__rel {
-      margin-left: 0;
-    }
   }
 </style>
