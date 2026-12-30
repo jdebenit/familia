@@ -39,7 +39,7 @@ jobs:
 
       - name: Build with Astro
         env:
-          BASE_PATH: /genealogia
+          BASE_PATH: /familia
         run: npm run build
 
       - name: Upload artifact
