@@ -534,16 +534,34 @@ export default function FamilyTreeExplorer({ persons, initialFocusId = TITULAR_I
                 <div className="tree-node__top">
                   <span className="tree-node__gen">
                     {p.generacion !== null ? `G${p.generacion}` : 'Cand.'}
+                    {!p.isLiving && (
+                      <span className="tree-node__deceased" title="Fallecido/a" aria-label="Fallecido">
+                        {' '}✝
+                      </span>
+                    )}
+                    {p.attachments.length > 0 ? ` · 📄${p.attachments.length}` : ''}
                   </span>
                   <span className={`tree-node__rel tree-node__rel--${tone}`}>
                     {p.fiabilidadVinculo ? `${p.fiabilidadVinculo}%` : '—'}
                   </span>
                 </div>
-                <div className="tree-node__name">{p.shortName}</div>
-                <div className="tree-node__dates">{formatDisplayDate(p)}</div>
-                {p.subtitle && !(privacyMode && p.isLiving) && (
-                  <div className="tree-node__sub">{p.subtitle}</div>
-                )}
+                <div className="tree-node__body">
+                  {p.fotoUrl && !(privacyMode && p.isLiving) && (
+                    <img
+                      src={p.fotoUrl}
+                      alt={p.shortName}
+                      className="tree-node__avatar"
+                      loading="lazy"
+                    />
+                  )}
+                  <div className="tree-node__text">
+                    <div className="tree-node__name">{p.shortName}</div>
+                    <div className="tree-node__dates">{formatDisplayDate(p)}</div>
+                    {p.subtitle && !(privacyMode && p.isLiving) && (
+                      <div className="tree-node__sub">{p.subtitle}</div>
+                    )}
+                  </div>
+                </div>
               </button>
             );
           })}
@@ -614,6 +632,9 @@ export default function FamilyTreeExplorer({ persons, initialFocusId = TITULAR_I
           <span className="tree-legend__item">
             <i className="tree-legend__line line--dashed" /> Hipótesis
           </span>
+          <span className="tree-legend__item">
+            <span className="tree-node__deceased">✝</span> Fallecido/a
+          </span>
           <span className="tree-legend__count">
             {layout.nodes.length} personas visibles
           </span>
@@ -623,23 +644,37 @@ export default function FamilyTreeExplorer({ persons, initialFocusId = TITULAR_I
         {selectedPerson && (
           <aside className="tree-inspector" aria-label="Detalle de persona">
             <div className="tree-inspector__header">
-              <div>
-                <div className="tree-inspector__badges">
-                  <span className={`badge badge--${selectedPerson.rama}`}>
-                    {getRamaLabel(selectedPerson.rama)}
-                  </span>
-                  {selectedPerson.generacion !== null && (
-                    <span className="badge badge--mono">G{selectedPerson.generacion}</span>
-                  )}
-                  <span
-                    className={`badge badge--mono badge--rel-${getReliabilityTone(
-                      selectedPerson.fiabilidadVinculo
-                    )}`}
-                  >
-                    Vínculo {selectedPerson.fiabilidadVinculo}%
-                  </span>
+              <div className="tree-inspector__head-row">
+                {selectedPerson.fotoUrl && !(privacyMode && selectedPerson.isLiving) && (
+                  <img
+                    src={selectedPerson.fotoUrl}
+                    alt={selectedPerson.shortName}
+                    className="tree-inspector__avatar"
+                  />
+                )}
+                <div>
+                  <div className="tree-inspector__badges">
+                    <span className={`badge badge--${selectedPerson.rama}`}>
+                      {getRamaLabel(selectedPerson.rama)}
+                    </span>
+                    {selectedPerson.generacion !== null && (
+                      <span className="badge badge--mono">G{selectedPerson.generacion}</span>
+                    )}
+                    {!selectedPerson.isLiving && (
+                      <span className="badge badge--deceased" title="Fallecido/a">
+                        ✝ Fallecido/a
+                      </span>
+                    )}
+                    <span
+                      className={`badge badge--mono badge--rel-${getReliabilityTone(
+                        selectedPerson.fiabilidadVinculo
+                      )}`}
+                    >
+                      Vínculo {selectedPerson.fiabilidadVinculo}%
+                    </span>
+                  </div>
+                  <h2 className="tree-inspector__title">{selectedPerson.title}</h2>
                 </div>
-                <h2 className="tree-inspector__title">{selectedPerson.title}</h2>
               </div>
               <button
                 type="button"
@@ -738,6 +773,54 @@ export default function FamilyTreeExplorer({ persons, initialFocusId = TITULAR_I
                       </ul>
                     </div>
                   )
+              )}
+
+              {/* Downloaded official attachments */}
+              {selectedPerson.attachments.length > 0 && (
+                <div className="tree-inspector__section">
+                  <h3>Documentos descargados ({selectedPerson.attachments.length})</h3>
+                  <div className="tree-links-stack">
+                    {selectedPerson.attachments.map((att) => (
+                      <a
+                        key={att.href}
+                        href={att.href}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        className="tree-ref-chip chip--pdf"
+                      >
+                        <FileText size={13} />
+                        <span>
+                          {att.title}
+                          {att.page ? ` (p. ${att.page})` : ''}
+                        </span>
+                      </a>
+                    ))}
+                  </div>
+                </div>
+              )}
+
+              {/* Original external source / archive links */}
+              {selectedPerson.externalLinks.length > 0 && (
+                <div className="tree-inspector__section">
+                  <h3>Fuentes originales online ({selectedPerson.externalLinks.length})</h3>
+                  <div className="tree-links-stack">
+                    {selectedPerson.externalLinks.map((link) => (
+                      <a
+                        key={link.url}
+                        href={link.url}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        className="tree-ref-chip"
+                        title={link.url}
+                      >
+                        <ExternalLink size={12} />
+                        <span>
+                          {link.label} <em style={{ opacity: 0.7 }}>({link.host})</em>
+                        </span>
+                      </a>
+                    ))}
+                  </div>
+                </div>
               )}
 
               {/* Linked vault references */}

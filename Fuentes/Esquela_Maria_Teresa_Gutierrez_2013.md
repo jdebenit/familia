@@ -5,9 +5,9 @@ fecha_documento: 2013-05-10
 fiabilidad_fuente: 98
 fiabilidad_vinculo_arbol: 95
 estado_evidencia: documentado
-archivo_o_repositorio: ""
-signatura: ""
-url: ""
+archivo_o_repositorio: "El Norte de Castilla (Hemeroteca / Esquelas) y NEVASA (El Carmen)"
+signatura: "Publicación 11/05/2013 (Valladolid)"
+url: "https://hemeroteca.elnortedecastilla.es/buscador?start_day=10&start_month=5&start_year=2013&end_day=12&end_month=5&end_year=2013"
 ultima_actualizacion: 2026-12-30
 tags:
   - fuente

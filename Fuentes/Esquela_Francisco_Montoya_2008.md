@@ -5,9 +5,9 @@ fecha_documento: 2008-10-09
 fiabilidad_fuente: 98
 fiabilidad_vinculo_arbol: 95
 estado_evidencia: documentado
-archivo_o_repositorio: ""
-signatura: ""
-url: ""
+archivo_o_repositorio: "El Norte de Castilla (Hemeroteca / Esquelas) y Archivo Municipal de Valladolid"
+signatura: "AMV 44956-6 / Exp. 0802005 (Cementerio Las Contiendas, 11/10/2008)"
+url: "https://hemeroteca.elnortedecastilla.es/buscador?start_day=9&start_month=10&start_year=2008&end_day=12&end_month=10&end_year=2008"
 ultima_actualizacion: 2026-12-30
 tags:
   - fuente

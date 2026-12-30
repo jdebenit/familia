@@ -5,15 +5,21 @@ fecha_documento: 1914
 fiabilidad_fuente: 95
 fiabilidad_vinculo_arbol: 85
 estado_evidencia: documentado
-archivo_o_repositorio: ""
-signatura: ""
-url: ""
+archivo_o_repositorio: "Diputación de Palencia — Censos Electorales Históricos"
+signatura: "Censos electorales 1912–1915, Tariego de Cerrato"
+url: "https://www.diputaciondepalencia.es/sitio/cultura/censos-electorales-tariego-cerrato"
 ultima_actualizacion: 2026-12-30
 tags:
   - fuente
   - censo
   - tariego-de-cerrato
   - julio-montoya
+adjuntos:
+  - titulo: "Censo Electoral de Tariego de Cerrato (1914) — Julio Montoya Fernández"
+    archivo: "Adjuntos/Fuentes/1914_Censo_Tariego_Julio_Montoya.pdf"
+    pagina: 2
+    personas:
+      - Julio_Montoya_Fernandez
 ---
 
 # Fuente: Censo Electoral de Tariego de Cerrato (1914)

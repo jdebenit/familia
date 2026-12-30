@@ -5,9 +5,9 @@ fecha_documento: 1899-1943
 fiabilidad_fuente: 100
 fiabilidad_vinculo_arbol: 95
 estado_evidencia: documentado
-archivo_o_repositorio: ""
-signatura: ""
-url: ""
+archivo_o_repositorio: "BOE / Gaceta de Madrid / BVM Defensa / Prensa Histórica"
+signatura: "Gaceta 1909–1936; BOE 1938–1943; Valle de los Caídos ref. 1060/2009"
+url: "https://www.boe.es/buscar/gazeta.php"
 ultima_actualizacion: 2026-12-30
 tags:
   - fuente
@@ -15,6 +15,42 @@ tags:
   - gaceta-de-madrid
   - rama-paterna
   - militar
+adjuntos:
+  - titulo: "Gaceta de Madrid (07/12/1909) — Sabas Rodríguez Jares, Capitán de Carabineros"
+    archivo: "Adjuntos/Fuentes/1909_12_07_Gaceta_Sabas_Rodriguez_Jares.pdf"
+    pagina: 2
+    personas:
+      - Sabas_Rodriguez_Jares
+  - titulo: "Gaceta de Madrid (03/07/1915) — Leopoldo Benito Sánchez, 1er Tte. en Zamora"
+    archivo: "Adjuntos/Fuentes/1915_07_03_Gaceta_Leopoldo_Benito_Sanchez.pdf"
+    pagina: 3
+    personas:
+      - Leopoldo_Benito_Sanchez
+  - titulo: "Gaceta de Madrid (29/07/1915) — Sabas Rodríguez Jares en Viana (Orense)"
+    archivo: "Adjuntos/Fuentes/1915_07_29_Gaceta_Sabas_Rodriguez_Jares_Viana.pdf"
+    pagina: 22
+    personas:
+      - Sabas_Rodriguez_Jares
+  - titulo: "Gaceta de Madrid (06/06/1936) — Leopoldo Benito Sánchez, Capitán en Valladolid"
+    archivo: "Adjuntos/Fuentes/1936_06_06_Gaceta_Leopoldo_Benito_Sanchez.pdf"
+    pagina: 39
+    personas:
+      - Leopoldo_Benito_Sanchez
+  - titulo: "BOE (16/03/1938) — Ascenso póstumo a Comandante de Leopoldo Benito Sánchez"
+    archivo: "Adjuntos/Fuentes/1938_03_16_BOE_Leopoldo_Benito_Sanchez_Ascenso.pdf"
+    personas:
+      - Leopoldo_Benito_Sanchez
+  - titulo: "BOE (27/02/1941) — Isidra Rodríguez García identificada como viuda de Leopoldo"
+    archivo: "Adjuntos/Fuentes/1941_02_27_BOE_Isidra_Rodriguez_Garcia_Viuda.pdf"
+    pagina: 10
+    personas:
+      - Isidra_Rodriguez_Garcia
+      - Leopoldo_Benito_Sanchez
+  - titulo: "BOE (14/07/1943) — Pensión de guerra de Isidra Rodríguez García"
+    archivo: "Adjuntos/Fuentes/1943_07_14_BOE_Isidra_Rodriguez_Garcia_Pension.pdf"
+    pagina: 20
+    personas:
+      - Isidra_Rodriguez_Garcia
 ---
 
 # Fuente: Documentación Oficial BOE, Gaceta de Madrid y Prensa Histórica (1899–1943)

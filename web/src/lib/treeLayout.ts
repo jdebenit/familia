@@ -15,6 +15,10 @@ export interface TreePersonDTO {
   lifespan: string;
   subtitle: string;
   isLiving: boolean;
+  fotoUrl?: string;
+  fotoFuente?: string;
+  attachments: { title: string; href: string; kind: 'pdf' | 'image' | 'file'; page?: number }[];
+  externalLinks: { label: string; url: string; host: string; sourceTitle?: string }[];
   tags: string[];
   parents: { targetId: string; confidence: number; isHypothesis: boolean }[];
   spouses: { targetId: string; confidence: number; isHypothesis: boolean }[];

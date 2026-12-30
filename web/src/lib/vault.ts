@@ -13,6 +13,23 @@ export interface RelationLink {
   label?: string;
 }
 
+export interface ExternalLinkItem {
+  label: string;
+  url: string;
+  host: string;
+  sourceTitle?: string;
+}
+
+export interface AttachmentItem {
+  title: string;
+  href: string;
+  fileName: string;
+  kind: 'pdf' | 'image' | 'file';
+  page?: number;
+  sourceId?: string;
+  sourceTitle?: string;
+}
+
 export interface PersonRecord {
   id: string;
   slug: string;
@@ -31,6 +48,10 @@ export interface PersonRecord {
   lifespan: string;
   subtitle: string;
   isLiving: boolean;
+  fotoUrl?: string;
+  fotoFuente?: string;
+  attachments: AttachmentItem[];
+  externalLinks: ExternalLinkItem[];
   ultimaActualizacion: string;
   tags: string[];
   filePath: string;
@@ -61,6 +82,10 @@ export interface VaultNote {
   ultimaActualizacion: string;
   tags: string[];
   filePath: string;
+  archivo?: string;
+  signatura?: string;
+  attachments: AttachmentItem[];
+  externalLinks: ExternalLinkItem[];
   linkedPersonas: string[];
   backlinks: { id: string; title: string; kind: NoteKind; href: string }[];
   bodyMarkdown: string;
@@ -454,6 +479,132 @@ function parseTimeline(
   return events;
 }
 
+function getFriendlyHost(rawUrl: string): string {
+  try {
+    const u = new URL(rawUrl);
+    return u.hostname.replace(/^www\./i, '');
+  } catch {
+    return 'web';
+  }
+}
+
+function extractExternalLinks(
+  markdown: string,
+  frontmatterUrl?: unknown,
+  frontmatterRepo?: unknown,
+  sourceTitle?: string
+): ExternalLinkItem[] {
+  const seen = new Set<string>();
+  const links: ExternalLinkItem[] = [];
+
+  const pushLink = (url: string, label?: string) => {
+    const cleanUrl = url.trim().replace(/[.,;]+$/, '');
+    if (!/^https?:\/\//i.test(cleanUrl)) return;
+    if (seen.has(cleanUrl)) return;
+    seen.add(cleanUrl);
+    const host = getFriendlyHost(cleanUrl);
+    const cleanLabel = (label || '').replace(/\*\*|\*|`/g, '').trim() || host;
+    links.push({ label: cleanLabel, url: cleanUrl, host, sourceTitle });
+  };
+
+  if (typeof frontmatterUrl === 'string' && frontmatterUrl.trim()) {
+    const repoLabel = typeof frontmatterRepo === 'string' && frontmatterRepo.trim() ? frontmatterRepo.trim() : sourceTitle;
+    pushLink(frontmatterUrl, repoLabel);
+  }
+
+  // Markdown links [Label](https://...)
+  for (const m of markdown.matchAll(/\[([^\]]+)\]\((https?:\/\/[^\s)]+)\)/g)) {
+    pushLink(m[2], m[1]);
+  }
+
+  // Bare URLs not already captured
+  for (const m of markdown.matchAll(/(?<!\()https?:\/\/[^\s)\]<>"]+/g)) {
+    pushLink(m[0]);
+  }
+
+  return links;
+}
+
+function toAdjuntoPublicHref(relPath: string, page?: number): string {
+  const normalized = relPath.replace(/\\/g, '/').replace(/^\/+/, '');
+  const withoutPrefix = normalized.replace(/^Adjuntos\//i, '');
+  const encoded = withoutPrefix
+    .split('/')
+    .map((seg) => encodeURIComponent(seg))
+    .join('/');
+  const baseHref = withBase(`/adjuntos/${encoded}`);
+  return page ? `${baseHref}#page=${page}` : baseHref;
+}
+
+function resolveVerifiedPhoto(personId: string, frontmatter: Record<string, any>): { fotoUrl?: string; fotoFuente?: string } {
+  const explicit = typeof frontmatter.foto === 'string' ? frontmatter.foto.trim() : '';
+  const verifiedFlag = frontmatter.foto_verificada;
+
+  if (explicit && verifiedFlag !== false) {
+    const abs = path.resolve(VAULT_ROOT, explicit);
+    if (fs.existsSync(abs)) {
+      return {
+        fotoUrl: toAdjuntoPublicHref(explicit),
+        fotoFuente: frontmatter.foto_fuente ? String(frontmatter.foto_fuente) : undefined,
+      };
+    }
+  }
+
+  // Auto-detect verified photo dropped in Adjuntos/Fotos/<Person_ID>.(jpg|jpeg|png|webp|avif) (case-insensitive)
+  const fotosDir = path.join(VAULT_ROOT, 'Adjuntos', 'Fotos');
+  if (fs.existsSync(fotosDir)) {
+    const targetLower = personId.toLowerCase();
+    const allowedExts = new Set(['.jpg', '.jpeg', '.png', '.webp', '.avif']);
+    for (const fileName of fs.readdirSync(fotosDir)) {
+      const ext = path.extname(fileName).toLowerCase();
+      if (!allowedExts.has(ext)) continue;
+      const baseName = path.basename(fileName, path.extname(fileName)).toLowerCase();
+      if (baseName === targetLower) {
+        return {
+          fotoUrl: toAdjuntoPublicHref(`Adjuntos/Fotos/${fileName}`),
+          fotoFuente: frontmatter.foto_fuente ? String(frontmatter.foto_fuente) : 'Archivo familiar',
+        };
+      }
+    }
+  }
+
+  return {};
+}
+
+function parseAttachments(rawAdjuntos: unknown, sourceId?: string, sourceTitle?: string): { items: AttachmentItem[]; personMap: { item: AttachmentItem; personIds: string[] }[] } {
+  const items: AttachmentItem[] = [];
+  const personMap: { item: AttachmentItem; personIds: string[] }[] = [];
+  if (!Array.isArray(rawAdjuntos)) return { items, personMap };
+
+  for (const entry of rawAdjuntos) {
+    if (!entry || typeof entry !== 'object') continue;
+    const archivo = typeof (entry as any).archivo === 'string' ? (entry as any).archivo.trim() : '';
+    if (!archivo) continue;
+    const abs = path.resolve(VAULT_ROOT, archivo);
+    if (!fs.existsSync(abs)) continue;
+
+    const ext = path.extname(archivo).toLowerCase();
+    const kind: AttachmentItem['kind'] =
+      ext === '.pdf' ? 'pdf' : ['.jpg', '.jpeg', '.png', '.webp'].includes(ext) ? 'image' : 'file';
+    const page = typeof (entry as any).pagina === 'number' ? (entry as any).pagina : undefined;
+    const item: AttachmentItem = {
+      title: String((entry as any).titulo || path.basename(archivo)),
+      href: toAdjuntoPublicHref(archivo, page),
+      fileName: path.basename(archivo),
+      kind,
+      page,
+      sourceId,
+      sourceTitle,
+    };
+    items.push(item);
+    const personIds = Array.isArray((entry as any).personas) ? (entry as any).personas.map(String) : [];
+    if (personIds.length > 0) {
+      personMap.push({ item, personIds });
+    }
+  }
+  return { items, personMap };
+}
+
 let cachedVault: VaultData | null = null;
 
 export function getVaultData(): VaultData {
@@ -520,13 +671,22 @@ export function getVaultData(): VaultData {
 
     const { lifespan, nacText, defText } = buildLifespan(fechaNacRaw, fechaDefRaw, item.content);
 
-    const hasDeceasedSignal =
-      Boolean(fechaDefRaw) ||
-      Boolean(defText) ||
-      tags.includes('fallecido') ||
-      /\(f\.\)|fallecid|falleci[oó]|defunci[oó]n:\s*\d|cementerio|sepultura\s+\d/i.test(item.content);
+  const vitalSection = item.content.split(/##\s+Relaciones familiares/i)[0];
+    const hasDefBullet = /^-\s+\*\*(?:Defunción|Fallecimiento|Entierro|Sepultura|Registro funerario)[^:]*:\*\*\s*(?!desconocid|pendiente|viva|vivo)/im.test(
+      vitalSection
+    );
+    const hasEstadoFallecido =
+      /^-\s+\*\*Estado[^:]*:\*\*.*fallecid/im.test(vitalSection) || /\(f\.\)|fallecid[oa]\b/i.test(item.title);
+    const isDeceased =
+      !tags.includes('vivo') &&
+      ((gen !== null && gen >= 2) ||
+        Boolean(fechaDefRaw) ||
+        hasDefBullet ||
+        hasEstadoFallecido ||
+        tags.includes('fallecido') ||
+        tags.includes('fallecida'));
 
-    const isLiving = tags.includes('vivo') || (gen !== null && gen <= 1 && !hasDeceasedSignal);
+    const isLiving = !isDeceased;
 
     const defaultRelConf = fiabVinculo || 85;
     const rels = parseRelationsSection(item.content, validPersonIds, defaultRelConf);
@@ -535,6 +695,10 @@ export function getVaultData(): VaultData {
     const linkedFuentes = allLinks.filter((id) => validFuenteIds.has(id));
     const linkedLugares = allLinks.filter((id) => validLugarIds.has(id));
     const linkedPistas = allLinks.filter((id) => validPistaIds.has(id));
+
+    const photoInfo = resolveVerifiedPhoto(item.id, d);
+    const ownAttachments = parseAttachments(d.adjuntos, item.id, item.title).items;
+    const ownExternalLinks = extractExternalLinks(item.content, d.url, d.archivo_o_repositorio);
 
     const record: PersonRecord = {
       id: item.id,
@@ -554,6 +718,10 @@ export function getVaultData(): VaultData {
       lifespan,
       subtitle: extractSubtitle(item.content, lugarNac, lugarDef),
       isLiving,
+      fotoUrl: photoInfo.fotoUrl,
+      fotoFuente: photoInfo.fotoFuente,
+      attachments: ownAttachments,
+      externalLinks: ownExternalLinks,
       ultimaActualizacion: formatDateValue(d.ultima_actualizacion),
       tags,
       filePath: item.filePath,
@@ -633,6 +801,21 @@ export function getVaultData(): VaultData {
     rawList.map((item) => {
       const d = item.data;
       const allLinks = extractAllWikiLinks(item.content);
+      const parsedAtt = parseAttachments(d.adjuntos, item.id, item.title);
+      for (const { item: attItem, personIds } of parsedAtt.personMap) {
+        for (const pid of personIds) {
+          const p = personsById[pid];
+          if (p && !p.attachments.some((a) => a.href === attItem.href)) {
+            p.attachments.push(attItem);
+          }
+        }
+      }
+      const noteExternalLinks = extractExternalLinks(
+        item.content,
+        d.url,
+        d.archivo_o_repositorio,
+        item.title
+      );
       const note: VaultNote = {
         id: item.id,
         slug: item.slug,
@@ -651,6 +834,10 @@ export function getVaultData(): VaultData {
         ultimaActualizacion: formatDateValue(d.ultima_actualizacion),
         tags: Array.isArray(d.tags) ? d.tags.map(String) : [],
         filePath: item.filePath,
+        archivo: d.archivo_o_repositorio ? String(d.archivo_o_repositorio) : undefined,
+        signatura: d.signatura ? String(d.signatura) : undefined,
+        attachments: parsedAtt.items,
+        externalLinks: noteExternalLinks,
         linkedPersonas: allLinks.filter((id) => validPersonIds.has(id)),
         backlinks: [],
         bodyMarkdown: item.content,
@@ -663,6 +850,23 @@ export function getVaultData(): VaultData {
   const fuentes = buildNotes(rawFuentes).sort((a, b) => a.title.localeCompare(b.title, 'es'));
   const lugares = buildNotes(rawLugares).sort((a, b) => a.title.localeCompare(b.title, 'es'));
   const pistas = buildNotes(rawPistas).sort((a, b) => (b.fiabilidad || 0) - (a.fiabilidad || 0));
+
+  // Propagate external source links from linked Fuentes & Pistas onto each Person (excluding generic directory)
+  for (const p of persons) {
+    const seenUrls = new Set(p.externalLinks.map((l) => l.url));
+    const sourceIds = [...new Set([...p.linkedFuentes, ...p.linkedPistas])].filter(
+      (id) => id !== 'Directorio_Archivos_y_Fuentes'
+    );
+    for (const sid of sourceIds) {
+      const note = notesById[sid];
+      if (!note) continue;
+      for (const link of note.externalLinks) {
+        if (seenUrls.has(link.url)) continue;
+        seenUrls.add(link.url);
+        p.externalLinks.push(link);
+      }
+    }
+  }
 
   // Pass 5: Compute backlinks
   const allDocs: Array<{ id: string; title: string; kind: NoteKind; href: string; bodyMarkdown: string }> = [

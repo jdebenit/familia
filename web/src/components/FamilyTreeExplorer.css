@@ -330,6 +330,17 @@
   color: var(--text-muted);
 }
 
+.tree-node__deceased {
+  color: var(--text-secondary);
+  font-weight: 700;
+}
+
+.badge--deceased {
+  background: var(--bg-surface-alt);
+  color: var(--text-secondary);
+  border-color: var(--border-strong);
+}
+
 .tree-node__rel {
   font-family: var(--font-mono);
   font-size: 0.68rem;
@@ -349,6 +360,29 @@
 .tree-node__rel--low {
   background: var(--rel-low-bg);
   color: var(--rel-low);
+}
+
+.tree-node__body {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  min-width: 0;
+  flex: 1;
+}
+
+.tree-node__avatar {
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 2px solid var(--border-strong);
+  flex-shrink: 0;
+  background: var(--bg-surface-alt);
+}
+
+.tree-node__text {
+  min-width: 0;
+  flex: 1;
 }
 
 .tree-node__name {
@@ -487,6 +521,29 @@
   gap: 0.6rem;
   padding: 1rem 1rem 0.75rem;
   border-bottom: 1px solid var(--border-subtle);
+}
+
+.tree-inspector__head-row {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  min-width: 0;
+}
+
+.tree-inspector__avatar {
+  width: 58px;
+  height: 58px;
+  border-radius: 10px;
+  object-fit: cover;
+  border: 1.5px solid var(--border-strong);
+  flex-shrink: 0;
+  box-shadow: var(--shadow-sm);
+}
+
+.chip--pdf {
+  color: var(--accent-primary);
+  background: color-mix(in srgb, var(--accent-primary) 8%, var(--bg-page));
+  border-color: color-mix(in srgb, var(--accent-primary) 30%, var(--border-subtle));
 }
 
 .tree-inspector__badges {

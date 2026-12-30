@@ -15,6 +15,17 @@ tags:
   - correos
   - casimiro-montoya
   - tariego-de-cerrato
+adjuntos:
+  - titulo: "Gaceta de Madrid (21/08/1920) — Expediente previo de Casimiro Montoya Gutiérrez"
+    archivo: "Adjuntos/Fuentes/1920_08_21_Gaceta_Casimiro_Montoya_Correos.pdf"
+    pagina: 7
+    personas:
+      - Casimiro_y_Felix_Montoya_Gutierrez
+  - titulo: "Gaceta de Madrid (02/10/1920) — Nombramiento como cartero de Tariego"
+    archivo: "Adjuntos/Fuentes/1920_10_02_Gaceta_Casimiro_Montoya_Correos.pdf"
+    pagina: 3
+    personas:
+      - Casimiro_y_Felix_Montoya_Gutierrez
 ---
 
 # Fuente: Gaceta de Madrid (1920) — Nombramiento de Casimiro Montoya Gutiérrez como cartero de Tariego

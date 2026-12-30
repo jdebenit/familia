@@ -5,9 +5,9 @@ fecha_documento: 1899-1922
 fiabilidad_fuente: 90
 fiabilidad_vinculo_arbol: 70
 estado_evidencia: documentado
-archivo_o_repositorio: ""
-signatura: ""
-url: ""
+archivo_o_repositorio: "Diputación de Palencia / Geneanet"
+signatura: "Censos electorales 1899–1924, Tariego y Baños de Cerrato"
+url: "https://www.diputaciondepalencia.es/sitio/cultura/censos-electorales-tariego-cerrato"
 ultima_actualizacion: 2026-12-30
 tags:
   - fuente
@@ -15,6 +15,22 @@ tags:
   - tariego-de-cerrato
   - banos-de-cerrato
   - nicolas-montoya
+adjuntos:
+  - titulo: "Censo Electoral de Tariego de Cerrato (1899) — Nicolás Montoya Gutiérrez"
+    archivo: "Adjuntos/Fuentes/1899_Censo_Tariego_Nicolas_Montoya.pdf"
+    pagina: 2
+    personas:
+      - Nicolas_Montoya_Gutierrez
+  - titulo: "Censo Electoral de Tariego de Cerrato (1905) — Nicolás y Casimiro Montoya"
+    archivo: "Adjuntos/Fuentes/1905_Censo_Tariego_Nicolas_Casimiro.pdf"
+    personas:
+      - Nicolas_Montoya_Gutierrez
+      - Casimiro_y_Felix_Montoya_Gutierrez
+  - titulo: "Censo Electoral de Baños de Cerrato (1911) — Nicolás Montoya Gutiérrez"
+    archivo: "Adjuntos/Fuentes/1911_Censo_Banos_Nicolas_Montoya.pdf"
+    pagina: 2
+    personas:
+      - Nicolas_Montoya_Gutierrez
 ---
 
 # Fuente: Censos Electorales de Nicolás Montoya Gutiérrez (1899–1922)

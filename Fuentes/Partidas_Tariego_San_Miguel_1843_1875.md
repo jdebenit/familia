@@ -5,9 +5,9 @@ fecha_documento: 1843-1875
 fiabilidad_fuente: 95
 fiabilidad_vinculo_arbol: 70
 estado_evidencia: documentado-indice
-archivo_o_repositorio: ""
-signatura: ""
-url: ""
+archivo_o_repositorio: "Archivo Diocesano de Palencia (Parroquia San Miguel, Tariego)"
+signatura: "Sig. 3365-107 (ID 2412) · Índices 1843, 1845 y 1875"
+url: "https://archivodiocesanopalencia.es/archivodiocesano/consultas/ad_consulta.php"
 ultima_actualizacion: 2026-12-30
 tags:
   - fuente

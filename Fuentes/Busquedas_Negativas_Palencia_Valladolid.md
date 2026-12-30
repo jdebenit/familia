@@ -5,9 +5,9 @@ fecha_documento: 2026-12-29
 fiabilidad_fuente: 90
 fiabilidad_vinculo_arbol: 95
 estado_evidencia: documentado
-archivo_o_repositorio: ""
-signatura: ""
-url: ""
+archivo_o_repositorio: "Archivo Diocesano de Valladolid / Archivo Diocesano de Palencia"
+signatura: "Buscadores sacramentales online"
+url: "https://www.archivodiocesano-va.com/ArchivoPartidas.web"
 ultima_actualizacion: 2026-12-30
 tags:
   - fuente

@@ -5,9 +5,9 @@ fecha_documento: 1955-12-31
 fiabilidad_fuente: 95
 fiabilidad_vinculo_arbol: 95
 estado_evidencia: documentado
-archivo_o_repositorio: ""
-signatura: ""
-url: ""
+archivo_o_repositorio: "Diputación de Palencia — Censos Electorales Históricos"
+signatura: "Censo electoral 1955, Baños de Cerrato (PDF 2)"
+url: "https://www.diputaciondepalencia.es/system/files/2024-12/1955_BA%C3%91OS%20DE%20CERRATO_2.pdf"
 ultima_actualizacion: 2026-12-30
 tags:
   - fuente
@@ -16,6 +16,12 @@ tags:
   - francisco-montoya
   - marciana-sanchez
 fiabilidad_identificacion: 95
+adjuntos:
+  - titulo: "Censo Electoral de Baños de Cerrato (1955) — Francisco Montoya y Marciana Sánchez"
+    archivo: "Adjuntos/Fuentes/1955_Censo_Banos_de_Cerrato_Francisco_Marciana.pdf"
+    personas:
+      - Francisco_Montoya_de_Andres
+      - Marciana_Sanchez_Gonzalez
 ---
 
 # Fuente: Censo Electoral de Baños de Cerrato (31/12/1955)

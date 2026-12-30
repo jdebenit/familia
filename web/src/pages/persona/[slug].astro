@@ -40,15 +40,38 @@ const relGroups = [
 
   <header class="sheet-hero card">
     <div class="sheet-hero__main">
-      <div class="sheet-hero__badges">
-        <span class={`badge badge--${person.rama}`}>{person.rama}</span>
-        {person.generacion !== null && <span class="badge badge--mono">Generación {person.generacion}</span>}
-        <span class={`badge badge--mono badge--rel-${dataTone}`}>Datos {person.fiabilidadDatos}%</span>
-        <span class={`badge badge--mono badge--rel-${tone}`}>Vínculo {person.fiabilidadVinculo}%</span>
-        {person.estadoEvidencia && <span class="badge">{person.estadoEvidencia}</span>}
+      {
+        person.fotoUrl && (
+          <img
+            src={person.fotoUrl}
+            alt={person.shortName}
+            class="sheet-hero__avatar"
+            title={person.fotoFuente ? `Fuente: ${person.fotoFuente}` : undefined}
+          />
+        )
+      }
+      <div>
+        <div class="sheet-hero__badges">
+          <span class={`badge badge--${person.rama}`}>{person.rama}</span>
+          {person.generacion !== null && <span class="badge badge--mono">Generación {person.generacion}</span>}
+          {
+            !person.isLiving && (
+              <span
+                class="badge"
+                title="Fallecido/a"
+                style="background: var(--bg-surface-alt); color: var(--text-secondary); border-color: var(--border-strong);"
+              >
+                ✝ Fallecido/a
+              </span>
+            )
+          }
+          <span class={`badge badge--mono badge--rel-${dataTone}`}>Datos {person.fiabilidadDatos}%</span>
+          <span class={`badge badge--mono badge--rel-${tone}`}>Vínculo {person.fiabilidadVinculo}%</span>
+          {person.estadoEvidencia && <span class="badge">{person.estadoEvidencia}</span>}
+        </div>
+        <h1>{person.title}</h1>
+        {person.lifespan && <p class="sheet-hero__dates">{person.lifespan}</p>}
       </div>
-      <h1>{person.title}</h1>
-      {person.lifespan && <p class="sheet-hero__dates">{person.lifespan}</p>}
     </div>
 
     <div class="sheet-hero__actions">
@@ -85,6 +108,56 @@ const relGroups = [
                 </ul>
               </div>
             ))}
+          </section>
+        )
+      }
+
+      {
+        person.attachments.length > 0 && (
+          <section class="card sidebar-card">
+            <h2>Documentos descargados ({person.attachments.length})</h2>
+            <ul class="attachments-list">
+              {person.attachments.map((att) => (
+                <li>
+                  <a href={att.href} target="_blank" rel="noopener noreferrer" class="attachment-link">
+                    <span aria-hidden="true">📄</span>
+                    <span>
+                      {att.title}
+                      {att.page ? ` (pág. ${att.page})` : ''}
+                    </span>
+                  </a>
+                </li>
+              ))}
+            </ul>
+          </section>
+        )
+      }
+
+      {
+        person.externalLinks.length > 0 && (
+          <section class="card sidebar-card">
+            <h2>Fuentes originales y servicios ({person.externalLinks.length})</h2>
+            <ul class="attachments-list">
+              {person.externalLinks.map((link) => (
+                <li>
+                  <a
+                    href={link.url}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="attachment-link"
+                    title={link.url}
+                  >
+                    <span aria-hidden="true">↗</span>
+                    <span>
+                      <strong>{link.label}</strong>
+                      <small style="display: block; color: var(--text-muted); font-family: var(--font-mono); font-size: 0.72rem;">
+                        {link.host}
+                      </small>
+                    </span>
+                  </a>
+                </li>
+              ))}
+            </ul>
           </section>
         )
       }
@@ -140,6 +213,49 @@ const relGroups = [
     align-items: center;
     justify-content: space-between;
     gap: 1rem;
+  }
+
+  .sheet-hero__main {
+    display: flex;
+    align-items: center;
+    gap: 1.1rem;
+  }
+
+  .sheet-hero__avatar {
+    width: 82px;
+    height: 82px;
+    border-radius: 12px;
+    object-fit: cover;
+    border: 2px solid var(--border-strong);
+    box-shadow: var(--shadow-sm);
+    flex-shrink: 0;
+  }
+
+  .attachments-list {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 0.45rem;
+  }
+
+  .attachment-link {
+    display: flex;
+    align-items: flex-start;
+    gap: 0.45rem;
+    padding: 0.48rem 0.6rem;
+    border-radius: var(--radius-sm);
+    border: 1px solid var(--border-subtle);
+    background: var(--bg-page);
+    font-size: 0.83rem;
+    line-height: 1.35;
+  }
+
+  .attachment-link:hover {
+    text-decoration: none;
+    border-color: var(--accent-primary);
+    background: var(--bg-surface-alt);
   }
 
   .sheet-hero__badges {

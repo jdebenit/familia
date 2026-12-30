@@ -31,7 +31,68 @@ const { note } = Astro.props;
       {note.fecha && <span class="badge badge--mono">{note.fecha}</span>}
     </div>
     <h1 style="margin: 0;">{note.title}</h1>
+    {
+      (note.archivo || note.signatura) && (
+        <p style="margin: 0.45rem 0 0; font-size: 0.86rem; color: var(--text-secondary);">
+          {note.archivo && <strong>{note.archivo}</strong>}
+          {note.archivo && note.signatura && ' · '}
+          {note.signatura && <span>{note.signatura}</span>}
+        </p>
+      )
+    }
   </header>
+
+  {
+    note.externalLinks.length > 0 && (
+      <section class="card" style="padding: 1.15rem 1.5rem; margin-bottom: 1.25rem;">
+        <h2 style="font-size: 1.1rem; margin: 0 0 0.75rem;">
+          Enlaces a fuentes originales y servicios ({note.externalLinks.length})
+        </h2>
+        <div style="display: flex; flex-wrap: wrap; gap: 0.5rem;">
+          {note.externalLinks.map((link) => (
+            <a
+              href={link.url}
+              target="_blank"
+              rel="noopener noreferrer"
+              class="btn"
+              title={link.url}
+              style="font-weight: 500; font-size: 0.82rem;"
+            >
+              <span>↗ {link.label}</span>
+              <span style="opacity: 0.65; font-family: var(--font-mono); font-size: 0.74rem;">({link.host})</span>
+            </a>
+          ))}
+        </div>
+      </section>
+    )
+  }
+
+  {
+    note.attachments.length > 0 && (
+      <section class="card" style="padding: 1.15rem 1.5rem; margin-bottom: 1.25rem;">
+        <h2 style="font-size: 1.1rem; margin: 0 0 0.75rem;">
+          Documentos oficiales descargados ({note.attachments.length})
+        </h2>
+        <div style="display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 0.6rem;">
+          {note.attachments.map((att) => (
+            <a
+              href={att.href}
+              target="_blank"
+              rel="noopener noreferrer"
+              class="btn"
+              style="justify-content: flex-start; text-align: left; padding: 0.6rem 0.8rem; font-weight: 500;"
+            >
+              <span aria-hidden="true">📄</span>
+              <span>
+                {att.title}
+                {att.page ? ` (pág. ${att.page})` : ''}
+              </span>
+            </a>
+          ))}
+        </div>
+      </section>
+    )
+  }
 
   <article class="card" style="padding: 1.5rem 1.75rem;">
     <div class="prose" set:html={note.bodyHtml} />

@@ -5,9 +5,9 @@ fecha_documento: 2026-12-29
 fiabilidad_fuente: 98
 fiabilidad_vinculo_arbol: 95
 estado_evidencia: documentado
-archivo_o_repositorio: ""
-signatura: ""
-url: ""
+archivo_o_repositorio: "Archivo Municipal de Valladolid / FamilySearch / Geneanet / BOE"
+signatura: "AMV Serie C050305 (44956-6, 45988-8); FamilySearch Col. 1433451"
+url: "https://www10.ava.es/amv/"
 ultima_actualizacion: 2026-12-30
 tags:
   - fuente

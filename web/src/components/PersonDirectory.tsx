@@ -148,15 +148,41 @@ export default function PersonDirectory({ persons }: Props) {
                   <span className="badge badge--mono">
                     {p.generacion !== null ? `G${p.generacion}` : 'Cand.'}
                   </span>
+                  {!p.isLiving && (
+                    <span
+                      className="badge"
+                      title="Fallecido/a"
+                      style={{ background: 'var(--bg-surface-alt)', color: 'var(--text-secondary)', borderColor: 'var(--border-strong)' }}
+                    >
+                      ✝
+                    </span>
+                  )}
                   <span className={`badge badge--mono badge--rel-${tone}`}>
                     {p.fiabilidadVinculo}%
                   </span>
                 </div>
-                <h3 style={{ margin: '0 0 0.25rem', fontSize: '1.05rem' }}>
-                  <a href={withBase(`/persona/${p.slug}/`)} style={{ color: 'var(--text-primary)' }}>
-                    {p.title}
-                  </a>
-                </h3>
+                <div style={{ display: 'flex', alignItems: 'center', gap: '0.65rem', marginBottom: '0.25rem' }}>
+                  {p.fotoUrl && (
+                    <img
+                      src={p.fotoUrl}
+                      alt={p.shortName}
+                      loading="lazy"
+                      style={{
+                        width: 44,
+                        height: 44,
+                        borderRadius: '50%',
+                        objectFit: 'cover',
+                        border: '1.5px solid var(--border-strong)',
+                        flexShrink: 0,
+                      }}
+                    />
+                  )}
+                  <h3 style={{ margin: 0, fontSize: '1.05rem' }}>
+                    <a href={withBase(`/persona/${p.slug}/`)} style={{ color: 'var(--text-primary)' }}>
+                      {p.title}
+                    </a>
+                  </h3>
+                </div>
                 {p.lifespan && (
                   <div style={{ fontFamily: 'var(--font-mono)', fontSize: '0.78rem', color: 'var(--text-secondary)' }}>
                     {p.lifespan}
