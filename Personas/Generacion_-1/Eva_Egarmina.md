@@ -6,7 +6,7 @@ fiabilidad_datos: 100
 fiabilidad_vinculo: 100
 estado_evidencia: confirmado
 vivo: true
-resumen: ""
+resumen: "Residente en Kyshtym (Rusia)"
 fecha_nacimiento: 2024-01-30
 lugar_nacimiento: ""
 fecha_defuncion: ""
@@ -18,7 +18,7 @@ relaciones:
   conyuges: []
   hijos: []
   hermanos: []
-ultima_actualizacion: 2026-12-30
+ultima_actualizacion: 2026-12-31
 tags:
   - persona
   - generacion--1
@@ -36,6 +36,7 @@ tags:
 ## Datos vitales y biográficos
 - **Nombre:** Eva Egarmina *(patronímico ruso correspondiente por su padre Vladimir: **Vladímirovna** / Владимировна)*
 - **Nacimiento:** **30 de enero de 2024** *(testimonio familiar directo ([[Jorge_Francisco_de_Benito_Montoya|J. F. de Benito Montoya]], 30/12/2026) — `100%`)*
+- **Residencia actual:** **[[Kyshtym_Cheliabinsk_Rusia|Kyshtym (Óblast de Cheliábinsk, Rusia)]]** *(testimonio familiar directo de [[Jorge_Francisco_de_Benito_Montoya|J. F. de Benito Montoya]], `31/12/2026`)*.
 
 ## Relaciones familiares
 - **Tía paterna:** [[Anna_Egarmina]] (`100%`)

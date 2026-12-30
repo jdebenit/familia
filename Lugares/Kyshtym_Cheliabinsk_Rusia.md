@@ -11,7 +11,11 @@ personas:
   - Andrei_Egarmin
   - Natalia_Egarmina
   - Vladimir_Egarmin
-ultima_actualizacion: 2026-12-30
+  - Anna_Vadimovna_Tsvirenko
+  - Eva_Egarmina
+  - Vadim_Tsvirenko
+  - Olga_Tsvirenko
+ultima_actualizacion: 2026-12-31
 tags:
   - lugar
   - rusia
@@ -33,7 +37,7 @@ tags:
 - **Referencia enciclopédica:** [Wikipedia — Kyshtym (ES)](https://es.wikipedia.org/wiki/Kyshtym) · [Wikipedia — Kyshtym (EN)](https://en.wikipedia.org/wiki/Kyshtym).
 
 ## Vínculo con la familia
-- Lugar de nacimiento de **[[Anna_Egarmina]]** (`06/01/1990`) y entorno de origen de la rama política **Egarmin** (*Егармин / Егармина*): [[Andrei_Egarmin]], [[Natalia_Egarmina|Natalia]] y [[Vladimir_Egarmin]].
+- Lugar de nacimiento de **[[Anna_Egarmina]]** (`06/01/1990`) y residencia/origen de la rama política **Egarmin–Tsvirenko** (*Егармин / Егармина / Цвиренко*): [[Andrei_Egarmin]], [[Natalia_Egarmina|Natalia]], [[Vladimir_Egarmin]], su esposa [[Anna_Vadimovna_Tsvirenko]], su hija [[Eva_Egarmina]], y los padres de Anna Vadimovna, [[Vadim_Tsvirenko]] y [[Olga_Tsvirenko]].
 
 ## Archivos y fondos documentales para investigación
 - **OGAChO (Archivo Estatal Unido del Óblast de Cheliábinsk):** [archive74.ru](https://archive74.ru) · [Sistema Electrónico AIS](https://ais.archive74.ru) — custodia el **Fondo `И-226`, Inventario (`Опись`) `26`** con libros métricos (*метрические книги*) de Kyshtym de **`1860–1919`**.

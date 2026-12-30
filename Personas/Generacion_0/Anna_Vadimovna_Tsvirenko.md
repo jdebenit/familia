@@ -6,7 +6,7 @@ fiabilidad_datos: 100
 fiabilidad_vinculo: 100
 estado_evidencia: confirmado
 vivo: true
-resumen: ""
+resumen: "Residente en Kyshtym (Rusia)"
 fecha_nacimiento: ""
 lugar_nacimiento: ""
 fecha_defuncion: ""
@@ -20,7 +20,7 @@ relaciones:
   hijos:
     - Eva_Egarmina
   hermanos: []
-ultima_actualizacion: 2026-12-30
+ultima_actualizacion: 2026-12-31
 tags:
   - persona
   - generacion-0
@@ -38,6 +38,7 @@ tags:
 ## Datos vitales y biográficos
 - **Nombre completo:** Anna Vadimovna Tsvirenko (*Анна Вадимовна Цвиренко*)
 - **Patronímico:** **Vadimovna** (*Вадимовна*, hija de Vadim).
+- **Residencia actual:** **[[Kyshtym_Cheliabinsk_Rusia|Kyshtym (Óblast de Cheliábinsk, Rusia)]]** *(testimonio familiar directo de [[Jorge_Francisco_de_Benito_Montoya|J. F. de Benito Montoya]], `31/12/2026`)*.
 
 ## Relaciones familiares
 - **Hija:** [[Eva_Egarmina]] (`30/01/2024`) (`100%`)
