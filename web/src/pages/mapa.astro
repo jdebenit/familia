@@ -1,0 +1,13 @@
+---
+import Layout from '../layouts/Layout.astro';
+import FamilyMap from '../components/FamilyMap';
+import { getVaultData } from '../lib/vault';
+import { buildMapPlaceDTOs, FAMILY_ROUTES } from '../lib/placeCoords';
+
+const vault = getVaultData();
+const places = buildMapPlaceDTOs(vault);
+---
+
+<Layout title="Mapa Geográfico Familiar" fullBleed={true}>
+  <FamilyMap client:load places={places} routes={FAMILY_ROUTES} />
+</Layout>

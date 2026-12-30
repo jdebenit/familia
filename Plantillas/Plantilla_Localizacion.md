@@ -3,6 +3,8 @@ tipo: lugar
 provincia: ""
 comunidad: ""
 pais: España
+lat: 
+lng: 
 fiabilidad_vinculo_familiar: 0
 ultima_actualizacion: {{date:YYYY-MM-DD}}
 tags:

@@ -204,6 +204,9 @@ export function getVaultData(): VaultData {
         subtipo: d.subtipo ? String(d.subtipo) : undefined,
         rama: d.rama ? String(d.rama) : undefined,
         provincia: d.provincia ? String(d.provincia) : undefined,
+        pais: d.pais ? String(d.pais) : undefined,
+        lat: d.lat !== undefined && d.lat !== '' && !Number.isNaN(Number(d.lat)) ? Number(d.lat) : undefined,
+        lng: d.lng !== undefined && d.lng !== '' && !Number.isNaN(Number(d.lng)) ? Number(d.lng) : undefined,
         fiabilidad: Number(d.fiabilidad_fuente ?? d.fiabilidad_hecho ?? d.fiabilidad_vinculo_familiar ?? 0),
         fiabilidadVinculo:
           d.fiabilidad_vinculo !== undefined || d.fiabilidad_vinculo_arbol !== undefined

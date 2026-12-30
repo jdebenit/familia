@@ -75,6 +75,9 @@ export interface VaultNote {
   subtipo?: string;
   rama?: string;
   provincia?: string;
+  pais?: string;
+  lat?: number;
+  lng?: number;
   fiabilidad: number;
   fiabilidadVinculo?: number;
   estadoEvidencia: string;
