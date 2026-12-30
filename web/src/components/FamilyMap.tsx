@@ -153,6 +153,14 @@ export default function FamilyMap({ places, routes }: Props) {
         )
         .on('click', () => {
           setSelectedId(place.id);
+          const map = mapRef.current;
+          if (map && typeof window !== 'undefined' && window.innerWidth <= 768) {
+            const zoom = map.getZoom();
+            const pt = map.project([place.lat, place.lng], zoom);
+            const offsetY = Math.round(map.getSize().y * 0.28);
+            const target = map.unproject([pt.x, pt.y + offsetY], zoom);
+            map.panTo(target, { animate: true, duration: 0.45 });
+          }
         });
 
       marker.addTo(markersLayer);
