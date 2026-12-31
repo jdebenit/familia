@@ -44,7 +44,7 @@ tags:
 
 ## Datos vitales y biográficos
 - **Nombre completo:** Isidra Rodríguez García
-- **Matrimonio y viudez documentados:** Figura expresamente como viuda de [[Leopoldo_Benito_Sanchez]] en el BOE de `27/02/1941` y en documentación de pensiones de guerra del BOE de `14/07/1943` ([[BOE_y_Gaceta_Rama_Paterna_1899_1943]]).
+- **Matrimonio y viudez documentados:** Figura expresamente como viuda de [[Leopoldo_Benito_Sanchez]] en el BOE de `27/02/1941` y en documentación de pensiones de guerra del BOE de `14/07/1943` ([[BOE_y_Gaceta_Leopoldo_Benito_e_Isidra_1915_1943]]).
 - **Origen y profesión (árbol familiar — pendiente de documento):** **Villanueva del Fresno (Badajoz)**; **representante de máquinas de coser Singer en Béjar (Salamanca)** (`90%`).
 
 ## Relaciones familiares

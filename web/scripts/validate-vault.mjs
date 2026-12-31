@@ -261,6 +261,45 @@ for (const filePath of [...fuenteFiles, ...lugarFiles, ...pistaFiles]) {
   }
 }
 
+// 4. Validate Datos/rutas_mapa.yaml and Datos/eventos.yaml
+const routesFile = path.join(VAULT_ROOT, 'Datos', 'rutas_mapa.yaml');
+if (fs.existsSync(routesFile)) {
+  try {
+    const parsed = matter(`---\n${fs.readFileSync(routesFile, 'utf8')}\n---`).data;
+    const rutas = Array.isArray(parsed.rutas) ? parsed.rutas : [];
+    for (const r of rutas) {
+      if (!r || typeof r !== 'object') continue;
+      if (!validLugarIds.has(String(r.fromId || ''))) {
+        errors.push(`Datos/rutas_mapa.yaml (${r.id}): fromId inexistente -> ${r.fromId}`);
+      }
+      if (!validLugarIds.has(String(r.toId || ''))) {
+        errors.push(`Datos/rutas_mapa.yaml (${r.id}): toId inexistente -> ${r.toId}`);
+      }
+      if (!['paterna', 'materna', 'politica'].includes(String(r.branch || ''))) {
+        errors.push(`Datos/rutas_mapa.yaml (${r.id}): branch inválido -> ${r.branch}`);
+      }
+    }
+  } catch (err) {
+    errors.push(`Datos/rutas_mapa.yaml: error de sintaxis YAML -> ${err.message}`);
+  }
+}
+
+const eventsFile = path.join(VAULT_ROOT, 'Datos', 'eventos.yaml');
+if (fs.existsSync(eventsFile)) {
+  try {
+    const parsed = matter(`---\n${fs.readFileSync(eventsFile, 'utf8')}\n---`).data;
+    const eventos = Array.isArray(parsed.eventos) ? parsed.eventos : [];
+    for (let i = 0; i < eventos.length; i++) {
+      const e = eventos[i];
+      if (!e || typeof e !== 'object') continue;
+      const combined = [e.suceso, e.personas, e.lugar, e.fuente].map((x) => String(x || '')).join(' ');
+      checkWikiLinks(`Datos/eventos.yaml[evento #${i + 1}]`, combined);
+    }
+  } catch (err) {
+    errors.push(`Datos/eventos.yaml: error de sintaxis YAML -> ${err.message}`);
+  }
+}
+
 console.log(
   `[validate-vault] Revisadas ${personFiles.length} personas, ${fuenteFiles.length} fuentes, ${lugarFiles.length} lugares y ${pistaFiles.length} pistas.`
 );

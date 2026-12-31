@@ -43,7 +43,7 @@ tags:
 > **Base de datos:** confirmado en Diario Oficial del Ministerio de la Guerra 1899 y Gaceta de Madrid 1909 y 1915 + [[Arbol_Manuscrito_Rama_Paterna_Ines]]
 > **Vínculo en el árbol:** tatarabuelo paterno de Jorge
 
-## Datos documentados en fuentes oficiales ([[BOE_y_Gaceta_Rama_Paterna_1899_1943]])
+## Datos documentados en fuentes oficiales ([[Gaceta_y_DOMG_Sabas_Rodriguez_Jares_1899_1923]])
 - **Origen:** **Viana del Bollo / Viana do Bolo (Orense)** — reforzado por documentación tributaria de Viana (Orense) en la Gaceta de Madrid (`1915`, `1919`, `1923` y posible mención en `1917`), aunque estas menciones fiscales **no prueban por sí solas su lugar de nacimiento ni que siguiera vivo** en 1919–1923 (las fincas o apremios podían mantenerse a nombre de un fallecido o heredero).
 - **1899 (`21/07/1899`):** Trasladado desde la **Comandancia de Carabineros de Salamanca** a la de **Zamora** (Diario Oficial del Ministerio de la Guerra).
 - **1909 (`07/12/1909`):** Consta como **Capitán de Carabineros**, con un haber pasivo reconocido de **`262,50 pesetas mensuales`** (Gaceta de Madrid).
@@ -54,5 +54,5 @@ tags:
 - **Padres:** [[Jose_Rodriguez_de_Parga]] e [[Isabel_Jares_Robledo]] (`85%` — Viana del Bollo, Orense)
 
 ## Fuentes y evidencias
-- [[BOE_y_Gaceta_Rama_Paterna_1899_1943]]
+- [[Gaceta_y_DOMG_Sabas_Rodriguez_Jares_1899_1923]]
 - [[Arbol_Manuscrito_Rama_Paterna_Ines]]

@@ -6,8 +6,10 @@ import {
   extractAllWikiLinks,
   extractSubtitle,
   makeShortName,
+  parseTimeline,
   toSlug,
 } from '../src/lib/vault/markdown.ts';
+import { loadFamilyRoutes } from '../src/lib/placeCoords.ts';
 import { generateGedcom } from '../src/lib/gedcom.ts';
 import { classifyCertainty, stripHtml } from '../src/lib/timeline.ts';
 import { computeResearchAnalytics } from '../src/lib/analytics.ts';
@@ -292,4 +294,14 @@ test('computeTreeLayout positions nodes and connects parent-child edges', () => 
   assert.equal(layout.marriages.length, 1);
   assert.equal(layout.parentChildEdges.length, 1);
   assert.ok(layout.nodesById['Padre'].y < layout.nodesById['Hijo'].y);
+});
+
+test('Datos/rutas_mapa.yaml and Datos/eventos.yaml load cleanly from vault', () => {
+  const routes = loadFamilyRoutes();
+  assert.ok(routes.length >= 16);
+  assert.ok(routes.every((r) => r.id && r.fromId && r.toId && r.label));
+
+  const events = parseTimeline('..', new Map(), new Set());
+  assert.ok(events.length >= 70);
+  assert.ok(events.every((e) => e.dateText && e.eventHtml));
 });

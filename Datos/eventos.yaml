@@ -1,0 +1,516 @@
+# Cronología familiar estructurada (fuente única de verdad para /cronologia/ y 02_Cronologia_Consolidada.md)
+# Regenerar la tabla Markdown en Obsidian con: npm run sync:cronologia (en web/)
+
+eventos:
+  - fecha: 20/05/1843
+    anio: 1843
+    suceso: Matrimonio en parroquia de San Miguel
+    personas: "[[Tiburcio_Montoya_Marcos]], [[Maria_Cesarea_Gutierrez_Martin]]"
+    lugar: "[[Tariego_de_Cerrato_Palencia]]"
+    fuente: "[[Partidas_Tariego_San_Miguel_1843_1875]]"
+    fiabilidad: 95% / 50%
+  - fecha: 13/09/1845
+    anio: 1845
+    suceso: Bautismo en parroquia de San Miguel
+    personas: "[[Nicolas_Montoya_Gutierrez]]"
+    lugar: "[[Tariego_de_Cerrato_Palencia]]"
+    fuente: "[[Partidas_Tariego_San_Miguel_1843_1875]]"
+    fiabilidad: 95% / 70%
+  - fecha: 03/07/1875
+    anio: 1875
+    suceso: Matrimonio en parroquia de San Miguel
+    personas: "[[Nicolas_Montoya_Gutierrez]], [[Agustina_Fernandez_Concejo]]"
+    lugar: "[[Tariego_de_Cerrato_Palencia]]"
+    fuente: "[[Partidas_Tariego_San_Miguel_1843_1875]]"
+    fiabilidad: 95% / 70%
+  - fecha: ca. 1886–1887
+    anio: 1886
+    suceso: Nacimiento estimado (26/27 años en 1913–1914)
+    personas: "[[Julio_Montoya_Fernandez]]"
+    lugar: ¿[[Tariego_de_Cerrato_Palencia]]?
+    fuente: "[[Censo_Tariego_de_Cerrato_1914]]"
+    fiabilidad: 85% / 85%
+  - fecha: 21/07/1899
+    anio: 1899
+    suceso: Traslado de la Comandancia de Carabineros de Salamanca a la de Zamora
+    personas: "[[Sabas_Rodriguez_Jares]]"
+    lugar: Salamanca / Zamora
+    fuente: "[[Gaceta_y_DOMG_Sabas_Rodriguez_Jares_1899_1923]]"
+    fiabilidad: 100% / 95%
+  - fecha: 1899 / 1905
+    anio: 1899
+    suceso: Empadronado en censos electorales (50 y 56 años, Mulas 4)
+    personas: "[[Nicolas_Montoya_Gutierrez]]"
+    lugar: "[[Tariego_de_Cerrato_Palencia]]"
+    fuente: "[[Censos_Nicolas_Montoya_1899_1922]]"
+    fiabilidad: 95% / 70%
+  - fecha: "1902"
+    anio: 1902
+    suceso: Presencia documentada del apellido Montoya en censo electoral
+    personas: Apellido Montoya (por investigar)
+    lugar: "[[Carbonero_el_Mayor_Segovia]]"
+    fuente: "[[Pista_Carbonero_el_Mayor]]"
+    fiabilidad: 85% / 40%
+  - fecha: 07/12/1909
+    anio: 1909
+    suceso: Capitán de Carabineros, haber pasivo 262,50 ptas/mes
+    personas: "[[Sabas_Rodriguez_Jares]]"
+    lugar: —
+    fuente: "[[Gaceta_y_DOMG_Sabas_Rodriguez_Jares_1899_1923]]"
+    fiabilidad: 100% / 95%
+  - fecha: "1911"
+    anio: 1911
+    suceso: Empadronado en censo electoral (66 años, San Justo 3)
+    personas: "[[Nicolas_Montoya_Gutierrez]]"
+    lugar: "[[Banos_y_Venta_de_Banos_Palencia]]"
+    fuente: "[[Censos_Nicolas_Montoya_1899_1922]]"
+    fiabilidad: 90% / 70%
+  - fecha: 1912–1915
+    anio: 1912
+    suceso: Empadronado en censos electorales (Barrio del Castillo, 8 en 1913–1914)
+    personas: "[[Julio_Montoya_Fernandez]]"
+    lugar: "[[Tariego_de_Cerrato_Palencia]]"
+    fuente: "[[Censo_Tariego_de_Cerrato_1914]]"
+    fiabilidad: 95% / 85%
+  - fecha: 03/07/1915
+    anio: 1915
+    suceso: 1º Teniente de Infantería y juez instructor, Reg. Toledo n.º 35 *(y edicto en Zamora el `07/07/1915`)*
+    personas: "[[Leopoldo_Benito_Sanchez]]"
+    lugar: Zamora
+    fuente: "[[BOE_y_Gaceta_Leopoldo_Benito_e_Isidra_1915_1943]]"
+    fiabilidad: 100% / 98%
+  - fecha: 29/07/1915
+    anio: 1915
+    suceso: Documentación tributaria en Viana (Orense)
+    personas: "[[Sabas_Rodriguez_Jares]]"
+    lugar: Viana do Bolo (Orense)
+    fuente: "[[Gaceta_y_DOMG_Sabas_Rodriguez_Jares_1899_1923]]"
+    fiabilidad: 100% / 95%
+  - fecha: 31/12/1915
+    anio: 1915
+    suceso: Cambio de destino desde Zamora (*Diario Oficial del Ministerio de la Guerra*)
+    personas: "[[Leopoldo_Benito_Sanchez]]"
+    lugar: Zamora
+    fuente: "[[BOE_y_Gaceta_Leopoldo_Benito_e_Isidra_1915_1943]]"
+    fiabilidad: 95% (ref.) / 98%
+  - fecha: 1917–1922
+    anio: 1917
+    suceso: Censos electorales en Tariego (1917, 1918, 1919, 1922)
+    personas: "[[Nicolas_Montoya_Gutierrez]]"
+    lugar: "[[Tariego_de_Cerrato_Palencia]]"
+    fuente: "[[Censos_Nicolas_Montoya_1899_1922]]"
+    fiabilidad: 90% / 70%
+  - fecha: 25/05/1919
+    anio: 1919
+    suceso: Documentación tributaria de Viana del Bollo (*Gaceta de Madrid*, p. 795; no prueba supervivencia)
+    personas: "[[Sabas_Rodriguez_Jares]]"
+    lugar: Viana do Bolo (Orense)
+    fuente: "[[Gaceta_y_DOMG_Sabas_Rodriguez_Jares_1899_1923]]"
+    fiabilidad: 95% (ref.) / 95%
+  - fecha: 02/10/1920
+    anio: 1920
+    suceso: Nombramiento como cartero de Tariego (Gaceta de Madrid n.º 276)
+    personas: "[[Pista_Ramas_Montoya_Tariego_y_Cevico|Casimiro Montoya Gutiérrez]]"
+    lugar: "[[Tariego_de_Cerrato_Palencia]]"
+    fuente: "[[Pista_Ramas_Montoya_Tariego_y_Cevico]]"
+    fiabilidad: 100% / 60%
+  - fecha: 25/07/1921
+    anio: 1921
+    suceso: Nacimiento (C/ Tarragona)
+    personas: "[[Isidro_de_Benito|Isidro de Benito Rodríguez]]"
+    lugar: Madrid
+    fuente: "[[Arbol_Manuscrito_Rama_Paterna_Ines]]"
+    fiabilidad: 98% / 100%
+  - fecha: 17/10/1923
+    anio: 1923
+    suceso: Documentación tributaria de Viana del Bollo (*Gaceta de Madrid*, p. 170; no prueba supervivencia)
+    personas: "[[Sabas_Rodriguez_Jares]]"
+    lugar: Viana do Bolo (Orense)
+    fuente: "[[Gaceta_y_DOMG_Sabas_Rodriguez_Jares_1899_1923]]"
+    fiabilidad: 95% (ref.) / 95%
+  - fecha: 07/09/1923
+    anio: 1923
+    suceso: Nacimiento
+    personas: "[[Francisco_Montoya_de_Andres]]"
+    lugar: Desconocido (¿[[Carbonero_el_Mayor_Segovia]]?)
+    fuente: Testimonio familiar + [[Esquela_Francisco_Montoya_2008]]
+    fiabilidad: 100% / 100%
+  - fecha: 21/09/1925
+    anio: 1925
+    suceso: Nacimiento (C/ Zapico)
+    personas: "[[Maria_Teresa_Gutierrez_de_Prada]]"
+    lugar: "[[Valladolid_Capital]]"
+    fuente: "[[Arbol_Manuscrito_Rama_Paterna_Ines]] + [[Esquela_Maria_Teresa_Gutierrez_2013]]"
+    fiabilidad: 98% / 100%
+  - fecha: 23/06/1932
+    anio: 1932
+    suceso: Nacimiento
+    personas: "[[Marciana_Sanchez_Gonzalez]]"
+    lugar: "[[Medina_de_Rioseco_Valladolid]]"
+    fuente: Testimonio familiar (`29/12/2026` y `31/12/2026`; pendiente partida literal)
+    fiabilidad: 95% / 100%
+  - fecha: 06/06/1936
+    anio: 1936
+    suceso: Capitán de Infantería, vinculado administrativamente a Valladolid
+    personas: "[[Leopoldo_Benito_Sanchez]]"
+    lugar: "[[Valladolid_Capital]]"
+    fuente: "[[BOE_y_Gaceta_Leopoldo_Benito_e_Isidra_1915_1943]]"
+    fiabilidad: 100% / 98%
+  - fecha: 19/07/1937
+    anio: 1937
+    suceso: Fecha de efectos administrativos del ascenso póstumo a Comandante (orden `12/03/1938`)
+    personas: "[[Leopoldo_Benito_Sanchez]]"
+    lugar: —
+    fuente: "[[BOE_y_Gaceta_Leopoldo_Benito_e_Isidra_1915_1943]]"
+    fiabilidad: 100% / 98%
+  - fecha: 14/03/1938
+    anio: 1938
+    suceso: Mención a Maximino Gutiérrez Gutiérrez en prensa oficial *(por verificar)*
+    personas: "[[Maximino_Gutierrez_Gutierrez]]"
+    lugar: "[[Valladolid_Capital]]"
+    fuente: "[[Prensa_Historica_Maximino_Gutierrez_1938]]"
+    fiabilidad: 100% / 60%
+  - fecha: 16/03/1938
+    anio: 1938
+    suceso: Publicación en BOE del ascenso póstumo a Comandante
+    personas: "[[Leopoldo_Benito_Sanchez]]"
+    lugar: —
+    fuente: "[[BOE_y_Gaceta_Leopoldo_Benito_e_Isidra_1915_1943]]"
+    fiabilidad: 100% / 98%
+  - fecha: 27/02/1941
+    anio: 1941
+    suceso: BOE identifica a Isidra Rodríguez García como viuda (Reg. San Quintín n.º 25)
+    personas: "[[Isidra_Rodriguez_Garcia]], [[Leopoldo_Benito_Sanchez]]"
+    lugar: —
+    fuente: "[[BOE_y_Gaceta_Leopoldo_Benito_e_Isidra_1915_1943]]"
+    fiabilidad: 100% / 98%
+  - fecha: 14/07/1943
+    anio: 1943
+    suceso: "BOE: documentación oficial de pensiones de guerra"
+    personas: "[[Isidra_Rodriguez_Garcia]]"
+    lugar: —
+    fuente: "[[BOE_y_Gaceta_Leopoldo_Benito_e_Isidra_1915_1943]]"
+    fiabilidad: 100% / 98%
+  - fecha: 02/09/1951
+    anio: 1951
+    suceso: Nacimiento (la mayor de los De Benito Gutiérrez)
+    personas: "[[Justina_de_Benito_Gutierrez]]"
+    lugar: —
+    fuente: Testimonio familiar directo e información de perfil personal (`30/12/2026`)
+    fiabilidad: 90% (año) / 100%
+  - fecha: 31/10/1952
+    anio: 1952
+    suceso: Nacimiento
+    personas: "[[Julio_Francisco_de_Benito_Gutierrez]]"
+    lugar: "[[Valladolid_Capital]] ([[Pista_Casa_Mantilla_Valladolid|Casa Mantilla]])"
+    fuente: Testimonio familiar directo e información de perfil personal (`30/12/2026`)
+    fiabilidad: 90% (año) / 100%
+  - fecha: 26/07/1955
+    anio: 1955
+    suceso: Nacimiento
+    personas: "[[Ana_Maria_Montoya_Sanchez]]"
+    lugar: "[[Valladolid_Capital]]"
+    fuente: Testimonio familiar directo e información de perfil personal (`30/12/2026`)
+    fiabilidad: 90% (año) / 100%
+  - fecha: 31/12/1955
+    anio: 1955
+    suceso: Empadronados como matrimonio en Casas / G. RENFE, 4
+    personas: "[[Francisco_Montoya_de_Andres]], [[Marciana_Sanchez_Gonzalez]]"
+    lugar: "[[Banos_y_Venta_de_Banos_Palencia]]"
+    fuente: "[[Censo_Banos_de_Cerrato_1955]]"
+    fiabilidad: 95% / 95%
+  - fecha: 29/12 (año pend.)
+    anio: null
+    suceso: Nacimiento (la mayor de las Montoya Sánchez)
+    personas: "[[Belen_Montoya_Sanchez]]"
+    lugar: —
+    fuente: Testimonio directo
+    fiabilidad: 100% (día) / 100%
+  - fecha: 01/08/1960
+    anio: 1960
+    suceso: Nacimiento (C/ Marina Escobar, 2)
+    personas: "[[Isidro_de_Benito_Gutierrez]]"
+    lugar: "[[Valladolid_Capital]]"
+    fuente: "[[Arbol_Manuscrito_Rama_Paterna_Ines]]"
+    fiabilidad: 98% / 100%
+  - fecha: 1965–2020
+    anio: 1965
+    suceso: Registros de movimientos/asientos en sepultura `054 A / 148`
+    personas: Nicolás, Julio, Francisca, Jacinta, Julia, Margarita, Josefa
+    lugar: "[[Valladolid_Capital]] (El Carmen)"
+    fuente: "[[Pista_Sepultura_El_Carmen_054A_148]]"
+    fiabilidad: 95% (registro) / 70–100%
+  - fecha: "1977"
+    anio: 1977
+    suceso: Matrimonio
+    personas: "[[Maria_Teresa_de_Benito_Gutierrez]], [[Jose_Luis_Gonzalez]]"
+    lugar: —
+    fuente: Información familiar (perfil personal, `30/12/2026`)
+    fiabilidad: 90% / 100%
+  - fecha: 1977–1978
+    anio: 1977
+    suceso: >-
+      Vicepresidente segundo de la Comisión Nacional de ATS y vocal suplente en tribunal del M.º de Asuntos Exteriores (orden `28/12/1977`,
+      BOE `30/01/1978`)
+    personas: "[[Julio_Francisco_de_Benito_Gutierrez]]"
+    lugar: Madrid / [[Valladolid_Capital]]
+    fuente: "[[Trayectoria_Profesional_Julio_Francisco_de_Benito_1977_2016]]"
+    fiabilidad: 100% / 98%
+  - fecha: 02/02/1978
+    anio: 1978
+    suceso: Nacimiento
+    personas: "[[Estela_Gonzalez_de_Benito]]"
+    lugar: "[[Valladolid_Capital]]"
+    fuente: Testimonio directo ([[Jorge_Francisco_de_Benito_Montoya|J. F. de Benito Montoya]], `31/12/2026`)
+    fiabilidad: 100% / 100%
+  - fecha: 17/03/1978
+    anio: 1978
+    suceso: Nacimiento
+    personas: "[[Fernando_Alonso_Asensio]]"
+    lugar: —
+    fuente: Información familiar (perfil personal, `30/12/2026`)
+    fiabilidad: 90% / 100%
+  - fecha: 03/02/1980
+    anio: 1980
+    suceso: Nacimiento
+    personas: "[[Javier_Gonzalez_de_Benito]]"
+    lugar: —
+    fuente: Testimonio directo
+    fiabilidad: 100% / 100%
+  - fecha: 24/08/1980
+    anio: 1980
+    suceso: Nacimiento
+    personas: "[[Jorge_Francisco_de_Benito_Montoya]]"
+    lugar: "[[Valladolid_Capital]]"
+    fuente: Testimonio directo
+    fiabilidad: 100% / 100%
+  - fecha: 28/08/1980
+    anio: 1980
+    suceso: Nacimiento
+    personas: "[[Eva_Gonzalez_de_Benito]]"
+    lugar: "[[Valladolid_Capital]]"
+    fuente: Testimonio directo ([[Jorge_Francisco_de_Benito_Montoya|J. F. de Benito Montoya]], `31/12/2026`)
+    fiabilidad: 100% / 100%
+  - fecha: 22/09/1980
+    anio: 1980
+    suceso: Nacimiento
+    personas: "[[Irene_Pagola_Montoya]]"
+    lugar: —
+    fuente: Testimonio directo
+    fiabilidad: 100% / 100%
+  - fecha: 25/08/1981
+    anio: 1981
+    suceso: Nacimiento
+    personas: "[[Luis_Francisco_Rodriguez_Rivas|Luis Francisco Rodríguez Rivas («Tito»)]]"
+    lugar: —
+    fuente: Testimonio directo
+    fiabilidad: 100% / 100%
+  - fecha: 02/02/1982
+    anio: 1982
+    suceso: Nacimiento
+    personas: "[[Monica_Gonzalez_de_Benito]]"
+    lugar: —
+    fuente: Testimonio directo
+    fiabilidad: 100% / 100%
+  - fecha: 25/05/1982
+    anio: 1982
+    suceso: Nacimiento
+    personas: "[[Ana_de_Benito_Montoya]]"
+    lugar: —
+    fuente: Testimonio directo
+    fiabilidad: 98% / 98%
+  - fecha: "1988"
+    anio: 1988
+    suceso: Traslado familiar de Valladolid a Madrid
+    personas: >-
+      [[Maria_Teresa_de_Benito_Gutierrez]], [[Jose_Luis_Gonzalez]], [[Estela_Gonzalez_de_Benito]], [[Elisa_Gonzalez_de_Benito]],
+      [[Eva_Gonzalez_de_Benito]]
+    lugar: "[[Madrid_Capital]]"
+    fuente: Testimonio directo ([[Jorge_Francisco_de_Benito_Montoya|J. F. de Benito Montoya]], `31/12/2026`)
+    fiabilidad: 100% / 100%
+  - fecha: 06/01/1990
+    anio: 1990
+    suceso: Nacimiento
+    personas: "[[Anna_Egarmina]]"
+    lugar: Kyshtym (Óblast de Cheliábinsk, Rusia)
+    fuente: Testimonio directo
+    fiabilidad: 100% / 100%
+  - fecha: 20/11/1990
+    anio: 1990
+    suceso: Nacimiento
+    personas: "[[Laura_Santamaria_Montoya]]"
+    lugar: "[[Tudela_Navarra]]"
+    fuente: Testimonio directo (`30/12/2026`)
+    fiabilidad: 100% / 100%
+  - fecha: 01/01/1992
+    anio: 1992
+    suceso: Nacimiento
+    personas: "[[Marina_Santamaria_Montoya]]"
+    lugar: "[[Tudela_Navarra]]"
+    fuente: Testimonio directo (`30/12/2026`)
+    fiabilidad: 100% / 100%
+  - fecha: "1995"
+    anio: 1995
+    suceso: Registro funerario (cuadro `009 A`, sepultura `0065`, 2.ª clase)
+    personas: "[[Isabel_de_Benito_Gutierrez|Ana Isabel de Benito Gutiérrez]]"
+    lugar: "[[Valladolid_Capital]]"
+    fuente: Registro funerario verificado
+    fiabilidad: 100% / 100%
+  - fecha: 28/04/2004
+    anio: 2004
+    suceso: Fallecimiento
+    personas: "[[Isidro_de_Benito|Isidro de Benito Rodríguez]]"
+    lugar: "[[Valladolid_Capital]]"
+    fuente: "[[Arbol_Manuscrito_Rama_Paterna_Ines]]"
+    fiabilidad: 98% / 100%
+  - fecha: 18/10/2004
+    anio: 2004
+    suceso: Matrimonio
+    personas: "[[Eva_Gonzalez_de_Benito]], [[Phil_Abramson]]"
+    lugar: —
+    fuente: Información familiar (perfil personal, `30/12/2026`)
+    fiabilidad: 90% / 95%
+  - fecha: 09/10/2008
+    anio: 2008
+    suceso: Fallecimiento a los 85 años
+    personas: "[[Francisco_Montoya_de_Andres]]"
+    lugar: "[[Valladolid_Capital]]"
+    fuente: "[[Esquela_Francisco_Montoya_2008]]"
+    fiabilidad: 98% / 98%
+  - fecha: 11/10/2008
+    anio: 2008
+    suceso: Conducción al cementerio de Las Contiendas
+    personas: "[[Francisco_Montoya_de_Andres]]"
+    lugar: "[[Valladolid_Capital]]"
+    fuente: "[[Esquela_Francisco_Montoya_2008]]"
+    fiabilidad: 98% / 98%
+  - fecha: 25/09/2010
+    anio: 2010
+    suceso: Matrimonio
+    personas: "[[Ana_de_Benito_Montoya]], [[Luis_Francisco_Rodriguez_Rivas|Luis Francisco Rodríguez Rivas («Tito»)]]"
+    lugar: —
+    fuente: Testimonio directo ([[Jorge_Francisco_de_Benito_Montoya|J. F. de Benito Montoya]], `30/12/2026`)
+    fiabilidad: 100% / 100%
+  - fecha: 09/09/2011
+    anio: 2011
+    suceso: Nacimiento (hija de [[Estela_Gonzalez_de_Benito]] y [[Davide_Da_Bonis]])
+    personas: "[[Laura_Da_Bonis_Gonzalez]]"
+    lugar: "[[Reggio_nell_Emilia_Italia]]"
+    fuente: Testimonio directo ([[Jorge_Francisco_de_Benito_Montoya|J. F. de Benito Montoya]], `31/12/2026`)
+    fiabilidad: 100% / 100%
+  - fecha: 2011 y 2016
+    anio: 2011
+    suceso: >-
+      Acreditación y reacreditación como tutor de Enfermería del Trabajo (SACYL); enfermero del trabajo en el Hospital Clínico Universitario
+      de Valladolid
+    personas: "[[Julio_Francisco_de_Benito_Gutierrez]]"
+    lugar: "[[Valladolid_Capital]]"
+    fuente: "[[Trayectoria_Profesional_Julio_Francisco_de_Benito_1977_2016]]"
+    fiabilidad: 100% / 98%
+  - fecha: 22/09/2012
+    anio: 2012
+    suceso: Matrimonio
+    personas: "[[Monica_Gonzalez_de_Benito]], [[Fernando_Alonso_Asensio]]"
+    lugar: —
+    fuente: Información familiar (perfil personal, `30/12/2026`)
+    fiabilidad: 90% / 100%
+  - fecha: 10/05/2013
+    anio: 2013
+    suceso: Fallecimiento a los 87 años
+    personas: "[[Maria_Teresa_Gutierrez_de_Prada]]"
+    lugar: "[[Valladolid_Capital]]"
+    fuente: "[[Esquela_Maria_Teresa_Gutierrez_2013]]"
+    fiabilidad: 98% / 100%
+  - fecha: 11/05/2013
+    anio: 2013
+    suceso: Despedida y conducción al cementerio de El Carmen
+    personas: "[[Maria_Teresa_Gutierrez_de_Prada]]"
+    lugar: "[[Valladolid_Capital]]"
+    fuente: "[[Esquela_Maria_Teresa_Gutierrez_2013]]"
+    fiabilidad: 98% / 100%
+  - fecha: 27/06/2013
+    anio: 2013
+    suceso: Nacimiento
+    personas: "[[Nikos_Rodriguez_de_Benito|Nikos Rodríguez de Benito]]"
+    lugar: —
+    fuente: Testimonio directo
+    fiabilidad: 100% / 100%
+  - fecha: 01/09/2019
+    anio: 2019
+    suceso: Nacimiento (hija de [[Laura_Santamaria_Montoya]] y [[David_Perello_Duarte]])
+    personas: "[[Coralina_Perello_Santamaria|Coralina]]"
+    lugar: —
+    fuente: Testimonio directo ([[Jorge_Francisco_de_Benito_Montoya|J. F. de Benito Montoya]], `30/12/2026`)
+    fiabilidad: 100% / 100%
+  - fecha: 16/04/2020
+    anio: 2020
+    suceso: Fallecimiento (esposo de [[Maria_del_Pilar_de_Benito_Gutierrez]])
+    personas: "[[Mariano_Gonzalez_de_Prada]]"
+    lugar: "[[Valladolid_Capital]]"
+    fuente: Esquela *El Norte de Castilla*
+    fiabilidad: 98% / 100%
+  - fecha: 17/11/2020
+    anio: 2020
+    suceso: Reconocimiento del Grado IV de carrera profesional (enfermera, Hospital Clínico Universitario de Valladolid; evaluación `22/09/2020`)
+    personas: "[[Ana_Maria_Montoya_Sanchez]]"
+    lugar: "[[Valladolid_Capital]]"
+    fuente: "[[Trayectoria_Profesional_Ana_Maria_Montoya_SACYL_2020]]"
+    fiabilidad: 100% / 98%
+  - fecha: 03/04/2022
+    anio: 2022
+    suceso: Nacimiento (hija de [[Laura_Santamaria_Montoya]] y [[David_Perello_Duarte]])
+    personas: "[[Almudena_Perello_Santamaria|Almudena]]"
+    lugar: —
+    fuente: Testimonio directo ([[Jorge_Francisco_de_Benito_Montoya|J. F. de Benito Montoya]], `30/12/2026`)
+    fiabilidad: 100% / 100%
+  - fecha: 13/08/2022
+    anio: 2022
+    suceso: Nacimiento (hijo de [[Irene_Pagola_Montoya]] y [[Andres_Blanco_Cantero]])
+    personas: "[[Miguel_Blanco_Pagola]]"
+    lugar: —
+    fuente: Testimonio directo ([[Jorge_Francisco_de_Benito_Montoya|J. F. de Benito Montoya]], `30/12/2026`)
+    fiabilidad: 100% / 100%
+  - fecha: 12/10/2022
+    anio: 2022
+    suceso: Fallecimiento a los 60 años (esposa de [[Isidro_de_Benito_Gutierrez]])
+    personas: "[[Concepcion_Esposa_de_Isidro|Mª de la Concepción Rodríguez Mayor]]"
+    lugar: "[[Valladolid_Capital]]"
+    fuente: "[[Esquela_Concepcion_Rodriguez_Mayor_2022]]"
+    fiabilidad: 98% / 100%
+  - fecha: 07/07/2023
+    anio: 2023
+    suceso: >-
+      Matrimonio civil en el Ayuntamiento de Valladolid (oficiado por el concejal Francisco Blanco; testigos:
+      [[Luis_Francisco_Rodriguez_Rivas|Luis Francisco Rodríguez Rivas «Tito»]] y [[Ana_de_Benito_Montoya|Ana María de Benito Montoya]])
+    personas: "[[Jorge_Francisco_de_Benito_Montoya]], [[Anna_Egarmina]]"
+    lugar: "[[Valladolid_Capital]]"
+    fuente: Testimonio directo
+    fiabilidad: 100% / 100%
+  - fecha: 30/01/2024
+    anio: 2024
+    suceso: Nacimiento
+    personas: "[[Eva_Egarmina]]"
+    lugar: —
+    fuente: Testimonio directo
+    fiabilidad: 100% / 100%
+  - fecha: 05/07/2025
+    anio: 2025
+    suceso: Matrimonio civil en el Ayuntamiento de Tudela
+    personas: "[[Marina_Santamaria_Montoya]], [[Diego_Esposo_de_Marina|Diego]]"
+    lugar: "[[Tudela_Navarra]]"
+    fuente: Testimonio directo ([[Jorge_Francisco_de_Benito_Montoya|J. F. de Benito Montoya]], `30/12/2026`)
+    fiabilidad: 100% / 100%
+  - fecha: "2025"
+    anio: 2025
+    suceso: Fallecimiento
+    personas: "[[Marciana_Sanchez_Gonzalez]]"
+    lugar: —
+    fuente: Anotación familiar
+    fiabilidad: 100% / 100%
+  - fecha: 09/07/2026
+    anio: 2026
+    suceso: Fallecimiento
+    personas: "[[Javier_Gonzalez_de_Benito]]"
+    lugar: —
+    fuente: Testimonio directo ([[Jorge_Francisco_de_Benito_Montoya|J. F. de Benito Montoya]], `30/12/2026`)
+    fiabilidad: 100% / 100%

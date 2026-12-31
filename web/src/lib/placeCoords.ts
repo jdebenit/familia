@@ -1,3 +1,6 @@
+import fs from 'node:fs';
+import path from 'node:path';
+import matter from 'gray-matter';
 import type { VaultData } from './vault/types';
 import { HUB_PLACE_ID } from './config';
 import { normalizeRama } from './personMeta';
@@ -38,27 +41,28 @@ export interface MapRouteDTO {
   label: string;
 }
 
-export const FAMILY_ROUTES: MapRouteDTO[] = [
-  // Rama Paterna -> Valladolid
-  { id: 'p-viana-vall', fromId: 'Viana_do_Bolo_Orense', toId: 'Valladolid_Capital', branch: 'paterna', label: 'Rodríguez Jares → Valladolid' },
-  { id: 'p-lumb-vall', fromId: 'Lumbrales_Salamanca', toId: 'Valladolid_Capital', branch: 'paterna', label: 'Benito – García → Valladolid' },
-  { id: 'p-arroba-vall', fromId: 'Arroba_de_los_Montes_Ciudad_Real', toId: 'Valladolid_Capital', branch: 'paterna', label: 'Gutiérrez → Valladolid' },
-  { id: 'p-villal-vall', fromId: 'Villalpando_y_Cerecinos_Zamora', toId: 'Valladolid_Capital', branch: 'paterna', label: 'De Prada – Gallego → Valladolid' },
-  { id: 'p-vall-madrid', fromId: 'Valladolid_Capital', toId: 'Madrid_Capital', branch: 'paterna', label: 'De Benito – González (Valladolid ↔ Madrid)' },
-  { id: 'p-vall-reggio', fromId: 'Valladolid_Capital', toId: 'Reggio_nell_Emilia_Italia', branch: 'paterna', label: 'González de Benito – Da Bonis (Valladolid → Reggio nell\'Emilia)' },
-  { id: 'p-reggio-benidorm', fromId: 'Reggio_nell_Emilia_Italia', toId: 'Benidorm_Alicante', branch: 'paterna', label: 'Estela y Laura (Reggio nell\'Emilia → Benidorm)' },
-  // Rama Materna -> Valladolid y Tudela
-  { id: 'm-tariego-banos', fromId: 'Tariego_de_Cerrato_Palencia', toId: 'Banos_y_Venta_de_Banos_Palencia', branch: 'materna', label: 'Montoya (Tariego → Baños)' },
-  { id: 'm-banos-vall', fromId: 'Banos_y_Venta_de_Banos_Palencia', toId: 'Valladolid_Capital', branch: 'materna', label: 'Montoya – Sánchez → Valladolid' },
-  { id: 'm-carb-vall', fromId: 'Carbonero_el_Mayor_Segovia', toId: 'Valladolid_Capital', branch: 'materna', label: 'De Andrés – Herranz → Valladolid' },
-  { id: 'm-rioseco-vall', fromId: 'Medina_de_Rioseco_Valladolid', toId: 'Valladolid_Capital', branch: 'materna', label: 'Sánchez González → Valladolid' },
-  { id: 'm-rioseco-bcn', fromId: 'Medina_de_Rioseco_Valladolid', toId: 'Sant_Feliu_de_Llobregat_Barcelona', branch: 'materna', label: 'Sánchez González (Medina de Rioseco → Barcelona)' },
-  { id: 'm-bcn-vall', fromId: 'Sant_Feliu_de_Llobregat_Barcelona', toId: 'Valladolid_Capital', branch: 'materna', label: 'Marciana Sánchez González (Barcelona → Valladolid)' },
-  { id: 'm-vall-tudela', fromId: 'Valladolid_Capital', toId: 'Tudela_Navarra', branch: 'materna', label: 'Montoya Sánchez → Tudela' },
-  // Rama Política -> España
-  { id: 'pol-kyshtym-vall', fromId: 'Kyshtym_Cheliabinsk_Rusia', toId: 'Valladolid_Capital', branch: 'politica', label: 'Rama Egarmin (Kyshtym → España)' },
-  { id: 'pol-sevilla-vall', fromId: 'Sevilla_Capital', toId: 'Valladolid_Capital', branch: 'politica', label: 'Cecilia Rivas (Sevilla → Valladolid)' },
-];
+export function loadFamilyRoutes(vaultRoot: string = path.resolve(process.cwd(), '..')): MapRouteDTO[] {
+  const routesFile = path.join(vaultRoot, 'Datos', 'rutas_mapa.yaml');
+  if (!fs.existsSync(routesFile)) return [];
+  const raw = fs.readFileSync(routesFile, 'utf8');
+  const parsed = matter(`---\n${raw}\n---`).data as { rutas?: unknown[] };
+  if (!Array.isArray(parsed.rutas)) return [];
+
+  const routes: MapRouteDTO[] = [];
+  for (const entry of parsed.rutas) {
+    if (!entry || typeof entry !== 'object') continue;
+    const obj = entry as Record<string, unknown>;
+    const id = String(obj.id || '').trim();
+    const fromId = String(obj.fromId || '').trim();
+    const toId = String(obj.toId || '').trim();
+    const branch = String(obj.branch || '').trim();
+    const label = String(obj.label || '').trim();
+    if (!id || !fromId || !toId || !label) continue;
+    if (branch !== 'paterna' && branch !== 'materna' && branch !== 'politica') continue;
+    routes.push({ id, fromId, toId, branch, label });
+  }
+  return routes;
+}
 
 export function buildMapPlaceDTOs(vault: VaultData): MapPlaceDTO[] {
   const results: MapPlaceDTO[] = [];

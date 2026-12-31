@@ -2,12 +2,13 @@
 import Layout from '../layouts/Layout.astro';
 import FamilyMap from '../components/FamilyMap';
 import { getVaultData } from '../lib/vault';
-import { buildMapPlaceDTOs, FAMILY_ROUTES } from '../lib/placeCoords';
+import { buildMapPlaceDTOs, loadFamilyRoutes } from '../lib/placeCoords';
 
 const vault = getVaultData();
 const places = buildMapPlaceDTOs(vault);
+const routes = loadFamilyRoutes();
 ---
 
 <Layout title="Mapa Geográfico Familiar" fullBleed={true}>
-  <FamilyMap client:load places={places} routes={FAMILY_ROUTES} />
+  <FamilyMap client:load places={places} routes={routes} />
 </Layout>

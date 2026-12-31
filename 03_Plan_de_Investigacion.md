@@ -70,7 +70,7 @@ Sin probar quiénes fueron los padres de Paco y dónde nació, toda la ascendenc
 ## Prioridad 4 — Rama paterna: Expedientes militares y confirmación documental *(G2–G5)*
 
 > [!TIP] Documentación oficial BOE/Gaceta (29/12/2026)
-> [[Leopoldo_Benito_Sanchez]], [[Isidra_Rodriguez_Garcia]] y [[Sabas_Rodriguez_Jares]] ya están corroborados por fuentes oficiales (`1899–1943`, ver [[BOE_y_Gaceta_Rama_Paterna_1899_1943]]).
+> [[Leopoldo_Benito_Sanchez]], [[Isidra_Rodriguez_Garcia]] y [[Sabas_Rodriguez_Jares]] ya están corroborados por fuentes oficiales (`1899–1943`, ver [[BOE_y_Gaceta_Leopoldo_Benito_e_Isidra_1915_1943]], [[Gaceta_y_DOMG_Sabas_Rodriguez_Jares_1899_1923]] y [[Prensa_Historica_Maximino_Gutierrez_1938]]).
 
 - [ ] **Solicitar expedientes personales y hojas de servicio en el Archivo General Militar de Segovia** (`agmsegovia@et.mde.es`, tel. `921 460 758`):
   - [ ] [[Leopoldo_Benito_Sanchez|Leopoldo Benito Sánchez / Leopoldo de Benito Sánchez]] *(confirmar si existió ascenso a Teniente Coronel y fecha exacta de defunción)*.

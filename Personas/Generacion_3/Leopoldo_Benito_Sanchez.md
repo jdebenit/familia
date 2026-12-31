@@ -44,7 +44,7 @@ tags:
 > **Base de datos:** confirmado en 5 boletines oficiales 1915–1943 + listado nominal del Valle de los Caídos + [[Arbol_Manuscrito_Rama_Paterna_Ines]]
 > **Vínculo en el árbol:** bisabuelo paterno-paterno de Jorge
 
-## Datos documentados en fuentes oficiales ([[BOE_y_Gaceta_Rama_Paterna_1899_1943]])
+## Datos documentados en fuentes oficiales ([[BOE_y_Gaceta_Leopoldo_Benito_e_Isidra_1915_1943]])
 - **Nombre y variante:** Consta como **Leopoldo Benito Sánchez** en la Gaceta/BOE y como **Leopoldo de Benito Sánchez** en el listado del Valle de los Caídos *(documenta históricamente la variante «de Benito»)*.
 - **Origen:** **Lumbrales (Salamanca)** *(árbol familiar — `92%`)*.
 - **1915 (`03/07/1915`):** Primer teniente de Infantería y juez instructor en Zamora, Regimiento de Infantería de Toledo n.º 35 *(y mención en edicto judicial fechado en Zamora el `07/07/1915`)*.
@@ -65,5 +65,5 @@ tags:
 - **Hijo conocido:** [[Isidro_de_Benito|Isidro de Benito Rodríguez]] (`25/07/1921` – `28/04/2004`) (`98%`)
 
 ## Fuentes y evidencias
-- [[BOE_y_Gaceta_Rama_Paterna_1899_1943]]
+- [[BOE_y_Gaceta_Leopoldo_Benito_e_Isidra_1915_1943]]
 - [[Arbol_Manuscrito_Rama_Paterna_Ines]]

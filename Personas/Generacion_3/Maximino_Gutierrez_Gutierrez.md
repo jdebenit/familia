@@ -53,8 +53,8 @@ tags:
 - **Hija conocida:** [[Maria_Teresa_Gutierrez_de_Prada]] (`21/09/1925` – `10/05/2013`) (`98%`)
 
 ## Pista documental en prensa (por verificar)
-- Localizada mención a un **Maximino Gutiérrez Gutiérrez** en documentación oficial publicada en **Valladolid el `14/03/1938`** ([[BOE_y_Gaceta_Rama_Paterna_1899_1943]] — `60%` de correspondencia; pendiente confirmar si es nuestro antepasado y verificar su expediente musical/militar en el Archivo General Militar de Segovia).
+- Localizada mención a un **Maximino Gutiérrez Gutiérrez** en documentación oficial publicada en **Valladolid el `14/03/1938`** ([[Prensa_Historica_Maximino_Gutierrez_1938]] — `60%` de correspondencia; pendiente confirmar si es nuestro antepasado y verificar su expediente musical/militar en el Archivo General Militar de Segovia).
 
 ## Fuentes y evidencias
 - [[Arbol_Manuscrito_Rama_Paterna_Ines]]
-- [[BOE_y_Gaceta_Rama_Paterna_1899_1943]]
+- [[Prensa_Historica_Maximino_Gutierrez_1938]]

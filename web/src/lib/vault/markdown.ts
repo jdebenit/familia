@@ -137,93 +137,65 @@ export function renderObsidianMarkdown(markdown: string, linkMap: Map<string, Li
   return html;
 }
 
+export function renderInlineObsidianMarkdown(text: string, linkMap: Map<string, LinkEntry>): string {
+  const withLinks = text.replace(
+    /\[\[([^\]|#]+)(?:#[^\]|]+)?(?:\|([^\]]+))?\]\]/g,
+    (_, rawTarget: string, rawLabel: string) => {
+      const target = rawTarget.replace(/\\+$/, '').trim();
+      const entry = linkMap.get(target);
+      const label = rawLabel ? rawLabel.trim() : entry?.title || target.replace(/_/g, ' ');
+      if (entry) {
+        return `<a href="${entry.href}" class="wiki-link wiki-link--${entry.kind}">${label}</a>`;
+      }
+      return `<span class="wiki-link-unresolved">${label}</span>`;
+    }
+  );
+  return md.renderInline(withLinks);
+}
+
 export function parseTimeline(
   vaultRoot: string,
   linkMap: Map<string, LinkEntry>,
   validPersonIds: Set<string>
 ): TimelineEvent[] {
-  const file = path.join(vaultRoot, '02_Cronologia_Consolidada.md');
-  if (!fs.existsSync(file)) return [];
-  const raw = fs.readFileSync(file, 'utf8');
-  const { content } = matter(raw);
+  const yamlFile = path.join(vaultRoot, 'Datos', 'eventos.yaml');
+  if (!fs.existsSync(yamlFile)) return [];
+  const raw = fs.readFileSync(yamlFile, 'utf8');
+  const parsed = matter(`---\n${raw}\n---`).data as { eventos?: unknown[] };
+  if (!Array.isArray(parsed.eventos)) return [];
 
   const events: TimelineEvent[] = [];
-  const lines = content.split(/\r?\n/);
   let idx = 0;
 
-  const renderInline = (cell: string) => {
-    const withLinks = cell.replace(
-      /\[\[([^\]|#]+)(?:#[^\]|]+)?(?:\|([^\]]+))?\]\]/g,
-      (_, rawTarget: string, rawLabel: string) => {
-        const target = rawTarget.replace(/\\+$/, '').trim();
-        const entry = linkMap.get(target);
-        const label = rawLabel ? rawLabel.trim() : entry?.title || target.replace(/_/g, ' ');
-        if (entry) {
-          return `<a href="${entry.href}" class="wiki-link wiki-link--${entry.kind}">${label}</a>`;
-        }
-        return `<span class="wiki-link-unresolved">${label}</span>`;
-      }
-    );
-    return md.renderInline(withLinks);
-  };
-
-  const splitTableRow = (line: string): string[] => {
-    const cells: string[] = [];
-    let current = '';
-    let inWiki = false;
-    for (let i = 0; i < line.length; i++) {
-      const ch = line[i];
-      const next = line[i + 1];
-      if (ch === '[' && next === '[') {
-        inWiki = true;
-        current += '[[';
-        i++;
-        continue;
-      }
-      if (ch === ']' && next === ']') {
-        inWiki = false;
-        current += ']]';
-        i++;
-        continue;
-      }
-      if (ch === '\\' && next === '|') {
-        current += '\\|';
-        i++;
-        continue;
-      }
-      if (ch === '|' && !inWiki) {
-        cells.push(current.trim());
-        current = '';
-        continue;
-      }
-      current += ch;
-    }
-    cells.push(current.trim());
-    return cells.slice(1, -1);
-  };
-
-  for (const line of lines) {
-    if (!line.startsWith('|')) continue;
-    if (/^\|\s*(?:Fecha|:---)/i.test(line)) continue;
-    const cols = splitTableRow(line);
-    if (cols.length < 6) continue;
-
-    const [dateRaw, eventRaw, peopleRaw, placeRaw, sourceRaw, relRaw] = cols;
-    const dateText = dateRaw.replace(/\*\*/g, '').trim();
-    const yearMatch = dateText.match(/\b(1[789]\d{2}|20\d{2})\b/);
-    const year = yearMatch ? parseInt(yearMatch[1], 10) : null;
+  for (const entry of parsed.eventos) {
+    if (!entry || typeof entry !== 'object') continue;
+    const obj = entry as Record<string, unknown>;
+    const dateText = String(obj.fecha || '').trim();
+    const yearRaw = obj.anio;
+    const year =
+      typeof yearRaw === 'number' && !Number.isNaN(yearRaw)
+        ? yearRaw
+        : (() => {
+            const m = dateText.match(/\b(1[789]\d{2}|20\d{2})\b/);
+            return m ? parseInt(m[1], 10) : null;
+          })();
+    const sucesoRaw = String(obj.suceso || '').trim();
+    const peopleRaw = String(obj.personas || '').trim();
+    const placeRaw = String(obj.lugar || '').trim();
+    const sourceRaw = String(obj.fuente || '').trim();
+    const reliabilityText = String(obj.fiabilidad || '').trim();
     const peopleIds = extractAllWikiLinks(peopleRaw).filter((id) => validPersonIds.has(id));
 
     events.push({
       id: `evt-${idx++}`,
       dateText,
       year,
-      eventHtml: renderInline(eventRaw),
+      eventHtml: renderInlineObsidianMarkdown(sucesoRaw, linkMap),
       peopleIds,
-      peopleHtml: renderInline(peopleRaw),
-      placeHtml: renderInline(placeRaw),
-      sourceHtml: renderInline(sourceRaw),
-      reliabilityText: relRaw.replace(/\*\*/g, '').trim(),
+      peopleHtml: renderInlineObsidianMarkdown(peopleRaw, linkMap),
+      placeHtml: renderInlineObsidianMarkdown(placeRaw, linkMap),
+      sourceHtml: renderInlineObsidianMarkdown(sourceRaw, linkMap),
+      reliabilityText,
     });
   }
 
