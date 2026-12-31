@@ -6,7 +6,6 @@ import type {
   LinkEntry,
   NoteKind,
   PersonRecord,
-  SearchItem,
   VaultData,
   VaultNote,
 } from './vault/types';
@@ -23,7 +22,10 @@ import {
 } from './vault/markdown';
 import { extractExternalLinks, parseAttachments, resolveVerifiedPhoto } from './vault/media';
 import { resolvePersonRelations, symmetrizeRelations } from './vault/relations';
+import { computeBacklinks, propagateExternalLinks } from './vault/graph';
+import { buildSearchIndex, buildTreePersonDTOs } from './vault/serializers';
 
+export { buildTreePersonDTOs };
 export type {
   AttachmentItem,
   ExternalLinkItem,
@@ -132,9 +134,7 @@ export function getVaultData(): VaultData {
     const { lifespan, nacText, defText } = buildLifespan(fechaNacRaw, fechaDefRaw);
     const isLiving = Boolean(d.vivo);
     const rels = resolvePersonRelations(d.relaciones, validPersonIds, fiabVinculo || 85);
-    const yamlSubtitle = typeof d.resumen === 'string' && d.resumen.trim()
-      ? d.resumen
-      : undefined;
+    const yamlSubtitle = typeof d.resumen === 'string' && d.resumen.trim() ? d.resumen : undefined;
 
     const allLinks = extractAllWikiLinks(item.content);
     const photoInfo = resolveVerifiedPhoto(VAULT_ROOT, item.id, d);
@@ -246,50 +246,9 @@ export function getVaultData(): VaultData {
   const lugares = buildNotes(rawLugares).sort((a, b) => a.title.localeCompare(b.title, 'es'));
   const pistas = buildNotes(rawPistas).sort((a, b) => (b.fiabilidad || 0) - (a.fiabilidad || 0));
 
-  // Propagate external source links from linked Fuentes & Pistas onto each Person
-  for (const p of persons) {
-    const seenUrls = new Set(p.externalLinks.map((l) => l.url));
-    const sourceIds = [...new Set([...p.linkedFuentes, ...p.linkedPistas])].filter(
-      (id) => id !== 'Directorio_Archivos_y_Fuentes'
-    );
-    for (const sid of sourceIds) {
-      const note = notesById[sid];
-      if (!note) continue;
-      for (const link of note.externalLinks) {
-        if (seenUrls.has(link.url)) continue;
-        seenUrls.add(link.url);
-        p.externalLinks.push(link);
-      }
-    }
-  }
-
-  // Pass 5: Compute backlinks
-  const allDocs: Array<{ id: string; title: string; kind: NoteKind; href: string; bodyMarkdown: string }> = [
-    ...persons.map((p) => ({
-      id: p.id,
-      title: p.shortName,
-      kind: 'persona' as const,
-      href: withBase(`/persona/${p.slug}/`),
-      bodyMarkdown: p.bodyMarkdown,
-    })),
-    ...[...fuentes, ...lugares, ...pistas].map((n) => ({
-      id: n.id,
-      title: n.title,
-      kind: n.kind,
-      href: withBase(`/${n.kind}/${n.slug}/`),
-      bodyMarkdown: n.bodyMarkdown,
-    })),
-  ];
-
-  for (const doc of allDocs) {
-    for (const tId of extractAllWikiLinks(doc.bodyMarkdown)) {
-      if (tId === doc.id) continue;
-      const target = personsById[tId] || notesById[tId];
-      if (target && !target.backlinks.some((b) => b.id === doc.id)) {
-        target.backlinks.push({ id: doc.id, title: doc.title, kind: doc.kind, href: doc.href });
-      }
-    }
-  }
+  // Pass 5: Graph enrichment (external links propagation & backlinks)
+  propagateExternalLinks(persons, notesById);
+  computeBacklinks(persons, personsById, [...fuentes, ...lugares, ...pistas], notesById);
 
   persons.sort((a, b) => {
     const ga = a.generacion ?? 99;
@@ -306,45 +265,7 @@ export function getVaultData(): VaultData {
     ? renderObsidianMarkdown(matter(fs.readFileSync(boardFile, 'utf8')).content, linkMap)
     : '';
 
-  const searchIndex: SearchItem[] = [
-    ...persons.map((p) => ({
-      id: p.id,
-      title: p.title,
-      kind: 'persona' as const,
-      href: withBase(`/persona/${p.slug}/`),
-      subtitle: [p.generacion !== null ? `G${p.generacion}` : 'Candidato', p.rama, p.lifespan, p.subtitle]
-        .filter(Boolean)
-        .join(' · '),
-      rama: p.rama,
-      generacion: p.generacion,
-      tags: p.tags,
-    })),
-    ...fuentes.map((f) => ({
-      id: f.id,
-      title: f.title,
-      kind: 'fuente' as const,
-      href: withBase(`/fuente/${f.slug}/`),
-      subtitle: [f.subtipo || 'Fuente', f.fecha, f.fiabilidad ? `${f.fiabilidad}%` : ''].filter(Boolean).join(' · '),
-      tags: f.tags,
-    })),
-    ...lugares.map((l) => ({
-      id: l.id,
-      title: l.title,
-      kind: 'lugar' as const,
-      href: withBase(`/lugar/${l.slug}/`),
-      subtitle: [l.provincia, 'Lugar'].filter(Boolean).join(' · '),
-      tags: l.tags,
-    })),
-    ...pistas.map((p) => ({
-      id: p.id,
-      title: p.title,
-      kind: 'pista' as const,
-      href: withBase(`/pista/${p.slug}/`),
-      subtitle: [p.rama ? `Rama ${p.rama}` : 'Pista', p.fiabilidad ? `${p.fiabilidad}%` : ''].filter(Boolean).join(' · '),
-      tags: p.tags,
-    })),
-  ];
-
+  const searchIndex = buildSearchIndex(persons, fuentes, lugares, pistas);
   const generations = [...new Set(persons.map((p) => p.generacion).filter((g): g is number => g !== null))].sort(
     (a, b) => a - b
   );
@@ -373,52 +294,4 @@ export function getVaultData(): VaultData {
   }
 
   return result;
-}
-
-export function buildTreePersonDTOs(vault: VaultData, includeLinks = true) {
-  return vault.persons.map((p) => ({
-    id: p.id,
-    slug: p.slug,
-    title: p.title,
-    shortName: p.shortName,
-    generacion: p.generacion,
-    rama: p.rama,
-    fiabilidadDatos: p.fiabilidadDatos,
-    fiabilidadVinculo: p.fiabilidadVinculo,
-    estadoEvidencia: p.estadoEvidencia,
-    fechaNacimiento: p.fechaNacimiento,
-    lugarNacimiento: p.lugarNacimiento,
-    fechaDefuncion: p.fechaDefuncion,
-    lugarDefuncion: p.lugarDefuncion,
-    lifespan: p.lifespan,
-    subtitle: p.subtitle,
-    isLiving: p.isLiving,
-    fotoUrl: p.fotoUrl,
-    fotoFuente: p.fotoFuente,
-    attachments: p.attachments.map((a) => ({ title: a.title, href: a.href, kind: a.kind, page: a.page })),
-    externalLinks: includeLinks ? p.externalLinks.slice(0, 12) : [],
-    tags: p.tags,
-    parents: includeLinks ? p.parents : [],
-    spouses: includeLinks ? p.spouses : [],
-    children: includeLinks ? p.children : [],
-    siblings: includeLinks ? p.siblings : [],
-    linkedFuentes: includeLinks
-      ? p.linkedFuentes
-          .map((id) => vault.notesById[id])
-          .filter(Boolean)
-          .map((n) => ({ id: n.id, title: n.title, href: withBase(`/fuente/${n.slug}/`) }))
-      : [],
-    linkedLugares: includeLinks
-      ? p.linkedLugares
-          .map((id) => vault.notesById[id])
-          .filter(Boolean)
-          .map((n) => ({ id: n.id, title: n.title, href: withBase(`/lugar/${n.slug}/`) }))
-      : [],
-    linkedPistas: includeLinks
-      ? p.linkedPistas
-          .map((id) => vault.notesById[id])
-          .filter(Boolean)
-          .map((n) => ({ id: n.id, title: n.title, href: withBase(`/pista/${n.slug}/`) }))
-      : [],
-  }));
 }

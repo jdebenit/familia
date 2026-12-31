@@ -1,0 +1,46 @@
+{
+  "titularId": "Jorge_Francisco_de_Benito_Montoya",
+  "hubPlaceId": "Valladolid_Capital",
+  "validRamas": [
+    "titular",
+    "paterna",
+    "paterna-colateral",
+    "paterna-politica",
+    "paterna-colateral-politica",
+    "materna",
+    "materna-colateral",
+    "materna-politica",
+    "materna-colateral-politica",
+    "politica",
+    "politica-egarmin",
+    "colateral",
+    "colateral-politica",
+    "candidato"
+  ],
+  "validEstadosEvidencia": [
+    "documentado",
+    "documentado-indice",
+    "documentado-familiar",
+    "confirmado",
+    "testimonio-familiar",
+    "secundario",
+    "pendiente-partida",
+    "hipotesis",
+    "candidato",
+    "en-investigacion",
+    "discrepancia",
+    "descartado"
+  ],
+  "validSexos": ["M", "F", "U"],
+  "allowedPistaKeys": [
+    "tipo",
+    "rama",
+    "fiabilidad_hecho",
+    "fiabilidad_vinculo",
+    "estado_evidencia",
+    "fecha_registro",
+    "ultima_actualizacion",
+    "tags",
+    "adjuntos"
+  ]
+}

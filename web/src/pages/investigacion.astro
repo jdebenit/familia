@@ -1,70 +1,19 @@
 ---
 import Layout from '../layouts/Layout.astro';
-import { getVaultData, type PersonRecord } from '../lib/vault';
-import { TITULAR_ID } from '../lib/config';
+import { getVaultData } from '../lib/vault';
+import { computeResearchAnalytics } from '../lib/analytics';
 import { withBase } from '../lib/url';
 import { getRamaLabel, normalizeRama } from '../lib/personMeta';
 
 const vault = getVaultData();
-
-// Walk direct ancestors from titular (G1..G5)
-const directAncestorsByGen: Record<number, { person: PersonRecord; isHyp: boolean }[]> = {
-  1: [],
-  2: [],
-  3: [],
-  4: [],
-  5: [],
-};
-const seenAncestors = new Set<string>();
-
-function walkAncestors(personId: string, depth: number, pathIsHyp: boolean) {
-  if (depth > 5) return;
-  const p = vault.personsById[personId];
-  if (!p) return;
-  for (const parentRel of p.parents) {
-    const parent = vault.personsById[parentRel.targetId];
-    if (!parent) continue;
-    const isHyp = pathIsHyp || parentRel.isHypothesis || parent.fiabilidadVinculo < 75;
-    if (!seenAncestors.has(parent.id)) {
-      seenAncestors.add(parent.id);
-      if (directAncestorsByGen[depth]) {
-        directAncestorsByGen[depth].push({ person: parent, isHyp });
-      }
-      walkAncestors(parent.id, depth + 1, isHyp);
-    }
-  }
-}
-
-walkAncestors(TITULAR_ID, 1, false);
-
-const genStats = [1, 2, 3, 4, 5].map((gen) => {
-  const expected = Math.pow(2, gen);
-  const found = directAncestorsByGen[gen];
-  const confirmed = found.filter((x) => !x.isHyp).length;
-  const hypothesis = found.filter((x) => x.isHyp).length;
-  const missing = Math.max(0, expected - found.length);
-  const pctConfirmed = Math.round((confirmed / expected) * 100);
-  const pctTotal = Math.round((found.length / expected) * 100);
-  const labels: Record<number, string> = {
-    1: 'G1 · Padres',
-    2: 'G2 · Abuelos',
-    3: 'G3 · Bisabuelos',
-    4: 'G4 · Tatarabuelos',
-    5: 'G5 · Trastatarabuelos',
-  };
-  return { gen, label: labels[gen], expected, found: found.length, confirmed, hypothesis, missing, pctConfirmed, pctTotal };
-});
-
-const totalWithBirth = vault.persons.filter((p) => Boolean(p.fechaNacimiento)).length;
-const totalWithPhoto = vault.persons.filter((p) => Boolean(p.fotoUrl)).length;
-const totalWithPdf = vault.persons.filter((p) => p.attachments.length > 0).length;
-const openHypotheses = vault.persons
-  .filter((p) => p.fiabilidadVinculo < 75 || /hipotesis|candidato/i.test(p.estadoEvidencia))
-  .sort((a, b) => (a.generacion ?? 99) - (b.generacion ?? 99) || b.fiabilidadVinculo - a.fiabilidadVinculo);
-
-const directMissingBirth = [1, 2, 3, 4, 5]
-  .flatMap((g) => directAncestorsByGen[g].map((x) => ({ ...x, gen: g })))
-  .filter((x) => !x.person.fechaNacimiento || !x.person.lugarNacimiento);
+const {
+  genStats,
+  totalWithBirth,
+  totalWithPhoto,
+  totalWithPdf,
+  openHypotheses,
+  directMissingBirth,
+} = computeResearchAnalytics(vault);
 ---
 
 <Layout title="Panel de Investigación y Pendientes">

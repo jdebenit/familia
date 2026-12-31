@@ -39,49 +39,13 @@ const errors = [];
 const warnings = [];
 const personsById = {};
 
-const VALID_RAMAS = new Set([
-  'titular',
-  'paterna',
-  'paterna-colateral',
-  'paterna-politica',
-  'paterna-colateral-politica',
-  'materna',
-  'materna-colateral',
-  'materna-politica',
-  'materna-colateral-politica',
-  'politica',
-  'politica-egarmin',
-  'colateral',
-  'colateral-politica',
-  'candidato',
-]);
-
-const VALID_ESTADOS_EVIDENCIA = new Set([
-  'documentado',
-  'documentado-indice',
-  'documentado-familiar',
-  'confirmado',
-  'testimonio-familiar',
-  'secundario',
-  'pendiente-partida',
-  'hipotesis',
-  'candidato',
-  'en-investigacion',
-  'discrepancia',
-  'descartado',
-]);
-
-const ALLOWED_PISTA_KEYS = new Set([
-  'tipo',
-  'rama',
-  'fiabilidad_hecho',
-  'fiabilidad_vinculo',
-  'estado_evidencia',
-  'fecha_registro',
-  'ultima_actualizacion',
-  'tags',
-  'adjuntos',
-]);
+const taxonomy = JSON.parse(
+  fs.readFileSync(path.resolve(process.cwd(), 'src/lib/vault/taxonomy.json'), 'utf8')
+);
+const VALID_RAMAS = new Set(taxonomy.validRamas);
+const VALID_ESTADOS_EVIDENCIA = new Set(taxonomy.validEstadosEvidencia);
+const VALID_SEXOS = new Set(taxonomy.validSexos);
+const ALLOWED_PISTA_KEYS = new Set(taxonomy.allowedPistaKeys);
 
 function normalizeRelId(entry) {
   const raw =
@@ -145,7 +109,7 @@ for (const filePath of personFiles) {
       errors.push(`${relFile}: falta campo YAML obligatorio "${reqKey}"`);
     }
   }
-  if (d.sexo !== undefined && !['M', 'F', 'U'].includes(String(d.sexo).toUpperCase().trim())) {
+  if (d.sexo !== undefined && !VALID_SEXOS.has(String(d.sexo).toUpperCase().trim())) {
     errors.push(`${relFile}: valor de "sexo" inválido (use M, F o U) -> ${d.sexo}`);
   }
   for (const placeKey of ['lugar_nacimiento_id', 'lugar_defuncion_id']) {
