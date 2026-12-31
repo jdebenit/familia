@@ -1,5 +1,8 @@
 ---
 tipo: persona
+nombre: "Ana María"
+apellidos: "de Benito Montoya"
+sexo: F
 generacion: 0
 rama: colateral
 fiabilidad_datos: 100
@@ -9,8 +12,10 @@ vivo: true
 resumen: ""
 fecha_nacimiento: 1982-05-25
 lugar_nacimiento: ""
+lugar_nacimiento_id: ""
 fecha_defuncion: ""
 lugar_defuncion: ""
+lugar_defuncion_id: ""
 relaciones:
   padres:
     - Julio_Francisco_de_Benito_Gutierrez

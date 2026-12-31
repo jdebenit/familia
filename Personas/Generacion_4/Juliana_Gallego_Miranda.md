@@ -1,5 +1,8 @@
 ---
 tipo: persona
+nombre: "Juliana"
+apellidos: "Gallego Miranda"
+sexo: F
 generacion: 4
 rama: paterna
 fiabilidad_datos: 88
@@ -9,8 +12,10 @@ vivo: false
 resumen: "Cerecinos de Campos (Zamora)"
 fecha_nacimiento: ""
 lugar_nacimiento: "Cerecinos de Campos (Zamora)"
+lugar_nacimiento_id: "Villalpando_y_Cerecinos_Zamora"
 fecha_defuncion: ""
 lugar_defuncion: ""
+lugar_defuncion_id: ""
 relaciones:
   padres:
     - Mateo_Gallego

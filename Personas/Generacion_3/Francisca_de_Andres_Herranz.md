@@ -1,16 +1,21 @@
 ---
 tipo: persona
+nombre: "Francisca"
+apellidos: "de Andrés Herranz"
+sexo: F
 generacion: 3
 rama: materna
 fiabilidad_datos: 95
 fiabilidad_vinculo: 95
 estado_evidencia: pendiente-partida
 vivo: false
-resumen: "Carbonero el Mayor (Segovia) — según testimonio de Ana Maria Montoya …"
+resumen: "Regentó la pensión Viuda de Andrés (C/ Teresa Gil, Valladolid)"
 fecha_nacimiento: ""
 lugar_nacimiento: ""
+lugar_nacimiento_id: ""
 fecha_defuncion: ""
 lugar_defuncion: ""
+lugar_defuncion_id: ""
 relaciones:
   padres: []
   conyuges:

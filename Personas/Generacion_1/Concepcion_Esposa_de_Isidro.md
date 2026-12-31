@@ -1,5 +1,8 @@
 ---
 tipo: persona
+nombre: "Mª de la Concepción"
+apellidos: "Rodríguez Mayor"
+sexo: F
 generacion: 1
 rama: paterna-politica
 fiabilidad_datos: 98
@@ -9,8 +12,10 @@ vivo: false
 resumen: "Valladolid"
 fecha_nacimiento: ""
 lugar_nacimiento: ""
+lugar_nacimiento_id: ""
 fecha_defuncion: 2022-10-12
 lugar_defuncion: Valladolid
+lugar_defuncion_id: "Valladolid_Capital"
 relaciones:
   padres: []
   conyuges:

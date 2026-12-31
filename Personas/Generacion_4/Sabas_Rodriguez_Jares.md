@@ -1,16 +1,21 @@
 ---
 tipo: persona
+nombre: "Sabas"
+apellidos: "Rodríguez Jares"
+sexo: M
 generacion: 4
 rama: paterna
 fiabilidad_datos: 95
 fiabilidad_vinculo: 95
 estado_evidencia: documentado
 vivo: false
-resumen: "Viana del Bollo / Viana do Bolo (Orense) — reforzado por documentació…"
+resumen: "Capitán de Carabineros (Viana do Bolo, Salamanca y Zamora)"
 fecha_nacimiento: ""
 lugar_nacimiento: "Viana do Bolo (Orense)"
+lugar_nacimiento_id: "Viana_do_Bolo_Orense"
 fecha_defuncion: ""
 lugar_defuncion: ""
+lugar_defuncion_id: ""
 relaciones:
   padres:
     - Jose_Rodriguez_de_Parga

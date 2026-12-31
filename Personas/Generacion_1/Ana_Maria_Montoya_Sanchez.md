@@ -1,5 +1,8 @@
 ---
 tipo: persona
+nombre: "Ana María"
+apellidos: "Montoya Sánchez"
+sexo: F
 generacion: 1
 rama: materna
 fiabilidad_datos: 98
@@ -9,8 +12,10 @@ vivo: true
 resumen: "Enfermera en el Hospital Clínico Universitario de Valladolid (SACYL)"
 fecha_nacimiento: 1955-07-26
 lugar_nacimiento: Valladolid
+lugar_nacimiento_id: "Valladolid_Capital"
 fecha_defuncion: ""
 lugar_defuncion: ""
+lugar_defuncion_id: ""
 relaciones:
   padres:
     - Francisco_Montoya_de_Andres

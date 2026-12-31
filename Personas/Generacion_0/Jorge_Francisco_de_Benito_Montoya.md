@@ -1,5 +1,8 @@
 ---
 tipo: persona
+nombre: "Jorge Francisco"
+apellidos: "de Benito Montoya"
+sexo: M
 generacion: 0
 rama: titular
 fiabilidad_datos: 100
@@ -9,8 +12,10 @@ vivo: true
 resumen: "Valladolid"
 fecha_nacimiento: 1980-08-24
 lugar_nacimiento: Valladolid
+lugar_nacimiento_id: "Valladolid_Capital"
 fecha_defuncion: ""
 lugar_defuncion: ""
+lugar_defuncion_id: ""
 relaciones:
   padres:
     - Julio_Francisco_de_Benito_Gutierrez

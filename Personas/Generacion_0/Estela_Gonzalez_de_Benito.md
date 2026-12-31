@@ -1,5 +1,8 @@
 ---
 tipo: persona
+nombre: "Estela"
+apellidos: "González de Benito"
+sexo: F
 generacion: 0
 rama: paterna-colateral
 fiabilidad_datos: 100
@@ -9,8 +12,10 @@ vivo: true
 resumen: ""
 fecha_nacimiento: "1978-02-02"
 lugar_nacimiento: "Valladolid"
+lugar_nacimiento_id: "Valladolid_Capital"
 fecha_defuncion: ""
 lugar_defuncion: ""
+lugar_defuncion_id: ""
 relaciones:
   padres:
     - Maria_Teresa_de_Benito_Gutierrez

@@ -1,5 +1,8 @@
 ---
 tipo: persona
+nombre: "Nicolás"
+apellidos: "Montoya Gutiérrez"
+sexo: M
 generacion: 4
 rama: materna
 fiabilidad_datos: 95
@@ -9,8 +12,10 @@ vivo: false
 resumen: "Jornalero (en censos de 1899, 1911 y 1922)."
 fecha_nacimiento: ""
 lugar_nacimiento: ""
+lugar_nacimiento_id: ""
 fecha_defuncion: ""
 lugar_defuncion: ""
+lugar_defuncion_id: ""
 relaciones:
   padres:
     - Tiburcio_Montoya_Marcos

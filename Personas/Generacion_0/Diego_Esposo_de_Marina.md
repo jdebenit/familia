@@ -1,5 +1,8 @@
 ---
 tipo: persona
+nombre: "Diego"
+apellidos: ""
+sexo: M
 generacion: 0
 rama: materna-politica
 fiabilidad_datos: 90
@@ -9,8 +12,10 @@ vivo: true
 resumen: "Esposo de Marina Santamaría Montoya (matr. 2025, Tudela)"
 fecha_nacimiento: ""
 lugar_nacimiento: ""
+lugar_nacimiento_id: ""
 fecha_defuncion: ""
 lugar_defuncion: ""
+lugar_defuncion_id: ""
 relaciones:
   padres: []
   conyuges:

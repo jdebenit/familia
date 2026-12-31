@@ -1,16 +1,21 @@
 ---
 tipo: persona
+nombre: "Julio"
+apellidos: "Montoya Fernández"
+sexo: M
 generacion: 3
 rama: materna
 fiabilidad_datos: 90
 fiabilidad_vinculo: 85
 estado_evidencia: pendiente-partida
 vivo: false
-resumen: "Jornalero; los facsímiles de 1912 (16/08/1912) y 1915 (20/08/1915) in…"
+resumen: "Jornalero en Tariego de Cerrato (1912–1915)"
 fecha_nacimiento: ""
 lugar_nacimiento: ""
+lugar_nacimiento_id: ""
 fecha_defuncion: ""
 lugar_defuncion: ""
+lugar_defuncion_id: ""
 relaciones:
   padres:
     - id: Nicolas_Montoya_Gutierrez

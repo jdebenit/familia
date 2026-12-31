@@ -1,5 +1,8 @@
 ---
 tipo: persona
+nombre: "Concepción"
+apellidos: "García Sánchez"
+sexo: F
 generacion: 4
 rama: paterna
 fiabilidad_datos: 88
@@ -9,8 +12,10 @@ vivo: false
 resumen: "Béjar (Salamanca)"
 fecha_nacimiento: ""
 lugar_nacimiento: "Béjar (Salamanca)"
+lugar_nacimiento_id: ""
 fecha_defuncion: ""
 lugar_defuncion: ""
+lugar_defuncion_id: ""
 relaciones:
   padres:
     - Pedro_Garcia_Izquierdo

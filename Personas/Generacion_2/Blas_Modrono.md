@@ -1,5 +1,8 @@
 ---
 tipo: persona
+nombre: "Blas"
+apellidos: "Modroño"
+sexo: M
 generacion: 2
 rama: materna-colateral-politica
 fiabilidad_datos: 95
@@ -9,8 +12,10 @@ vivo: false
 resumen: "Barcelona / Sant Feliu de Llobregat (100%)."
 fecha_nacimiento: ""
 lugar_nacimiento: ""
+lugar_nacimiento_id: ""
 fecha_defuncion: ""
 lugar_defuncion: ""
+lugar_defuncion_id: ""
 relaciones:
   padres: []
   conyuges:

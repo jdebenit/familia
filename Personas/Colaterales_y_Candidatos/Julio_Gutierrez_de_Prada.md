@@ -1,5 +1,8 @@
 ---
 tipo: persona
+nombre: "Julio"
+apellidos: "Gutiérrez de Prada"
+sexo: M
 generacion: 2
 rama: paterna-colateral
 fiabilidad_datos: 35
@@ -9,8 +12,10 @@ vivo: false
 resumen: ""
 fecha_nacimiento: ""
 lugar_nacimiento: ""
+lugar_nacimiento_id: ""
 fecha_defuncion: ""
 lugar_defuncion: ""
+lugar_defuncion_id: ""
 relaciones:
   padres: []
   conyuges: []

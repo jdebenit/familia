@@ -1,5 +1,8 @@
 ---
 tipo: persona
+nombre: "Julián"
+apellidos: "Benito Corral"
+sexo: M
 generacion: 4
 rama: paterna
 fiabilidad_datos: 88
@@ -9,8 +12,10 @@ vivo: false
 resumen: "Agricultor"
 fecha_nacimiento: ""
 lugar_nacimiento: "Lumbrales (Salamanca)"
+lugar_nacimiento_id: "Lumbrales_Salamanca"
 fecha_defuncion: ""
 lugar_defuncion: ""
+lugar_defuncion_id: ""
 relaciones:
   padres: []
   conyuges:

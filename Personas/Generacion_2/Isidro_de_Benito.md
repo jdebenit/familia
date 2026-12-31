@@ -1,5 +1,8 @@
 ---
 tipo: persona
+nombre: "Isidro"
+apellidos: "de Benito Rodríguez"
+sexo: M
 generacion: 2
 rama: paterna
 fiabilidad_datos: 98
@@ -9,8 +12,10 @@ vivo: false
 resumen: "Casa Mantilla / C/ Marina Escobar, 2, Valladolid (95%)."
 fecha_nacimiento: 1921-07-25
 lugar_nacimiento: Madrid
+lugar_nacimiento_id: "Madrid_Capital"
 fecha_defuncion: 2004-04-28
 lugar_defuncion: Valladolid
+lugar_defuncion_id: "Valladolid_Capital"
 relaciones:
   padres:
     - id: Leopoldo_Benito_Sanchez

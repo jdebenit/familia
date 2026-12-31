@@ -1,5 +1,8 @@
 ---
 tipo: persona
+nombre: "Andrés"
+apellidos: "Blanco Cantero"
+sexo: M
 generacion: 0
 rama: materna-politica
 fiabilidad_datos: 100
@@ -9,8 +12,10 @@ vivo: true
 resumen: "Pareja de Irene Pagola Montoya"
 fecha_nacimiento: ""
 lugar_nacimiento: ""
+lugar_nacimiento_id: ""
 fecha_defuncion: ""
 lugar_defuncion: ""
+lugar_defuncion_id: ""
 relaciones:
   padres: []
   conyuges:

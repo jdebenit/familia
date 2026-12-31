@@ -1,5 +1,8 @@
 ---
 tipo: persona
+nombre: "Julia"
+apellidos: "Montoya de Andrés"
+sexo: F
 generacion: 2
 rama: materna-colateral
 fiabilidad_datos: 98
@@ -9,8 +12,10 @@ vivo: false
 resumen: ""
 fecha_nacimiento: ""
 lugar_nacimiento: ""
+lugar_nacimiento_id: ""
 fecha_defuncion: ""
 lugar_defuncion: ""
+lugar_defuncion_id: ""
 relaciones:
   padres:
     - id: Julio_Montoya_Fernandez

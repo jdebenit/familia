@@ -1,5 +1,8 @@
 ---
 tipo: persona
+nombre: "Mariano"
+apellidos: "González de Prada"
+sexo: M
 generacion: 1
 rama: paterna-politica
 fiabilidad_datos: 98
@@ -9,8 +12,10 @@ vivo: false
 resumen: "Valladolid"
 fecha_nacimiento: ""
 lugar_nacimiento: ""
+lugar_nacimiento_id: ""
 fecha_defuncion: 2020-04-16
 lugar_defuncion: Valladolid
+lugar_defuncion_id: "Valladolid_Capital"
 relaciones:
   padres: []
   conyuges:

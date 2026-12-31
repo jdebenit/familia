@@ -1,5 +1,8 @@
 ---
 tipo: persona
+nombre: "Elisa"
+apellidos: "González de Benito"
+sexo: F
 generacion: 0
 rama: paterna-colateral
 fiabilidad_datos: 100
@@ -9,8 +12,10 @@ vivo: true
 resumen: ""
 fecha_nacimiento: ""
 lugar_nacimiento: "Valladolid"
+lugar_nacimiento_id: "Valladolid_Capital"
 fecha_defuncion: ""
 lugar_defuncion: ""
+lugar_defuncion_id: ""
 relaciones:
   padres:
     - Jose_Luis_Gonzalez

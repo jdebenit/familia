@@ -1,5 +1,8 @@
 ---
 tipo: persona
+nombre: "Tiburcio"
+apellidos: "Montoya Marcos"
+sexo: M
 generacion: 5
 rama: materna
 fiabilidad_datos: 95
@@ -9,8 +12,10 @@ vivo: false
 resumen: ""
 fecha_nacimiento: ""
 lugar_nacimiento: ""
+lugar_nacimiento_id: ""
 fecha_defuncion: ""
 lugar_defuncion: ""
+lugar_defuncion_id: ""
 relaciones:
   padres: []
   conyuges: []

@@ -1,5 +1,8 @@
 ---
 tipo: persona
+nombre: "Davide"
+apellidos: "Da Bonis"
+sexo: M
 generacion: 0
 rama: paterna-politica
 fiabilidad_datos: 95
@@ -9,8 +12,10 @@ vivo: true
 resumen: "Padre de Giorgio, Laura y Enrico Da Bonis González"
 fecha_nacimiento: ""
 lugar_nacimiento: ""
+lugar_nacimiento_id: ""
 fecha_defuncion: ""
 lugar_defuncion: ""
+lugar_defuncion_id: ""
 relaciones:
   padres: []
   conyuges:

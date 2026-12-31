@@ -1,16 +1,21 @@
 ---
 tipo: persona
+nombre: "María del Carmen"
+apellidos: "Montoya Sánchez"
+sexo: F
 generacion: 1
 rama: materna
 fiabilidad_datos: 98
 fiabilidad_vinculo: 100
 estado_evidencia: confirmado
 vivo: true
-resumen: "Funcionaria del Ayuntamiento de Tudela — trabajó en Secretaría (testi…"
+resumen: "Funcionaria del Ayuntamiento de Tudela (Secretaría)"
 fecha_nacimiento: ""
 lugar_nacimiento: ""
+lugar_nacimiento_id: ""
 fecha_defuncion: ""
 lugar_defuncion: ""
+lugar_defuncion_id: ""
 relaciones:
   padres:
     - Francisco_Montoya_de_Andres

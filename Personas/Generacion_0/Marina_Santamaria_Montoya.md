@@ -1,16 +1,21 @@
 ---
 tipo: persona
+nombre: "Marina"
+apellidos: "Santamaría Montoya"
+sexo: F
 generacion: 0
 rama: materna-colateral
 fiabilidad_datos: 100
 fiabilidad_vinculo: 100
 estado_evidencia: confirmado
 vivo: true
-resumen: "Médica de Atención Primaria / SUE en Navarra (documentado en prensa d…"
+resumen: "Médica de Atención Primaria / SUE en Navarra"
 fecha_nacimiento: 1992-01-01
 lugar_nacimiento: "Tudela (Navarra)"
+lugar_nacimiento_id: "Tudela_Navarra"
 fecha_defuncion: ""
 lugar_defuncion: ""
+lugar_defuncion_id: ""
 relaciones:
   padres:
     - Jose_Angel_Santamaria_Suso

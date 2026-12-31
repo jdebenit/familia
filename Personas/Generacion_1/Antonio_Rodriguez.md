@@ -1,5 +1,8 @@
 ---
 tipo: persona
+nombre: "Antonio"
+apellidos: "Rodríguez"
+sexo: M
 generacion: 1
 rama: colateral-politica
 fiabilidad_datos: 95
@@ -9,8 +12,10 @@ vivo: true
 resumen: "Padre de Luis Francisco Rodríguez Rivas; residente en Valladolid"
 fecha_nacimiento: ""
 lugar_nacimiento: ""
+lugar_nacimiento_id: ""
 fecha_defuncion: ""
 lugar_defuncion: ""
+lugar_defuncion_id: ""
 relaciones:
   padres: []
   conyuges:

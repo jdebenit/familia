@@ -1,16 +1,21 @@
 ---
 tipo: persona
+nombre: "Irene"
+apellidos: "Pagola Montoya"
+sexo: F
 generacion: 0
 rama: materna-colateral
 fiabilidad_datos: 100
 fiabilidad_vinculo: 100
 estado_evidencia: confirmado
 vivo: true
-resumen: "Profesora del Departamento de Inglés y miembro del equipo directivo (…"
+resumen: "Profesora de Inglés y directiva docente"
 fecha_nacimiento: 1980-09-22
 lugar_nacimiento: ""
+lugar_nacimiento_id: ""
 fecha_defuncion: ""
 lugar_defuncion: ""
+lugar_defuncion_id: ""
 relaciones:
   padres:
     - Miguel_Angel_Pagola

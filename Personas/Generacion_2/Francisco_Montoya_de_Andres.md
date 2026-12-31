@@ -1,16 +1,21 @@
 ---
 tipo: persona
+nombre: "Francisco"
+apellidos: "Montoya de Andrés"
+sexo: M
 generacion: 2
 rama: materna
 fiabilidad_datos: 98
 fiabilidad_vinculo: 100
 estado_evidencia: documentado
 vivo: false
-resumen: "Trabajó en RENFE / Correos (testimonio familiar — 85%; precisar si fu…"
+resumen: "Empleado de RENFE / Correos (Baños de Cerrato y Valladolid)"
 fecha_nacimiento: 1923-09-07
 lugar_nacimiento: ""
+lugar_nacimiento_id: ""
 fecha_defuncion: 2008-10-09
 lugar_defuncion: Valladolid
+lugar_defuncion_id: "Valladolid_Capital"
 relaciones:
   padres:
     - id: Julio_Montoya_Fernandez

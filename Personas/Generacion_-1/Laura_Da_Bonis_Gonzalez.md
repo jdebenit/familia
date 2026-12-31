@@ -1,5 +1,8 @@
 ---
 tipo: persona
+nombre: "Laura"
+apellidos: "Da Bonis González"
+sexo: F
 generacion: -1
 rama: paterna-colateral
 fiabilidad_datos: 100
@@ -9,8 +12,10 @@ vivo: true
 resumen: "Hija de Estela González de Benito y Davide Da Bonis"
 fecha_nacimiento: "2011-09-09"
 lugar_nacimiento: "Reggio nell'Emilia (Italia)"
+lugar_nacimiento_id: "Reggio_nell_Emilia_Italia"
 fecha_defuncion: ""
 lugar_defuncion: ""
+lugar_defuncion_id: ""
 relaciones:
   padres:
     - Davide_Da_Bonis

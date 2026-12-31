@@ -36,6 +36,9 @@ export interface PersonRecord {
   kind: 'persona';
   title: string;
   shortName: string;
+  nombre: string;
+  apellidos: string;
+  sexo: 'M' | 'F' | 'U';
   generacion: number | null;
   rama: string;
   fiabilidadDatos: number;
@@ -43,8 +46,10 @@ export interface PersonRecord {
   estadoEvidencia: string;
   fechaNacimiento: string;
   lugarNacimiento: string;
+  lugarNacimientoId: string;
   fechaDefuncion: string;
   lugarDefuncion: string;
+  lugarDefuncionId: string;
   lifespan: string;
   subtitle: string;
   isLiving: boolean;

@@ -1,5 +1,8 @@
 ---
 tipo: persona
+nombre: "Javier"
+apellidos: "González de Benito"
+sexo: M
 generacion: 0
 rama: paterna-colateral
 fiabilidad_datos: 100
@@ -9,8 +12,10 @@ vivo: false
 resumen: ""
 fecha_nacimiento: 1980-02-03
 lugar_nacimiento: ""
+lugar_nacimiento_id: ""
 fecha_defuncion: 2026-07-09
 lugar_defuncion: ""
+lugar_defuncion_id: ""
 relaciones:
   padres:
     - Mariano_Gonzalez_de_Prada

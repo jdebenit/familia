@@ -1,5 +1,8 @@
 ---
 tipo: persona
+nombre: "José Luis"
+apellidos: "González"
+sexo: M
 generacion: 1
 rama: paterna-politica
 fiabilidad_datos: 98
@@ -9,8 +12,10 @@ vivo: true
 resumen: ""
 fecha_nacimiento: ""
 lugar_nacimiento: "Valladolid"
+lugar_nacimiento_id: "Valladolid_Capital"
 fecha_defuncion: ""
 lugar_defuncion: ""
+lugar_defuncion_id: ""
 relaciones:
   padres: []
   conyuges:

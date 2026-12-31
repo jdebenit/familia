@@ -1,16 +1,21 @@
 ---
 tipo: persona
+nombre: "Maximino"
+apellidos: "Gutiérrez Gutiérrez"
+sexo: M
 generacion: 3
 rama: paterna
 fiabilidad_datos: 92
 fiabilidad_vinculo: 92
 estado_evidencia: documentado-familiar
 vivo: false
-resumen: "Músico militar y civil (1º clarinete). Presidente de profesores de or…"
+resumen: "Músico militar y civil (1.º clarinete)"
 fecha_nacimiento: ""
 lugar_nacimiento: "Arroba de los Montes (Ciudad Real)"
+lugar_nacimiento_id: "Arroba_de_los_Montes_Ciudad_Real"
 fecha_defuncion: ""
 lugar_defuncion: ""
+lugar_defuncion_id: ""
 relaciones:
   padres:
     - Petronilo_Gutierrez_Fernandez

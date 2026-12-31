@@ -1,5 +1,8 @@
 ---
 tipo: persona
+nombre: "Prudencia"
+apellidos: "Sánchez González"
+sexo: F
 generacion: 2
 rama: materna-colateral
 fiabilidad_datos: 85
@@ -9,8 +12,10 @@ vivo: false
 resumen: "Nacida en Medina de Rioseco (Valladolid)"
 fecha_nacimiento: ""
 lugar_nacimiento: "Medina de Rioseco (Valladolid)"
+lugar_nacimiento_id: "Medina_de_Rioseco_Valladolid"
 fecha_defuncion: ""
 lugar_defuncion: ""
+lugar_defuncion_id: ""
 relaciones:
   padres:
     - Benito_Sanchez

@@ -1,5 +1,8 @@
 ---
 tipo: persona
+nombre: "Phil"
+apellidos: "Abramson"
+sexo: M
 generacion: 0
 rama: paterna-politica
 fiabilidad_datos: 90
@@ -9,8 +12,10 @@ vivo: true
 resumen: ""
 fecha_nacimiento: ""
 lugar_nacimiento: ""
+lugar_nacimiento_id: ""
 fecha_defuncion: ""
 lugar_defuncion: ""
+lugar_defuncion_id: ""
 relaciones:
   padres: []
   conyuges:

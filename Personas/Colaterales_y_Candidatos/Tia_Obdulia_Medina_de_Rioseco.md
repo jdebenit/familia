@@ -1,5 +1,8 @@
 ---
 tipo: persona
+nombre: "Obdulia"
+apellidos: ""
+sexo: F
 generacion: 3
 rama: materna-colateral
 fiabilidad_datos: 75
@@ -9,8 +12,10 @@ vivo: false
 resumen: ""
 fecha_nacimiento: ""
 lugar_nacimiento: ""
+lugar_nacimiento_id: ""
 fecha_defuncion: ""
 lugar_defuncion: ""
+lugar_defuncion_id: ""
 relaciones:
   padres: []
   conyuges: []

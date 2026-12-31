@@ -1,5 +1,8 @@
 ---
 tipo: persona
+nombre: "María Jesús"
+apellidos: "Montoya Guaza"
+sexo: F
 generacion: desconocida
 rama: materna-colateral
 fiabilidad_datos: 98
@@ -9,8 +12,10 @@ vivo: true
 resumen: ""
 fecha_nacimiento: ""
 lugar_nacimiento: ""
+lugar_nacimiento_id: ""
 fecha_defuncion: ""
 lugar_defuncion: ""
+lugar_defuncion_id: ""
 relaciones:
   padres: []
   conyuges: []

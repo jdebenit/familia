@@ -1,16 +1,21 @@
 ---
 tipo: persona
+nombre: "Julio Francisco"
+apellidos: "de Benito Gutiérrez"
+sexo: M
 generacion: 1
 rama: paterna
 fiabilidad_datos: 98
 fiabilidad_vinculo: 100
 estado_evidencia: documentado
 vivo: true
-resumen: "- ATS / Enfermero del Trabajo en el Servicio de Prevención del Hospit…"
+resumen: "Enfermero del Trabajo (Hospital Clínico Univ. de Valladolid)"
 fecha_nacimiento: 1952-10-31
 lugar_nacimiento: Valladolid
+lugar_nacimiento_id: "Valladolid_Capital"
 fecha_defuncion: ""
 lugar_defuncion: ""
+lugar_defuncion_id: ""
 relaciones:
   padres:
     - Isidro_de_Benito

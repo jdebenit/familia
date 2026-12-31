@@ -1,5 +1,8 @@
 ---
 tipo: persona
+nombre: "Celia"
+apellidos: "Alonso González"
+sexo: F
 generacion: -1
 rama: paterna-colateral
 fiabilidad_datos: 95
@@ -9,8 +12,10 @@ vivo: true
 resumen: "Hija de Mónica González de Benito y Fernando Alonso Asensio"
 fecha_nacimiento: ""
 lugar_nacimiento: ""
+lugar_nacimiento_id: ""
 fecha_defuncion: ""
 lugar_defuncion: ""
+lugar_defuncion_id: ""
 relaciones:
   padres:
     - Fernando_Alonso_Asensio

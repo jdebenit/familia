@@ -1,5 +1,8 @@
 ---
 tipo: persona
+nombre: "Miguel"
+apellidos: "Blanco Pagola"
+sexo: M
 generacion: -1
 rama: materna-colateral
 fiabilidad_datos: 100
@@ -9,8 +12,10 @@ vivo: true
 resumen: "Hijo de Andrés Blanco Cantero e Irene Pagola Montoya"
 fecha_nacimiento: 2022-08-13
 lugar_nacimiento: ""
+lugar_nacimiento_id: ""
 fecha_defuncion: ""
 lugar_defuncion: ""
+lugar_defuncion_id: ""
 relaciones:
   padres:
     - Andres_Blanco_Cantero

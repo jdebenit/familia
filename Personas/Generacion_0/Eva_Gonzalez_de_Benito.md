@@ -1,5 +1,8 @@
 ---
 tipo: persona
+nombre: "Eva"
+apellidos: "González de Benito"
+sexo: F
 generacion: 0
 rama: paterna-colateral
 fiabilidad_datos: 100
@@ -9,8 +12,10 @@ vivo: false
 resumen: "Dublín (Irlanda)"
 fecha_nacimiento: "1980-08-28"
 lugar_nacimiento: "Valladolid"
+lugar_nacimiento_id: "Valladolid_Capital"
 fecha_defuncion: ""
 lugar_defuncion: "Dublín (Irlanda)"
+lugar_defuncion_id: ""
 relaciones:
   padres:
     - Jose_Luis_Gonzalez

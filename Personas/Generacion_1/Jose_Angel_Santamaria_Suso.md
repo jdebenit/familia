@@ -1,16 +1,21 @@
 ---
 tipo: persona
+nombre: "José Ángel"
+apellidos: "Santamaría Suso"
+sexo: M
 generacion: 1
 rama: materna-politica
 fiabilidad_datos: 98
 fiabilidad_vinculo: 100
 estado_evidencia: documentado
 vivo: true
-resumen: "Fue Jefe de la Policía Municipal / Local de Tudela (Navarra) hasta su…"
+resumen: "Jefe de la Policía Local de Tudela (jubilado)"
 fecha_nacimiento: ""
 lugar_nacimiento: ""
+lugar_nacimiento_id: ""
 fecha_defuncion: ""
 lugar_defuncion: ""
+lugar_defuncion_id: ""
 relaciones:
   padres: []
   conyuges:

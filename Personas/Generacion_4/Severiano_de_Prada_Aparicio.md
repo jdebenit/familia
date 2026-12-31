@@ -1,5 +1,8 @@
 ---
 tipo: persona
+nombre: "Severiano"
+apellidos: "de Prada Aparicio"
+sexo: M
 generacion: 4
 rama: paterna
 fiabilidad_datos: 88
@@ -9,8 +12,10 @@ vivo: false
 resumen: "Agricultor"
 fecha_nacimiento: ""
 lugar_nacimiento: "Villalpando (Zamora)"
+lugar_nacimiento_id: "Villalpando_y_Cerecinos_Zamora"
 fecha_defuncion: ""
 lugar_defuncion: ""
+lugar_defuncion_id: ""
 relaciones:
   padres:
     - Aquilino_de_Prada

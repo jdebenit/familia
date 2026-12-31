@@ -1,5 +1,8 @@
 ---
 tipo: persona
+nombre: "Andrés"
+apellidos: "Gutiérrez"
+sexo: M
 generacion: 5
 rama: paterna
 fiabilidad_datos: 85
@@ -9,8 +12,10 @@ vivo: false
 resumen: "Agricultor"
 fecha_nacimiento: ""
 lugar_nacimiento: "Arroba de los Montes (Ciudad Real)"
+lugar_nacimiento_id: "Arroba_de_los_Montes_Ciudad_Real"
 fecha_defuncion: ""
 lugar_defuncion: ""
+lugar_defuncion_id: ""
 relaciones:
   padres: []
   conyuges:

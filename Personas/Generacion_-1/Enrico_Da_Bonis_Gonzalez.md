@@ -1,5 +1,8 @@
 ---
 tipo: persona
+nombre: "Enrico"
+apellidos: "Da Bonis González"
+sexo: M
 generacion: -1
 rama: paterna-colateral
 fiabilidad_datos: 95
@@ -9,8 +12,10 @@ vivo: true
 resumen: "Hijo de Estela González de Benito y Davide Da Bonis"
 fecha_nacimiento: ""
 lugar_nacimiento: "Reggio nell'Emilia (Italia)"
+lugar_nacimiento_id: "Reggio_nell_Emilia_Italia"
 fecha_defuncion: ""
 lugar_defuncion: ""
+lugar_defuncion_id: ""
 relaciones:
   padres:
     - Davide_Da_Bonis

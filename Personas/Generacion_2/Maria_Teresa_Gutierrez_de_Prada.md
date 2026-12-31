@@ -1,16 +1,21 @@
 ---
 tipo: persona
+nombre: "María Teresa"
+apellidos: "Gutiérrez de Prada"
+sexo: F
 generacion: 2
 rama: paterna
 fiabilidad_datos: 100
 fiabilidad_vinculo: 100
 estado_evidencia: confirmado
 vivo: false
-resumen: "Profesora de Corte y Confección (98%, Arbol Manuscrito Rama Paterna I…"
+resumen: "Profesora de Corte y Confección (Valladolid)"
 fecha_nacimiento: 1925-09-21
 lugar_nacimiento: Valladolid
+lugar_nacimiento_id: "Valladolid_Capital"
 fecha_defuncion: 2013-05-10
 lugar_defuncion: Valladolid
+lugar_defuncion_id: "Valladolid_Capital"
 relaciones:
   padres:
     - id: Maximino_Gutierrez_Gutierrez

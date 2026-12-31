@@ -1,5 +1,8 @@
 ---
 tipo: persona
+nombre: "Patricia"
+apellidos: ""
+sexo: F
 generacion: 4
 rama: materna
 fiabilidad_datos: 85
@@ -9,8 +12,10 @@ vivo: false
 resumen: ""
 fecha_nacimiento: ""
 lugar_nacimiento: ""
+lugar_nacimiento_id: ""
 fecha_defuncion: ""
 lugar_defuncion: ""
+lugar_defuncion_id: ""
 relaciones:
   padres: []
   conyuges:

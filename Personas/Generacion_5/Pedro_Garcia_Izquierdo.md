@@ -1,5 +1,8 @@
 ---
 tipo: persona
+nombre: "Pedro"
+apellidos: "García Izquierdo"
+sexo: M
 generacion: 5
 rama: paterna
 fiabilidad_datos: 85
@@ -9,8 +12,10 @@ vivo: false
 resumen: "Puente del Congosto (Salamanca)"
 fecha_nacimiento: ""
 lugar_nacimiento: "Puente del Congosto (Salamanca)"
+lugar_nacimiento_id: ""
 fecha_defuncion: ""
 lugar_defuncion: ""
+lugar_defuncion_id: ""
 relaciones:
   padres: []
   conyuges:

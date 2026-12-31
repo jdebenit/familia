@@ -1,5 +1,8 @@
 ---
 tipo: persona
+nombre: "Petronilo"
+apellidos: "Gutiérrez Fernández"
+sexo: M
 generacion: 4
 rama: paterna
 fiabilidad_datos: 88
@@ -9,8 +12,10 @@ vivo: false
 resumen: "Agricultor y olivarero"
 fecha_nacimiento: ""
 lugar_nacimiento: "Arroba de los Montes (Ciudad Real)"
+lugar_nacimiento_id: "Arroba_de_los_Montes_Ciudad_Real"
 fecha_defuncion: ""
 lugar_defuncion: ""
+lugar_defuncion_id: ""
 relaciones:
   padres:
     - Andres_Gutierrez

@@ -1,16 +1,21 @@
 ---
 tipo: persona
+nombre: "Mario"
+apellidos: "Modroño Sánchez"
+sexo: M
 generacion: 1
 rama: materna-colateral
 fiabilidad_datos: 100
 fiabilidad_vinculo: 100
 estado_evidencia: confirmado
 vivo: true
-resumen: "Peluquero y co-director del salón Modroño Creative en Sant Feliu de L…"
+resumen: "Peluquero y codirector de Modroño Creative (Sant Feliu)"
 fecha_nacimiento: ""
 lugar_nacimiento: ""
+lugar_nacimiento_id: ""
 fecha_defuncion: ""
 lugar_defuncion: ""
+lugar_defuncion_id: ""
 relaciones:
   padres:
     - Blas_Modrono

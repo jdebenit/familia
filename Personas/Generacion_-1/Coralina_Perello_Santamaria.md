@@ -1,5 +1,8 @@
 ---
 tipo: persona
+nombre: "Coralina"
+apellidos: "Perelló Santamaría"
+sexo: F
 generacion: -1
 rama: materna-colateral
 fiabilidad_datos: 98
@@ -9,8 +12,10 @@ vivo: true
 resumen: "Hija de Laura Santamaría Montoya y David Perelló Duarte"
 fecha_nacimiento: 2019-09-01
 lugar_nacimiento: ""
+lugar_nacimiento_id: ""
 fecha_defuncion: ""
 lugar_defuncion: ""
+lugar_defuncion_id: ""
 relaciones:
   padres:
     - David_Perello_Duarte

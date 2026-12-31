@@ -122,15 +122,19 @@ export function getVaultData(): VaultData {
     const fechaDefRaw = formatDateValue(d.fecha_defuncion);
     const lugarNac = String(d.lugar_nacimiento || '').trim();
     const lugarDef = String(d.lugar_defuncion || '').trim();
+    const lugarNacId = String(d.lugar_nacimiento_id || '').trim();
+    const lugarDefId = String(d.lugar_defuncion_id || '').trim();
+    const nombre = String(d.nombre || '').trim();
+    const apellidos = String(d.apellidos || '').trim();
+    const rawSexo = String(d.sexo || 'U').toUpperCase().trim();
+    const sexo: 'M' | 'F' | 'U' = rawSexo === 'M' || rawSexo === 'F' ? rawSexo : 'U';
 
-    const { lifespan, nacText, defText } = buildLifespan(fechaNacRaw, fechaDefRaw, item.content);
+    const { lifespan, nacText, defText } = buildLifespan(fechaNacRaw, fechaDefRaw);
     const isLiving = Boolean(d.vivo);
     const rels = resolvePersonRelations(d.relaciones, validPersonIds, fiabVinculo || 85);
     const yamlSubtitle = typeof d.resumen === 'string' && d.resumen.trim()
       ? d.resumen
-      : typeof d.profesion === 'string'
-        ? d.profesion
-        : undefined;
+      : undefined;
 
     const allLinks = extractAllWikiLinks(item.content);
     const photoInfo = resolveVerifiedPhoto(VAULT_ROOT, item.id, d);
@@ -143,6 +147,9 @@ export function getVaultData(): VaultData {
       kind: 'persona',
       title: item.title,
       shortName: makeShortName(item.title),
+      nombre,
+      apellidos,
+      sexo,
       generacion: gen,
       rama,
       fiabilidadDatos: fiabDatos,
@@ -150,10 +157,12 @@ export function getVaultData(): VaultData {
       estadoEvidencia: estado,
       fechaNacimiento: nacText,
       lugarNacimiento: lugarNac,
+      lugarNacimientoId: lugarNacId,
       fechaDefuncion: defText,
       lugarDefuncion: lugarDef,
+      lugarDefuncionId: lugarDefId,
       lifespan,
-      subtitle: extractSubtitle(item.content, lugarNac, lugarDef, yamlSubtitle),
+      subtitle: extractSubtitle(lugarNac, lugarDef, yamlSubtitle),
       isLiving,
       fotoUrl: photoInfo.fotoUrl,
       fotoFuente: photoInfo.fotoFuente,

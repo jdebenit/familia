@@ -1,5 +1,8 @@
 ---
 tipo: persona
+nombre: "José"
+apellidos: "Rodríguez de Parga"
+sexo: M
 generacion: 5
 rama: paterna
 fiabilidad_datos: 85
@@ -9,8 +12,10 @@ vivo: false
 resumen: "Viana do Bolo (Orense)"
 fecha_nacimiento: ""
 lugar_nacimiento: "Viana do Bolo (Orense)"
+lugar_nacimiento_id: "Viana_do_Bolo_Orense"
 fecha_defuncion: ""
 lugar_defuncion: ""
+lugar_defuncion_id: ""
 relaciones:
   padres: []
   conyuges:

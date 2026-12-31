@@ -1,5 +1,8 @@
 ---
 tipo: persona
+nombre: "Marciana"
+apellidos: "Sánchez González"
+sexo: F
 generacion: 2
 rama: materna
 fiabilidad_datos: 95
@@ -9,8 +12,10 @@ vivo: false
 resumen: "Nacida en Medina de Rioseco (Valladolid)"
 fecha_nacimiento: 1932-06-23
 lugar_nacimiento: "Medina de Rioseco (Valladolid)"
+lugar_nacimiento_id: "Medina_de_Rioseco_Valladolid"
 fecha_defuncion: 2025
 lugar_defuncion: ""
+lugar_defuncion_id: ""
 relaciones:
   padres:
     - id: Benito_Sanchez

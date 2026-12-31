@@ -1,5 +1,8 @@
 ---
 tipo: persona
+nombre: "Luis Francisco"
+apellidos: "Rodríguez Rivas"
+sexo: M
 generacion: 0
 rama: colateral-politica
 fiabilidad_datos: 100
@@ -9,8 +12,10 @@ vivo: true
 resumen: ""
 fecha_nacimiento: 1981-08-25
 lugar_nacimiento: ""
+lugar_nacimiento_id: ""
 fecha_defuncion: ""
 lugar_defuncion: ""
+lugar_defuncion_id: ""
 relaciones:
   padres:
     - Antonio_Rodriguez

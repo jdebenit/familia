@@ -1,5 +1,8 @@
 ---
 tipo: persona
+nombre: "Isidro"
+apellidos: "de Benito Gutiérrez"
+sexo: M
 generacion: 1
 rama: paterna
 fiabilidad_datos: 100
@@ -9,8 +12,10 @@ vivo: true
 resumen: "Abogado (98%)."
 fecha_nacimiento: 1960-08-01
 lugar_nacimiento: Valladolid
+lugar_nacimiento_id: "Valladolid_Capital"
 fecha_defuncion: ""
 lugar_defuncion: ""
+lugar_defuncion_id: ""
 relaciones:
   padres:
     - Isidro_de_Benito

@@ -6,71 +6,19 @@ const GEDCOM_MONTHS = [
   'JUL', 'AUG', 'SEP', 'OCT', 'NOV', 'DEC',
 ];
 
-const FEMALE_GIVEN_NAMES = new Set([
-  'agustina', 'ana', 'anastasia', 'anna', 'belen', 'cesarea', 'clemencia',
-  'concepcion', 'cristina', 'elisa', 'estela', 'eva', 'francisca', 'gregoria',
-  'ines', 'irene', 'isabel', 'isidra', 'jacinta', 'josefa', 'julia', 'juliana',
-  'justina', 'laura', 'marcelina', 'marciana', 'margarita', 'maria', 'marina',
-  'marta', 'natalia', 'obdulia', 'olga', 'patricia', 'pilar', 'prudencia', 'teresa',
-]);
-
-const MALE_GIVEN_NAMES = new Set([
-  'alfonso', 'andrei', 'andres', 'aquilino', 'benito', 'blas', 'casimiro',
-  'eugenio', 'felix', 'fernando', 'francisco', 'isidro', 'javier', 'jorge',
-  'jose', 'julian', 'julio', 'leopoldo', 'luis', 'mariano', 'mario', 'mateo',
-  'maximino', 'miguel', 'nicolas', 'nikos', 'oscar', 'pedro', 'petronilo',
-  'phil', 'sabas', 'sebastian', 'severiano', 'tiburcio', 'vadim', 'vicente',
-]);
-
-function stripAccents(str: string): string {
-  return str.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase();
-}
-
 function inferSex(person: PersonRecord): 'M' | 'F' | 'U' {
-  const tokens = stripAccents(person.shortName).split(/\s+/).filter(Boolean);
-  for (const tok of tokens.slice(0, 2)) {
-    if (tok === 'mª' || tok === 'ma') return 'F';
-    if (FEMALE_GIVEN_NAMES.has(tok)) return 'F';
-    if (MALE_GIVEN_NAMES.has(tok)) return 'M';
-  }
-  if (person.tags.some((t) => /^(prima|madre|abuela|tia|hermana|suegra|fallecida)$/i.test(t))) return 'F';
-  if (person.tags.some((t) => /^(primo|padre|abuelo|tio|hermano|suegro|fallecido)$/i.test(t))) return 'M';
-  return 'U';
+  return person.sexo;
 }
 
 /**
- * Formats a full name into GEDCOM `Given /Surname/` syntax,
- * respecting Spanish compound surnames and particles (de, del, de la).
+ * Formats structured YAML `nombre` + `apellidos` into GEDCOM `Given /Surname/` syntax.
  */
-function formatGedcomName(shortName: string): string {
-  const cleaned = shortName.replace(/\s+/g, ' ').trim();
-  const parts = cleaned.split(' ');
-  if (parts.length <= 1) return cleaned;
-
-  // Common compound first names in Spanish
-  const compoundFirstPrefixes = new Set([
-    'maria', 'mª', 'jose', 'juan', 'luis', 'jorge', 'julio', 'miguel', 'ana', 'pedro',
-  ]);
-  const lower = parts.map(stripAccents);
-
-  let givenEnd = 1;
-  if (parts.length >= 3 && compoundFirstPrefixes.has(lower[0])) {
-    if (lower[1] === 'del' && parts.length >= 4) {
-      givenEnd = 3; // e.g. María del Carmen / María del Pilar
-    } else if (lower[1] === 'de' && lower[2] === 'la' && parts.length >= 5) {
-      givenEnd = 4; // e.g. María de la Concepción
-    } else if (
-      parts.length >= 4 &&
-      !['de', 'del', 'la', 'los', 'las', 'y'].includes(lower[1]) &&
-      (FEMALE_GIVEN_NAMES.has(lower[1]) || MALE_GIVEN_NAMES.has(lower[1]))
-    ) {
-      givenEnd = 2; // e.g. Jorge Francisco, Julio Francisco, Ana María, José Ángel
-    }
-  }
-
-  const given = parts.slice(0, givenEnd).join(' ');
-  const surname = parts.slice(givenEnd).join(' ');
-  return surname ? `${given} /${surname}/` : given;
+function formatGedcomName(person: PersonRecord): string {
+  const given = person.nombre.trim();
+  const surname = person.apellidos.trim();
+  if (given && surname) return `${given} /${surname}/`;
+  if (given) return given;
+  return person.shortName.trim();
 }
 
 /**
@@ -248,7 +196,7 @@ export function generateGedcom(vault: VaultData): string {
     const sex = sexByPersonId.get(p.id)!;
 
     lines.push(`0 ${indiId} INDI`);
-    lines.push(`1 NAME ${formatGedcomName(p.shortName)}`);
+    lines.push(`1 NAME ${formatGedcomName(p)}`);
     if (sex !== 'U') {
       lines.push(`1 SEX ${sex}`);
     }

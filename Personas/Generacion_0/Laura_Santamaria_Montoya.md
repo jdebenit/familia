@@ -1,16 +1,21 @@
 ---
 tipo: persona
+nombre: "Laura"
+apellidos: "Santamaría Montoya"
+sexo: F
 generacion: 0
 rama: materna-colateral
 fiabilidad_datos: 98
 fiabilidad_vinculo: 100
 estado_evidencia: confirmado
 vivo: true
-resumen: "Secretaria judicial / Letrada de la Administración de Justicia (recue…"
+resumen: "Letrada de la Administración de Justicia"
 fecha_nacimiento: 1990-11-20
 lugar_nacimiento: "Tudela (Navarra)"
+lugar_nacimiento_id: "Tudela_Navarra"
 fecha_defuncion: ""
 lugar_defuncion: ""
+lugar_defuncion_id: ""
 relaciones:
   padres:
     - Jose_Angel_Santamaria_Suso

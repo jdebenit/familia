@@ -1,16 +1,21 @@
 ---
 tipo: persona
+nombre: "Casimiro"
+apellidos: "Montoya Gutiérrez"
+sexo: M
 generacion: 4
 rama: materna-colateral
 fiabilidad_datos: 85
 fiabilidad_vinculo: 20
 estado_evidencia: hipotesis
 vivo: false
-resumen: "Nombrado cartero de Tariego (Palencia) por la Dirección General de Co…"
+resumen: "Cartero de Tariego de Cerrato (nombrado en 1920)"
 fecha_nacimiento: ""
 lugar_nacimiento: "Tariego de Cerrato (Palencia)"
+lugar_nacimiento_id: "Tariego_de_Cerrato_Palencia"
 fecha_defuncion: ""
 lugar_defuncion: ""
+lugar_defuncion_id: ""
 relaciones:
   padres: []
   conyuges: []

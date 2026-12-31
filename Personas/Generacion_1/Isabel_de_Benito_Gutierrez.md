@@ -1,5 +1,8 @@
 ---
 tipo: persona
+nombre: "Ana Isabel"
+apellidos: "de Benito Gutiérrez"
+sexo: F
 generacion: 1
 rama: paterna
 fiabilidad_datos: 100
@@ -9,8 +12,10 @@ vivo: false
 resumen: ""
 fecha_nacimiento: ""
 lugar_nacimiento: ""
+lugar_nacimiento_id: ""
 fecha_defuncion: ""
 lugar_defuncion: ""
+lugar_defuncion_id: ""
 relaciones:
   padres:
     - Isidro_de_Benito

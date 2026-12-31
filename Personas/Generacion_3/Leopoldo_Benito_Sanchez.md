@@ -1,5 +1,8 @@
 ---
 tipo: persona
+nombre: "Leopoldo"
+apellidos: "Benito Sánchez"
+sexo: M
 generacion: 3
 rama: paterna
 fiabilidad_datos: 98
@@ -9,8 +12,10 @@ vivo: false
 resumen: "Lumbrales (Salamanca) (árbol familiar — 92%)."
 fecha_nacimiento: ""
 lugar_nacimiento: "Lumbrales (Salamanca)"
+lugar_nacimiento_id: "Lumbrales_Salamanca"
 fecha_defuncion: ""
 lugar_defuncion: ""
+lugar_defuncion_id: ""
 relaciones:
   padres:
     - id: Julian_Benito_Corral

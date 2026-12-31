@@ -1,16 +1,21 @@
 ---
 tipo: persona
+nombre: "Belén"
+apellidos: "Montoya Sánchez"
+sexo: F
 generacion: 1
 rama: materna
 fiabilidad_datos: 98
 fiabilidad_vinculo: 100
 estado_evidencia: confirmado
 vivo: true
-resumen: "Maestra en el Colegio Público Monte San Julián de Tudela (Navarra) de…"
+resumen: "Maestra en el CP Monte San Julián de Tudela"
 fecha_nacimiento: ""
 lugar_nacimiento: ""
+lugar_nacimiento_id: ""
 fecha_defuncion: ""
 lugar_defuncion: ""
+lugar_defuncion_id: ""
 relaciones:
   padres:
     - Francisco_Montoya_de_Andres

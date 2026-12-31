@@ -1,16 +1,21 @@
 ---
 tipo: persona
+nombre: "Belén"
+apellidos: "Modroño Sánchez"
+sexo: F
 generacion: 1
 rama: materna-colateral
 fiabilidad_datos: 100
 fiabilidad_vinculo: 100
 estado_evidencia: confirmado
 vivo: true
-resumen: "Peluquera y estilista — trayectoria previa junto a Luis Llongueras / …"
+resumen: "Peluquera y estilista (trayectoria con Llongueras)"
 fecha_nacimiento: ""
 lugar_nacimiento: ""
+lugar_nacimiento_id: ""
 fecha_defuncion: ""
 lugar_defuncion: ""
+lugar_defuncion_id: ""
 relaciones:
   padres:
     - Blas_Modrono

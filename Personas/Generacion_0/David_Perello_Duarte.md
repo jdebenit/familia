@@ -1,5 +1,8 @@
 ---
 tipo: persona
+nombre: "David"
+apellidos: "Perelló Duarte"
+sexo: M
 generacion: 0
 rama: materna-politica
 fiabilidad_datos: 100
@@ -9,8 +12,10 @@ vivo: true
 resumen: "Nacido en Galicia · Residente en Lardero (Logroño, La Rioja)"
 fecha_nacimiento: ""
 lugar_nacimiento: "Galicia"
+lugar_nacimiento_id: "Galicia_Espana"
 fecha_defuncion: ""
 lugar_defuncion: ""
+lugar_defuncion_id: ""
 relaciones:
   padres: []
   conyuges:

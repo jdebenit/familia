@@ -1,5 +1,8 @@
 ---
 tipo: persona
+nombre: "Pilar"
+apellidos: "de Prada Gallego"
+sexo: F
 generacion: 3
 rama: paterna
 fiabilidad_datos: 92
@@ -9,8 +12,10 @@ vivo: false
 resumen: "Valladolid (92%)."
 fecha_nacimiento: ""
 lugar_nacimiento: Valladolid
+lugar_nacimiento_id: "Valladolid_Capital"
 fecha_defuncion: ""
 lugar_defuncion: ""
+lugar_defuncion_id: ""
 relaciones:
   padres:
     - Severiano_de_Prada_Aparicio

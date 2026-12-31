@@ -1,16 +1,21 @@
 ---
 tipo: persona
+nombre: "Isidra"
+apellidos: "Rodríguez García"
+sexo: F
 generacion: 3
 rama: paterna
 fiabilidad_datos: 98
 fiabilidad_vinculo: 98
 estado_evidencia: documentado
 vivo: false
-resumen: "Villanueva del Fresno (Badajoz); representante de máquinas de coser S…"
+resumen: "Representante de máquinas de coser Singer"
 fecha_nacimiento: ""
 lugar_nacimiento: "Villanueva del Fresno (Badajoz)"
+lugar_nacimiento_id: ""
 fecha_defuncion: ""
 lugar_defuncion: ""
+lugar_defuncion_id: ""
 relaciones:
   padres:
     - Sabas_Rodriguez_Jares

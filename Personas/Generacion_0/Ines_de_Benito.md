@@ -1,5 +1,8 @@
 ---
 tipo: persona
+nombre: "Inés"
+apellidos: "de Benito Rodríguez"
+sexo: F
 generacion: 0
 rama: paterna-colateral
 fiabilidad_datos: 100
@@ -9,8 +12,10 @@ vivo: true
 resumen: ""
 fecha_nacimiento: ""
 lugar_nacimiento: ""
+lugar_nacimiento_id: ""
 fecha_defuncion: ""
 lugar_defuncion: ""
+lugar_defuncion_id: ""
 relaciones:
   padres:
     - Isidro_de_Benito_Gutierrez

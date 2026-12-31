@@ -1,16 +1,21 @@
 ---
 tipo: persona
+nombre: "Josefa"
+apellidos: "Montoya de Andrés"
+sexo: F
 generacion: 2
 rama: materna-colateral
 fiabilidad_datos: 95
 fiabilidad_vinculo: 100
 estado_evidencia: confirmado
 vivo: false
-resumen: "Tenía una panadería en Valladolid, ubicada probablemente en la calle …"
+resumen: "Panadera en Valladolid (posible C/ Gamazo)"
 fecha_nacimiento: ""
 lugar_nacimiento: ""
+lugar_nacimiento_id: ""
 fecha_defuncion: ""
 lugar_defuncion: ""
+lugar_defuncion_id: ""
 relaciones:
   padres:
     - id: Julio_Montoya_Fernandez

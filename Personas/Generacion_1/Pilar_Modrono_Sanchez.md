@@ -1,5 +1,8 @@
 ---
 tipo: persona
+nombre: "Pilar"
+apellidos: "Modroño Sánchez"
+sexo: F
 generacion: 1
 rama: materna-colateral
 fiabilidad_datos: 98
@@ -9,8 +12,10 @@ vivo: true
 resumen: "Barcelona / Sant Feliu de Llobregat"
 fecha_nacimiento: ""
 lugar_nacimiento: ""
+lugar_nacimiento_id: ""
 fecha_defuncion: ""
 lugar_defuncion: ""
+lugar_defuncion_id: ""
 relaciones:
   padres:
     - Blas_Modrono

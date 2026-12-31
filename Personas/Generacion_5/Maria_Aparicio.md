@@ -1,5 +1,8 @@
 ---
 tipo: persona
+nombre: "María"
+apellidos: "Aparicio"
+sexo: F
 generacion: 5
 rama: paterna
 fiabilidad_datos: 85
@@ -9,8 +12,10 @@ vivo: false
 resumen: "Villalpando (Zamora)"
 fecha_nacimiento: ""
 lugar_nacimiento: "Villalpando (Zamora)"
+lugar_nacimiento_id: "Villalpando_y_Cerecinos_Zamora"
 fecha_defuncion: ""
 lugar_defuncion: ""
+lugar_defuncion_id: ""
 relaciones:
   padres: []
   conyuges:

@@ -1,5 +1,8 @@
 ---
 tipo: persona
+nombre: "Félix"
+apellidos: "Montoya Gutiérrez"
+sexo: M
 generacion: 4
 rama: materna-colateral
 fiabilidad_datos: 85
@@ -9,8 +12,10 @@ vivo: false
 resumen: "Castillo, 3, Tariego de Cerrato (Palencia)."
 fecha_nacimiento: ""
 lugar_nacimiento: "Tariego de Cerrato (Palencia)"
+lugar_nacimiento_id: "Tariego_de_Cerrato_Palencia"
 fecha_defuncion: ""
 lugar_defuncion: ""
+lugar_defuncion_id: ""
 relaciones:
   padres: []
   conyuges: []

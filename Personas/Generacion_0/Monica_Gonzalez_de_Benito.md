@@ -1,5 +1,8 @@
 ---
 tipo: persona
+nombre: "Mónica"
+apellidos: "González de Benito"
+sexo: F
 generacion: 0
 rama: paterna-colateral
 fiabilidad_datos: 100
@@ -9,8 +12,10 @@ vivo: true
 resumen: ""
 fecha_nacimiento: 1982-02-02
 lugar_nacimiento: ""
+lugar_nacimiento_id: ""
 fecha_defuncion: ""
 lugar_defuncion: ""
+lugar_defuncion_id: ""
 relaciones:
   padres:
     - Mariano_Gonzalez_de_Prada

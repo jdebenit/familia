@@ -1,5 +1,8 @@
 ---
 tipo: persona
+nombre: "Cecilia"
+apellidos: "Rivas"
+sexo: F
 generacion: 1
 rama: colateral-politica
 fiabilidad_datos: 95
@@ -9,8 +12,10 @@ vivo: true
 resumen: "Madre de Luis Francisco Rodríguez Rivas; nacida en Sevilla, residente en Valladolid"
 fecha_nacimiento: ""
 lugar_nacimiento: "Sevilla"
+lugar_nacimiento_id: "Sevilla_Capital"
 fecha_defuncion: ""
 lugar_defuncion: ""
+lugar_defuncion_id: ""
 relaciones:
   padres: []
   conyuges:

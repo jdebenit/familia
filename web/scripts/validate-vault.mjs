@@ -26,10 +26,11 @@ const rootNoteIds = fs
   .map((e) => path.basename(e.name, '.md'));
 
 const validPersonIds = new Set(personFiles.map((f) => path.basename(f, '.md')));
+const validLugarIds = new Set(lugarFiles.map((f) => path.basename(f, '.md')));
 const allValidNoteIds = new Set([
   ...validPersonIds,
   ...fuenteFiles.map((f) => path.basename(f, '.md')),
-  ...lugarFiles.map((f) => path.basename(f, '.md')),
+  ...validLugarIds,
   ...pistaFiles.map((f) => path.basename(f, '.md')),
   ...rootNoteIds,
 ]);
@@ -139,9 +140,18 @@ for (const filePath of personFiles) {
   }
 
   const d = parsed.data || {};
-  for (const reqKey of ['tipo', 'generacion', 'rama', 'fiabilidad_datos', 'fiabilidad_vinculo', 'estado_evidencia']) {
-    if (d[reqKey] === undefined) {
+  for (const reqKey of ['tipo', 'nombre', 'sexo', 'generacion', 'rama', 'fiabilidad_datos', 'fiabilidad_vinculo', 'estado_evidencia']) {
+    if (d[reqKey] === undefined || (reqKey === 'nombre' && !String(d[reqKey]).trim())) {
       errors.push(`${relFile}: falta campo YAML obligatorio "${reqKey}"`);
+    }
+  }
+  if (d.sexo !== undefined && !['M', 'F', 'U'].includes(String(d.sexo).toUpperCase().trim())) {
+    errors.push(`${relFile}: valor de "sexo" inválido (use M, F o U) -> ${d.sexo}`);
+  }
+  for (const placeKey of ['lugar_nacimiento_id', 'lugar_defuncion_id']) {
+    const val = typeof d[placeKey] === 'string' ? d[placeKey].trim() : '';
+    if (val && !validLugarIds.has(val)) {
+      errors.push(`${relFile}: "${placeKey}" apunta a lugar inexistente -> ${val}`);
     }
   }
   if (typeof d.vivo !== 'boolean') {

@@ -58,36 +58,12 @@ export function extractYearFromText(text: string): string {
   return iso ? iso[1] : '';
 }
 
-export function extractBodyField(body: string, fieldRegex: RegExp): string {
-  const m = body.match(fieldRegex);
-  if (!m) return '';
-  return m[1]
-    .replace(/\[\[([^\]|]+)\|([^\]]+)\]\]/g, '$2')
-    .replace(/\[\[([^\]]+)\]\]/g, (_, p) => p.replace(/_/g, ' '))
-    .replace(/\*\*|\*|`/g, '')
-    .trim();
-}
-
 export function buildLifespan(
   fechaNac: string,
-  fechaDef: string,
-  body: string
+  fechaDef: string
 ): { lifespan: string; nacText: string; defText: string } {
-  let nac = fechaNac;
-  let def = fechaDef;
-
-  if (!nac) {
-    const bodyNac = extractBodyField(body, /^-\s+\*\*(?:Nacimiento|Bautismo)[^:]*:\*\*\s*(.+)$/im);
-    if (bodyNac && !/desconocid|pendiente/i.test(bodyNac)) {
-      nac = bodyNac.split('*(')[0].split('(')[0].trim();
-    }
-  }
-  if (!def) {
-    const bodyDef = extractBodyField(body, /^-\s+\*\*(?:Defunción|Fallecimiento)[^:]*:\*\*\s*(.+)$/im);
-    if (bodyDef && !/desconocid|pendiente|viva|vivo/i.test(bodyDef)) {
-      def = bodyDef.split('*(')[0].split('(')[0].trim();
-    }
-  }
+  const nac = fechaNac.trim();
+  const def = fechaDef.trim();
 
   const yNac = extractYearFromText(nac);
   const yDef = extractYearFromText(def);
@@ -99,17 +75,12 @@ export function buildLifespan(
   let lifespan = '';
   if (yNacLabel && yDefLabel) lifespan = `${yNacLabel} – ${yDefLabel}`;
   else if (yNacLabel) lifespan = nacApprox ? yNacLabel : `n. ${yNacLabel}`;
-  else if (yDefLabel) lifespan = defApprox ? `f. ${yDefLabel}` : `f. ${yDefLabel}`;
-  else {
-    const caMatch = body.match(/(?:ca\.|hacia|baut\.)\s*(1[789]\d{2}(?:[–\/]\d{2,4})?)/i);
-    if (caMatch) lifespan = caMatch[0];
-  }
+  else if (yDefLabel) lifespan = `f. ${yDefLabel}`;
 
   return { lifespan, nacText: nac, defText: def };
 }
 
 export function extractSubtitle(
-  body: string,
   lugarNac: string,
   lugarDef: string,
   yamlSubtitle?: string
@@ -117,14 +88,6 @@ export function extractSubtitle(
   const cleanYaml = (yamlSubtitle || '').trim();
   if (cleanYaml.length > 0) {
     return cleanYaml.length > 72 ? cleanYaml.slice(0, 69) + '…' : cleanYaml;
-  }
-  const prof = extractBodyField(body, /^-\s+\*\*(?:Profesión|Oficio|Trayectoria|Cargo)[^:]*:\*\*\s*(.+)$/im);
-  if (prof && prof.length > 2) {
-    return prof.length > 72 ? prof.slice(0, 69) + '…' : prof;
-  }
-  const orig = extractBodyField(body, /^-\s+\*\*(?:Origen|Domicilio|Residencia)[^:]*:\*\*\s*(.+)$/im);
-  if (orig && orig.length > 2) {
-    return orig.length > 72 ? orig.slice(0, 69) + '…' : orig;
   }
   return lugarNac || lugarDef || '';
 }

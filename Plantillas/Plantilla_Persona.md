@@ -1,5 +1,8 @@
 ---
 tipo: persona
+nombre: ""
+apellidos: ""
+sexo: M | F | U
 generacion: 0
 rama: paterna | materna | politica | colateral
 fiabilidad_datos: 0
@@ -9,8 +12,10 @@ vivo: false
 resumen: "" # Opcional: subtítulo breve para el árbol (profesión u oficio)
 fecha_nacimiento: "" # ISO (YYYY-MM-DD) o aproximada ("ca. 1890")
 lugar_nacimiento: ""
+lugar_nacimiento_id: "" # ID de ficha en Lugares/ si existe
 fecha_defuncion: ""
 lugar_defuncion: ""
+lugar_defuncion_id: "" # ID de ficha en Lugares/ si existe
 foto: ""
 foto_verificada: false
 foto_fuente: ""

@@ -1,5 +1,8 @@
 ---
 tipo: persona
+nombre: "Anna Andreevna"
+apellidos: "Egarmina"
+sexo: F
 generacion: 0
 rama: politica-egarmin
 fiabilidad_datos: 100
@@ -9,8 +12,10 @@ vivo: true
 resumen: "Ruso (testimonio familiar directo (J. F. de Benito Montoya) — 100%)"
 fecha_nacimiento: 1990-01-06
 lugar_nacimiento: "Kyshtym (Óblast de Cheliábinsk, Rusia)"
+lugar_nacimiento_id: "Kyshtym_Cheliabinsk_Rusia"
 fecha_defuncion: ""
 lugar_defuncion: ""
+lugar_defuncion_id: ""
 relaciones:
   padres:
     - Andrei_Egarmin

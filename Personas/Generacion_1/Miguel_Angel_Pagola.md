@@ -1,16 +1,21 @@
 ---
 tipo: persona
+nombre: "Miguel Ángel"
+apellidos: "Pagola Vidaurre"
+sexo: M
 generacion: 1
 rama: materna-politica
 fiabilidad_datos: 100
 fiabilidad_vinculo: 100
 estado_evidencia: confirmado
 vivo: true
-resumen: "Fue profesor de enseñanza secundaria / FP en Tudela (Navarra) (vincul…"
+resumen: "Profesor de enseñanza secundaria y FP en Tudela"
 fecha_nacimiento: ""
 lugar_nacimiento: ""
+lugar_nacimiento_id: ""
 fecha_defuncion: ""
 lugar_defuncion: ""
+lugar_defuncion_id: ""
 relaciones:
   padres: []
   conyuges:

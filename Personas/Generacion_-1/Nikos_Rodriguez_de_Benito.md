@@ -1,5 +1,8 @@
 ---
 tipo: persona
+nombre: "Nikos"
+apellidos: "Rodríguez de Benito"
+sexo: M
 generacion: -1
 rama: colateral
 fiabilidad_datos: 100
@@ -9,8 +12,10 @@ vivo: true
 resumen: ""
 fecha_nacimiento: 2013-06-27
 lugar_nacimiento: ""
+lugar_nacimiento_id: ""
 fecha_defuncion: ""
 lugar_defuncion: ""
+lugar_defuncion_id: ""
 relaciones:
   padres:
     - Luis_Francisco_Rodriguez_Rivas

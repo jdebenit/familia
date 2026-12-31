@@ -1,5 +1,8 @@
 ---
 tipo: persona
+nombre: "Eva"
+apellidos: "Egarmina"
+sexo: F
 generacion: -1
 rama: politica-egarmin
 fiabilidad_datos: 100
@@ -9,8 +12,10 @@ vivo: true
 resumen: "Residente en Kyshtym (Rusia)"
 fecha_nacimiento: 2024-01-30
 lugar_nacimiento: ""
+lugar_nacimiento_id: ""
 fecha_defuncion: ""
 lugar_defuncion: ""
+lugar_defuncion_id: ""
 relaciones:
   padres:
     - Vladimir_Egarmin

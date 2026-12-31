@@ -1,5 +1,8 @@
 ---
 tipo: persona
+nombre: "María Teresa"
+apellidos: "de Benito Gutiérrez"
+sexo: F
 generacion: 1
 rama: paterna
 fiabilidad_datos: 98
@@ -9,8 +12,10 @@ vivo: true
 resumen: ""
 fecha_nacimiento: ""
 lugar_nacimiento: "Valladolid"
+lugar_nacimiento_id: "Valladolid_Capital"
 fecha_defuncion: ""
 lugar_defuncion: ""
+lugar_defuncion_id: ""
 relaciones:
   padres:
     - Isidro_de_Benito
