@@ -8,7 +8,7 @@ estado_evidencia: confirmado
 vivo: true
 resumen: ""
 fecha_nacimiento: ""
-lugar_nacimiento: ""
+lugar_nacimiento: "Valladolid"
 fecha_defuncion: ""
 lugar_defuncion: ""
 relaciones:
@@ -34,7 +34,8 @@ tags:
 > **Vínculo en el árbol:** tío político paterno de Jorge
 
 ## Datos vitales y biográficos
-- **Domicilios conocidos:** vivió en [[Madrid_Capital|Madrid]] *(testimonio familiar directo, [[Jorge_Francisco_de_Benito_Montoya|J. F. de Benito Montoya]], `31/12/2026`)*.
+- **Nacimiento:** [[Valladolid_Capital|Valladolid]] *(testimonio familiar directo, [[Jorge_Francisco_de_Benito_Montoya|J. F. de Benito Montoya]], `31/12/2026`; fecha pendiente)*.
+- **Domicilios conocidos:** en **1988** se mudó de Valladolid a [[Madrid_Capital|Madrid]] junto con su esposa y sus tres hijas *(testimonio familiar directo, [[Jorge_Francisco_de_Benito_Montoya|J. F. de Benito Montoya]], `31/12/2026`)*.
 
 ## Relaciones familiares
 - **Cónyuge:** [[Maria_Teresa_de_Benito_Gutierrez]] *(matr. `1977`, por información familiar — `90%` fecha / `100%` vínculo)*

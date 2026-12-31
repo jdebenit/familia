@@ -8,7 +8,7 @@ estado_evidencia: confirmado
 vivo: true
 resumen: ""
 fecha_nacimiento: ""
-lugar_nacimiento: ""
+lugar_nacimiento: "Valladolid"
 fecha_defuncion: ""
 lugar_defuncion: ""
 relaciones:
@@ -20,7 +20,7 @@ relaciones:
   hermanos:
     - Estela_Gonzalez_de_Benito
     - Eva_Gonzalez_de_Benito
-ultima_actualizacion: 2026-12-30
+ultima_actualizacion: 2026-12-31
 tags:
   - persona
   - generacion-0
@@ -35,7 +35,8 @@ tags:
 > **Vínculo en el árbol:** prima hermana paterna de Jorge
 
 ## Datos vitales y biográficos
-- **Nacimiento:** **13 de agosto** *(día y mes confirmados por testimonio familiar directo ([[Jorge_Francisco_de_Benito_Montoya|J. F. de Benito Montoya]], 30/12/2026) — `100%`; año pendiente)*
+- **Nacimiento:** **13 de agosto**, en **[[Valladolid_Capital|Valladolid]]** *(testimonio familiar directo de [[Jorge_Francisco_de_Benito_Montoya|J. F. de Benito Montoya]], `30/12/2026` y `31/12/2026`; año pendiente)*.
+- **Domicilios conocidos:** En **1988** se mudó a **[[Madrid_Capital|Madrid]]** junto con sus hermanas [[Estela_Gonzalez_de_Benito]] y [[Eva_Gonzalez_de_Benito]] y sus padres *(testimonio familiar directo, `31/12/2026`)*.
 
 ## Relaciones familiares
 - **Hermanas:** [[Estela_Gonzalez_de_Benito]], [[Eva_Gonzalez_de_Benito]] *(fallecida)*

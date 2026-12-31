@@ -15,6 +15,10 @@ personas:
   - Cecilia_Rivas
   - Nikos_Rodriguez_de_Benito
   - Estela_Gonzalez_de_Benito
+  - Elisa_Gonzalez_de_Benito
+  - Eva_Gonzalez_de_Benito
+  - Maria_Teresa_de_Benito_Gutierrez
+  - Jose_Luis_Gonzalez
   - Julio_Francisco_de_Benito_Gutierrez
   - Ana_Maria_Montoya_Sanchez
   - Isidro_de_Benito_Gutierrez

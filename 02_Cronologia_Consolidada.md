@@ -53,10 +53,12 @@ Todas las fechas incluyen la **certeza de la fuente** y el **porcentaje de fiabi
 | **17/03/1978** | Nacimiento | [[Fernando_Alonso_Asensio]] | — | Información familiar (perfil personal, `30/12/2026`) | **90%** / **100%** |
 | **03/02/1980** | Nacimiento | [[Javier_Gonzalez_de_Benito]] | — | Testimonio directo | **100%** / **100%** |
 | **24/08/1980** | Nacimiento | [[Jorge_Francisco_de_Benito_Montoya]] | [[Valladolid_Capital]] | Testimonio directo | **100%** / **100%** |
+| **28/08/1980** | Nacimiento | [[Eva_Gonzalez_de_Benito]] | [[Valladolid_Capital]] | Testimonio directo ([[Jorge_Francisco_de_Benito_Montoya\|J. F. de Benito Montoya]], `31/12/2026`) | **100%** / **100%** |
 | **22/09/1980** | Nacimiento | [[Irene_Pagola_Montoya]] | — | Testimonio directo | **100%** / **100%** |
 | **25/08/1981** | Nacimiento | [[Luis_Francisco_Rodriguez_Rivas|Luis Francisco Rodríguez Rivas («Tito»)]] | — | Testimonio directo | **100%** / **100%** |
 | **02/02/1982** | Nacimiento | [[Monica_Gonzalez_de_Benito]] | — | Testimonio directo | **100%** / **100%** |
 | **25/05/1982** | Nacimiento | [[Ana_de_Benito_Montoya]] | — | Testimonio directo | **98%** / **98%** |
+| **1988** | Traslado familiar de Valladolid a Madrid | [[Maria_Teresa_de_Benito_Gutierrez]], [[Jose_Luis_Gonzalez]], [[Estela_Gonzalez_de_Benito]], [[Elisa_Gonzalez_de_Benito]], [[Eva_Gonzalez_de_Benito]] | [[Madrid_Capital]] | Testimonio directo ([[Jorge_Francisco_de_Benito_Montoya\|J. F. de Benito Montoya]], `31/12/2026`) | **100%** / **100%** |
 | **06/01/1990** | Nacimiento | [[Anna_Egarmina]] | Kyshtym (Óblast de Cheliábinsk, Rusia) | Testimonio directo | **100%** / **100%** |
 | **20/11/1990** | Nacimiento | [[Laura_Santamaria_Montoya]] | [[Tudela_Navarra]] | Testimonio directo (`30/12/2026`) | **100%** / **100%** |
 | **01/01/1992** | Nacimiento | [[Marina_Santamaria_Montoya]] | [[Tudela_Navarra]] | Testimonio directo (`30/12/2026`) | **100%** / **100%** |

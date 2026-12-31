@@ -8,7 +8,7 @@ estado_evidencia: confirmado
 vivo: true
 resumen: ""
 fecha_nacimiento: ""
-lugar_nacimiento: ""
+lugar_nacimiento: "Valladolid"
 fecha_defuncion: ""
 lugar_defuncion: ""
 relaciones:
@@ -42,9 +42,9 @@ tags:
 > **Vínculo en el árbol:** tía paterna de Jorge
 
 ## Datos vitales y biográficos
-- **Nacimiento:** **18 de octubre** *(según información familiar (perfil biográfico personal, aportado por [[Jorge_Francisco_de_Benito_Montoya|J. F. de Benito Montoya]] el `30/12/2026`) — `90%`; año pendiente)*
+- **Nacimiento:** **18 de octubre**, en **[[Valladolid_Capital|Valladolid]]** *(día y mes según perfil biográfico personal, `30/12/2026`; lugar confirmado por testimonio familiar directo de [[Jorge_Francisco_de_Benito_Montoya|J. F. de Benito Montoya]], `31/12/2026`; año pendiente)*
 - **Matrimonio:** Casada con [[Jose_Luis_Gonzalez|José Luis González]] **desde 1977** *(según información familiar (perfil biográfico personal, aportado por [[Jorge_Francisco_de_Benito_Montoya|J. F. de Benito Montoya]] el `30/12/2026`) — `90%`)*
-- **Domicilios conocidos:** vivió en [[Madrid_Capital|Madrid]] *(testimonio familiar directo, [[Jorge_Francisco_de_Benito_Montoya|J. F. de Benito Montoya]], `31/12/2026`)*.
+- **Domicilios conocidos:** en **1988** se mudó de Valladolid a [[Madrid_Capital|Madrid]] junto con su esposo y sus tres hijas *(testimonio familiar directo, [[Jorge_Francisco_de_Benito_Montoya|J. F. de Benito Montoya]], `31/12/2026`)*.
 
 ## Relaciones familiares
 - **Cónyuge:** [[Jose_Luis_Gonzalez|José Luis González]] (`98%` testimonio directo + citado como «José Luis» en [[Esquela_Maria_Teresa_Gutierrez_2013]]).
