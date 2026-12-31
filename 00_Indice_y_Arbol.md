@@ -15,7 +15,7 @@ tags:
 # Árbol Genealógico e Investigación Familiar De Benito Montoya
 
 **Titular de la investigación:** [[Jorge_Francisco_de_Benito_Montoya|Jorge Francisco de Benito Montoya]]  
-**Última actualización:** 31 de diciembre de 2026 · **Total de notas atómicas:** 146  
+**Última actualización:** 31 de diciembre de 2026 · **Total de notas atómicas:** 149  
 **Ámbito:** Familias De Benito, Gutiérrez de Prada, Montoya de Andrés, Sánchez González, rama política Egarmin (Rusia) y líneas ascendientes asociadas.
 
 > [!CAUTION] Privacidad
@@ -284,6 +284,7 @@ GENERACIÓN 5 (Trastatarabuelos)
 | G1 | Materna | [[Belen_Montoya_Sanchez]] | n. 29/12 · Mayor · Prof. Tudela · c.c. [[Miguel_Angel_Pagola\|Miguel Ángel Pagola Vidaurre]] | **98%** | **100%** | Confirmado (tía materna) |
 | G1 | Materna | [[Maria_del_Carmen_Montoya_Sanchez]] | Pequeña · Tudela · c.c. [[Jose_Angel_Santamaria_Suso\|José Ángel Santamaría Suso]] | **98%** | **100%** | Confirmado (tía materna) |
 | G1 | Política | [[Andrei_Egarmin]] y [[Natalia_Egarmina\|Natalia Egarmina (Panfilova)]] | Origen ruso (Natalia adoptada) | **100%** / **100%** | **100%** | Confirmado (suegros) |
+| G1 | Política | [[Antonio_Rodriguez]] y [[Cecilia_Rivas]] | Padres de [[Luis_Francisco_Rodriguez_Rivas\|Luis Fco. Rodríguez Rivas]] · Cecilia n. Sevilla; ambos residen en Valladolid | **95%** | **100%** | Confirmado (familia política) |
 | G2 | Paterna | [[Isidro_de_Benito\|Isidro de Benito Rodríguez]] | 25/07/1921 – 28/04/2004 | **98%** | **100%** | Confirmado (árbol familiar + testimonio) |
 | G2 | Paterna | [[Maria_Teresa_Gutierrez_de_Prada]] | 21/09/1925 – 10/05/2013 | **100%** | **100%** | Documentado (esquela + árbol familiar) |
 | G2 | Materna | [[Francisco_Montoya_de_Andres]] | 07/09/1923 – 09/10/2008 | **98%** | **100%** | Confirmado (esquela + censo + testimonio) |
@@ -336,7 +337,7 @@ GENERACIÓN 5 (Trastatarabuelos)
 - **Colaterales añadidos (G2–G1 materna):** [[Jacinta_Montoya_de_Andres]], [[Julia_Montoya_de_Andres]], [[Margarita_Montoya_de_Andres]], [[Josefa_Montoya_de_Andres]], [[Pilar_Sanchez_Gonzalez]] (c.c. [[Blas_Modrono]] → [[Belen_Modrono_Sanchez]], [[Blas_Modrono_Sanchez]], [[Oscar_Modrono_Sanchez]], [[Pilar_Modrono_Sanchez]], [[Mario_Modrono_Sanchez]]), [[Prudencia_Sanchez_Gonzalez]], [[Tia_Obdulia_Medina_de_Rioseco]].
 - **Cónyuges con ficha propia:** [[Luis_Francisco_Rodriguez_Rivas]], [[Fernando_Alonso_Asensio]], [[Davide_Da_Bonis]], [[Phil_Abramson]], [[Anna_Vadimovna_Tsvirenko]], [[Andres_Blanco_Cantero]], [[David_Perello_Duarte]], [[Diego_Esposo_de_Marina]], [[Mariano_Gonzalez_de_Prada]], [[Jose_Luis_Gonzalez]], [[Concepcion_Esposa_de_Isidro]], [[Miguel_Angel_Pagola]], [[Jose_Angel_Santamaria_Suso]].
 - **Candidatos / colaterales por verificar:** [[Julio_Gutierrez_de_Prada]] *(posible hermano de Mª Teresa, 35%)*, [[Casimiro_Montoya_Gutierrez]], [[Felix_Montoya_Gutierrez]], [[Maria_Jesus_Montoya_Guaza]] *(ver también pistas censales [[Pista_Montoya_Tariego_1914_Otros]] y [[Pista_Montoya_Tariego_1937_1955]])*.
-- **Lugares:** [[Carbonero_el_Mayor_Segovia]], [[Valladolid_Capital]], [[Madrid_Capital]], [[Banos_y_Venta_de_Banos_Palencia]], [[Tariego_de_Cerrato_Palencia]], [[Cevico_de_la_Torre_Palencia]], [[Medina_de_Rioseco_Valladolid]], [[Tudela_Navarra]], [[Lardero_Logrono_La_Rioja]], [[Benidorm_Alicante]], [[Reggio_nell_Emilia_Italia]], [[Galicia_Espana]], [[Sant_Feliu_de_Llobregat_Barcelona]], [[Lumbrales_Salamanca]], [[Arroba_de_los_Montes_Ciudad_Real]], [[Viana_do_Bolo_Orense]], [[Villalpando_y_Cerecinos_Zamora]], [[Kyshtym_Cheliabinsk_Rusia]].
+- **Lugares:** [[Carbonero_el_Mayor_Segovia]], [[Valladolid_Capital]], [[Madrid_Capital]], [[Sevilla_Capital]], [[Banos_y_Venta_de_Banos_Palencia]], [[Tariego_de_Cerrato_Palencia]], [[Cevico_de_la_Torre_Palencia]], [[Medina_de_Rioseco_Valladolid]], [[Tudela_Navarra]], [[Lardero_Logrono_La_Rioja]], [[Benidorm_Alicante]], [[Reggio_nell_Emilia_Italia]], [[Galicia_Espana]], [[Sant_Feliu_de_Llobregat_Barcelona]], [[Lumbrales_Salamanca]], [[Arroba_de_los_Montes_Ciudad_Real]], [[Viana_do_Bolo_Orense]], [[Villalpando_y_Cerecinos_Zamora]], [[Kyshtym_Cheliabinsk_Rusia]].
 
 ---
 

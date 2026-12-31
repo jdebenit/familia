@@ -14,7 +14,7 @@ interface Props {
 type ViewPreset = 'spain' | 'cyl' | 'italy' | 'russia' | 'all';
 
 const PRESET_VIEWS: Record<ViewPreset, { center: [number, number]; zoom: number }> = {
-  spain: { center: [41.1, -3.5], zoom: 6 },
+  spain: { center: [39.9, -3.5], zoom: 6 },
   cyl: { center: [41.65, -4.8], zoom: 8 },
   italy: { center: [44.7, 10.63], zoom: 6 },
   russia: { center: [55.71, 60.55], zoom: 6 },

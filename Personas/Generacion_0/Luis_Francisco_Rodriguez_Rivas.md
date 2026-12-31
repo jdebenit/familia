@@ -12,13 +12,15 @@ lugar_nacimiento: ""
 fecha_defuncion: ""
 lugar_defuncion: ""
 relaciones:
-  padres: []
+  padres:
+    - Antonio_Rodriguez
+    - Cecilia_Rivas
   conyuges:
     - Ana_de_Benito_Montoya
   hijos:
     - Nikos_Rodriguez_de_Benito
   hermanos: []
-ultima_actualizacion: 2026-12-30
+ultima_actualizacion: 2026-12-31
 tags:
   - persona
   - generacion-0
@@ -42,4 +44,4 @@ tags:
 - **Suegros:** [[Julio_Francisco_de_Benito_Gutierrez]] y [[Ana_Maria_Montoya_Sanchez]] (`100%`)
 
 ## Fuentes y evidencias
-- Testimonio familiar directo ([[Jorge_Francisco_de_Benito_Montoya|J. F. de Benito Montoya]], 29/12/2026 y 30/12/2026).
+- Testimonio familiar directo ([[Jorge_Francisco_de_Benito_Montoya|J. F. de Benito Montoya]], 29/12/2026, 30/12/2026 y 31/12/2026).

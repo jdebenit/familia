@@ -14,6 +14,7 @@ export const PLACE_COORDS_FALLBACK: Record<string, { lat: number; lng: number }>
   Medina_de_Rioseco_Valladolid: { lat: 41.8831, lng: -5.0419 },
   Reggio_nell_Emilia_Italia: { lat: 44.6989, lng: 10.6297 },
   Sant_Feliu_de_Llobregat_Barcelona: { lat: 41.3833, lng: 2.0439 },
+  Sevilla_Capital: { lat: 37.3891, lng: -5.9845 },
   Tariego_de_Cerrato_Palencia: { lat: 41.9044, lng: -4.4797 },
   Tudela_Navarra: { lat: 42.0617, lng: -1.6067 },
   Valladolid_Capital: { lat: 41.6523, lng: -4.7245 },
@@ -75,6 +76,7 @@ export const FAMILY_ROUTES: MapRouteDTO[] = [
   { id: 'm-vall-tudela', fromId: 'Valladolid_Capital', toId: 'Tudela_Navarra', branch: 'materna', label: 'Montoya Sánchez → Tudela' },
   // Rama Política -> España
   { id: 'pol-kyshtym-vall', fromId: 'Kyshtym_Cheliabinsk_Rusia', toId: 'Valladolid_Capital', branch: 'politica', label: 'Rama Egarmin (Kyshtym → España)' },
+  { id: 'pol-sevilla-vall', fromId: 'Sevilla_Capital', toId: 'Valladolid_Capital', branch: 'politica', label: 'Cecilia Rivas (Sevilla → Valladolid)' },
 ];
 
 export function buildMapPlaceDTOs(vault: VaultData): MapPlaceDTO[] {
