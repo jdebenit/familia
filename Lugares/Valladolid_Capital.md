@@ -14,6 +14,8 @@ personas:
   - Antonio_Rodriguez
   - Cecilia_Rivas
   - Nikos_Rodriguez_de_Benito
+  - David_Perello_Duarte
+  - Laura_Santamaria_Montoya
   - Estela_Gonzalez_de_Benito
   - Elisa_Gonzalez_de_Benito
   - Eva_Gonzalez_de_Benito
@@ -48,6 +50,7 @@ tags:
 
 ## Hechos y vínculos principales
 - **Residencia y nacimiento (G1):** [[Julio_Francisco_de_Benito_Gutierrez]] ([[Pista_Casa_Mantilla_Valladolid|Casa Mantilla]], junto al Campo Grande) y [[Ana_Maria_Montoya_Sanchez]].
+- **Estancia y encuentro (G0):** [[David_Perello_Duarte]] vino de joven a vivir a Valladolid desde [[Galicia_Espana|Galicia]], donde conoció a [[Laura_Santamaria_Montoya]] antes de trasladarse ambos a [[Lardero_Logrono_La_Rioja|Lardero (La Rioja)]].
 - **Residencia y fallecimiento (G2):**
   - [[Francisco_Montoya_de_Andres]] falleció en Valladolid el `09/10/2008` y fue enterrado en el **Cementerio de Las Contiendas** ([[Esquela_Francisco_Montoya_2008]]).
   - [[Maria_Teresa_Gutierrez_de_Prada]] falleció en Valladolid el `10/05/2013` y fue enterrada en el **Cementerio de El Carmen** ([[Esquela_Maria_Teresa_Gutierrez_2013]]).

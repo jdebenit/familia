@@ -9,7 +9,7 @@ fiabilidad_datos: 98
 fiabilidad_vinculo: 100
 estado_evidencia: confirmado
 vivo: true
-resumen: ""
+resumen: "Nacido en Valladolid · Residente en Benidorm (Alicante)"
 fecha_nacimiento: ""
 lugar_nacimiento: "Valladolid"
 lugar_nacimiento_id: "Valladolid_Capital"
@@ -40,7 +40,7 @@ tags:
 
 ## Datos vitales y biográficos
 - **Nacimiento:** [[Valladolid_Capital|Valladolid]] *(testimonio familiar directo, [[Jorge_Francisco_de_Benito_Montoya|J. F. de Benito Montoya]], `31/12/2026`; fecha pendiente)*.
-- **Domicilios conocidos:** en **1988** se mudó de Valladolid a [[Madrid_Capital|Madrid]] junto con su esposa y sus tres hijas *(testimonio familiar directo, [[Jorge_Francisco_de_Benito_Montoya|J. F. de Benito Montoya]], `31/12/2026`)*.
+- **Domicilios conocidos:** en **1988** se mudó de Valladolid a [[Madrid_Capital|Madrid]] junto con su esposa y sus tres hijas; posteriormente se trasladaron desde Madrid a **[[Benidorm_Alicante|Benidorm (Alicante)]]**, donde residen actualmente *(testimonio familiar directo, [[Jorge_Francisco_de_Benito_Montoya|J. F. de Benito Montoya]], `31/12/2026`)*.
 
 ## Relaciones familiares
 - **Cónyuge:** [[Maria_Teresa_de_Benito_Gutierrez]] *(matr. `1977`, por información familiar — `90%` fecha / `100%` vínculo)*

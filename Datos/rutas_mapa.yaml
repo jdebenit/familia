@@ -28,6 +28,11 @@ rutas:
     toId: Madrid_Capital
     branch: paterna
     label: "De Benito – González (Valladolid ↔ Madrid)"
+  - id: p-madrid-benidorm
+    fromId: Madrid_Capital
+    toId: Benidorm_Alicante
+    branch: paterna
+    label: "Mª Teresa de Benito y José Luis González (Madrid → Benidorm)"
   - id: p-vall-reggio
     fromId: Valladolid_Capital
     toId: Reggio_nell_Emilia_Italia
@@ -75,6 +80,16 @@ rutas:
     toId: Tudela_Navarra
     branch: materna
     label: "Montoya Sánchez → Tudela"
+  - id: m-galicia-vall
+    fromId: Galicia_Espana
+    toId: Valladolid_Capital
+    branch: materna
+    label: "David Perelló Duarte (Galicia → Valladolid)"
+  - id: m-vall-lardero
+    fromId: Valladolid_Capital
+    toId: Lardero_Logrono_La_Rioja
+    branch: materna
+    label: "David Perelló y Laura Santamaría (Valladolid → Lardero)"
 
   # Rama Política -> España
   - id: pol-kyshtym-vall

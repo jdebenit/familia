@@ -42,7 +42,7 @@ tags:
 ## Datos vitales y biográficos
 - **Nombre completo:** David Perelló Duarte
 - **Nacimiento:** **[[Galicia_Espana|Galicia]]** *(localidad exacta por confirmar; testimonio familiar directo de [[Jorge_Francisco_de_Benito_Montoya|J. F. de Benito Montoya]], `31/12/2026`)*.
-- **Residencia actual:** **[[Lardero_Logrono_La_Rioja|Lardero (Logroño, La Rioja)]]** *(junto a su esposa [[Laura_Santamaria_Montoya]]; testimonio familiar directo de [[Jorge_Francisco_de_Benito_Montoya|J. F. de Benito Montoya]], `30/12/2026`)*.
+- **Trayectoria residencial:** De joven vino a vivir a **[[Valladolid_Capital|Valladolid]]**, donde conoció a [[Laura_Santamaria_Montoya]], y posteriormente se fueron a vivir a **[[Lardero_Logrono_La_Rioja|Lardero (Logroño, La Rioja)]]** *(testimonio familiar directo de [[Jorge_Francisco_de_Benito_Montoya|J. F. de Benito Montoya]], `30/12/2026` y `31/12/2026`)*.
 
 ## Relaciones familiares
 - **Suegros:** [[Jose_Angel_Santamaria_Suso]] y [[Maria_del_Carmen_Montoya_Sanchez]] (`100%`)
