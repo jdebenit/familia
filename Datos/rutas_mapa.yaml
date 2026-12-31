@@ -80,11 +80,11 @@ rutas:
     toId: Tudela_Navarra
     branch: materna
     label: "Montoya Sánchez → Tudela"
-  - id: m-galicia-vall
-    fromId: Galicia_Espana
+  - id: m-coruna-vall
+    fromId: A_Coruna_Galicia
     toId: Valladolid_Capital
     branch: materna
-    label: "David Perelló Duarte (Galicia → Valladolid)"
+    label: "David Perelló Duarte (A Coruña → Valladolid)"
   - id: m-vall-lardero
     fromId: Valladolid_Capital
     toId: Lardero_Logrono_La_Rioja

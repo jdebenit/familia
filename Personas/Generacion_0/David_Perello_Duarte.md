@@ -9,10 +9,10 @@ fiabilidad_datos: 100
 fiabilidad_vinculo: 100
 estado_evidencia: confirmado
 vivo: true
-resumen: "Nacido en Galicia · Residente en Lardero (Logroño, La Rioja)"
+resumen: "Nacido en A Coruña · Residente en Lardero (Logroño, La Rioja)"
 fecha_nacimiento: ""
-lugar_nacimiento: "Galicia"
-lugar_nacimiento_id: "Galicia_Espana"
+lugar_nacimiento: "A Coruña"
+lugar_nacimiento_id: "A_Coruna_Galicia"
 fecha_defuncion: ""
 lugar_defuncion: ""
 lugar_defuncion_id: ""
@@ -41,7 +41,7 @@ tags:
 
 ## Datos vitales y biográficos
 - **Nombre completo:** David Perelló Duarte
-- **Nacimiento:** **[[Galicia_Espana|Galicia]]** *(localidad exacta por confirmar; testimonio familiar directo de [[Jorge_Francisco_de_Benito_Montoya|J. F. de Benito Montoya]], `31/12/2026`)*.
+- **Nacimiento:** **30 de octubre**, en **[[A_Coruna_Galicia|A Coruña (Galicia)]]** *(año pendiente; testimonio familiar directo de [[Jorge_Francisco_de_Benito_Montoya|J. F. de Benito Montoya]], `31/12/2026`)*.
 - **Trayectoria residencial:** De joven vino a vivir a **[[Valladolid_Capital|Valladolid]]**, donde conoció a [[Laura_Santamaria_Montoya]], y posteriormente se fueron a vivir a **[[Lardero_Logrono_La_Rioja|Lardero (Logroño, La Rioja)]]** *(testimonio familiar directo de [[Jorge_Francisco_de_Benito_Montoya|J. F. de Benito Montoya]], `30/12/2026` y `31/12/2026`)*.
 
 ## Relaciones familiares
