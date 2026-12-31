@@ -40,7 +40,7 @@ tags:
 
 ## Datos vitales y biográficos
 - **Nacimiento:** `02/02/1978`, [[Valladolid_Capital|Valladolid]].
-- **Residencia actual:** [[Benidorm_Alicante|Benidorm]] (junto con su hija [[Laura_Da_Bonis_Gonzalez]]).
+- **Domicilios conocidos:** vivió en [[Madrid_Capital|Madrid]] (al igual que sus padres); residencia actual en [[Benidorm_Alicante|Benidorm]] junto con su hija [[Laura_Da_Bonis_Gonzalez]].
 
 ## Relaciones familiares
 - **Hermanas:** [[Elisa_Gonzalez_de_Benito]], [[Eva_Gonzalez_de_Benito]] *(fallecida)*

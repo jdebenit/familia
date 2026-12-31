@@ -33,7 +33,7 @@ Todas las fechas incluyen la **certeza de la fuente** y el **porcentaje de fiabi
 | **17/10/1923** | Documentación tributaria de Viana del Bollo (*Gaceta de Madrid*, p. 170; no prueba supervivencia) | [[Sabas_Rodriguez_Jares]] | Viana do Bolo (Orense) | [[BOE_y_Gaceta_Rama_Paterna_1899_1943]] | **95%** (ref.) / **95%** |
 | **07/09/1923** | Nacimiento | [[Francisco_Montoya_de_Andres]] | Desconocido (¿[[Carbonero_el_Mayor_Segovia]]?) | Testimonio familiar + [[Esquela_Francisco_Montoya_2008]] | **100%** / **100%** |
 | **21/09/1925** | Nacimiento (C/ Zapico) | [[Maria_Teresa_Gutierrez_de_Prada]] | [[Valladolid_Capital]] | [[Arbol_Manuscrito_Rama_Paterna_Ines]] + [[Esquela_Maria_Teresa_Gutierrez_2013]] | **98%** / **100%** |
-| **23/06/1932** | Nacimiento | [[Marciana_Sanchez_Gonzalez]] | ¿[[Medina_de_Rioseco_Valladolid]]? | Testimonio familiar | **100%** / **100%** |
+| **23/06/1932** | Nacimiento | [[Marciana_Sanchez_Gonzalez]] | [[Medina_de_Rioseco_Valladolid]] | Testimonio familiar (`29/12/2026` y `31/12/2026`; pendiente partida literal) | **95%** / **100%** |
 | **06/06/1936** | Capitán de Infantería, vinculado administrativamente a Valladolid | [[Leopoldo_Benito_Sanchez]] | [[Valladolid_Capital]] | [[BOE_y_Gaceta_Rama_Paterna_1899_1943]] | **100%** / **98%** |
 | **19/07/1937** | Fecha de efectos administrativos del ascenso póstumo a Comandante (orden `12/03/1938`) | [[Leopoldo_Benito_Sanchez]] | — | [[BOE_y_Gaceta_Rama_Paterna_1899_1943]] | **100%** / **98%** |
 | **14/03/1938** | Mención a Maximino Gutiérrez Gutiérrez en prensa oficial *(por verificar)* | [[Maximino_Gutierrez_Gutierrez]] | [[Valladolid_Capital]] | [[BOE_y_Gaceta_Rama_Paterna_1899_1943]] | **100%** / **60%** |

@@ -6,9 +6,9 @@ fiabilidad_datos: 85
 fiabilidad_vinculo: 85
 estado_evidencia: testimonio-familiar
 vivo: false
-resumen: "Entorno de Medina de Rioseco (Valladolid) (pendiente confirmar munici…"
+resumen: "Nacida en Medina de Rioseco (Valladolid)"
 fecha_nacimiento: ""
-lugar_nacimiento: ""
+lugar_nacimiento: "Medina de Rioseco (Valladolid)"
 fecha_defuncion: ""
 lugar_defuncion: ""
 relaciones:
@@ -20,7 +20,7 @@ relaciones:
   hermanos:
     - Marciana_Sanchez_Gonzalez
     - Pilar_Sanchez_Gonzalez
-ultima_actualizacion: 2026-12-30
+ultima_actualizacion: 2026-12-31
 tags:
   - persona
   - generacion-2
@@ -36,8 +36,8 @@ tags:
 
 ## Datos vitales y biográficos
 - **Nombre completo:** Prudencia Sánchez González *(nombre aportado por testimonio familiar; apellidos deducidos de sus padres Benito Sánchez y Marciana González)*
-- **Origen familiar:** Entorno de [[Medina_de_Rioseco_Valladolid|Medina de Rioseco (Valladolid)]] *(pendiente confirmar municipio exacto de nacimiento)*
-- **Fechas de nacimiento y defunción:** Pendientes de documentar.
+- **Nacimiento:** [[Medina_de_Rioseco_Valladolid|Medina de Rioseco (Valladolid)]] *(testimonio familiar directo, [[Jorge_Francisco_de_Benito_Montoya|J. F. de Benito Montoya]], `31/12/2026`; fecha pendiente de documentar)*.
+- **Fecha de defunción:** Pendiente de documentar.
 
 ## Relaciones familiares
 - **Abuelos maternos:** [[Alfonso_Gonzalez]] y [[Patricia_Madre_de_Marciana|Patricia]] (`85%`).

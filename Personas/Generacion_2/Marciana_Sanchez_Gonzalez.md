@@ -6,9 +6,9 @@ fiabilidad_datos: 95
 fiabilidad_vinculo: 100
 estado_evidencia: documentado
 vivo: false
-resumen: "Medina de Rioseco (Valladolid) (testimonio familiar — 75%; falta conf…"
+resumen: "Nacida en Medina de Rioseco (Valladolid)"
 fecha_nacimiento: 1932-06-23
-lugar_nacimiento: ""
+lugar_nacimiento: "Medina de Rioseco (Valladolid)"
 fecha_defuncion: 2025
 lugar_defuncion: ""
 relaciones:
@@ -27,7 +27,7 @@ relaciones:
     - Pilar_Sanchez_Gonzalez
     - id: Prudencia_Sanchez_Gonzalez
       fiabilidad: 85
-ultima_actualizacion: 2026-12-30
+ultima_actualizacion: 2026-12-31
 tags:
   - persona
   - generacion-2
@@ -43,12 +43,13 @@ tags:
 
 ## Datos vitales y biográficos
 - **Nombre completo:** Marciana Sánchez González (conocida familiarmente como *«Nanucha»*)
-- **Nacimiento:** **23 de junio de 1932** (`95%` según testimonio familiar el 29/12/2026; pendiente de partida literal).
+- **Nacimiento:** **23 de junio de 1932**, en **[[Medina_de_Rioseco_Valladolid|Medina de Rioseco (Valladolid)]]** (`95%` según testimonio familiar directo del `29/12/2026` y `31/12/2026`; pendiente de partida literal).
   - *Nota sobre el [[Censo_Banos_de_Cerrato_1955]]:* Figura con `24` años (y Francisco con `33`), frente a `23` y `32` según las fechas familiares. La explicación de la edad a cumplir en `1956` es plausible pero **aún no está verificada documentalmente**; conservar la discrepancia `1931 vs. 1932` hasta obtener la partida literal.
 - **Fallecimiento:** 2025
-- **Origen familiar:** [[Medina_de_Rioseco_Valladolid|Medina de Rioseco (Valladolid)]] *(testimonio familiar — 75%; falta confirmar si nació exactamente allí; ver [[Pista_Origen_Medina_de_Rioseco]])*.
+- **Origen familiar:** [[Medina_de_Rioseco_Valladolid|Medina de Rioseco (Valladolid)]] *(confirmado por testimonio familiar directo el `31/12/2026` que ella y sus hermanas nacieron allí; ver [[Pista_Origen_Medina_de_Rioseco]])*.
 
 ## Domicilio y ocupación documentados
+- **Trayectoria residencial (testimonio familiar, `31/12/2026`):** Nacida en [[Medina_de_Rioseco_Valladolid|Medina de Rioseco]], se mudó a [[Sant_Feliu_de_Llobregat_Barcelona|Barcelona]] (al igual que su hermana [[Pilar_Sanchez_Gonzalez]]) y acabó residiendo en [[Valladolid_Capital|Valladolid]].
 - **31/12/1955:** Casada, 24 años, ocupación «sus labores», domiciliada en G. RENFE, 4, [[Banos_y_Venta_de_Banos_Palencia|Baños de Cerrato (Palencia)]] (orden 499, [[Censo_Banos_de_Cerrato_1955]]).
 
 ## Relaciones familiares
@@ -70,7 +71,6 @@ tags:
 - Testimonio familiar directo ([[Jorge_Francisco_de_Benito_Montoya|J. F. de Benito Montoya]]).
 
 ## Discrepancias y pendientes
-- **Vía directa online:** Solicitar certificado literal de nacimiento en el Registro Civil de [[Medina_de_Rioseco_Valladolid]] (**`23/06/1932`**) vía Sede Electrónica de Justicia *(comprobado el 29/12/2026 que el Archivo Diocesano de Valladolid no muestra partidas < 100 años ni tiene libros de bautismo de Medina de Rioseco posteriores a 1900)*.
-- Confirmar con la familia el lugar exacto de nacimiento si no constase en Medina de Rioseco capital.
+- **Vía directa online:** Solicitar certificado literal de nacimiento en el Registro Civil de [[Medina_de_Rioseco_Valladolid]] (**`23/06/1932`**, comprobando `1931`) vía Sede Electrónica de Justicia *(comprobado el 29/12/2026 que el Archivo Diocesano de Valladolid no muestra partidas < 100 años ni tiene libros de bautismo de Medina de Rioseco posteriores a 1900)*.
 - Localizar su matrimonio con Francisco (anterior a 31/12/1955).
 - *Nota de homónimos:* No confundir con la homónima *Marciana Sánchez González* nacida en Mina, Nuevo León (México) en 1912 (`0%` relación).

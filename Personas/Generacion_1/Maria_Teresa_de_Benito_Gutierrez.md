@@ -27,7 +27,7 @@ relaciones:
     - Maria_del_Pilar_de_Benito_Gutierrez
     - Isidro_de_Benito_Gutierrez
     - Isabel_de_Benito_Gutierrez
-ultima_actualizacion: 2026-12-30
+ultima_actualizacion: 2026-12-31
 tags:
   - persona
   - generacion-1
@@ -44,6 +44,7 @@ tags:
 ## Datos vitales y biográficos
 - **Nacimiento:** **18 de octubre** *(según información familiar (perfil biográfico personal, aportado por [[Jorge_Francisco_de_Benito_Montoya|J. F. de Benito Montoya]] el `30/12/2026`) — `90%`; año pendiente)*
 - **Matrimonio:** Casada con [[Jose_Luis_Gonzalez|José Luis González]] **desde 1977** *(según información familiar (perfil biográfico personal, aportado por [[Jorge_Francisco_de_Benito_Montoya|J. F. de Benito Montoya]] el `30/12/2026`) — `90%`)*
+- **Domicilios conocidos:** vivió en [[Madrid_Capital|Madrid]] *(testimonio familiar directo, [[Jorge_Francisco_de_Benito_Montoya|J. F. de Benito Montoya]], `31/12/2026`)*.
 
 ## Relaciones familiares
 - **Cónyuge:** [[Jose_Luis_Gonzalez|José Luis González]] (`98%` testimonio directo + citado como «José Luis» en [[Esquela_Maria_Teresa_Gutierrez_2013]]).

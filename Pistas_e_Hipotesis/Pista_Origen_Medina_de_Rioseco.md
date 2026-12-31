@@ -1,25 +1,25 @@
 ---
 tipo: pista
 rama: materna
-fiabilidad_hecho: 75
-fiabilidad_vinculo: 75
+fiabilidad_hecho: 95
+fiabilidad_vinculo: 95
 estado_evidencia: testimonio-familiar
 fecha_registro: 2026-12-29
-ultima_actualizacion: 2026-12-30
+ultima_actualizacion: 2026-12-31
 tags:
   - pista
   - rama-materna
   - sanchez-gonzalez
   - medina-de-rioseco
-fiabilidad: 75
+fiabilidad: 95
 ---
 
 # Pista: Origen familiar de Marciana Sánchez González en Medina de Rioseco
 
-> **Fiabilidad:** `75%` *(testimonio familiar directo de Jorge; pendiente de partida de nacimiento)*
+> **Fiabilidad:** `95%` *(testimonio familiar directo de [[Jorge_Francisco_de_Benito_Montoya|J. F. de Benito Montoya]], `29/12/2026` y `31/12/2026`; pendiente de partida literal de nacimiento)*
 
 ## Contenido de la pista
-- La rama familiar de [[Marciana_Sanchez_Gonzalez]] («Nanucha») procede de **[[Medina_de_Rioseco_Valladolid|Medina de Rioseco (Valladolid)]]**.
+- [[Marciana_Sanchez_Gonzalez]] («Nanucha») y sus hermanas [[Pilar_Sanchez_Gonzalez]] y [[Prudencia_Sanchez_Gonzalez]] nacieron en **[[Medina_de_Rioseco_Valladolid|Medina de Rioseco (Valladolid)]]** *(testimonio familiar directo, `31/12/2026`)*.
 - Fecha de nacimiento: **`23 de junio de 1932`** (`95%` según testimonio familiar el 29/12/2026; en [[Censo_Banos_de_Cerrato_1955]] figuraba con 24 años, lo que apuntaría a `1931` — el posible desfase de +1 año compartido con Francisco es una hipótesis plausible, **no verificada documentalmente** hasta obtener la partida literal).
 
 ## Comprobaciones online realizadas (29/12/2026)

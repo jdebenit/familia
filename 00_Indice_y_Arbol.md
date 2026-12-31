@@ -15,7 +15,7 @@ tags:
 # Árbol Genealógico e Investigación Familiar De Benito Montoya
 
 **Titular de la investigación:** [[Jorge_Francisco_de_Benito_Montoya|Jorge Francisco de Benito Montoya]]  
-**Última actualización:** 31 de diciembre de 2026 · **Total de notas atómicas:** 145  
+**Última actualización:** 31 de diciembre de 2026 · **Total de notas atómicas:** 146  
 **Ámbito:** Familias De Benito, Gutiérrez de Prada, Montoya de Andrés, Sánchez González, rama política Egarmin (Rusia) y líneas ascendientes asociadas.
 
 > [!CAUTION] Privacidad
@@ -109,7 +109,7 @@ flowchart TB
         ALF_PAT --> B_MARC
 
         FM["Francisco Montoya de Andrés «Paco»<br/>(07/09/1923 – 09/10/2008) · 100%"]
-        MS["Marciana Sánchez González «Nanucha»<br/>(23/06/1932 – 2025 · ¿Medina de Rioseco?) · 100%"]
+        MS["Marciana Sánchez González «Nanucha»<br/>(23/06/1932 Medina de Rioseco – 2025) · 100%"]
 
         JM -->|85% nombre / 65% Tariego| FM
         FA -->|75% enlace| FM
@@ -329,14 +329,14 @@ GENERACIÓN 5 (Trastatarabuelos)
 - [[Pista_Ramas_Montoya_Tariego_y_Cevico]] — 7 Montoya en censo de Tariego 1914, Montoya 1937–2017 (*María Jesús Montoya Guaza*), Cevico de la Torre s. XVIII y asociaciones locales (**40%** colateral).
 - [[Pista_Sepultura_El_Carmen_054A_148]] — Sepultura compartida 054 A / 148 en El Carmen (**100%** confirmada — panteón de Julio, Francisca, [[Margarita_Montoya_de_Andres|Margarita]] y [[Josefa_Montoya_de_Andres|Josefa]]).
 - [[Pista_Casa_Mantilla_Valladolid]] — Residencia de la familia De Benito en Valladolid (**95%**).
-- [[Pista_Origen_Medina_de_Rioseco]] — Origen familiar de Marciana Sánchez González (**75%**; su madre Marciana González enterrada allí).
+- [[Pista_Origen_Medina_de_Rioseco]] — Nacimiento de Marciana Sánchez González y sus hermanas en Medina de Rioseco (**95%** testimonio familiar; madre enterrada allí; pendiente de partida).
 
 ### Fuentes documentales, colaterales y lugares
 - **Fuentes:** [[BOE_y_Gaceta_Rama_Paterna_1899_1943]], [[Trayectoria_Profesional_Julio_Francisco_de_Benito_1977_2016]], [[Trayectoria_Profesional_Ana_Maria_Montoya_SACYL_2020]], [[Gaceta_Casimiro_Montoya_Correos_1920]], [[Archivo_Municipal_Expediente_Margarita_2010]], [[Signaturas_Archivo_Municipal_Valladolid_y_FamilySearch]], [[Arbol_Manuscrito_Rama_Paterna_Ines]], [[Esquela_Francisco_Montoya_2008]], [[Esquela_Maria_Teresa_Gutierrez_2013]], [[Esquela_Concepcion_Rodriguez_Mayor_2022]], [[Archivos_Kyshtym_y_Rama_Egarmin]], [[Censo_Banos_de_Cerrato_1955]], [[Censo_Tariego_de_Cerrato_1914]], [[Censos_Nicolas_Montoya_1899_1922]], [[Partidas_Tariego_San_Miguel_1843_1875]], [[Busquedas_Negativas_Palencia_Valladolid]], [[Directorio_Archivos_y_Fuentes]].
 - **Colaterales añadidos (G2–G1 materna):** [[Jacinta_Montoya_de_Andres]], [[Julia_Montoya_de_Andres]], [[Margarita_Montoya_de_Andres]], [[Josefa_Montoya_de_Andres]], [[Pilar_Sanchez_Gonzalez]] (c.c. [[Blas_Modrono]] → [[Belen_Modrono_Sanchez]], [[Blas_Modrono_Sanchez]], [[Oscar_Modrono_Sanchez]], [[Pilar_Modrono_Sanchez]], [[Mario_Modrono_Sanchez]]), [[Prudencia_Sanchez_Gonzalez]], [[Tia_Obdulia_Medina_de_Rioseco]].
 - **Cónyuges con ficha propia:** [[Luis_Francisco_Rodriguez_Rivas]], [[Fernando_Alonso_Asensio]], [[Davide_Da_Bonis]], [[Phil_Abramson]], [[Anna_Vadimovna_Tsvirenko]], [[Andres_Blanco_Cantero]], [[David_Perello_Duarte]], [[Diego_Esposo_de_Marina]], [[Mariano_Gonzalez_de_Prada]], [[Jose_Luis_Gonzalez]], [[Concepcion_Esposa_de_Isidro]], [[Miguel_Angel_Pagola]], [[Jose_Angel_Santamaria_Suso]].
 - **Candidatos / colaterales por verificar:** [[Julio_Gutierrez_de_Prada]] *(posible hermano de Mª Teresa, 35%)*, [[Casimiro_Montoya_Gutierrez]], [[Felix_Montoya_Gutierrez]], [[Maria_Jesus_Montoya_Guaza]] *(ver también pistas censales [[Pista_Montoya_Tariego_1914_Otros]] y [[Pista_Montoya_Tariego_1937_1955]])*.
-- **Lugares:** [[Carbonero_el_Mayor_Segovia]], [[Valladolid_Capital]], [[Banos_y_Venta_de_Banos_Palencia]], [[Tariego_de_Cerrato_Palencia]], [[Cevico_de_la_Torre_Palencia]], [[Medina_de_Rioseco_Valladolid]], [[Tudela_Navarra]], [[Lardero_Logrono_La_Rioja]], [[Benidorm_Alicante]], [[Reggio_nell_Emilia_Italia]], [[Galicia_Espana]], [[Sant_Feliu_de_Llobregat_Barcelona]], [[Lumbrales_Salamanca]], [[Arroba_de_los_Montes_Ciudad_Real]], [[Viana_do_Bolo_Orense]], [[Villalpando_y_Cerecinos_Zamora]], [[Kyshtym_Cheliabinsk_Rusia]].
+- **Lugares:** [[Carbonero_el_Mayor_Segovia]], [[Valladolid_Capital]], [[Madrid_Capital]], [[Banos_y_Venta_de_Banos_Palencia]], [[Tariego_de_Cerrato_Palencia]], [[Cevico_de_la_Torre_Palencia]], [[Medina_de_Rioseco_Valladolid]], [[Tudela_Navarra]], [[Lardero_Logrono_La_Rioja]], [[Benidorm_Alicante]], [[Reggio_nell_Emilia_Italia]], [[Galicia_Espana]], [[Sant_Feliu_de_Llobregat_Barcelona]], [[Lumbrales_Salamanca]], [[Arroba_de_los_Montes_Ciudad_Real]], [[Viana_do_Bolo_Orense]], [[Villalpando_y_Cerecinos_Zamora]], [[Kyshtym_Cheliabinsk_Rusia]].
 
 ---
 

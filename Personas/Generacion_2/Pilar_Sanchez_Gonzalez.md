@@ -6,9 +6,9 @@ fiabilidad_datos: 95
 fiabilidad_vinculo: 100
 estado_evidencia: confirmado
 vivo: false
-resumen: "Medina de Rioseco (Valladolid)."
+resumen: "Nacida en Medina de Rioseco (Valladolid)"
 fecha_nacimiento: ""
-lugar_nacimiento: ""
+lugar_nacimiento: "Medina de Rioseco (Valladolid)"
 fecha_defuncion: ""
 lugar_defuncion: ""
 relaciones:
@@ -28,7 +28,7 @@ relaciones:
     - Marciana_Sanchez_Gonzalez
     - id: Prudencia_Sanchez_Gonzalez
       fiabilidad: 85
-ultima_actualizacion: 2026-12-30
+ultima_actualizacion: 2026-12-31
 tags:
   - persona
   - generacion-2
@@ -46,8 +46,8 @@ tags:
 
 ## Datos vitales y biográficos
 - **Nombre completo:** Pilar Sánchez González
-- **Origen familiar:** [[Medina_de_Rioseco_Valladolid|Medina de Rioseco (Valladolid)]].
-- **Residencia:** Se trasladó a vivir a **Barcelona** tras casarse con **Blas Modroño** (`100%`).
+- **Nacimiento:** [[Medina_de_Rioseco_Valladolid|Medina de Rioseco (Valladolid)]] *(testimonio familiar directo, [[Jorge_Francisco_de_Benito_Montoya|J. F. de Benito Montoya]], `31/12/2026`; fecha pendiente de documentar)*.
+- **Residencia:** Se trasladó a vivir a [[Sant_Feliu_de_Llobregat_Barcelona|Barcelona]] tras casarse con [[Blas_Modrono|Blas Modroño]] *(testimonio familiar directo, `29/12/2026` y `31/12/2026`)*.
 
 ## Relaciones familiares
 - **Abuelos maternos:** [[Alfonso_Gonzalez]] y [[Patricia_Madre_de_Marciana|Patricia]] (`90%`).

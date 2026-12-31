@@ -20,7 +20,7 @@ relaciones:
     - Elisa_Gonzalez_de_Benito
     - Eva_Gonzalez_de_Benito
   hermanos: []
-ultima_actualizacion: 2026-12-30
+ultima_actualizacion: 2026-12-31
 tags:
   - persona
   - generacion-1
@@ -32,6 +32,9 @@ tags:
 
 > **Base de datos:** testimonio familiar directo ([[Jorge_Francisco_de_Benito_Montoya|J. F. de Benito Montoya]]) + citado en esquela de 2013; segundo apellido pendiente
 > **Vínculo en el árbol:** tío político paterno de Jorge
+
+## Datos vitales y biográficos
+- **Domicilios conocidos:** vivió en [[Madrid_Capital|Madrid]] *(testimonio familiar directo, [[Jorge_Francisco_de_Benito_Montoya|J. F. de Benito Montoya]], `31/12/2026`)*.
 
 ## Relaciones familiares
 - **Cónyuge:** [[Maria_Teresa_de_Benito_Gutierrez]] *(matr. `1977`, por información familiar — `90%` fecha / `100%` vínculo)*
