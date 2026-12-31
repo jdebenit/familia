@@ -12,6 +12,7 @@ personas:
   - Ana_de_Benito_Montoya
   - Luis_Francisco_Rodriguez_Rivas
   - Nikos_Rodriguez_de_Benito
+  - Estela_Gonzalez_de_Benito
   - Julio_Francisco_de_Benito_Gutierrez
   - Ana_Maria_Montoya_Sanchez
   - Isidro_de_Benito_Gutierrez
@@ -26,7 +27,7 @@ personas:
   - Josefa_Montoya_de_Andres
   - Margarita_Montoya_de_Andres
   - Pilar_de_Prada_Gallego
-ultima_actualizacion: 2026-12-30
+ultima_actualizacion: 2026-12-31
 tags:
   - lugar
   - valladolid

@@ -11,11 +11,12 @@ interface Props {
   routes: MapRouteDTO[];
 }
 
-type ViewPreset = 'spain' | 'cyl' | 'russia' | 'all';
+type ViewPreset = 'spain' | 'cyl' | 'italy' | 'russia' | 'all';
 
 const PRESET_VIEWS: Record<ViewPreset, { center: [number, number]; zoom: number }> = {
   spain: { center: [41.1, -3.5], zoom: 6 },
   cyl: { center: [41.65, -4.8], zoom: 8 },
+  italy: { center: [44.7, 10.63], zoom: 6 },
   russia: { center: [55.71, 60.55], zoom: 6 },
   all: { center: [48.5, 22.0], zoom: 3 },
 };
@@ -192,6 +193,13 @@ export default function FamilyMap({ places, routes }: Props) {
             onClick={() => applyPreset('cyl')}
           >
             Castilla y León
+          </button>
+          <button
+            type="button"
+            className={`map-presets__btn ${preset === 'italy' ? 'is-active' : ''}`}
+            onClick={() => applyPreset('italy')}
+          >
+            Italia
           </button>
           <button
             type="button"

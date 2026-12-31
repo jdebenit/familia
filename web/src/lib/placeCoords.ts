@@ -5,11 +5,13 @@ import { withBase } from './url';
 export const PLACE_COORDS_FALLBACK: Record<string, { lat: number; lng: number }> = {
   Arroba_de_los_Montes_Ciudad_Real: { lat: 39.1536, lng: -4.5444 },
   Banos_y_Venta_de_Banos_Palencia: { lat: 41.9219, lng: -4.4944 },
+  Benidorm_Alicante: { lat: 38.5411, lng: -0.1225 },
   Carbonero_el_Mayor_Segovia: { lat: 41.1233, lng: -4.2656 },
   Cevico_de_la_Torre_Palencia: { lat: 41.8528, lng: -4.4106 },
   Kyshtym_Cheliabinsk_Rusia: { lat: 55.7094, lng: 60.5536 },
   Lumbrales_Salamanca: { lat: 40.9347, lng: -6.7192 },
   Medina_de_Rioseco_Valladolid: { lat: 41.8831, lng: -5.0419 },
+  Reggio_nell_Emilia_Italia: { lat: 44.6989, lng: 10.6297 },
   Sant_Feliu_de_Llobregat_Barcelona: { lat: 41.3833, lng: 2.0439 },
   Tariego_de_Cerrato_Palencia: { lat: 41.9044, lng: -4.4797 },
   Tudela_Navarra: { lat: 42.0617, lng: -1.6067 },
@@ -59,6 +61,8 @@ export const FAMILY_ROUTES: MapRouteDTO[] = [
   { id: 'p-lumb-vall', fromId: 'Lumbrales_Salamanca', toId: 'Valladolid_Capital', branch: 'paterna', label: 'Benito – García → Valladolid' },
   { id: 'p-arroba-vall', fromId: 'Arroba_de_los_Montes_Ciudad_Real', toId: 'Valladolid_Capital', branch: 'paterna', label: 'Gutiérrez → Valladolid' },
   { id: 'p-villal-vall', fromId: 'Villalpando_y_Cerecinos_Zamora', toId: 'Valladolid_Capital', branch: 'paterna', label: 'De Prada – Gallego → Valladolid' },
+  { id: 'p-vall-reggio', fromId: 'Valladolid_Capital', toId: 'Reggio_nell_Emilia_Italia', branch: 'paterna', label: 'González de Benito – Da Bonis (Valladolid → Reggio nell\'Emilia)' },
+  { id: 'p-reggio-benidorm', fromId: 'Reggio_nell_Emilia_Italia', toId: 'Benidorm_Alicante', branch: 'paterna', label: 'Estela y Laura (Reggio nell\'Emilia → Benidorm)' },
   // Rama Materna -> Valladolid y Tudela
   { id: 'm-tariego-banos', fromId: 'Tariego_de_Cerrato_Palencia', toId: 'Banos_y_Venta_de_Banos_Palencia', branch: 'materna', label: 'Montoya (Tariego → Baños)' },
   { id: 'm-banos-vall', fromId: 'Banos_y_Venta_de_Banos_Palencia', toId: 'Valladolid_Capital', branch: 'materna', label: 'Montoya – Sánchez → Valladolid' },

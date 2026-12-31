@@ -2,25 +2,29 @@
 tipo: persona
 generacion: 0
 rama: paterna-colateral
-fiabilidad_datos: 98
+fiabilidad_datos: 100
 fiabilidad_vinculo: 100
 estado_evidencia: confirmado
 vivo: true
 resumen: ""
-fecha_nacimiento: ""
-lugar_nacimiento: ""
+fecha_nacimiento: "1978-02-02"
+lugar_nacimiento: "Valladolid"
 fecha_defuncion: ""
 lugar_defuncion: ""
 relaciones:
   padres:
     - Maria_Teresa_de_Benito_Gutierrez
     - Jose_Luis_Gonzalez
-  conyuges: []
-  hijos: []
+  conyuges:
+    - Davide_Da_Bonis
+  hijos:
+    - Giorgio_Da_Bonis_Gonzalez
+    - Laura_Da_Bonis_Gonzalez
+    - Enrico_Da_Bonis_Gonzalez
   hermanos:
     - Elisa_Gonzalez_de_Benito
     - Eva_Gonzalez_de_Benito
-ultima_actualizacion: 2026-12-30
+ultima_actualizacion: 2026-12-31
 tags:
   - persona
   - generacion-0
@@ -31,9 +35,16 @@ tags:
 
 # Estela González de Benito
 
-> **Base de datos:** testimonio familiar directo, [[Jorge_Francisco_de_Benito_Montoya|J. F. de Benito Montoya]]
+> **Base de datos:** testimonio familiar directo ([[Jorge_Francisco_de_Benito_Montoya|J. F. de Benito Montoya]], `31/12/2026`)
 > **Vínculo en el árbol:** prima hermana paterna de Jorge
+
+## Datos vitales y biográficos
+- **Nacimiento:** `02/02/1978`, [[Valladolid_Capital|Valladolid]].
+- **Residencia actual:** [[Benidorm_Alicante|Benidorm]] (junto con su hija [[Laura_Da_Bonis_Gonzalez]]).
 
 ## Relaciones familiares
 - **Hermanas:** [[Elisa_Gonzalez_de_Benito]], [[Eva_Gonzalez_de_Benito]] *(fallecida)*
 - **Abuelos maternos:** [[Isidro_de_Benito]] y [[Maria_Teresa_Gutierrez_de_Prada]]
+
+## Fuentes y evidencias
+- Testimonio familiar directo ([[Jorge_Francisco_de_Benito_Montoya|J. F. de Benito Montoya]], `31/12/2026`).

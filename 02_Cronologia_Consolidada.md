@@ -1,7 +1,7 @@
 ---
 tipo: cronologia
 titulo: Cronología Consolidada Familiar
-ultima_actualizacion: 2026-12-30
+ultima_actualizacion: 2026-12-31
 tags:
   - cronologia
   - linea-temporal
@@ -49,6 +49,7 @@ Todas las fechas incluyen la **certeza de la fuente** y el **porcentaje de fiabi
 | **1965–2020** | Registros de movimientos/asientos en sepultura `054 A / 148` | Nicolás, Julio, Francisca, Jacinta, Julia, Margarita, Josefa | [[Valladolid_Capital]] (El Carmen) | [[Pista_Sepultura_El_Carmen_054A_148]] | 95% (registro) / **70–100%** |
 | **1977** | Matrimonio | [[Maria_Teresa_de_Benito_Gutierrez]], [[Jose_Luis_Gonzalez]] | — | Información familiar (perfil personal, `30/12/2026`) | **90%** / **100%** |
 | **1977–1978** | Vicepresidente segundo de la Comisión Nacional de ATS y vocal suplente en tribunal del M.º de Asuntos Exteriores (orden `28/12/1977`, BOE `30/01/1978`) | [[Julio_Francisco_de_Benito_Gutierrez]] | Madrid / [[Valladolid_Capital]] | [[Trayectoria_Profesional_Julio_Francisco_de_Benito_1977_2016]] | **100%** / **98%** |
+| **02/02/1978** | Nacimiento | [[Estela_Gonzalez_de_Benito]] | [[Valladolid_Capital]] | Testimonio directo ([[Jorge_Francisco_de_Benito_Montoya\|J. F. de Benito Montoya]], `31/12/2026`) | **100%** / **100%** |
 | **17/03/1978** | Nacimiento | [[Fernando_Alonso_Asensio]] | — | Información familiar (perfil personal, `30/12/2026`) | **90%** / **100%** |
 | **03/02/1980** | Nacimiento | [[Javier_Gonzalez_de_Benito]] | — | Testimonio directo | **100%** / **100%** |
 | **24/08/1980** | Nacimiento | [[Jorge_Francisco_de_Benito_Montoya]] | [[Valladolid_Capital]] | Testimonio directo | **100%** / **100%** |
@@ -65,6 +66,7 @@ Todas las fechas incluyen la **certeza de la fuente** y el **porcentaje de fiabi
 | **09/10/2008** | Fallecimiento a los 85 años | [[Francisco_Montoya_de_Andres]] | [[Valladolid_Capital]] | [[Esquela_Francisco_Montoya_2008]] | **98%** / **98%** |
 | **11/10/2008** | Conducción al cementerio de Las Contiendas | [[Francisco_Montoya_de_Andres]] | [[Valladolid_Capital]] | [[Esquela_Francisco_Montoya_2008]] | **98%** / **98%** |
 | **25/09/2010** | Matrimonio | [[Ana_de_Benito_Montoya]], [[Luis_Francisco_Rodriguez_Rivas\|Luis Francisco Rodríguez Rivas («Tito»)]] | — | Testimonio directo ([[Jorge_Francisco_de_Benito_Montoya\|J. F. de Benito Montoya]], `30/12/2026`) | **100%** / **100%** |
+| **09/09/2011** | Nacimiento (hija de [[Estela_Gonzalez_de_Benito]] y [[Davide_Da_Bonis]]) | [[Laura_Da_Bonis_Gonzalez]] | [[Reggio_nell_Emilia_Italia]] | Testimonio directo ([[Jorge_Francisco_de_Benito_Montoya\|J. F. de Benito Montoya]], `31/12/2026`) | **100%** / **100%** |
 | **2011 y 2016** | Acreditación y reacreditación como tutor de Enfermería del Trabajo (SACYL); enfermero del trabajo en el Hospital Clínico Universitario de Valladolid | [[Julio_Francisco_de_Benito_Gutierrez]] | [[Valladolid_Capital]] | [[Trayectoria_Profesional_Julio_Francisco_de_Benito_1977_2016]] | **100%** / **98%** |
 | **22/09/2012** | Matrimonio | [[Monica_Gonzalez_de_Benito]], [[Fernando_Alonso_Asensio]] | — | Información familiar (perfil personal, `30/12/2026`) | **90%** / **100%** |
 | **10/05/2013** | Fallecimiento a los 87 años | [[Maria_Teresa_Gutierrez_de_Prada]] | [[Valladolid_Capital]] | [[Esquela_Maria_Teresa_Gutierrez_2013]] | **98%** / **100%** |
