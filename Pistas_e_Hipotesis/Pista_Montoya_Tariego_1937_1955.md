@@ -3,7 +3,7 @@ tipo: pista
 rama: materna-colateral
 fiabilidad_hecho: 95
 fiabilidad_vinculo: 40
-estado_evidencia: pista-en-investigacion
+estado_evidencia: en-investigacion
 fecha_registro: 2026-12-30
 ultima_actualizacion: 2026-12-30
 tags:

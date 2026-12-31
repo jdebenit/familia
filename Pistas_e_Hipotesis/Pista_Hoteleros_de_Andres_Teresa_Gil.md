@@ -14,9 +14,6 @@ tags:
   - teresa-gil
   - valladolid
   - hoteleria
-fiabilidad_existencia_familia_hotelera: 98
-fiabilidad_parentesco_con_francisca: 40
-fiabilidad_identidad_martina_francisca: 0
 ---
 
 # Pista: Familia hotelera «de Andrés» (Carbonero el Mayor → C/ Teresa Gil, Valladolid)

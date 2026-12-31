@@ -4,7 +4,7 @@ generacion: 2
 rama: paterna-colateral
 fiabilidad_datos: 35
 fiabilidad_vinculo: 35
-estado_evidencia: candidato-colateral
+estado_evidencia: candidato
 vivo: false
 resumen: ""
 fecha_nacimiento: ""

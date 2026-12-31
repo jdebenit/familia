@@ -4,7 +4,7 @@ generacion: 4
 rama: materna
 fiabilidad_datos: 95
 fiabilidad_vinculo: 70
-estado_evidencia: hipotesis-fuerte
+estado_evidencia: hipotesis
 vivo: false
 resumen: ""
 fecha_nacimiento: ""

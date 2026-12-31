@@ -1,11 +1,11 @@
 ---
 import Layout from '../layouts/Layout.astro';
 import { getVaultData, type PersonRecord } from '../lib/vault';
+import { TITULAR_ID } from '../lib/config';
 import { withBase } from '../lib/url';
 import { getRamaLabel, normalizeRama } from '../lib/personMeta';
 
 const vault = getVaultData();
-const TITULAR_ID = 'Jorge_Francisco_de_Benito_Montoya';
 
 // Walk direct ancestors from titular (G1..G5)
 const directAncestorsByGen: Record<number, { person: PersonRecord; isHyp: boolean }[]> = {

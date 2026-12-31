@@ -11,7 +11,6 @@ tags:
   - rama-materna
   - sanchez-gonzalez
   - medina-de-rioseco
-fiabilidad: 95
 ---
 
 # Pista: Origen familiar de Marciana Sánchez González en Medina de Rioseco

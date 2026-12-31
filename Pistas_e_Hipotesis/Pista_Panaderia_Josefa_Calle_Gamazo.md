@@ -13,8 +13,6 @@ tags:
   - valladolid
   - calle-gamazo
   - panaderia
-fiabilidad_negocio: 100
-fiabilidad_calle_gamazo: 85
 ---
 
 # Pista: Panadería de Josefa Montoya de Andrés (zona Calle Gamazo, Valladolid)

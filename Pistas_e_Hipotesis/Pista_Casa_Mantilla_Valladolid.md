@@ -12,7 +12,6 @@ tags:
   - de-benito
   - casa-mantilla
   - valladolid
-fiabilidad: 80
 ---
 
 # Pista: Residencia familiar en la Casa Mantilla (Valladolid)

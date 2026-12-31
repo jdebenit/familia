@@ -3,15 +3,13 @@ tipo: hipotesis
 rama: materna
 fiabilidad_hecho: 70
 fiabilidad_vinculo: 70
-estado_evidencia: hipotesis-fuerte
+estado_evidencia: hipotesis
 fecha_registro: 2026-12-29
 ultima_actualizacion: 2026-12-30
 tags:
   - hipotesis
   - tariego-de-cerrato
   - montoya
-fiabilidad_enlace_nicolas_julio: 70
-fiabilidad_global_con_jorge: 70
 ---
 
 # Hipótesis: Cadena Tariego de Cerrato (Nicolás Montoya Gutiérrez → Julio Montoya Fernández)

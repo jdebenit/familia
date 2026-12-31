@@ -16,7 +16,6 @@ tags:
   - segovia
   - palencia
   - valladolid
-titulo: Directorio de Archivos, Registros y Fuentes
 ---
 
 # Directorio de Archivos, Registros y Fuentes

@@ -4,7 +4,7 @@ generacion: 4
 rama: materna
 fiabilidad_datos: 95
 fiabilidad_vinculo: 70
-estado_evidencia: hipotesis-fuerte
+estado_evidencia: hipotesis
 vivo: false
 resumen: "Jornalero (en censos de 1899, 1911 y 1922)."
 fecha_nacimiento: ""

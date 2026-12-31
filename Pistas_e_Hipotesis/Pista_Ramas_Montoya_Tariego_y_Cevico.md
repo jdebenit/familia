@@ -13,8 +13,6 @@ tags:
   - tariego-de-cerrato
   - cevico-de-la-torre
   - barrio-del-castillo
-fiabilidad_existencia_registros: 95
-fiabilidad_parentesco_colateral: 40
 ---
 
 # Pista: Ramas colaterales Montoya en Tariego de Cerrato (1914–2017) y Cevico de la Torre (s. XVIII)

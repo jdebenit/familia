@@ -1,26 +1,7 @@
 import type { VaultData } from './vault/types';
+import { HUB_PLACE_ID } from './config';
 import { normalizeRama } from './personMeta';
 import { withBase } from './url';
-
-export const PLACE_COORDS_FALLBACK: Record<string, { lat: number; lng: number }> = {
-  Arroba_de_los_Montes_Ciudad_Real: { lat: 39.1536, lng: -4.5444 },
-  Banos_y_Venta_de_Banos_Palencia: { lat: 41.9219, lng: -4.4944 },
-  Benidorm_Alicante: { lat: 38.5411, lng: -0.1225 },
-  Carbonero_el_Mayor_Segovia: { lat: 41.1233, lng: -4.2656 },
-  Cevico_de_la_Torre_Palencia: { lat: 41.8528, lng: -4.4106 },
-  Kyshtym_Cheliabinsk_Rusia: { lat: 55.7094, lng: 60.5536 },
-  Lumbrales_Salamanca: { lat: 40.9347, lng: -6.7192 },
-  Madrid_Capital: { lat: 40.4168, lng: -3.7038 },
-  Medina_de_Rioseco_Valladolid: { lat: 41.8831, lng: -5.0419 },
-  Reggio_nell_Emilia_Italia: { lat: 44.6989, lng: 10.6297 },
-  Sant_Feliu_de_Llobregat_Barcelona: { lat: 41.3833, lng: 2.0439 },
-  Sevilla_Capital: { lat: 37.3891, lng: -5.9845 },
-  Tariego_de_Cerrato_Palencia: { lat: 41.9044, lng: -4.4797 },
-  Tudela_Navarra: { lat: 42.0617, lng: -1.6067 },
-  Valladolid_Capital: { lat: 41.6523, lng: -4.7245 },
-  Viana_do_Bolo_Orense: { lat: 42.1803, lng: -7.1136 },
-  Villalpando_y_Cerecinos_Zamora: { lat: 41.8644, lng: -5.4125 },
-};
 
 export interface MapPersonSummary {
   id: string;
@@ -83,10 +64,8 @@ export function buildMapPlaceDTOs(vault: VaultData): MapPlaceDTO[] {
   const results: MapPlaceDTO[] = [];
 
   for (const lugar of vault.lugares) {
-    const fallback = PLACE_COORDS_FALLBACK[lugar.id];
-    const lat = lugar.lat ?? fallback?.lat;
-    const lng = lugar.lng ?? fallback?.lng;
-    if (lat === undefined || lng === undefined) continue;
+    if (lugar.lat === undefined || lugar.lng === undefined) continue;
+    const { lat, lng } = lugar;
 
     // Use the curated linkedPersonas of the Lugar note (from YAML `personas:` when present)
     // so informants cited in the note body are never misattributed as residents.
@@ -115,7 +94,7 @@ export function buildMapPlaceDTOs(vault: VaultData): MapPlaceDTO[] {
 
     const branches = Object.keys(branchCounts);
     let primaryBranch: MapPlaceDTO['primaryBranch'] = 'colateral';
-    if (lugar.id === 'Valladolid_Capital') {
+    if (lugar.id === HUB_PLACE_ID) {
       primaryBranch = 'titular';
     } else if (branches.length > 0) {
       const sorted = [...branches].sort((a, b) => (branchCounts[b] || 0) - (branchCounts[a] || 0));

@@ -4,7 +4,7 @@ generacion: 2
 rama: materna-colateral
 fiabilidad_datos: 98
 fiabilidad_vinculo: 75
-estado_evidencia: probable-pendiente-partida
+estado_evidencia: pendiente-partida
 vivo: false
 resumen: ""
 fecha_nacimiento: ""

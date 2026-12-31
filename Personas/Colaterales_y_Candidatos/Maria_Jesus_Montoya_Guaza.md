@@ -4,7 +4,7 @@ generacion: desconocida
 rama: materna-colateral
 fiabilidad_datos: 98
 fiabilidad_vinculo: 35
-estado_evidencia: candidato-colateral
+estado_evidencia: candidato
 vivo: true
 resumen: ""
 fecha_nacimiento: ""

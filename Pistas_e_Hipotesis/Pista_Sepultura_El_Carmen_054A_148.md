@@ -12,8 +12,6 @@ tags:
   - nevasa
   - valladolid
   - montoya
-fiabilidad_registro: 95
-fiabilidad_vinculo_familiar: 100
 ---
 
 # Pista: Sepultura 054 A / 148 del Cementerio de El Carmen (Valladolid)

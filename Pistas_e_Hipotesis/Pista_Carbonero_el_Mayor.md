@@ -3,7 +3,7 @@ tipo: pista
 rama: materna
 fiabilidad_hecho: 95
 fiabilidad_vinculo: 95
-estado_evidencia: testimonio-familiar-nuevo
+estado_evidencia: testimonio-familiar
 fecha_registro: 2026-12-29
 ultima_actualizacion: 2026-12-30
 tags:
@@ -14,8 +14,6 @@ tags:
   - montoya
   - de-andres
   - herranz
-fiabilidad_origen_familiar: 95
-fiabilidad_nacimiento_francisco_alli: 55
 ---
 
 # Pista: Origen familiar de Francisco Montoya de Andrés en Carbonero el Mayor (Segovia)

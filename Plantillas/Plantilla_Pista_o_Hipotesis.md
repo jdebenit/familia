@@ -3,7 +3,7 @@ tipo: pista
 rama: paterna | materna
 fiabilidad_hecho: 0
 fiabilidad_vinculo: 0
-estado_evidencia: en-investigacion | confirmada | descartada
+estado_evidencia: en-investigacion | hipotesis | discrepancia | pendiente-partida | testimonio-familiar | confirmado | descartado
 fecha_registro: {{date:YYYY-MM-DD}}
 ultima_actualizacion: {{date:YYYY-MM-DD}}
 tags:

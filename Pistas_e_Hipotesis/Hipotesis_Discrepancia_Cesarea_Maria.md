@@ -3,15 +3,13 @@ tipo: hipotesis
 rama: materna
 fiabilidad_hecho: 70
 fiabilidad_vinculo: 18
-estado_evidencia: discrepancia-pendiente
+estado_evidencia: discrepancia
 fecha_registro: 2026-12-29
 ultima_actualizacion: 2026-12-30
 tags:
   - hipotesis
   - discrepancia
   - tariego-de-cerrato
-fiabilidad_misma_persona: 70
-fiabilidad_global_con_jorge: 18
 ---
 
 # Hipótesis: Discrepancia nominal Cesárea vs. María (madre de Nicolás Montoya Gutiérrez)

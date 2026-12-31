@@ -15,7 +15,6 @@ tags:
   - banos-de-cerrato
   - francisco-montoya
   - marciana-sanchez
-fiabilidad_identificacion: 95
 adjuntos:
   - titulo: "Censo Electoral de Baños de Cerrato (1955) — Francisco Montoya y Marciana Sánchez"
     archivo: "Adjuntos/Fuentes/1955_Censo_Banos_de_Cerrato_Francisco_Marciana.pdf"

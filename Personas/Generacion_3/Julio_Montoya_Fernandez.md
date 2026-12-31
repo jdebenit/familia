@@ -4,7 +4,7 @@ generacion: 3
 rama: materna
 fiabilidad_datos: 90
 fiabilidad_vinculo: 85
-estado_evidencia: probable-pendiente-partida
+estado_evidencia: pendiente-partida
 vivo: false
 resumen: "Jornalero; los facsímiles de 1912 (16/08/1912) y 1915 (20/08/1915) in…"
 fecha_nacimiento: ""

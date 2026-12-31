@@ -4,7 +4,7 @@ generacion: 4
 rama: materna-colateral
 fiabilidad_datos: 85
 fiabilidad_vinculo: 20
-estado_evidencia: hipotesis-colateral
+estado_evidencia: hipotesis
 vivo: false
 resumen: "Nombrado cartero de Tariego (Palencia) por la Dirección General de Co…"
 fecha_nacimiento: ""

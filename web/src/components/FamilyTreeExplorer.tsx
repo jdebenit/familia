@@ -1,5 +1,6 @@
 import { useCallback, useEffect, useMemo, useRef, useState } from 'react';
 import { computeTreeLayout, type TreePersonDTO } from '../lib/treeLayout';
+import { TITULAR_ID } from '../lib/config';
 import { normalizeSearchText } from '../lib/text';
 import TreeToolbar from './tree/TreeToolbar';
 import TreeNodeCard from './tree/TreeNodeCard';
@@ -12,8 +13,6 @@ interface Props {
   persons: TreePersonDTO[];
   initialFocusId?: string;
 }
-
-const TITULAR_ID = 'Jorge_Francisco_de_Benito_Montoya';
 
 function buildElbowPath(fromX: number, fromY: number, toX: number, toY: number) {
   const midY = fromY + (toY - fromY) * 0.5;

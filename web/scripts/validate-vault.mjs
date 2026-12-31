@@ -38,6 +38,50 @@ const errors = [];
 const warnings = [];
 const personsById = {};
 
+const VALID_RAMAS = new Set([
+  'titular',
+  'paterna',
+  'paterna-colateral',
+  'paterna-politica',
+  'paterna-colateral-politica',
+  'materna',
+  'materna-colateral',
+  'materna-politica',
+  'materna-colateral-politica',
+  'politica',
+  'politica-egarmin',
+  'colateral',
+  'colateral-politica',
+  'candidato',
+]);
+
+const VALID_ESTADOS_EVIDENCIA = new Set([
+  'documentado',
+  'documentado-indice',
+  'documentado-familiar',
+  'confirmado',
+  'testimonio-familiar',
+  'secundario',
+  'pendiente-partida',
+  'hipotesis',
+  'candidato',
+  'en-investigacion',
+  'discrepancia',
+  'descartado',
+]);
+
+const ALLOWED_PISTA_KEYS = new Set([
+  'tipo',
+  'rama',
+  'fiabilidad_hecho',
+  'fiabilidad_vinculo',
+  'estado_evidencia',
+  'fecha_registro',
+  'ultima_actualizacion',
+  'tags',
+  'adjuntos',
+]);
+
 function normalizeRelId(entry) {
   const raw =
     typeof entry === 'string'
@@ -101,7 +145,19 @@ for (const filePath of personFiles) {
     }
   }
   if (typeof d.vivo !== 'boolean') {
-    warnings.push(`${relFile}: falta booleano explícito "vivo: true|false" en YAML`);
+    errors.push(`${relFile}: falta booleano obligatorio "vivo: true|false" en YAML`);
+  }
+  if (!d.relaciones || typeof d.relaciones !== 'object' || Array.isArray(d.relaciones)) {
+    errors.push(`${relFile}: falta bloque obligatorio "relaciones:" en YAML`);
+  }
+  if (d.rama !== undefined && !VALID_RAMAS.has(String(d.rama).toLowerCase().trim())) {
+    errors.push(`${relFile}: valor de "rama" fuera de catálogo -> ${d.rama}`);
+  }
+  if (
+    d.estado_evidencia !== undefined &&
+    !VALID_ESTADOS_EVIDENCIA.has(String(d.estado_evidencia).toLowerCase().trim())
+  ) {
+    errors.push(`${relFile}: valor de "estado_evidencia" fuera de catálogo -> ${d.estado_evidencia}`);
   }
 
   if (typeof d.foto === 'string' && d.foto.trim()) {
@@ -203,8 +259,27 @@ for (const filePath of [...fuenteFiles, ...lugarFiles, ...pistaFiles]) {
   }
   checkAttachments(relFile, parsed.data?.adjuntos);
   checkWikiLinks(relFile, parsed.content);
-  if (Array.isArray(parsed.data?.personas)) {
-    for (const pid of parsed.data.personas) {
+  const d = parsed.data || {};
+  if (d.estado_evidencia !== undefined && !VALID_ESTADOS_EVIDENCIA.has(String(d.estado_evidencia).toLowerCase().trim())) {
+    errors.push(`${relFile}: valor de "estado_evidencia" fuera de catálogo -> ${d.estado_evidencia}`);
+  }
+  if (d.tipo === 'pista') {
+    if (d.rama !== undefined && !VALID_RAMAS.has(String(d.rama).toLowerCase().trim())) {
+      errors.push(`${relFile}: valor de "rama" fuera de catálogo -> ${d.rama}`);
+    }
+    for (const key of Object.keys(d)) {
+      if (!ALLOWED_PISTA_KEYS.has(key)) {
+        warnings.push(`${relFile}: clave YAML no estándar en pista -> ${key}`);
+      }
+    }
+  }
+  if (d.tipo === 'lugar') {
+    if (d.lat === undefined || d.lng === undefined || Number.isNaN(Number(d.lat)) || Number.isNaN(Number(d.lng))) {
+      errors.push(`${relFile}: faltan coordenadas numéricas obligatorias "lat"/"lng" en YAML`);
+    }
+  }
+  if (Array.isArray(d.personas)) {
+    for (const pid of d.personas) {
       if (!validPersonIds.has(String(pid))) {
         errors.push(`${relFile}: YAML personas apunta a persona inexistente -> ${pid}`);
       }

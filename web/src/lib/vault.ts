@@ -22,7 +22,7 @@ import {
   toSlug,
 } from './vault/markdown';
 import { extractExternalLinks, parseAttachments, resolveVerifiedPhoto } from './vault/media';
-import { detectIsLiving, resolvePersonRelations, symmetrizeRelations } from './vault/relations';
+import { resolvePersonRelations, symmetrizeRelations } from './vault/relations';
 
 export type {
   AttachmentItem,
@@ -124,8 +124,8 @@ export function getVaultData(): VaultData {
     const lugarDef = String(d.lugar_defuncion || '').trim();
 
     const { lifespan, nacText, defText } = buildLifespan(fechaNacRaw, fechaDefRaw, item.content);
-    const isLiving = detectIsLiving(item.content, item.title, gen, fechaDefRaw, tags, d.vivo);
-    const rels = resolvePersonRelations(d.relaciones, item.content, validPersonIds, fiabVinculo || 85);
+    const isLiving = Boolean(d.vivo);
+    const rels = resolvePersonRelations(d.relaciones, validPersonIds, fiabVinculo || 85);
     const yamlSubtitle = typeof d.resumen === 'string' && d.resumen.trim()
       ? d.resumen
       : typeof d.profesion === 'string'

@@ -4,14 +4,13 @@ generacion: 3
 rama: materna
 fiabilidad_datos: 95
 fiabilidad_vinculo: 95
-estado_evidencia: confirmado-pendiente-partida
+estado_evidencia: pendiente-partida
 vivo: false
 resumen: "Carbonero el Mayor (Segovia) — según testimonio de Ana Maria Montoya …"
 fecha_nacimiento: ""
 lugar_nacimiento: ""
 fecha_defuncion: ""
 lugar_defuncion: ""
-fiabilidad_apellidos_completos: 95
 relaciones:
   padres: []
   conyuges:

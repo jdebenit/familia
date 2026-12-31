@@ -3,7 +3,7 @@ tipo: hipotesis
 rama: materna
 fiabilidad_hecho: 85
 fiabilidad_vinculo: 85
-estado_evidencia: confirmado-pendiente-partida
+estado_evidencia: pendiente-partida
 fecha_registro: 2026-12-29
 ultima_actualizacion: 2026-12-30
 tags:
@@ -11,8 +11,6 @@ tags:
   - prioridad-1
   - filiacion
   - francisco-montoya
-fiabilidad_enlace_julio_tariego: 85
-fiabilidad_enlace_francisca: 95
 ---
 
 # Hipótesis: Filiación de Francisco Montoya de Andrés
