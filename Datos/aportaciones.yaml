@@ -82,6 +82,28 @@ aportaciones:
       - "[[Prudencia_Sanchez_Gonzalez]]"
       - "[[Marciana_Sanchez_Gonzalez]]"
 
+  - id: ap-2027-01-01-ana-de-benito-ricardo-da-bonis
+    fecha: "2027-01-01"
+    colaborador_id: "Ana_de_Benito_Montoya"
+    colaborador_nombre: "Ana María de Benito Montoya"
+    relacion: "Hermana del titular"
+    es_titular: false
+    canal: "presencial"
+    tipo: "correccion"
+    estado: "incorporada"
+    rama: "paterna-colateral"
+    titulo: "Corrección de nombre: Ricardo Da Bonis González (antes «Roberto»)"
+    resumen: >-
+      Corrigió el nombre de pila de [[Ricardo_Da_Bonis_Gonzalez|Ricardo Da Bonis González]] (hijo de
+      [[Estela_Gonzalez_de_Benito]] y [[Davide_Da_Bonis]]), que figuraba inicialmente como «Roberto».
+    personas_nuevas: 0
+    datos_corregidos: 1
+    documentos_aportados: 0
+    fotos_aportadas: 0
+    referencias:
+      - "[[Ricardo_Da_Bonis_Gonzalez]]"
+      - "[[Estela_Gonzalez_de_Benito]]"
+
   - id: ap-2027-01-01-ana-maria-rioseco-barcelona
     fecha: "2027-01-01"
     colaborador_id: "Ana_Maria_Montoya_Sanchez"

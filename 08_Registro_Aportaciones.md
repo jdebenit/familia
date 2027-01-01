@@ -19,7 +19,7 @@ tags:
 | 🥇 | **[[Ines_de_Benito\|Inés de Benito]]** | Prima hermana (rama paterna) | 1 | 24 | 3 | 1 / 0 | **90** |
 | 🥈 | **[[Nikos_Rodriguez_de_Benito\|Nikos Rodríguez de Benito]]** | Sobrino del titular | 1 | 8 | 3 | 0 / 0 | **35** |
 | 🥉 | **[[Ana_Maria_Montoya_Sanchez\|Ana María Montoya Sánchez]]** | Madre del titular (rama materna) | 2 | 1 | 5 | 0 / 0 | **23** |
-| 4.º | **[[Ana_de_Benito_Montoya\|Ana María de Benito Montoya]]** | Hermana del titular | 1 | 1 | 0 | 0 / 0 | **8** |
+| 4.º | **[[Ana_de_Benito_Montoya\|Ana María de Benito Montoya]]** | Hermana del titular | 2 | 1 | 1 | 0 / 0 | **15** |
 
 ### Actividad del titular e investigador principal
 
@@ -38,6 +38,7 @@ tags:
 
 | Fecha | Colaborador | Tipo | Rama | Estado | Impacto | Resumen |
 | :--- | :--- | :--- | :--- | :---: | :--- | :--- |
+| 2027-01-01 | [[Ana_de_Benito_Montoya\|Ana María de Benito Montoya]] | Corrección | `paterna-colateral` | Incorporada | +1 corr. · **7 pts** | **Corrección de nombre: Ricardo Da Bonis González (antes «Roberto»):** Corrigió el nombre de pila de [[Ricardo_Da_Bonis_Gonzalez\|Ricardo Da Bonis González]] (hijo de [[Estela_Gonzalez_de_Benito]] y [[Davide_Da_Bonis]]), que figuraba inicialmente como «Roberto». |
 | 2027-01-01 | [[Ana_Maria_Montoya_Sanchez\|Ana María Montoya Sánchez]] | Corrección | `materna` | Incorporada | +1 pers. · +3 corr. · **14 pts** | **Segundo apellido de Benito Sánchez, tío abuelo Alfredo y etapa en Barcelona:** Confirmó el segundo apellido de [[Benito_Sanchez\|Benito Sánchez Sánchez]], corrigió «Alfonso» por [[Alfredo_Gonzalez\|Alfredo González]], identificó a su hijo [[Alfredo_Gonzalez_Tio_de_Marciana\|Alfredo González (tío de Marciana)]] y detalló la estancia familiar en [[Sant_Feliu_de_Llobregat_Barcelona\|Sant Feliu de Llobregat (Barcelona)]] hacia `1957`. |
 | 2027-01-01 | [[Nikos_Rodriguez_de_Benito\|Nikos Rodríguez de Benito]] | Nuevas personas | `colateral-politica` | Incorporada | +8 pers. · +3 corr. · **35 pts** | **Reconstrucción completa de la rama paterna Rodríguez Rivas:** Corrigió el nombre completo de su abuelo paterno [[Mariano_Antolin_Rodriguez_Martin\|Mariano Antolín Rodríguez Martín]] (antes «Antonio Rodríguez») junto con su cumpleaños (`27 de junio`), confirmó el segundo apellido de [[Cecilia_Rivas_Vidal\|Cecilia Rivas Vidal]] y aportó a sus tías [[Marta_Rodriguez_Rivas\|Marta]] y [[Marina_Rodriguez_Rivas\|Marina]], sus parejas ([[Antonio_Garcia]] y [[Javier_Andres]]) y sus cuatro primos hermanos ([[Mario_Fermin_Garcia_Rodriguez]], [[Francisco_Javier_Andres_Rodriguez]], [[Alejandra_Andres_Rodriguez]] y [[Manuel_Andres_Rodriguez]]). |
 | 2027-01-01 | [[Jorge_Francisco_de_Benito_Montoya\|Jorge Francisco de Benito Montoya]] | Documento | `materna` | Verificada | +42 pers. · +12 corr. · 24 doc. · **277 pts** | **Investigación documental en BOE, Gaceta, censos y El Norte de Castilla:** Localizó, descargó y vinculó más de 50 facsímiles oficiales (BOE, Gaceta de Madrid, censos de Tariego y Baños de Cerrato, BOP de Valladolid y esquelas de *El Norte de Castilla* `1929–2008`), documentando a [[Julio_Montoya_Fernandez]], [[Francisca_de_Andres_Herranz]], [[Jenaro_de_Andres]], [[Micaela_Herranz]], la rama Aguilar Montoya y las fratrías de [[Leopoldo_Benito_Sanchez]], [[Maximino_Gutierrez_Gutierrez]] y [[Sabas_Rodriguez_Jares]]. |
