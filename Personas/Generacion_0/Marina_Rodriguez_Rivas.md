@@ -19,7 +19,7 @@ lugar_defuncion_id: ""
 relaciones:
   padres:
     - Mariano_Antolin_Rodriguez_Martin
-    - Cecilia_Rivas
+    - Cecilia_Rivas_Vidal
   conyuges:
     - Javier_Andres
   hijos:
@@ -43,7 +43,7 @@ tags:
 > **Vínculo en el árbol:** hermana de [[Luis_Francisco_Rodriguez_Rivas|Luis Francisco Rodríguez Rivas («Tito»)]] (cuñado de Jorge) y tía paterna de [[Nikos_Rodriguez_de_Benito|Nikos]]
 
 ## Datos vitales y biográficos
-- **Nombre:** Marina Rodríguez Rivas *(apellidos deducidos por filiación de [[Mariano_Antolin_Rodriguez_Martin]] y [[Cecilia_Rivas]])*.
+- **Nombre:** Marina Rodríguez Rivas *(apellidos deducidos por filiación de [[Mariano_Antolin_Rodriguez_Martin]] y [[Cecilia_Rivas_Vidal|Cecilia Rivas Vidal]])*.
 - **Pareja:** [[Javier_Andres|Javier Andrés]].
 - **Residencia actual:** [[Valladolid_Capital|Valladolid]].
 

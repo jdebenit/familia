@@ -1,11 +1,11 @@
 ---
 tipo: persona
 nombre: "Cecilia"
-apellidos: "Rivas"
+apellidos: "Rivas Vidal"
 sexo: F
 generacion: 1
 rama: colateral-politica
-fiabilidad_datos: 95
+fiabilidad_datos: 100
 fiabilidad_vinculo: 100
 estado_evidencia: confirmado
 vivo: true
@@ -34,13 +34,13 @@ tags:
   - sevilla
 ---
 
-# Cecilia Rivas
+# Cecilia Rivas Vidal
 
 > **Base de datos:** testimonio familiar directo ([[Jorge_Francisco_de_Benito_Montoya|J. F. de Benito Montoya]], `31/12/2026`, y [[Nikos_Rodriguez_de_Benito|Nikos Rodríguez de Benito]], `01/01/2027`)
 > **Vínculo en el árbol:** madre de [[Luis_Francisco_Rodriguez_Rivas|Luis Francisco Rodríguez Rivas («Tito»)]] (cuñado de Jorge), [[Marta_Rodriguez_Rivas|Marta]] y [[Marina_Rodriguez_Rivas|Marina Rodríguez Rivas]]; abuela paterna de [[Nikos_Rodriguez_de_Benito|Nikos]]
 
 ## Datos vitales y biográficos
-- **Nombre:** Cecilia Rivas *(primer apellido deducido por filiación de su hijo Luis Francisco Rodríguez Rivas; segundo apellido pendiente de confirmar)*.
+- **Nombre completo:** Cecilia Rivas Vidal *(segundo apellido confirmado por testimonio familiar directo de [[Nikos_Rodriguez_de_Benito|Nikos Rodríguez de Benito]], `01/01/2027`, transmitido por [[Jorge_Francisco_de_Benito_Montoya|J. F. de Benito Montoya]])*.
 - **Nacimiento:** [[Sevilla_Capital|Sevilla]] *(fecha pendiente de confirmar)*.
 - **Residencia actual:** [[Valladolid_Capital|Valladolid]] *(junto con [[Mariano_Antolin_Rodriguez_Martin|Mariano Antolín Rodríguez Martín]])*.
 
@@ -54,4 +54,4 @@ tags:
 - Testimonio familiar directo de [[Nikos_Rodriguez_de_Benito|Nikos Rodríguez de Benito]] (`01/01/2027`, transmitido por [[Jorge_Francisco_de_Benito_Montoya|J. F. de Benito Montoya]]).
 
 ## Discrepancias y pendientes
-- [ ] Confirmar apellidos completos y fecha de nacimiento.
+- [ ] Confirmar fecha de nacimiento.

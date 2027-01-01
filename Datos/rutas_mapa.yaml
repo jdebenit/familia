@@ -101,7 +101,7 @@ rutas:
     fromId: Sevilla_Capital
     toId: Valladolid_Capital
     branch: politica
-    label: "Cecilia Rivas (Sevilla → Valladolid)"
+    label: "Cecilia Rivas Vidal (Sevilla → Valladolid)"
   - id: pol-campaspero-vall
     fromId: Campaspero_Valladolid
     toId: Valladolid_Capital

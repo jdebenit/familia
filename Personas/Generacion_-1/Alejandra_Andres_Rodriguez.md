@@ -43,7 +43,7 @@ tags:
 - **Residencia actual:** [[Valladolid_Capital|Valladolid]].
 
 ## Relaciones familiares
-- **Abuelos maternos:** [[Mariano_Antolin_Rodriguez_Martin|Mariano Antolín Rodríguez Martín]] y [[Cecilia_Rivas]]
+- **Abuelos maternos:** [[Mariano_Antolin_Rodriguez_Martin|Mariano Antolín Rodríguez Martín]] y [[Cecilia_Rivas_Vidal|Cecilia Rivas Vidal]]
 - **Tíos maternos:** [[Luis_Francisco_Rodriguez_Rivas|Luis Francisco Rodríguez Rivas («Tito»)]] y [[Marta_Rodriguez_Rivas|Marta Rodríguez Rivas]]
 - **Primos hermanos maternos:** [[Nikos_Rodriguez_de_Benito|Nikos Rodríguez de Benito]] y [[Mario_Fermin_Garcia_Rodriguez|Mario Fermín García Rodríguez]]
 

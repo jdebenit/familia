@@ -19,7 +19,7 @@ lugar_defuncion_id: ""
 relaciones:
   padres: []
   conyuges:
-    - Cecilia_Rivas
+    - Cecilia_Rivas_Vidal
   hijos:
     - Luis_Francisco_Rodriguez_Rivas
     - Marta_Rodriguez_Rivas
@@ -42,7 +42,7 @@ tags:
 - **Nombre completo:** Mariano Antolín Rodríguez Martín *(corregido desde «Antonio Rodríguez» por testimonio familiar directo de [[Nikos_Rodriguez_de_Benito|Nikos Rodríguez de Benito]], `01/01/2027`)*.
 - **Apodo / nombre familiar:** **«Antonio»**.
 - **Nacimiento:** **27 de junio** *(día y mes confirmados por testimonio familiar directo de [[Nikos_Rodriguez_de_Benito|Nikos Rodríguez de Benito]], `01/01/2027`; año y lugar pendientes de confirmar)*.
-- **Residencia actual:** [[Valladolid_Capital|Valladolid]] *(junto con [[Cecilia_Rivas]])*.
+- **Residencia actual:** [[Valladolid_Capital|Valladolid]] *(junto con [[Cecilia_Rivas_Vidal|Cecilia Rivas Vidal]])*.
 
 ## Relaciones familiares
 - **Nuera:** [[Ana_de_Benito_Montoya|Ana María de Benito Montoya]]

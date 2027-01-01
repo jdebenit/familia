@@ -43,7 +43,7 @@ tags:
 - **Tío materno:** [[Jorge_Francisco_de_Benito_Montoya]]
 - **Tías paternas:** [[Marta_Rodriguez_Rivas|Marta]] (pareja [[Antonio_Garcia|Antonio García]]) y [[Marina_Rodriguez_Rivas|Marina Rodríguez Rivas]] (pareja [[Javier_Andres|Javier Andrés]])
 - **Abuelos maternos:** [[Julio_Francisco_de_Benito_Gutierrez]] y [[Ana_Maria_Montoya_Sanchez]]
-- **Abuelos paternos:** [[Mariano_Antolin_Rodriguez_Martin|Mariano Antolín Rodríguez Martín]] y [[Cecilia_Rivas]]
+- **Abuelos paternos:** [[Mariano_Antolin_Rodriguez_Martin|Mariano Antolín Rodríguez Martín]] y [[Cecilia_Rivas_Vidal|Cecilia Rivas Vidal]]
 - **Primos hermanos paternos:** [[Mario_Fermin_Garcia_Rodriguez|Mario Fermín García Rodríguez]], [[Francisco_Javier_Andres_Rodriguez|Francisco Javier]], [[Alejandra_Andres_Rodriguez|Alejandra]] y [[Manuel_Andres_Rodriguez|Manuel Andrés Rodríguez]]
 
 ## Fuentes y evidencias

@@ -19,7 +19,7 @@ lugar_defuncion_id: ""
 relaciones:
   padres:
     - Mariano_Antolin_Rodriguez_Martin
-    - Cecilia_Rivas
+    - Cecilia_Rivas_Vidal
   conyuges:
     - Ana_de_Benito_Montoya
   hijos:

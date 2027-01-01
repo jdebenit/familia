@@ -43,7 +43,7 @@ tags:
 - **Residencia actual:** [[Valladolid_Capital|Valladolid]] *(junto con [[Marina_Rodriguez_Rivas]] y sus tres hijos)*.
 
 ## Relaciones familiares
-- **Suegros (familia política):** [[Mariano_Antolin_Rodriguez_Martin|Mariano Antolín Rodríguez Martín]] y [[Cecilia_Rivas]]
+- **Suegros (familia política):** [[Mariano_Antolin_Rodriguez_Martin|Mariano Antolín Rodríguez Martín]] y [[Cecilia_Rivas_Vidal|Cecilia Rivas Vidal]]
 - **Cuñados:** [[Luis_Francisco_Rodriguez_Rivas|Luis Francisco Rodríguez Rivas («Tito»)]] y [[Marta_Rodriguez_Rivas|Marta Rodríguez Rivas]]
 
 ## Fuentes y evidencias

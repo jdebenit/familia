@@ -12,7 +12,7 @@ personas:
   - Ana_de_Benito_Montoya
   - Luis_Francisco_Rodriguez_Rivas
   - Mariano_Antolin_Rodriguez_Martin
-  - Cecilia_Rivas
+  - Cecilia_Rivas_Vidal
   - Marta_Rodriguez_Rivas
   - Antonio_Garcia
   - Mario_Fermin_Garcia_Rodriguez
