@@ -60,7 +60,7 @@
 
 ### Rama materna (`85%–90%` — testimonio familiar)
 5. **Julio Montoya Fernández** *(padre de Francisco — `85%`)* — censo de Tariego de Cerrato `1912–1915` (ca. `1886/87`, jornalero); falleció joven; consta con ambos apellidos en la sepultura El Carmen `054 A / 148` (indicio fuerte, pendiente partida literal).
-6. **Francisca de Andrés Herranz** *(madre de Francisco — `95%`)* — consta con ambos apellidos en la sepultura El Carmen `054 A / 148` (reg. `1965`); familia originaria de **Carbonero el Mayor (Segovia)** con **negocio de embutidos**; enviudó joven y regentaba la pensión **«Viuda de Andrés»** en la **calle Teresa Gil (Valladolid)** (pendiente partida literal).
+6. **Francisca de Andrés Herranz** *(madre de Francisco — `95%`)* — consta con ambos apellidos en la sepultura El Carmen `054 A / 148` (reg. `1965`); familia originaria de **Carbonero el Mayor (Segovia)** con **negocio de embutidos**; enviudó joven y regentaba la **Pensión «Viuda de Montoya»** en la **calle Teresa Gil (Valladolid)** (pendiente partida literal).
 7. **Benito Sánchez** *(padre de Marciana Sánchez González)* (`95%`).
 8. **Marciana González** *(madre de Marciana Sánchez González; enterrada en Medina de Rioseco)* (`95%`).
 
@@ -75,7 +75,7 @@
 - **Severiano de Prada Aparicio** *(Villalpando, Zamora; agricultor)* & **Juliana Gallego Miranda** *(Cerecinos de Campos, Zamora)* → padres de Pilar.
 
 ### Rama materna
-- **Alfonso González** & **Patricia** (`90%`) → padres de Marciana González. *Relato familiar:* Alfonso González traía de estraperlo mantones de Manila desde Portugal.
+- **Alfredo González** & **Patricia** (`95%`) → padres de Marciana González y de Alfredo González (tío materno de Marciana Sánchez). *Relato familiar:* Alfredo González traía de estraperlo mantones de Manila desde Portugal.
 - **Nicolás Montoya Gutiérrez** *(baut. `13/09/1845`, Tariego; censos `1899–1922`; consta en sepultura `054 A / 148` — `70%` hipótesis fuerte, falta bautismo de Julio)* & **Agustina Fernández Concejo** *(matr. `03/07/1875`, Tariego — `70%`)* → probables padres de Julio Montoya Fernández.
 
 ---
@@ -96,4 +96,4 @@
 - **Sepultura `054 A / 148` (El Carmen, Valladolid) — `100%` CONFIRMADA:** panteón familiar directo de **Margarita (`2010`)** y **Josefa (`2020`)** junto a **Julio (`1965`)**, **Francisca (`1965`)**, **Nicolás (`1965`)**, **Jacinta (`1965`)** y **Julia (`1966`)**.
 - **Origen de Julio Montoya (Tariego de Cerrato) — `85%`:** confirmado que **Julio Montoya NO era de Carbonero el Mayor** (ese origen corresponde a la rama **de Andrés Herranz** de Francisca, `80%`). Al confirmarse al `100%` la sepultura donde figura **Nicolás** junto a Julio y Francisca, la identificación con **Julio Montoya Fernández** (censo de Tariego de Cerrato 1914) sube al **`85%`** y sus padres probables (*Nicolás Montoya Gutiérrez* y *Agustina Fernández Concejo*) suben al **`60%`** (pendiente solo de partida literal de nacimiento/defunción de Francisco y bautismo de Julio en Tariego para llegar al `100%`).
 - **Familia hotelera *de Andrés* (Carbonero el Mayor → C/ Teresa Gil 23 histórico = 13 actual) — `40%` posible parentesco colateral:** documentada la familia de *Ángel de Andrés Pascual* (padre probable de *Fernando* y *Vicente de Andrés Bueno*, Hotel de Francia / Conde Ansúrez) y *Antonino de Andrés Migueláñez* (cuya viuda *Martina Garzón* regentó la fonda «Viuda de Antonino de Andrés» en Recoletos 23 — **NO es Francisca**). Contactar con el genealogista **Eduardo Gay Guerrero** (`donibla`) y consultar en el Archivo Municipal los padrones `2492-0` (1935), `2559-0` (1940), `2607-0` (1945), `2660-0` (1950) y el expediente `629-5` (`Teresa Gil 33`).
-- **Partida de Marciana Sánchez González (`23/06/1932`, Medina de Rioseco / f. `2025`):** pendiente para obtener los apellidos completos de **Benito Sánchez**, **Marciana González**, **Alfonso González**, **Patricia** y la **tía Obdulia** (Medina de Rioseco).
+- **Partida de Marciana Sánchez González (`23/06/1932`, Medina de Rioseco / f. `2025`):** pendiente para corroborar documentalmente a **Benito Sánchez Sánchez** y obtener los apellidos completos de **Marciana González**, **Alfredo González**, **Patricia** y la **tía Obdulia** (Medina de Rioseco).

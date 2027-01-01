@@ -69,10 +69,10 @@ Las cuatro constan con sus dos apellidos junto a Julio y Francisca en la sepultu
 - **Tía Obdulia:** vinculada a Medina de Rioseco *(pendiente precisar si era hermana de Benito o de Marciana)*.
 
 ### Tus bisabuelos maternos (padres de tu abuela Marciana González)
-- **Alfonso González** *(la tradición familiar recuerda que traía mantones de Manila de estraperlo desde Portugal)* y **Patricia** *(apellidos pendientes)*.
+- **Alfredo González** *(la tradición familiar recuerda que traía mantones de Manila de estraperlo desde Portugal; tuvo además un hijo homónimo, tío materno de Nanucha)* y **Patricia** *(apellidos pendientes)*.
 
 ---
 
 ## 5. Últimos detalles que estamos comprobando
 1. **Lugar exacto de nacimiento del abuelo Paco (`07/09/1923`)** y **padres de Francisca de Andrés Herranz** en Carbonero el Mayor (y comprobar si había parentesco con la familia hotelera *de Andrés* de Carbonero que llevó el antiguo Hotel de Francia en la calle Teresa Gil).
-2. **Partida de nacimiento de la abuela Nanucha (`23/06/1932`)** y datos del cementerio de Medina de Rioseco para conocer los segundos apellidos de **Benito Sánchez**, **Marciana González**, **Alfonso González** y **Patricia**.
+2. **Partida de nacimiento de la abuela Nanucha (`23/06/1932`)** y datos del cementerio de Medina de Rioseco para corroborar a **Benito Sánchez Sánchez** y conocer los segundos apellidos de **Marciana González**, **Alfredo González** y **Patricia**.

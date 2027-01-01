@@ -45,7 +45,7 @@ tags:
 - **Fecha de defunción:** Pendiente de documentar.
 
 ## Relaciones familiares
-- **Abuelos maternos:** [[Alfonso_Gonzalez]] y [[Patricia_Madre_de_Marciana|Patricia]] (`85%`).
+- **Abuelos maternos:** [[Alfredo_Gonzalez]] y [[Patricia_Madre_de_Marciana|Patricia]] (`95%`).
 - **Hermanas:** [[Marciana_Sanchez_Gonzalez]] («Nanucha», `23/06/1932` – `2025`) (`85%`) y [[Pilar_Sanchez_Gonzalez]] (`85%`).
 
 ## Fuentes y evidencias

@@ -60,7 +60,7 @@ Estimados señores:
 Me dirijo a ustedes en el marco de una investigación genealógica familiar para solicitar información o reproducción de las hojas del Padrón Municipal de Habitantes (y, en su caso, registro de licencia/matrícula industrial) correspondientes a mi bisabuela materna y sus hijos en Valladolid:
 
 - Titular / cabeza de familia: Francisca de Andrés Herranz (viuda de Julio Montoya).
-- Domicilio conocido: Calle Teresa Gil, Valladolid (regentaba una pensión conocida como «Viuda de Andrés»; la familia recuerda el entorno de la actual Residencia Reyes Católicos, Teresa Gil 13 actual = 23 histórico).
+- Domicilio conocido: Calle Teresa Gil, Valladolid (regentaba la Pensión «Viuda de Montoya» tras enviudar; antes tuvo otro nombre comercial aún desconocido; la familia recuerda el entorno de la actual Residencia Reyes Católicos, Teresa Gil 13 actual = 23 histórico).
 - Signaturas de interés localizadas en catálogo municipal:
   · Padrones de habitantes: 1931 (2415 - 0), 1935 (2492 - 0), 1940 (2559 - 0), 1945 (2607 - 0) y 1950 (2660 - 0), especialmente números históricos 23, 25 y 33 de la calle Teresa Gil.
   · Expediente 629 - 5 (antigua 817, 1948–1949): pensión en Teresa Gil 33, 2.º piso (traspaso a Balbino Villanueva Palacios — interesa conocer el titular anterior).

@@ -1,7 +1,7 @@
 ---
 tipo: cronologia
 titulo: Cronología Consolidada Familiar
-ultima_actualizacion: 2026-12-31
+ultima_actualizacion: 2027-01-01
 tags:
   - cronologia
   - linea-temporal
@@ -35,20 +35,24 @@ Todas las fechas incluyen la **certeza de la fuente** y el **porcentaje de fiabi
 | **17/10/1923** | Documentación tributaria de Viana del Bollo (*Gaceta de Madrid*, p. 170; no prueba supervivencia) | [[Sabas_Rodriguez_Jares]] | Viana do Bolo (Orense) | [[Gaceta_y_DOMG_Sabas_Rodriguez_Jares_1899_1923]] | 95% (ref.) / 95% |
 | **07/09/1923** | Nacimiento | [[Francisco_Montoya_de_Andres]] | Desconocido (¿[[Carbonero_el_Mayor_Segovia]]?) | Testimonio familiar + [[Esquela_Francisco_Montoya_2008]] | 100% / 100% |
 | **21/09/1925** | Nacimiento (C/ Zapico) | [[Maria_Teresa_Gutierrez_de_Prada]] | [[Valladolid_Capital]] | [[Arbol_Manuscrito_Rama_Paterna_Ines]] + [[Esquela_Maria_Teresa_Gutierrez_2013]] | 98% / 100% |
+| **29/04/1932** | Coincidencia exacta en índice de prensa («Julio Montoya Fernández», *El Norte de Castilla*, p. 2; facsímil pendiente de lectura) | [[Julio_Montoya_Fernandez]] | [[Valladolid_Capital]] | [[Hemeroteca_Montoya_y_Pension_Viuda_de_Montoya_1922_1968]] | 95% (índice) / 65% |
 | **23/06/1932** | Nacimiento | [[Marciana_Sanchez_Gonzalez]] | [[Medina_de_Rioseco_Valladolid]] | Testimonio familiar (`29/12/2026` y `31/12/2026`; pendiente partida literal) | 95% / 100% |
 | **06/06/1936** | Capitán de Infantería, vinculado administrativamente a Valladolid | [[Leopoldo_Benito_Sanchez]] | [[Valladolid_Capital]] | [[BOE_y_Gaceta_Leopoldo_Benito_e_Isidra_1915_1943]] | 100% / 98% |
 | **19/07/1937** | Fecha de efectos administrativos del ascenso póstumo a Comandante (orden `12/03/1938`) | [[Leopoldo_Benito_Sanchez]] | — | [[BOE_y_Gaceta_Leopoldo_Benito_e_Isidra_1915_1943]] | 100% / 98% |
 | **14/03/1938** | Mención a Maximino Gutiérrez Gutiérrez en prensa oficial *(por verificar)* | [[Maximino_Gutierrez_Gutierrez]] | [[Valladolid_Capital]] | [[Prensa_Historica_Maximino_Gutierrez_1938]] | 100% / 60% |
 | **16/03/1938** | Publicación en BOE del ascenso póstumo a Comandante | [[Leopoldo_Benito_Sanchez]] | — | [[BOE_y_Gaceta_Leopoldo_Benito_e_Isidra_1915_1943]] | 100% / 98% |
 | **27/02/1941** | BOE identifica a Isidra Rodríguez García como viuda (Reg. San Quintín n.º 25) | [[Isidra_Rodriguez_Garcia]], [[Leopoldo_Benito_Sanchez]] | — | [[BOE_y_Gaceta_Leopoldo_Benito_e_Isidra_1915_1943]] | 100% / 98% |
+| **17/03/1943** | Coincidencia en índice de prensa («Viuda de Montoya», *El Norte de Castilla*, p. 8; facsímil pendiente de lectura) | [[Francisca_de_Andres_Herranz]] | [[Valladolid_Capital]] | [[Hemeroteca_Montoya_y_Pension_Viuda_de_Montoya_1922_1968]] | 95% (índice) / 60% |
 | **14/07/1943** | BOE: documentación oficial de pensiones de guerra | [[Isidra_Rodriguez_Garcia]] | — | [[BOE_y_Gaceta_Leopoldo_Benito_e_Isidra_1915_1943]] | 100% / 98% |
 | **02/09/1951** | Nacimiento (la mayor de los De Benito Gutiérrez) | [[Justina_de_Benito_Gutierrez]] | — | Testimonio familiar directo e información de perfil personal (`30/12/2026`) | 90% (año) / 100% |
 | **31/10/1952** | Nacimiento | [[Julio_Francisco_de_Benito_Gutierrez]] | [[Valladolid_Capital]] ([[Pista_Casa_Mantilla_Valladolid\|Casa Mantilla]]) | Testimonio familiar directo e información de perfil personal (`30/12/2026`) | 90% (año) / 100% |
 | **26/07/1955** | Nacimiento | [[Ana_Maria_Montoya_Sanchez]] | [[Valladolid_Capital]] | Testimonio familiar directo e información de perfil personal (`30/12/2026`) | 90% (año) / 100% |
 | **31/12/1955** | Empadronados como matrimonio en Casas / G. RENFE, 4 | [[Francisco_Montoya_de_Andres]], [[Marciana_Sanchez_Gonzalez]] | [[Banos_y_Venta_de_Banos_Palencia]] | [[Censo_Banos_de_Cerrato_1955]] | 95% / 95% |
 | **29/12 (año pend.)** | Nacimiento (la mayor de las Montoya Sánchez) | [[Belen_Montoya_Sanchez]] | — | Testimonio directo | 100% (día) / 100% |
+| **22/12/1959** | Posible mención en prensa hostelera (*Libertad*, p. 2, Sindicato Provincial de Hostelería; OCR defectuoso, facsímil pendiente) | [[Francisca_de_Andres_Herranz]] | [[Valladolid_Capital]] | [[Hemeroteca_Montoya_y_Pension_Viuda_de_Montoya_1922_1968]] | 75% (OCR) / 65% |
 | **01/08/1960** | Nacimiento (C/ Marina Escobar, 2) | [[Isidro_de_Benito_Gutierrez]] | [[Valladolid_Capital]] | [[Arbol_Manuscrito_Rama_Paterna_Ines]] | 98% / 100% |
-| **1965–2020** | Registros de movimientos/asientos en sepultura `054 A / 148` | Nicolás, Julio, Francisca, Jacinta, Julia, Margarita, Josefa | [[Valladolid_Capital]] (El Carmen) | [[Pista_Sepultura_El_Carmen_054A_148]] | 95% (registro) / 70–100% |
+| **1965–2020** | Registros de movimientos/asientos y traslado de restos (1965, testimonio familiar) en sepultura `054 A / 148` | Nicolás, Julio, Francisca, Jacinta, Julia, Margarita, Josefa | [[Valladolid_Capital]] (El Carmen) | [[Pista_Sepultura_El_Carmen_054A_148]] | 95% (registro) / 70–100% |
+| **15/04/1966** | Coincidencia doble en índice de prensa («Francisca de Andrés» y «Viuda de Montoya», *El Norte de Castilla*, p. 4; sin leer) | [[Francisca_de_Andres_Herranz]] | [[Valladolid_Capital]] | [[Hemeroteca_Montoya_y_Pension_Viuda_de_Montoya_1922_1968]] | 95% (índice) / 70% |
 | **1977** | Matrimonio | [[Maria_Teresa_de_Benito_Gutierrez]], [[Jose_Luis_Gonzalez]] | — | Información familiar (perfil personal, `30/12/2026`) | 90% / 100% |
 | **1977–1978** | Vicepresidente segundo de la Comisión Nacional de ATS y vocal suplente en tribunal del M.º de Asuntos Exteriores (orden `28/12/1977`, BOE `30/01/1978`) | [[Julio_Francisco_de_Benito_Gutierrez]] | Madrid / [[Valladolid_Capital]] | [[Trayectoria_Profesional_Julio_Francisco_de_Benito_1977_2016]] | 100% / 98% |
 | **02/02/1978** | Nacimiento | [[Estela_Gonzalez_de_Benito]] | [[Valladolid_Capital]] | Testimonio directo ([[Jorge_Francisco_de_Benito_Montoya\|J. F. de Benito Montoya]], `31/12/2026`) | 100% / 100% |

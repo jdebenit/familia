@@ -28,7 +28,7 @@ relaciones:
   hermanos:
     - Belen_Montoya_Sanchez
     - Maria_del_Carmen_Montoya_Sanchez
-ultima_actualizacion: 2026-12-30
+ultima_actualizacion: 2027-01-01
 tags:
   - persona
   - generacion-1
@@ -48,6 +48,7 @@ tags:
 - **Nombre completo:** Ana María Montoya Sánchez
 - **Nacimiento:** **26 de julio de 1955** *(día y mes confirmados — `100%`; año `1955` según información familiar (perfil biográfico personal, aportado por [[Jorge_Francisco_de_Benito_Montoya|J. F. de Benito Montoya]] el `30/12/2026`) — `90%`)*
 - **Origen:** [[Valladolid_Capital|Valladolid]] *(testimonio familiar — 90%)*
+- **Etapa juvenil en Barcelona (testimonio familiar, `01/01/2027`):** Durante su adolescencia vivió una etapa en [[Sant_Feliu_de_Llobregat_Barcelona|Barcelona]] al trasladarse allí sus padres [[Francisco_Montoya_de_Andres]] y [[Marciana_Sanchez_Gonzalez]] por trabajo; durante esa estancia **trabajó en Galerías Preciados**, antes de regresar la familia a Valladolid *(años exactos, dirección y sucursal pendientes)*.
 - **Profesión / trayectoria documentada ([[Trayectoria_Profesional_Ana_Maria_Montoya_SACYL_2020]]):**
   - **Enfermera** en el **Hospital Clínico Universitario de Valladolid** (SACYL).
   - **2020 (`22/09/2020` y `17/11/2020`):** Evaluación favorable de méritos y reconocimiento del **Grado IV de carrera profesional** en SACYL (convocatoria de `2011`).
@@ -61,6 +62,7 @@ tags:
 
 ## Aportaciones clave a la investigación
 - **29/12/2026:** Aporta el testimonio oral clave de que **la familia de su padre, Francisco Montoya de Andrés, era de [[Carbonero_el_Mayor_Segovia|Carbonero el Mayor (Segovia)]]** (ver [[Pista_Carbonero_el_Mayor]]).
+- **01/01/2027:** Corrige el nombre del abuelo materno de Marciana a **[[Alfredo_Gonzalez|Alfredo González]]** (no Alfonso), señala un tío materno homónimo (**[[Alfredo_Gonzalez_Tio_de_Marciana|Alfredo González]]**) y confirma que el segundo apellido de **[[Benito_Sanchez|Benito Sánchez Sánchez]]** también era Sánchez.
 
 ## Fuentes y evidencias
 - [[Trayectoria_Profesional_Ana_Maria_Montoya_SACYL_2020]] *(SACYL 2020 y Manual de Procedimientos de Enfermería)*.

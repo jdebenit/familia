@@ -2,7 +2,7 @@
 tipo: indice
 titulo: Árbol Genealógico e Investigación Familiar De Benito Montoya
 titular: Jorge Francisco de Benito Montoya
-ultima_actualizacion: 2026-12-31
+ultima_actualizacion: 2027-01-01
 tags:
   - genealogia
   - indice
@@ -15,7 +15,7 @@ tags:
 # Árbol Genealógico e Investigación Familiar De Benito Montoya
 
 **Titular de la investigación:** [[Jorge_Francisco_de_Benito_Montoya|Jorge Francisco de Benito Montoya]]  
-**Última actualización:** 31 de diciembre de 2026 · **Total de notas atómicas:** 149  
+**Última actualización:** 1 de enero de 2027 · **Total de notas atómicas:** 152  
 **Ámbito:** Familias De Benito, Gutiérrez de Prada, Montoya de Andrés, Sánchez González, rama política Egarmin (Rusia) y líneas ascendientes asociadas.
 
 > [!CAUTION] Privacidad
@@ -103,8 +103,8 @@ flowchart TB
         NM -.->|70% enlace| JM
         AF -.->|70% enlace| JM
 
-        ALF_PAT["Alfonso González & Patricia<br/>(Estraperlo mantones de Manila de Portugal) · 90%"]
-        B_BEN["Benito Sánchez<br/>(Bisabuelo materno) · 95%"]
+        ALF_PAT["Alfredo González & Patricia<br/>(Estraperlo mantones de Manila de Portugal) · 95%"]
+        B_BEN["Benito Sánchez Sánchez<br/>(Bisabuelo materno) · 95%"]
         B_MARC["Marciana González<br/>(Bisabuela materna) · 95%"]
         ALF_PAT --> B_MARC
 
@@ -221,9 +221,9 @@ GENERACIÓN 3 (Bisabuelos)
 ├── Paterno-Paterna: Isidra Rodríguez García (Villanueva del Fresno, Badajoz; Rpte. Singer en Béjar) [92%]
 ├── Paterno-Materno: Maximino Gutiérrez Gutiérrez (Arroba de los Montes, Ciudad Real; 1º clarinete, músico militar/civil) [92%]
 ├── Paterno-Materna: Pilar de Prada Gallego (Valladolid; ama de casa) [92%]
-├── Materna (por Paco): Francisca de Andrés Herranz — familia con negocio de embutidos en Carbonero el Mayor; Pensión Viuda de Andrés (C/ Teresa Gil) [100%]
+├── Materna (por Paco): Francisca de Andrés Herranz — familia con negocio de embutidos en Carbonero el Mayor; Pensión Viuda de Montoya (C/ Teresa Gil) [100%]
 ├── Materno (por Paco): Julio Montoya (? Fernández, ca. 1886/87, Tariego) [85% nombre / 65% Tariego]
-├── Materno (por Marciana): Benito Sánchez — esposo de Marciana González [95%]
+├── Materno (por Marciana): Benito Sánchez Sánchez — esposo de Marciana González [95%]
 └── Materna (por Marciana): Marciana González — madre de Marciana Sánchez González [95%]
 
 GENERACIÓN 4 (Tatarabuelos)
@@ -233,7 +233,7 @@ GENERACIÓN 4 (Tatarabuelos)
 │   ├── Petronilo Gutiérrez Fernández & Anastasia Gutiérrez Vito (Arroba de los Montes, Ciudad Real)
 │   └── Severiano de Prada Aparicio (Villalpando, Zamora) & Juliana Gallego Miranda (Cerecinos de Campos, Zamora)
 └── Rama Materna:
-    ├── Alfonso González & Patricia — padres de Marciana González; Alfonso traía de estraperlo mantones de Manila de Portugal [90%]
+    ├── Alfredo González & Patricia — padres de Marciana González y de Alfredo González (tío materno de Marciana Sánchez); Alfredo padre traía de estraperlo mantones de Manila de Portugal [95%]
     ├── ? Nicolás Montoya Gutiérrez (baut. 13/09/1845, Tariego; censos 1899–1922) [36% compuesta]
     └── ? Agustina Fernández Concejo (matr. 03/07/1875, Tariego; padres: Mariano y María) [36% compuesta]
 
@@ -262,7 +262,7 @@ GENERACIÓN 5 (Trastatarabuelos)
 | G-1 | Política | [[Eva_Egarmina]] | n. 30/01/2024 · Hija de Vladimir y [[Anna_Vadimovna_Tsvirenko]] | **100%** | **100%** | Confirmado (sobrina política) |
 | G-1 | Materna | [[Miguel_Blanco_Pagola]] | n. 13/08/2022 · Hijo de [[Irene_Pagola_Montoya]] y [[Andres_Blanco_Cantero]] | **100%** | **100%** | Confirmado (sobrino segundo) |
 | G-1 | Paterna | [[Cesar_Alonso_Gonzalez\|César]] y [[Celia_Alonso_Gonzalez\|Celia Alonso González]] | Hijos de [[Monica_Gonzalez_de_Benito]] y [[Fernando_Alonso_Asensio]] | **95%** | **100%** | Confirmado (sobrinos segundos) |
-| G-1 | Paterna | [[Giorgio_Da_Bonis_Gonzalez\|Giorgio]], [[Laura_Da_Bonis_Gonzalez\|Laura]] y [[Enrico_Da_Bonis_Gonzalez\|Enrico Da Bonis González]] | Nacidos en Reggio nell'Emilia (Italia) · Laura (n. 09/09/2011) · Hijos de [[Estela_Gonzalez_de_Benito]] y [[Davide_Da_Bonis]] | **95%** / **100%** | **100%** | Confirmado (sobrinos segundos) |
+| G-1 | Paterna | [[Giorgio_Da_Bonis_Gonzalez\|Giorgio]], [[Laura_Da_Bonis_Gonzalez\|Laura]], [[Enrico_Da_Bonis_Gonzalez\|Enrico]] y [[Roberto_Da_Bonis_Gonzalez\|Roberto Da Bonis González]] | Nacidos en Reggio nell'Emilia (Italia) · Laura (n. 09/09/2011) · Hijos de [[Estela_Gonzalez_de_Benito]] y [[Davide_Da_Bonis]] | **95%** / **100%** | **100%** | Confirmado (sobrinos segundos) |
 | G-1 | Materna | [[Coralina_Perello_Santamaria\|Coralina]] y [[Almudena_Perello_Santamaria\|Almudena Perelló Santamaría]] | Coralina (n. 01/09/2019), Almudena (n. 03/04/2022) · Hijas de [[Laura_Santamaria_Montoya]] y [[David_Perello_Duarte]] | **98%** | **100%** | Confirmado (sobrinas segundas) |
 | G0 | Titular | [[Jorge_Francisco_de_Benito_Montoya]] | n. 24/08/1980 · matr. 07/07/2023 | **100%** | **100%** | Confirmado |
 | G0 | Política | [[Anna_Egarmina\|Anna Andreevna Egarmina]] | n. 06/01/1990 · Kyshtym (Rusia) | **100%** | **100%** | Confirmado (esposa) |
@@ -270,7 +270,7 @@ GENERACIÓN 5 (Trastatarabuelos)
 | G0 | Colateral | [[Ana_de_Benito_Montoya\|Ana María de Benito Montoya]] | n. 25/05/1982 · matr. 25/09/2010 · Filología Clásica (UVa) | **100%** | **100%** | Confirmado (c.c. Luis Fco. Rodríguez Rivas) |
 | G0 | Paterna | [[Javier_Gonzalez_de_Benito]] | 03/02/1980 – 09/07/2026 | **100%** | **100%** | Confirmado (primo hermano) |
 | G0 | Paterna | [[Monica_Gonzalez_de_Benito]] | n. 02/02/1982 · c.c. [[Fernando_Alonso_Asensio]] (hijos: César y Celia) | **100%** | **100%** | Confirmado (prima hermana) |
-| G0 | Paterna | [[Estela_Gonzalez_de_Benito]], [[Elisa_Gonzalez_de_Benito]], [[Eva_Gonzalez_de_Benito]] | Nacidas en Valladolid; traslado familiar a Madrid (1988) · Estela (n. 02/02/1978 · Benidorm · hijos: Giorgio, Laura y Enrico Da Bonis González), Eva (n. 28/08/1980 · f. Dublín) | **100%** | **100%** | Confirmado (primas hermanas) |
+| G0 | Paterna | [[Estela_Gonzalez_de_Benito]], [[Elisa_Gonzalez_de_Benito]], [[Eva_Gonzalez_de_Benito]] | Nacidas en Valladolid; traslado familiar a Madrid (1988) · Estela (n. 02/02/1978 · Benidorm · hijos: Giorgio, Laura, Enrico y Roberto Da Bonis González), Eva (n. 28/08/1980 · f. Dublín) | **100%** | **100%** | Confirmado (primas hermanas) |
 | G0 | Paterna | [[Ines_de_Benito\|Inés]] y [[Marta_de_Benito\|Marta de Benito Rodríguez]] | Hijas de Isidro y Mª Concepción Rodríguez Mayor | **100%** | **100%** | Confirmado (primas hermanas · Inés aportó árbol) |
 | G0 | Materna | [[Irene_Pagola_Montoya]] | n. 22/09/1980 · Prof. EOI Tudela · pareja [[Andres_Blanco_Cantero]] (hijo: [[Miguel_Blanco_Pagola]], 2022) | **100%** | **100%** | Confirmado (prima hermana) |
 | G0 | Materna | [[Laura_Santamaria_Montoya]], [[Marina_Santamaria_Montoya]] | Laura (n. 20/11/1990, Tudela · c.c. [[David_Perello_Duarte]] · hijas: [[Coralina_Perello_Santamaria\|Coralina]], 2019 y [[Almudena_Perello_Santamaria\|Almudena]], 2022 · Lardero), Marina (n. 01/01/1992, Tudela · médico · matr. 05/07/2025 con [[Diego_Esposo_de_Marina\|Diego]]) | **98%** / **100%** | **100%** | Confirmado (primas hermanas) |
@@ -295,10 +295,10 @@ GENERACIÓN 5 (Trastatarabuelos)
 | G3 | Paterna | [[Pilar_de_Prada_Gallego]] | Valladolid · Ama de casa | **92%** | **92%** | Documentado (árbol familiar Inés) |
 | G3 | Materna | [[Francisca_de_Andres_Herranz]] | Carbonero el Mayor (embutidos) · Pensión C/ Teresa Gil | **95%** | **95%** | Documentado en sepultura 054 A / 148 (falta partida) |
 | G3 | Materna | [[Julio_Montoya_Fernandez]] | ca. 1886/87 (Tariego · NEVASA 1965) | **95%** | **85%** | Muy probable (sepultura + censos; falta partida) |
-| G3 | Materna | [[Benito_Sanchez\|Benito Sánchez]] | Padre de Marciana Sánchez González | **95%** | **95%** | Confirmado (testimonio familiar) |
+| G3 | Materna | [[Benito_Sanchez\|Benito Sánchez Sánchez]] | Padre de Marciana Sánchez González | **95%** | **95%** | Confirmado (testimonio familiar) |
 | G3 | Materna | [[Marciana_Madre_de_Marciana\|Marciana González]] | Madre de Marciana Sánchez González | **95%** | **95%** | Confirmado (enterrada en Medina de Rioseco) |
 | G4 | Paterna | [[Julian_Benito_Corral]], [[Cristina_Sanchez_Arroyo]], [[Sabas_Rodriguez_Jares]], [[Concepcion_Garcia_Sanchez]], [[Petronilo_Gutierrez_Fernandez]], [[Anastasia_Gutierrez_Vito]], [[Severiano_de_Prada_Aparicio]], [[Juliana_Gallego_Miranda]] | Salamanca, Orense, Ciudad Real, Zamora | **88%–95%** | **88%–95%** | Documentado (árbol Inés + BOE Sabas) |
-| G4 | Materna | [[Alfonso_Gonzalez]], [[Patricia_Madre_de_Marciana\|Patricia]] | Estraperlo mantones de Manila (Portugal) | **90%** | **90%** | Confirmado (testimonio familiar) |
+| G4 | Materna | [[Alfredo_Gonzalez]], [[Patricia_Madre_de_Marciana\|Patricia]] | Estraperlo mantones de Manila (Portugal) · hijos: [[Marciana_Madre_de_Marciana\|Marciana]] y [[Alfredo_Gonzalez_Tio_de_Marciana\|Alfredo González]] | **95%** | **95%** | Confirmado (testimonio familiar) |
 | G4 | Materna | [[Nicolas_Montoya_Gutierrez]] | baut. 13/09/1845 (Tariego · NEVASA 1965) | **98%** | **70%** | Hipótesis fuerte (sepultura no prueba filiación; falta bautismo Julio) |
 | G4 | Materna | [[Agustina_Fernandez_Concejo]] | matr. 03/07/1875 (Tariego) | **95%** | **70%** | Hipótesis fuerte (falta bautismo de Julio en Libro 7) |
 | G5 | Paterna | 12 trastatarabuelos individuales (ver `Personas/Generacion_5/`) | Orense, Salamanca, Ciudad Real, Zamora | **85%** | **85%** | Documentado (árbol familiar Inés) |
@@ -333,7 +333,7 @@ GENERACIÓN 5 (Trastatarabuelos)
 - [[Pista_Origen_Medina_de_Rioseco]] — Nacimiento de Marciana Sánchez González y sus hermanas en Medina de Rioseco (**95%** testimonio familiar; madre enterrada allí; pendiente de partida).
 
 ### Fuentes documentales, colaterales y lugares
-- **Fuentes:** [[BOE_y_Gaceta_Leopoldo_Benito_e_Isidra_1915_1943]], [[Gaceta_y_DOMG_Sabas_Rodriguez_Jares_1899_1923]], [[Prensa_Historica_Maximino_Gutierrez_1938]], [[Trayectoria_Profesional_Julio_Francisco_de_Benito_1977_2016]], [[Trayectoria_Profesional_Ana_Maria_Montoya_SACYL_2020]], [[Gaceta_Casimiro_Montoya_Correos_1920]], [[Archivo_Municipal_Expediente_Margarita_2010]], [[Signaturas_Archivo_Municipal_Valladolid_y_FamilySearch]], [[Arbol_Manuscrito_Rama_Paterna_Ines]], [[Esquela_Francisco_Montoya_2008]], [[Esquela_Maria_Teresa_Gutierrez_2013]], [[Esquela_Concepcion_Rodriguez_Mayor_2022]], [[Archivos_Kyshtym_y_Rama_Egarmin]], [[Censo_Banos_de_Cerrato_1955]], [[Censo_Tariego_de_Cerrato_1914]], [[Censos_Nicolas_Montoya_1899_1922]], [[Partidas_Tariego_San_Miguel_1843_1875]], [[Busquedas_Negativas_Palencia_Valladolid]], [[Directorio_Archivos_y_Fuentes]].
+- **Fuentes:** [[Hemeroteca_Montoya_y_Pension_Viuda_de_Montoya_1922_1968]], [[BOE_y_Gaceta_Leopoldo_Benito_e_Isidra_1915_1943]], [[Gaceta_y_DOMG_Sabas_Rodriguez_Jares_1899_1923]], [[Prensa_Historica_Maximino_Gutierrez_1938]], [[Trayectoria_Profesional_Julio_Francisco_de_Benito_1977_2016]], [[Trayectoria_Profesional_Ana_Maria_Montoya_SACYL_2020]], [[Gaceta_Casimiro_Montoya_Correos_1920]], [[Archivo_Municipal_Expediente_Margarita_2010]], [[Signaturas_Archivo_Municipal_Valladolid_y_FamilySearch]], [[Arbol_Manuscrito_Rama_Paterna_Ines]], [[Esquela_Francisco_Montoya_2008]], [[Esquela_Maria_Teresa_Gutierrez_2013]], [[Esquela_Concepcion_Rodriguez_Mayor_2022]], [[Archivos_Kyshtym_y_Rama_Egarmin]], [[Censo_Banos_de_Cerrato_1955]], [[Censo_Tariego_de_Cerrato_1914]], [[Censos_Nicolas_Montoya_1899_1922]], [[Partidas_Tariego_San_Miguel_1843_1875]], [[Busquedas_Negativas_Palencia_Valladolid]], [[Directorio_Archivos_y_Fuentes]].
 - **Colaterales añadidos (G2–G1 materna):** [[Jacinta_Montoya_de_Andres]], [[Julia_Montoya_de_Andres]], [[Margarita_Montoya_de_Andres]], [[Josefa_Montoya_de_Andres]], [[Pilar_Sanchez_Gonzalez]] (c.c. [[Blas_Modrono]] → [[Belen_Modrono_Sanchez]], [[Blas_Modrono_Sanchez]], [[Oscar_Modrono_Sanchez]], [[Pilar_Modrono_Sanchez]], [[Mario_Modrono_Sanchez]]), [[Prudencia_Sanchez_Gonzalez]], [[Tia_Obdulia_Medina_de_Rioseco]].
 - **Cónyuges con ficha propia:** [[Luis_Francisco_Rodriguez_Rivas]], [[Fernando_Alonso_Asensio]], [[Davide_Da_Bonis]], [[Phil_Abramson]], [[Anna_Vadimovna_Tsvirenko]], [[Andres_Blanco_Cantero]], [[David_Perello_Duarte]], [[Diego_Esposo_de_Marina]], [[Mariano_Gonzalez_de_Prada]], [[Jose_Luis_Gonzalez]], [[Concepcion_Esposa_de_Isidro]], [[Miguel_Angel_Pagola]], [[Jose_Angel_Santamaria_Suso]].
 - **Candidatos / colaterales por verificar:** [[Julio_Gutierrez_de_Prada]] *(posible hermano de Mª Teresa, 35%)*, [[Casimiro_Montoya_Gutierrez]], [[Felix_Montoya_Gutierrez]], [[Maria_Jesus_Montoya_Guaza]] *(ver también pistas censales [[Pista_Montoya_Tariego_1914_Otros]] y [[Pista_Montoya_Tariego_1937_1955]])*.

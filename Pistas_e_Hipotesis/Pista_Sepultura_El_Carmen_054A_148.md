@@ -5,7 +5,7 @@ fiabilidad_hecho: 95
 fiabilidad_vinculo: 100
 estado_evidencia: confirmado
 fecha_registro: 2026-12-29
-ultima_actualizacion: 2026-12-30
+ultima_actualizacion: 2027-01-01
 tags:
   - pista
   - cementerio-el-carmen
@@ -36,9 +36,9 @@ tags:
 
 - **Tradición familiar asociada:** Existió un distanciamiento entre [[Francisco_Montoya_de_Andres]] y sus hermanos (`75%`, testimonio familiar), aunque en su esquela de `2008` se menciona genéricamente a «hermanos, hermanos políticos».
 
-> [!WARNING] Cautela metodológica (hipótesis reforzada el 29/12/2026)
-> 1. Los años mostrados en NEVASA representan la **fecha de registro del movimiento/enterramiento**, NO necesariamente el año de fallecimiento. Al saberse ahora que **Julio Montoya falleció cuando Francisco (n. 1923) era joven**, el bloque de 4 registros en **`1965`** (*Nicolás, Julio, Francisca y Jacinta*) encaja perfectamente con el **fallecimiento de Francisca hacia 1965** y el **traslado conjunto de restos previos** de su marido Julio, su suegro Nicolás y su hija Jacinta a la nueva sepultura familiar.
-> 2. Conviene solicitar a NEVASA la ficha completa para confirmar los dos apellidos y el tipo exacto de movimiento de cada uno.
+> [!WARNING] Cautela metodológica (actualizada el `01/01/2027`)
+> 1. Los años mostrados en NEVASA representan la **fecha de registro del movimiento/enterramiento**, NO necesariamente el año de fallecimiento. El `01/01/2027`, [[Jorge_Francisco_de_Benito_Montoya|J. F. de Benito Montoya]] confirmó por memoria familiar que **en 1965 hubo un traslado de restos** en la tumba donde figuran Nicolás, Francisca y Julio *(falta todavía la documentación original que indique procedencia exacta, fechas de defunción y si Jacinta entró también por traslado)*.
+> 2. Conviene revisar también las coincidencias de prensa del `15/04/1966` (p. 4, «Francisca de Andrés» + «Viuda de Montoya») y `21/04/1967` (p. 3, «Julio Montoya» + «Francisca de Andrés») recogidas en [[Hemeroteca_Montoya_y_Pension_Viuda_de_Montoya_1922_1968]] como vías para esclarecer fechas y parentescos de las hermanas, sin atribuir fechas de defunción sin leer los facsímiles.
 
 ## Contexto histórico documentado (hallazgos del 30/12/2026)
 

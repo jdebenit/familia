@@ -5,7 +5,7 @@ fiabilidad_hecho: 98
 fiabilidad_vinculo: 40
 estado_evidencia: en-investigacion
 fecha_registro: 2026-12-29
-ultima_actualizacion: 2026-12-30
+ultima_actualizacion: 2027-01-01
 tags:
   - pista
   - prioridad-1
@@ -38,14 +38,22 @@ Documentado por el historiador y genealogista **Eduardo Gay Guerrero** (*«Dos n
     - Tercer hijo varón (nombre pendiente).
 - **Antonino de Andrés Migueláñez** (natural de Carbonero el Mayor, primo segundo de Ángel; ca. `1867/68 – abril 1927`) c.c. **Martina Garzón Martín** (`11/11/1871 – 21/02/1954`, Ciruelos de Coca, Segovia; padres según `donibla`: Eulogio Garzón Santos y Hermenegilda Martín Jiménez).
   - Abrieron en `1889` la casa de viajeros / fonda de **Acera de Recoletos, 23** (en la Guía de 1938: *Avda. General Franco, 23*, tel. `1917`, «Viuda de Antonino de Andrés»). Continuó su hija **Felisa de Andrés Garzón** (después *Hostal Avenida*).
-  - **Aclaración crítica:** Esa «Viuda de Andrés» de Recoletos 23 era **Martina Garzón**, **NO** [[Francisca_de_Andres_Herranz]].
+  - **Aclaración crítica (`01/01/2027`):** El negocio familiar de [[Francisca_de_Andres_Herranz]] en C/ Teresa Gil era la **Pensión «Viuda de Montoya»** (denominación adoptada tras enviudar de Julio; antes tuvo otro nombre comercial aún desconocido). No debe confundirse con la fonda «Viuda de Antonino de Andrés» de Recoletos 23 (que era de **Martina Garzón**) ni con el *Hotel Fernando e Isabel* (Teresa Gil 23 histórico) mientras no se demuestre lo contrario.
 
-## 3. Otras pensiones y signaturas en C/ Teresa Gil (Archivo Municipal de Valladolid)
-- **Teresa Gil 33, 2º piso** (traspaso `1948–1949` a Balbino Villanueva Palacios): signatura `629 - 5` (antigua `817`) — *interesa saber quién era el titular anterior*.
-- **Teresa Gil 25** (casa de huéspedes sin licencia, `1961`): signatura `2117 - 54 (6)`.
-- **Padrones municipales de Valladolid** (`1931–1950`): ver signaturas exactas en [[Signaturas_Archivo_Municipal_Valladolid_y_FamilySearch]].
+## 3. Otros establecimientos y signaturas en C/ Teresa Gil (sin equivalencia actual demostrada para n.º 25/31/33)
+- **Teresa Gil 31 (`1913`):** Casa de huéspedes de Juana Rodero *(ficha histórica en [Fundación Joaquín Díaz](https://funjdiaz.net/comercio1.php); sin continuidad demostrada)*.
+- **Teresa Gil 33 (`1915`):** Alojamiento de Simón Presa *(ficha histórica; sin continuidad demostrada)*.
+- **Teresa Gil 33, 2.º piso (`1948–1949`):** Traspaso de una pensión a Balbino Villanueva Palacios — AMV `629 - 5` (antigua `817`) *(interesa identificar al titular anterior)*.
+- **Teresa Gil 25 (`1961`):** Expediente de casa de huéspedes sin licencia — AMV `2117 - 54 (6)` *(sin vinculación demostrada con Francisca)*.
+- **Padrones municipales de Valladolid (`1931–1950`):** ver signaturas exactas en [[Signaturas_Archivo_Municipal_Valladolid_y_FamilySearch]].
 
-## 4. Fuentes y acciones prioritarias
+## 4. Guías de Turismo, fondo AISS y memoria de Miguel Gila (`01/01/2027`)
+- **Guías oficiales de alojamientos (CDTE):** Consultada la *Guía de hoteles de España 1962–1963* (signatura `GHC-2`, pp. `293–294`: no figura la Pensión Viuda de Montoya bajo ese nombre; resultado negativo limitado). Pendientes de consulta la edición de `1959` (`FA-703`) y ediciones `1951–1958` (ver [[Hemeroteca_Montoya_y_Pension_Viuda_de_Montoya_1922_1968]]).
+- **Fondo AISS (AHP Valladolid):** Código `ES.47186.AHPVLL/46` — comprobar inventario y series del Sindicato Provincial de Hostelería (censos de establecimientos, afiliación, empresarios).
+- **Estancia de Miguel Gila (`F/H`):** Recuerdo familiar de que Miguel Gila llegó a alojarse en la pensión *(sin fecha ni prueba documental; la década de 1960 es solo hipótesis de búsqueda; revisar carteleras de los teatros Calderón y Zorrilla y comprobar la referencia autobiográfica tras la Nochevieja de 1961 antes de darla por documentada)*.
+
+## 5. Fuentes y acciones prioritarias
+- [[Hemeroteca_Montoya_y_Pension_Viuda_de_Montoya_1922_1968]] (*El Norte de Castilla* `1943` y `1966`, *Libertad* `22/12/1959`, CDTE y AISS)
 - [Fundación Joaquín Díaz – Grand Hotel de France](https://funjdiaz.net/comercio1ficha.php?id=172) y [Hotel Fernando e Isabel](https://funjdiaz.net/comercio1ficha.php?id=298)
 - [Eduardo Gay Guerrero – Dos negocios familiares de hospedaje en Valladolid (28/08/2026)](https://mascastillayleon.com/2026/08/28/dos-negocios-familiares-de-hospedaje-en-valladolid/)
 - [Geneanet – árbol `donibla`](https://gw.geneanet.org/donibla)

@@ -5,7 +5,7 @@ fiabilidad_hecho: 95
 fiabilidad_vinculo: 95
 estado_evidencia: testimonio-familiar
 fecha_registro: 2026-12-29
-ultima_actualizacion: 2026-12-31
+ultima_actualizacion: 2027-01-01
 tags:
   - pista
   - rama-materna
@@ -28,11 +28,11 @@ tags:
 - **Prensa, esquelas y web pública:** Sin menciones adicionales fuera de [[Esquela_Francisco_Montoya_2008]] y [[Censo_Banos_de_Cerrato_1955]]. *(Descartada homónima en Mina, Nuevo León, México, 1912 — `0%`).*
 - **Boletín Oficial de la Provincia de Valladolid (`prensahistorica.mcu.es`, 30/12/2026):** Localizados ejemplares históricos digitalizados de **1915, 1917, 1919 y 1920** (nueva vía online para buscar a los *Sánchez* y *González* de Medina de Rioseco).
 - **Búsquedas negativas registradas (30/12/2026):**
-  - `prensahistorica.mcu.es`, `boe.es`, `elnortedecastilla.es` (`"Marciana"` + `"Medina de Rioseco"`, `"Alfonso González"` / `"Benito Sánchez"` + `"Medina de Rioseco"`): **0 coincidencias directas** *(limitación por OCR de boletines antiguos y tablas donde la localidad solo figura en cabecera)*.
-  - `geneanet.org` (`"Medina de Rioseco"` + `"Marciana González"` / `"Alfonso González"` y censos electorales): **0 coincidencias directas** *(en Geneanet no hay censos electorales digitalizados de Medina de Rioseco; solo actas sacramentales parciales de Santa María y Santa Cruz)*.
+  - `prensahistorica.mcu.es`, `boe.es`, `elnortedecastilla.es` (`"Marciana"` + `"Medina de Rioseco"`, `"Alfonso González"` / `"Benito Sánchez"` + `"Medina de Rioseco"`): **0 coincidencias directas** *(nota: el `01/01/2027` [[Ana_Maria_Montoya_Sanchez]] corrigió el nombre de «Alfonso» a **«Alfredo González»** y señaló un tío materno homónimo [[Alfredo_Gonzalez_Tio_de_Marciana]]; conviene repetir la búsqueda con `"Alfredo González"`)* .
+  - `geneanet.org` (`"Medina de Rioseco"` + `"Marciana González"` / `"Alfonso González"` y censos electorales): **0 coincidencias directas** *(pendiente repetir con `"Alfredo González"`; en Geneanet no hay censos electorales digitalizados de Medina de Rioseco, solo actas sacramentales parciales de Santa María y Santa Cruz)*.
   - Búsqueda web de apodos (`"La Maña"`, `"La Mona"`, `"La Maja"` + `"Medina de Rioseco"` + `Sánchez`/`González`): **0 coincidencias familiares** *(el topónimo «Camino de la Mona» del Canal de Castilla es ajeno)*.
 
 ## Próximos pasos
 1. **Vía más rápida (100% online):** Solicitar el **certificado literal de nacimiento** en la [Sede Electrónica del Ministerio de Justicia](https://sede.mjusticia.gob.es/es/tramites/certificado-nacimiento) (Registro Civil de Medina de Rioseco, fecha familiar `23/06/1932`, comprobando `1931`).
-2. **Búsqueda online en el BOP de Valladolid (`1915, 1917, 1919, 1920` en `prensahistorica.mcu.es`):** Buscar por secciones de *Medina de Rioseco* (reemplazos/quintas, listas fiscales, edictos) con variantes de *Benito Sánchez*, *Alfonso González* y *Marciana González*.
-3. Extraer de la partida de Marciana los **segundos apellidos** de [[Benito_Sanchez]] y [[Marciana_Madre_de_Marciana|Marciana González]] y los nombres completos de [[Alfonso_Gonzalez]] y [[Patricia_Madre_de_Marciana]], para remontar luego en los libros digitalizados del Archivo Diocesano (hasta 1900) y FamilySearch.
+2. **Búsqueda online en el BOP de Valladolid (`1915, 1917, 1919, 1920` en `prensahistorica.mcu.es`):** Buscar por secciones de *Medina de Rioseco* (reemplazos/quintas, listas fiscales, edictos) con variantes de *Benito Sánchez Sánchez*, *Alfredo González* y *Marciana González*.
+3. Extraer de la partida de Marciana la corroboración documental de [[Benito_Sanchez|Benito Sánchez Sánchez]], el **segundo apellido** de [[Marciana_Madre_de_Marciana|Marciana González]] y los nombres completos de [[Alfredo_Gonzalez]] y [[Patricia_Madre_de_Marciana]], para remontar luego en los libros digitalizados del Archivo Diocesano (hasta 1900) y FamilySearch.

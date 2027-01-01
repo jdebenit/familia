@@ -25,7 +25,7 @@ relaciones:
   hijos: []
   hermanos:
     - Ana_de_Benito_Montoya
-ultima_actualizacion: 2026-12-30
+ultima_actualizacion: 2027-01-01
 tags:
   - persona
   - generacion-0
@@ -42,6 +42,7 @@ tags:
 - **Nacimiento:** **24 de agosto de 1980**, en **[[Valladolid_Capital|Valladolid]]** *(testimonio directo — `100%`)*
 - **Residencia actual:** **[[Valladolid_Capital|Valladolid]]** *(testimonio directo — `100%`)*
 - **Matrimonio:** **7 de julio de 2023**, en el **Ayuntamiento de [[Valladolid_Capital|Valladolid]]**, con [[Anna_Egarmina]] *(oficiado por el concejal Francisco Blanco; testigos: [[Luis_Francisco_Rodriguez_Rivas|Luis Francisco Rodríguez Rivas «Tito»]] y [[Ana_de_Benito_Montoya|Ana María de Benito Montoya]] — testimonio directo, `100%`)*
+- **Origen familiar del nombre (testimonio directo, `01/01/2027`):** Es el único «Jorge» conocido por el titular en las ramas familiares investigadas *(sin que ello descarte homónimos en generaciones aún no documentadas)*. Tras la etapa en que su madre [[Ana_Maria_Montoya_Sanchez]] vivió y trabajó en Cataluña, la familia se planteó ponerle *Jordi* o *Jorge*, recibiendo finalmente **Jorge Francisco**.
 
 ## Relaciones familiares
 - **Esposa:** [[Anna_Egarmina]] *(matr. `07/07/2023`, Ayuntamiento de Valladolid — `100%`)*

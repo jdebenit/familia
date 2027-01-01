@@ -7,7 +7,9 @@ lat: 41.3833
 lng: 2.0439
 fiabilidad_vinculo_familiar: 100
 personas:
+  - Francisco_Montoya_de_Andres
   - Marciana_Sanchez_Gonzalez
+  - Ana_Maria_Montoya_Sanchez
   - Pilar_Sanchez_Gonzalez
   - Blas_Modrono
   - Belen_Modrono_Sanchez
@@ -15,7 +17,7 @@ personas:
   - Oscar_Modrono_Sanchez
   - Pilar_Modrono_Sanchez
   - Mario_Modrono_Sanchez
-ultima_actualizacion: 2026-12-31
+ultima_actualizacion: 2027-01-01
 tags:
   - lugar
   - barcelona
@@ -28,6 +30,6 @@ tags:
 > **Fiabilidad del vínculo familiar:** `100%` *(testimonio familiar directo ([[Jorge_Francisco_de_Benito_Montoya|J. F. de Benito Montoya]]) + registros públicos de Modroño Creative)*
 
 ## Vínculo familiar
-- Destino de [[Pilar_Sanchez_Gonzalez]] (hermana de [[Marciana_Sanchez_Gonzalez]]) tras casarse con [[Blas_Modrono]].
-- [[Marciana_Sanchez_Gonzalez]] («Nanucha») también se mudó a Barcelona antes de establecerse definitivamente en [[Valladolid_Capital|Valladolid]] *(testimonio familiar directo, [[Jorge_Francisco_de_Benito_Montoya|J. F. de Benito Montoya]], `31/12/2026`)*.
+- Destino de [[Pilar_Sanchez_Gonzalez]] (hermana de [[Marciana_Sanchez_Gonzalez]]) tras casarse con [[Blas_Modrono]], quien tuvo una **ebanistería** en el área de Barcelona (posiblemente en Sant Feliu de Llobregat o L'Hospitalet de Llobregat; testimonio familiar `01/01/2027`).
+- Estancia temporal por trabajo de [[Francisco_Montoya_de_Andres]], [[Marciana_Sanchez_Gonzalez]] («Nanucha») y sus hijas —durante esa etapa adolescente, [[Ana_Maria_Montoya_Sanchez]] trabajó en **Galerías Preciados**—, antes de regresar la familia a [[Valladolid_Capital|Valladolid]] *(testimonio familiar directo de [[Jorge_Francisco_de_Benito_Montoya|J. F. de Benito Montoya]], `31/12/2026` y `01/01/2027`)*.
 - Residencia y actividad profesional de los 5 hijos de Pilar y Blas: [[Belen_Modrono_Sanchez]], [[Blas_Modrono_Sanchez]], [[Oscar_Modrono_Sanchez]], [[Pilar_Modrono_Sanchez]] y [[Mario_Modrono_Sanchez]] (salón *Modroño Creative* en Sant Feliu de Llobregat desde `1993`).

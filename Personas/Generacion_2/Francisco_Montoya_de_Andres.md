@@ -37,7 +37,7 @@ relaciones:
     - id: Julia_Montoya_de_Andres
       fiabilidad: 100
       hipotesis: true
-ultima_actualizacion: 2026-12-30
+ultima_actualizacion: 2027-01-01
 tags:
   - persona
   - generacion-2
@@ -69,11 +69,12 @@ tags:
 ## Profesión y domicilios
 - **Profesión:** Trabajó en **RENFE / Correos** *(testimonio familiar — 85%; precisar si fue empleado de RENFE, de Correos o servicio postal ferroviario)*. En 1955 figura como «empleado».
 - **Domicilio documentado (31/12/1955):** Casas RENFE, 4, [[Banos_y_Venta_de_Banos_Palencia|Baños de Cerrato (Palencia)]] (`95%`).
+- **Estancia en Barcelona (testimonio familiar, `01/01/2027`):** Se trasladó durante una etapa a [[Sant_Feliu_de_Llobregat_Barcelona|Barcelona]] por trabajo junto con [[Marciana_Sanchez_Gonzalez]] y sus hijas (cuando [[Ana_Maria_Montoya_Sanchez]] era adolescente), regresando posteriormente la familia a Valladolid *(años exactos y dirección pendientes)*.
 - **Domicilio posterior:** [[Valladolid_Capital|Valladolid]].
 
 ## Relaciones familiares
 - **Padre:** [[Julio_Montoya_Fernandez]] (`85%` — nombre confirmado por familia + ambos apellidos en sepultura `054 A / 148`; falleció joven; pendiente partida directa).
-- **Madre:** [[Francisca_de_Andres_Herranz]] (`95%` — confirmada en sepultura `054 A / 148`; enviudó joven y regentaba la pensión **«Viuda de Andrés»** en C/ Teresa Gil, Valladolid; pendiente partida directa).
+- **Madre:** [[Francisca_de_Andres_Herranz]] (`95%` — confirmada en sepultura `054 A / 148`; enviudó joven y regentaba la **Pensión «Viuda de Montoya»** en C/ Teresa Gil, Valladolid; pendiente partida directa).
 - **Cónyuge:** [[Marciana_Sanchez_Gonzalez]] («Nanucha») (`95%`).
 - **Hijas (esquela 2008 y testimonio familiar, por orden de nacimiento):**
   1. [[Belen_Montoya_Sanchez|Belén Montoya Sánchez]] *(la mayor)*

@@ -12,10 +12,10 @@ personas:
   - Prudencia_Sanchez_Gonzalez
   - Marciana_Madre_de_Marciana
   - Benito_Sanchez
-  - Alfonso_Gonzalez
+  - Alfredo_Gonzalez
   - Patricia_Madre_de_Marciana
   - Tia_Obdulia_Medina_de_Rioseco
-ultima_actualizacion: 2026-12-31
+ultima_actualizacion: 2027-01-01
 tags:
   - lugar
   - valladolid
@@ -29,7 +29,7 @@ tags:
 
 ## Vínculo con la investigación
 - Lugar de nacimiento de [[Marciana_Sanchez_Gonzalez]] («Nanucha»), abuela materna de Jorge, y de sus hermanas [[Pilar_Sanchez_Gonzalez]] y [[Prudencia_Sanchez_Gonzalez]] ([[Pista_Origen_Medina_de_Rioseco]]).
-- Enterramiento de su madre [[Marciana_Madre_de_Marciana|Marciana González]] y posible sepultura compartida con [[Alfonso_Gonzalez|Alfonso González]] (pendiente verificar en el Cementerio Municipal).
+- Enterramiento de su madre [[Marciana_Madre_de_Marciana|Marciana González]] y posible sepultura compartida con [[Alfredo_Gonzalez|Alfredo González]] (pendiente verificar en el Cementerio Municipal).
 - **Contacto Ayuntamiento / Cementerio Municipal de Medina de Rioseco** *(no dispone de buscador online público)*:
   - Dirección: Plaza Mayor, 1, 47800 Medina de Rioseco (Valladolid)
   - Teléfonos: `983 700 825` / `983 700 850` (L–V, 09:00–14:00)

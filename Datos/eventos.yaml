@@ -142,6 +142,13 @@ eventos:
     lugar: "[[Valladolid_Capital]]"
     fuente: "[[Arbol_Manuscrito_Rama_Paterna_Ines]] + [[Esquela_Maria_Teresa_Gutierrez_2013]]"
     fiabilidad: 98% / 100%
+  - fecha: 29/04/1932
+    anio: 1932
+    suceso: Coincidencia exacta en índice de prensa («Julio Montoya Fernández», *El Norte de Castilla*, p. 2; facsímil pendiente de lectura)
+    personas: "[[Julio_Montoya_Fernandez]]"
+    lugar: "[[Valladolid_Capital]]"
+    fuente: "[[Hemeroteca_Montoya_y_Pension_Viuda_de_Montoya_1922_1968]]"
+    fiabilidad: 95% (índice) / 65%
   - fecha: 23/06/1932
     anio: 1932
     suceso: Nacimiento
@@ -184,6 +191,13 @@ eventos:
     lugar: —
     fuente: "[[BOE_y_Gaceta_Leopoldo_Benito_e_Isidra_1915_1943]]"
     fiabilidad: 100% / 98%
+  - fecha: 17/03/1943
+    anio: 1943
+    suceso: Coincidencia en índice de prensa («Viuda de Montoya», *El Norte de Castilla*, p. 8; facsímil pendiente de lectura)
+    personas: "[[Francisca_de_Andres_Herranz]]"
+    lugar: "[[Valladolid_Capital]]"
+    fuente: "[[Hemeroteca_Montoya_y_Pension_Viuda_de_Montoya_1922_1968]]"
+    fiabilidad: 95% (índice) / 60%
   - fecha: 14/07/1943
     anio: 1943
     suceso: "BOE: documentación oficial de pensiones de guerra"
@@ -226,6 +240,13 @@ eventos:
     lugar: —
     fuente: Testimonio directo
     fiabilidad: 100% (día) / 100%
+  - fecha: 22/12/1959
+    anio: 1959
+    suceso: Posible mención en prensa hostelera (*Libertad*, p. 2, Sindicato Provincial de Hostelería; OCR defectuoso, facsímil pendiente)
+    personas: "[[Francisca_de_Andres_Herranz]]"
+    lugar: "[[Valladolid_Capital]]"
+    fuente: "[[Hemeroteca_Montoya_y_Pension_Viuda_de_Montoya_1922_1968]]"
+    fiabilidad: 75% (OCR) / 65%
   - fecha: 01/08/1960
     anio: 1960
     suceso: Nacimiento (C/ Marina Escobar, 2)
@@ -235,11 +256,18 @@ eventos:
     fiabilidad: 98% / 100%
   - fecha: 1965–2020
     anio: 1965
-    suceso: Registros de movimientos/asientos en sepultura `054 A / 148`
+    suceso: Registros de movimientos/asientos y traslado de restos (1965, testimonio familiar) en sepultura `054 A / 148`
     personas: Nicolás, Julio, Francisca, Jacinta, Julia, Margarita, Josefa
     lugar: "[[Valladolid_Capital]] (El Carmen)"
     fuente: "[[Pista_Sepultura_El_Carmen_054A_148]]"
     fiabilidad: 95% (registro) / 70–100%
+  - fecha: 15/04/1966
+    anio: 1966
+    suceso: Coincidencia doble en índice de prensa («Francisca de Andrés» y «Viuda de Montoya», *El Norte de Castilla*, p. 4; sin leer)
+    personas: "[[Francisca_de_Andres_Herranz]]"
+    lugar: "[[Valladolid_Capital]]"
+    fuente: "[[Hemeroteca_Montoya_y_Pension_Viuda_de_Montoya_1922_1968]]"
+    fiabilidad: 95% (índice) / 70%
   - fecha: "1977"
     anio: 1977
     suceso: Matrimonio

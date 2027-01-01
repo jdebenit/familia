@@ -1,7 +1,7 @@
 ---
 tipo: plan-visita
 titulo: Plan Exhaustivo de Visita Genealógica a Tariego de Cerrato (Palencia)
-ultima_actualizacion: 2026-12-30
+ultima_actualizacion: 2027-01-01
 tags:
   - plan-visita
   - tariego-de-cerrato
@@ -64,8 +64,9 @@ Teléfono: [TU TELÉFONO]
 - Fotografiar exterior, placa/pila bautismal si está abierta y preguntar al párroco o sacristán si queda algún libro moderno en la parroquia o si todo está ya en el Archivo Diocesano de Palencia.
 
 ### Parada 3 — Barrio del Castillo y Calle Mulas (11:00–11:45)
-- Recorrer y fotografiar las dos direcciones históricas documentadas en censos:
-  - **Barrio del Castillo (especialmente n.º 8):** residencia de [[Julio_Montoya_Fernandez]] en `1914`, de [[Nicolas_Montoya_Gutierrez]] en `1922` y de Eugenio Montoya Calzado en `1955` (ver [[Pista_Montoya_Tariego_1937_1955]]).
+- **Acceso cartográfico verificado (`01/01/2027`):** Partir del **Camino de las Bodegas** (junto a la iglesia de San Miguel) y recorrer la actual **Calle del Castillo** (y *Travesía Castillo* en callejeros).
+- Recorrer y fotografiar las dos direcciones históricas documentadas en censos *(comprobando in situ placas y antigua numeración mediante padrones o memoria oral, sin identificar una vivienda concreta sin prueba)*:
+  - **Barrio del Castillo (`Castillo, 13` en `1912`; `Barrio del Castillo, 8` en `1913–1915`):** residencia de [[Julio_Montoya_Fernandez]], de [[Nicolas_Montoya_Gutierrez]] en `1922` y de Eugenio Montoya Calzado en `1955` (ver [[Pista_Montoya_Tariego_1937_1955]]).
   - **Calle Mulas (n.º 4):** residencia de [[Nicolas_Montoya_Gutierrez]] en `1899`.
 - Observar si hay casas antiguas de adobe/piedra o bodegas tradicionales y preguntar a vecinos de la zona si recuerdan «la casa de los Montoya».
 

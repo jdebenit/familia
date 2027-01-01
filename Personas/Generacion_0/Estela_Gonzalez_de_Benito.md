@@ -26,10 +26,11 @@ relaciones:
     - Giorgio_Da_Bonis_Gonzalez
     - Laura_Da_Bonis_Gonzalez
     - Enrico_Da_Bonis_Gonzalez
+    - Roberto_Da_Bonis_Gonzalez
   hermanos:
     - Elisa_Gonzalez_de_Benito
     - Eva_Gonzalez_de_Benito
-ultima_actualizacion: 2026-12-31
+ultima_actualizacion: 2027-01-01
 tags:
   - persona
   - generacion-0

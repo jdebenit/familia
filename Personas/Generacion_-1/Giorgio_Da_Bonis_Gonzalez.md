@@ -25,7 +25,8 @@ relaciones:
   hermanos:
     - Laura_Da_Bonis_Gonzalez
     - Enrico_Da_Bonis_Gonzalez
-ultima_actualizacion: 2026-12-31
+    - Roberto_Da_Bonis_Gonzalez
+ultima_actualizacion: 2027-01-01
 tags:
   - persona
   - generacion--1

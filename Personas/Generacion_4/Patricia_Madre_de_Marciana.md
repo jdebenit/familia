@@ -19,12 +19,14 @@ lugar_defuncion_id: ""
 relaciones:
   padres: []
   conyuges:
-    - Alfonso_Gonzalez
+    - Alfredo_Gonzalez
   hijos:
     - id: Marciana_Madre_de_Marciana
       fiabilidad: 95
+    - id: Alfredo_Gonzalez_Tio_de_Marciana
+      fiabilidad: 95
   hermanos: []
-ultima_actualizacion: 2026-12-30
+ultima_actualizacion: 2027-01-01
 tags:
   - persona
   - generacion-4
