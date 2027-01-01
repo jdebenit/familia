@@ -9,7 +9,7 @@ fiabilidad_vinculo_familiar: 75
 personas:
   - Francisco_Montoya_de_Andres
   - Francisca_de_Andres_Herranz
-ultima_actualizacion: 2026-12-30
+ultima_actualizacion: 2027-01-01
 tags:
   - lugar
   - segovia
@@ -23,7 +23,7 @@ tags:
 
 ## Vínculo con la investigación
 - Según [[Ana_Maria_Montoya_Sanchez]] (29/12/2026), la familia de [[Francisco_Montoya_de_Andres]] era de **Carbonero el Mayor**.
-- Los apellidos **de Andrés** y **Herranz** (propuestos para [[Francisca_de_Andres_Herranz]]) son históricamente muy frecuentes en esta localidad.
+- Los apellidos **de Andrés** y **Herranz** (documentados para [[Francisca_de_Andres_Herranz]] y sus padres [[Jenaro_de_Andres|Genaro de Andrés]] y [[Micaela_Herranz|Micaela Herranz]] en las esquelas de `1932` y `1943`) son históricamente muy frecuentes en esta localidad.
 - El apellido **Montoya** figura también en el censo electoral de **1902** de Carbonero el Mayor (Geneanet).
 - Ver análisis detallado en [[Pista_Carbonero_el_Mayor]].
 

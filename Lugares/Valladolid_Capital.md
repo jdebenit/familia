@@ -35,10 +35,16 @@ personas:
   - Francisca_de_Andres_Herranz
   - Julia_Montoya_de_Andres
   - Gines_Aguilar_Miralles
+  - Julia_Maria_Aguilar_Montoya
+  - Maria_Isabel_Aguilar_Montoya
+  - Maria_Jesus_Aguilar_Montoya
+  - Sergio_de_la_Calle_Aguilar
   - Josefa_Montoya_de_Andres
   - Margarita_Montoya_de_Andres
   - Mariano_de_Andres_Herranz
   - Agustina_Martin_Arribas
+  - Angelina_de_Andres_Martin
+  - Mariano_de_Andres_Martin
   - Isidro_Vilardebo_Alvarez
   - Miguel_Angel_de_la_Calle_Rodrigo
   - Maximino_Gutierrez_Gutierrez
@@ -46,7 +52,13 @@ personas:
   - Julio_Gutierrez_de_Prada
   - Leopoldo_Benito_Sanchez
   - Isidra_Rodriguez_Garcia
+  - Justina_Benito_Rodriguez
+  - Carmen_Benito_Rodriguez
+  - Leopoldo_Benito_Rodriguez
   - Sabas_Rodriguez_Jares
+  - Concepcion_Garcia_Sanchez
+  - Isabel_Rodriguez_Garcia
+  - Roberto_Rodriguez_Garcia
 ultima_actualizacion: 2027-01-01
 tags:
   - lugar
@@ -67,7 +79,8 @@ tags:
   - [[Francisco_Montoya_de_Andres]] falleció en Valladolid el `09/10/2008` y fue enterrado en el **Cementerio de Las Contiendas** ([[Esquela_Francisco_Montoya_2008]]).
   - [[Maria_Teresa_Gutierrez_de_Prada]] falleció en Valladolid el `10/05/2013` y fue enterrada en el **Cementerio de El Carmen** ([[Esquela_Maria_Teresa_Gutierrez_2013]]).
 - **Pistas y domicilios familiares históricos en Valladolid:**
-  - **C/ Teresa Gil, 33 (dirección histórica):** Domicilio consignado en la defunción de [[Julio_Montoya_Fernandez]] (abril `1932`, Distrito de la Plaza); dirección candidata prioritaria para la **Pensión «Viuda de Montoya»** regentada por [[Francisca_de_Andres_Herranz]] (f. `08/02/1965`) y continuada por sus hijas bajo dirección de [[Josefa_Montoya_de_Andres]] (`15/04/1966` — ver [[Pista_Hoteleros_de_Andres_Teresa_Gil]] y [[Hemeroteca_Montoya_y_Pension_Viuda_de_Montoya_1922_1968]]).
+  - **C/ Teresa Gil, 33, principal (dirección histórica):** Casa mortuoria de [[Julio_Montoya_Fernandez]] (`27/04/1932`, Distrito de la Plaza); dirección candidata prioritaria para la **Pensión «Viuda de Montoya»** regentada por [[Francisca_de_Andres_Herranz]] (f. `08/02/1965`, Juzgado Municipal n.º 2) y continuada por sus hijas bajo dirección de [[Josefa_Montoya_de_Andres]] (`15/04/1966` — ver [[Pista_Hoteleros_de_Andres_Teresa_Gil]] y [[Hemeroteca_Montoya_y_Pension_Viuda_de_Montoya_1922_1968]]).
+  - **C/ Prado, 5, segundo (dirección histórica, `1929`):** Casa mortuoria de [[Sabas_Rodriguez_Jares]] (`14/06/1929`, funeral en San Martín, [[Necrologica_Sabas_Rodriguez_Jares_1929]]).
   - **C/ Muro, 25 (dirección histórica, `1943`):** Domicilio mortuorio de [[Mariano_de_Andres_Herranz]] (`17/03/1943`, [[Esquela_Mariano_de_Andres_Herranz_1943]]).
   - **C/ Juan de Austria, 15, 4 de Marzo (dirección histórica, `1966`):** Casa mortuoria de [[Julia_Montoya_de_Andres]] (`22/04/1966`, esposa de [[Gines_Aguilar_Miralles]]; funeral en Santo Domingo de Guzmán — [[Esquelas_Rama_Aguilar_Montoya_1966_2008]]).
   - **C/ Zapico:** Nacimiento de [[Maria_Teresa_Gutierrez_de_Prada]] (`21/09/1925`).

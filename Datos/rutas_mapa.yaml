@@ -74,7 +74,7 @@ rutas:
     fromId: Sant_Feliu_de_Llobregat_Barcelona
     toId: Valladolid_Capital
     branch: materna
-    label: "Marciana Sánchez González (Barcelona → Valladolid)"
+    label: "Montoya – Sánchez (Barcelona ↔ Valladolid)"
   - id: m-vall-tudela
     fromId: Valladolid_Capital
     toId: Tudela_Navarra
