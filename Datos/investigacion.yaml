@@ -2,7 +2,7 @@
 # Fuente única de verdad para las 5 secciones del panel web:
 # activas, resueltas, en_espera, descartadas y busquedas_negativas.
 
-ultima_actualizacion: "2027-01-01"
+ultima_actualizacion: "2027-01-02"
 
 activas:
   - id: act-julio-tariego
@@ -49,21 +49,29 @@ activas:
       - "[[Pista_Sepultura_El_Carmen_054A_148]]"
 
   - id: act-rioseco-gonzalez
-    titulo: "Identificación de Alfredo y Obdulia González Fernández en los censos de Medina de Rioseco"
+    titulo: "Confirmación documental de los núcleos de Ancha, 25 y Nueva, 20 en Medina de Rioseco (1917–1951)"
     rama: materna
     prioridad: alta
-    estado: "En investigación"
+    estado: "Hipótesis muy sólida"
     resumen: >-
-      Los censos electorales de [[Medina_de_Rioseco_Valladolid]] localizan a *Alfredo* y *Lorenzo González Gutiérrez* (`1917`) y a
-      *Alfredo* y *Obdulia González Fernández* (`1951`, `C/ Nueva, 20`). Falta verificar si corresponden al tatarabuelo [[Alfredo_Gonzalez]],
-      su hijo [[Alfredo_Gonzalez_Tio_de_Marciana]] y [[Tia_Obdulia_Medina_de_Rioseco]], además de obtener la partida literal de
-      [[Marciana_Sanchez_Gonzalez]].
+      Los censos electorales de [[Medina_de_Rioseco_Valladolid]] (`1917`, `1918`, `1932`, `1934`, `1946` y `1951`) sitúan con gran
+      solidez a [[Benito_Sanchez|Benito Sánchez Sánchez]] (`36` años en `1934`, jornalero) y
+      [[Marciana_Madre_de_Marciana|Marciana/Mariana González Fernández]] (`34`/`36`) en **`Ancha, 25`**, y a
+      [[Alfredo_Gonzalez|Alfredo González Gutiérrez]] (`1917–1918`), [[Patricia_Madre_de_Marciana|Patricia Fernández Valdés/Valdeón]]
+      (`60`/`62`), [[Alfredo_Gonzalez_Tio_de_Marciana|Alfredo]] (`24`/`26`, jornalero) y
+      [[Tia_Obdulia_Medina_de_Rioseco|Obdulia González Fernández]] (`23`/`25`) en **`Nueva, 20`**, manteniendo separados los homónimos
+      más jóvenes de `Nueva, 12` (`1934`), `General Mola` (`1946`) y `L. Alonso, 12` (`1951`). Falta probar filiación, matrimonio y
+      el segundo apellido definitivo de Patricia (*Valdés* vs. *Valdeón*).
     accion: >-
-      Solicitar el certificado literal de nacimiento (`23/06/1932`, comprobando `1931`) en Medina de Rioseco, consultar el cementerio
-      municipal y contrastar los apellidos *Gutiérrez* y *Fernández* con la familia.
+      Solicitar el certificado literal de nacimiento de [[Marciana_Sanchez_Gonzalez]] (`23/06/1932`, comprobando `1931`), el
+      matrimonio de Benito y Marciana, los padrones de `Nueva, 20` y `Ancha, 25` (`1917–1934`) y consultar el cementerio municipal.
     referencias:
       - "[[Pista_Origen_Medina_de_Rioseco]]"
       - "[[Censo_Electoral_Medina_de_Rioseco_BOP_1917]]"
+      - "[[Censo_Electoral_Medina_de_Rioseco_BOP_1918]]"
+      - "[[Censo_Electoral_Medina_de_Rioseco_BOP_1932]]"
+      - "[[Censo_Electoral_Medina_de_Rioseco_BOP_1934]]"
+      - "[[Censo_Electoral_Medina_de_Rioseco_BOP_1946]]"
       - "[[Censo_Electoral_Medina_de_Rioseco_BOP_1951]]"
 
   - id: act-nacimiento-francisco
@@ -301,6 +309,13 @@ descartadas:
     motivo: "[[Julio_Montoya_Fernandez]] todavía vivía en `1929` (falleció en abril de `1932`)."
     fuente: "[[Hemeroteca_Montoya_y_Pension_Viuda_de_Montoya_1922_1968]]"
 
+  - id: desc-alfredo-canterac-valladolid
+    pista: "Alfredo González Gutiérrez de Valladolid (Canterac, 10, 50 años en 1945)"
+    tipo: documental
+    fecha: "2027-01-02"
+    motivo: "Edad incompatible con el elector de 45 años en Medina de Rioseco en `1917` (en `1945` rondaría los 73 años); separado como homónimo ajeno."
+    fuente: "[[Censo_Electoral_Medina_de_Rioseco_BOP_1917]]"
+
   - id: desc-alfonso-gonzalez
     pista: "«Alfonso González» como nombre del tatarabuelo materno"
     tipo: correccion-familiar
@@ -350,3 +365,10 @@ busquedas_negativas:
     cobertura: "Buscador OCR de *El Norte de Castilla*"
     nota: "No repetir la búsqueda exacta con tilde; probar variantes sin tilde (`Aguilar Miralles` o `Gines Aguilar`)."
     fuente: "[[Esquelas_Rama_Aguilar_Montoya_1966_2008]]"
+
+  - id: neg-benito-rioseco-1932
+    consulta: "Búsqueda visual de «Sánchez Sánchez, Benito» en el censo de Medina de Rioseco de 15/12/1932 (pos. 790)"
+    fecha: "2027-01-02"
+    cobertura: "*BOP de Valladolid* `15/12/1932` (`path=778276`, pos. `790`, Distrito 2.º Santa María, Sec. 1.ª, órdenes `431–495`)"
+    nota: "La página concluye en el orden `495` (*Sánchez Alvarez, Vicenta*) y pasa a la Sección 2; no prueba ausencia del municipio (sí figura en `Ancha, 25` en `1934`)."
+    fuente: "[[Censo_Electoral_Medina_de_Rioseco_BOP_1932]]"

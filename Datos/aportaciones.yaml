@@ -6,7 +6,7 @@
 # Estados válidos: pendiente | incorporada | verificada | descartada
 # Canales válidos: correo | whatsapp | presencial | documento | investigacion | otro
 
-ultima_actualizacion: "2027-01-01"
+ultima_actualizacion: "2027-01-02"
 
 aportaciones:
   - id: ap-2026-12-29-ines-arbol-paterno
@@ -204,3 +204,32 @@ aportaciones:
       - "[[Hemeroteca_Montoya_y_Pension_Viuda_de_Montoya_1922_1968]]"
       - "[[Esquelas_Rama_Aguilar_Montoya_1966_2008]]"
       - "[[BOE_y_Gaceta_Leopoldo_Benito_e_Isidra_1915_1943]]"
+
+  - id: ap-2027-01-02-jorge-censos-medina-de-rioseco
+    fecha: "2027-01-02"
+    colaborador_id: "Jorge_Francisco_de_Benito_Montoya"
+    colaborador_nombre: "Jorge Francisco de Benito Montoya"
+    relacion: "Titular e investigador principal"
+    es_titular: true
+    canal: "investigacion"
+    tipo: "documento"
+    estado: "verificada"
+    rama: "materna"
+    titulo: "Censos electorales de Medina de Rioseco (BOP Valladolid 1918, 1932, 1934 y 1946)"
+    resumen: >-
+      Aportó y cotejó visualmente en la Biblioteca Virtual de Prensa Histórica los censos del *BOP de Valladolid* de `1918`, `1932`,
+      `1934` y `1946` para [[Medina_de_Rioseco_Valladolid|Medina de Rioseco]]. Identificó con gran solidez los núcleos familiares de
+      `Ancha, 25` ([[Benito_Sanchez|Benito Sánchez Sánchez]] y [[Marciana_Madre_de_Marciana|Marciana/Mariana González Fernández]]) y
+      `Nueva, 20` ([[Alfredo_Gonzalez|Alfredo González Gutiérrez]], [[Patricia_Madre_de_Marciana|Patricia Fernández Valdés/Valdeón]],
+      [[Alfredo_Gonzalez_Tio_de_Marciana|Alfredo]] y [[Tia_Obdulia_Medina_de_Rioseco|Obdulia González Fernández]]), separó los
+      homónimos más jóvenes (`Nueva, 12`, `General Mola` y `L. Alonso, 12`) y descartó al homónimo de Valladolid (`Canterac, 10`).
+    personas_nuevas: 0
+    datos_corregidos: 6
+    documentos_aportados: 4
+    fotos_aportadas: 0
+    referencias:
+      - "[[Censo_Electoral_Medina_de_Rioseco_BOP_1918]]"
+      - "[[Censo_Electoral_Medina_de_Rioseco_BOP_1932]]"
+      - "[[Censo_Electoral_Medina_de_Rioseco_BOP_1934]]"
+      - "[[Censo_Electoral_Medina_de_Rioseco_BOP_1946]]"
+      - "[[Pista_Origen_Medina_de_Rioseco]]"

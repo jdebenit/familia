@@ -1,7 +1,7 @@
 ---
 tipo: registro-aportaciones
 titulo: Registro y Ranking de Aportaciones Familiares
-ultima_actualizacion: 2027-01-01
+ultima_actualizacion: 2027-01-02
 tags:
   - genealogia
   - aportaciones
@@ -23,7 +23,7 @@ tags:
 
 ### Actividad del titular e investigador principal
 
-- **[[Jorge_Francisco_de_Benito_Montoya|Jorge Francisco de Benito Montoya]]**: 2 bloques registrados · 97 personas nuevas · 20 correcciones · 24 documentos · 5 fotos (**483 pts**).
+- **[[Jorge_Francisco_de_Benito_Montoya|Jorge Francisco de Benito Montoya]]**: 3 bloques registrados · 97 personas nuevas · 26 correcciones · 28 documentos · 5 fotos (**522 pts**).
 
 ## 2. Sistema de puntuación
 
@@ -38,6 +38,7 @@ tags:
 
 | Fecha | Colaborador | Tipo | Rama | Estado | Impacto | Resumen |
 | :--- | :--- | :--- | :--- | :---: | :--- | :--- |
+| 2027-01-02 | [[Jorge_Francisco_de_Benito_Montoya\|Jorge Francisco de Benito Montoya]] | Documento | `materna` | Verificada | +6 corr. · 4 doc. · **39 pts** | **Censos electorales de Medina de Rioseco (BOP Valladolid 1918, 1932, 1934 y 1946):** Aportó y cotejó visualmente en la Biblioteca Virtual de Prensa Histórica los censos del *BOP de Valladolid* de `1918`, `1932`, `1934` y `1946` para [[Medina_de_Rioseco_Valladolid\|Medina de Rioseco]]. Identificó con gran solidez los núcleos familiares de `Ancha, 25` ([[Benito_Sanchez\|Benito Sánchez Sánchez]] y [[Marciana_Madre_de_Marciana\|Marciana/Mariana González Fernández]]) y `Nueva, 20` ([[Alfredo_Gonzalez\|Alfredo González Gutiérrez]], [[Patricia_Madre_de_Marciana\|Patricia Fernández Valdés/Valdeón]], [[Alfredo_Gonzalez_Tio_de_Marciana\|Alfredo]] y [[Tia_Obdulia_Medina_de_Rioseco\|Obdulia González Fernández]]), separó los homónimos más jóvenes (`Nueva, 12`, `General Mola` y `L. Alonso, 12`) y descartó al homónimo de Valladolid (`Canterac, 10`). |
 | 2027-01-01 | [[Ana_de_Benito_Montoya\|Ana María de Benito Montoya]] | Corrección | `paterna-colateral` | Incorporada | +1 corr. · **7 pts** | **Corrección de nombre: Ricardo Da Bonis González (antes «Roberto»):** Corrigió el nombre de pila de [[Ricardo_Da_Bonis_Gonzalez\|Ricardo Da Bonis González]] (hijo de [[Estela_Gonzalez_de_Benito]] y [[Davide_Da_Bonis]]), que figuraba inicialmente como «Roberto». |
 | 2027-01-01 | [[Ana_Maria_Montoya_Sanchez\|Ana María Montoya Sánchez]] | Corrección | `materna` | Incorporada | +1 pers. · +3 corr. · **14 pts** | **Segundo apellido de Benito Sánchez, tío abuelo Alfredo y etapa en Barcelona:** Confirmó el segundo apellido de [[Benito_Sanchez\|Benito Sánchez Sánchez]], corrigió «Alfonso» por [[Alfredo_Gonzalez\|Alfredo González]], identificó a su hijo [[Alfredo_Gonzalez_Tio_de_Marciana\|Alfredo González (tío de Marciana)]] y detalló la estancia familiar en [[Sant_Feliu_de_Llobregat_Barcelona\|Sant Feliu de Llobregat (Barcelona)]] hacia `1957`. |
 | 2027-01-01 | [[Nikos_Rodriguez_de_Benito\|Nikos Rodríguez de Benito]] | Nuevas personas | `colateral-politica` | Incorporada | +8 pers. · +3 corr. · **35 pts** | **Reconstrucción completa de la rama paterna Rodríguez Rivas:** Corrigió el nombre completo de su abuelo paterno [[Mariano_Antolin_Rodriguez_Martin\|Mariano Antolín Rodríguez Martín]] (antes «Antonio Rodríguez») junto con su cumpleaños (`27 de junio`), confirmó el segundo apellido de [[Cecilia_Rivas_Vidal\|Cecilia Rivas Vidal]] y aportó a sus tías [[Marta_Rodriguez_Rivas\|Marta]] y [[Marina_Rodriguez_Rivas\|Marina]], sus parejas ([[Antonio_Garcia]] y [[Javier_Andres]]) y sus cuatro primos hermanos ([[Mario_Fermin_Garcia_Rodriguez]], [[Francisco_Javier_Andres_Rodriguez]], [[Alejandra_Andres_Rodriguez]] y [[Manuel_Andres_Rodriguez]]). |

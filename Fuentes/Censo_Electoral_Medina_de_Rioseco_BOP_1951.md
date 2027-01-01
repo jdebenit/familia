@@ -8,7 +8,7 @@ estado_evidencia: en-investigacion
 archivo_o_repositorio: Biblioteca Virtual de Prensa Histórica (BOP de Valladolid)
 signatura: "BOP Valladolid 15/10/1951 · BVPH20230000014 · path=784160 (pos. 127 y 147)"
 url: https://prensahistorica.mcu.es/es/catalogo_imagenes/grupo.do?path=784160
-ultima_actualizacion: 2027-01-01
+ultima_actualizacion: 2027-01-02
 tags:
   - fuente
   - censo
@@ -44,14 +44,14 @@ adjuntos:
 - **Sección:** Distrito primero, sección segunda, Medina de Rioseco.
 - **Orden `322`:** **Obdulia González Fernández**, mujer, **40 años cumplidos** *(nacimiento orientativo `1910–1911`, no fecha exacta)*, casada, domicilio `«Idem»` (referido al renglón anterior: **`L. Alonso, 12`**), sus labores; no figura como cabeza de familia.
 - **Renglón inmediatamente anterior (orden `321`, cabeza de familia `135`):** **Alfredo González Fernández**, varón, **38 años** *(nacimiento orientativo `1912–1913`)*, casado, metalúrgico, **`L. Alonso, 12`**.
-  - *Cautela metodológica:* El censo **no declara parentesco** entre Alfredo y Obdulia; no asignar matrimonio ni hermandad solo por compartir domicilio. No obstante, al coincidir el nombre **Alfredo González** con el tío materno de Marciana Sánchez González ([[Alfredo_Gonzalez_Tio_de_Marciana]], corregido desde «Alfonso» el `01/01/2027`), constituye una **hipótesis prioritaria (`H`)** de que el segundo apellido familiar pudiera ser **Fernández** *(pendiente de confirmación independiente)*.
+  - *Cautela metodológica (revisión `02/01/2027` — separación de homónimos):* El censo **no declara parentesco** entre Alfredo y Obdulia; no asignar matrimonio ni hermandad solo por compartir domicilio. Tras localizar [[Censo_Electoral_Medina_de_Rioseco_BOP_1932]], [[Censo_Electoral_Medina_de_Rioseco_BOP_1934]] y [[Censo_Electoral_Medina_de_Rioseco_BOP_1946]], este **Alfredo González Fernández de 38 años** (`n. ca. 1912–1913`, metalúrgico) encaja cronológicamente y por oficio mucho mejor con el **homónimo joven** de `1934` (`22` años, `Nueva, 12`, obrero, derecho de sufragio `07/03/1935`) y de `1946` (`33` años, soltero, tornero, `General Mola`) que con el *Alfredo González Fernández* de `Nueva, 20` (`24` en `1932`, `26` en `1934`, jornalero, candidato preferente a [[Alfredo_Gonzalez_Tio_de_Marciana]]). **No fusionar ambos Alfredos.**
 
 ### Registro B — Obdulia González Fernández (pos. 147 de 715)
 - **Enlace:** [Facsímil posición 147](https://prensahistorica.mcu.es/es/catalogo_imagenes/grupo.do?path=784160&idBusqueda=510951&presentacion=pagina&posicion=147).
 - **Sección:** Distrito segundo, sección segunda, Medina de Rioseco.
 - **Orden `326`:** **Obdulia González Fernández**, mujer, **43 años cumplidos** *(nacimiento orientativo `1907–1908`)*, casada, domicilio **`P. Magarzo`** (sin número perceptible), sus labores; no figura como cabeza de familia.
 - **Renglones adyacentes:** Francisco González Fernández (30 años, casado, panadero, `Cantareros, 44`; orden `325`) y Timoteo González Fernández (28 años, casado, ganadero, `General Mola, 34`; orden `327`). La coincidencia de apellidos no prueba parentesco con Obdulia ni con Alfredo.
-- *Cautela:* No se sabe todavía si los registros A y B corresponden a dos homónimas distintas o a una doble inscripción con discrepancias.
+- *Revisión de homónimos (`02/01/2027`):* Esta **Obdulia de 43 años** encaja por edad de forma mucho más coherente con la *Obdulia González Fernández* de `Nueva, 20` (`23` en `1932`, `25` en `1934`) y con la de `38` años (`Escoba`, casada) en [[Censo_Electoral_Medina_de_Rioseco_BOP_1946]] que el Registro A (`40` años en `L. Alonso, 12`). **No fusionar ambas Obdulias** sin pruebas documentales.
 
 ## 3. Otros resultados OCR en el mismo tomo (`I`, pendientes de cotejo visual)
 - **Obdulia Arias Godón** (50 años, casada, `General Mola, 4`, pos. `143`) y **Obdulia Peláez San José** (27 años, casada, pos. `150`) — no descartar automáticamente por apellidos, pues [[Tia_Obdulia_Medina_de_Rioseco]] podría ser tía política.

@@ -8,7 +8,7 @@ estado_evidencia: en-investigacion
 archivo_o_repositorio: Biblioteca Virtual de Prensa Histórica (BOP de Valladolid)
 signatura: "BOP Valladolid extraordinario 14/08/1917 · path=774688 (pos. 386 y 405)"
 url: https://prensahistorica.mcu.es/es/catalogo_imagenes/grupo.do?path=774688&idBusqueda=513500&presentacion=pagina&posicion=405
-ultima_actualizacion: 2027-01-01
+ultima_actualizacion: 2027-01-02
 tags:
   - fuente
   - censo
@@ -47,7 +47,9 @@ adjuntos:
   - **Profesión:** **Propietario**.
   - *Cautela:* Comparten ambos apellidos, localidad y edades cercanas (posibles hermanos o parientes, `H`), pero el orden alfabético del censo no prueba parentesco; **no incorporar a Lorenzo al árbol** sin corroboración.
 
-## 3. Hipótesis de enlace con el censo de 1951 (`H`, sin demostrar)
-- En [[Censo_Electoral_Medina_de_Rioseco_BOP_1951]] (`15/10/1951`) constan *Alfredo González Fernández* (38 años, n. `ca. 1912–1913`, `L. Alonso, 12`) y *Obdulia González Fernández* (40 años, mismo domicilio; y Registro B de 43 años en `P. Magarzo`).
-- Por edades, el *Alfredo González Gutiérrez* de `1917` (`1871–1872`) y el *Alfredo González Fernández* de `1951` (`1912–1913`) son personas distintas y encajan generacionalmente como padre e hijo (coincidiendo con la memoria familiar de [[Alfredo_Gonzalez]] padre y [[Alfredo_Gonzalez_Tio_de_Marciana]] hijo).
-- Ello abre la **hipótesis (`H`)** de que el tatarabuelo fuera *Alfredo González Gutiérrez*, [[Patricia_Madre_de_Marciana]] llevara el apellido *Fernández* y [[Marciana_Madre_de_Marciana]] fuera *González Fernández*. **Ninguno de estos vínculos está demostrado todavía**; el censo de `1917` es electoral (no incluye mujeres ni composición familiar).
+## 3. Enlace con los censos de 1918 y 1932–1934 (`H`, muy sólido por continuidad de `Nueva, 20`)
+- En [[Censo_Electoral_Medina_de_Rioseco_BOP_1918]] (`15/05/1918`, `Santa María, 2.ª Sección`) vuelve a figurar *Alfredo González Gutiérrez*, confirmando su continuidad local.
+- En [[Censo_Electoral_Medina_de_Rioseco_BOP_1932]] (`15/12/1932`) y [[Censo_Electoral_Medina_de_Rioseco_BOP_1934]] (`11/07/1934`), exactamente en el mismo domicilio **`Nueva, 20`**, residen *Patricia Fernández Valdés/Valdeón* (`60`/`62` años, n. orientativo `1871–1872`), *Alfredo González Fernández* (`24`/`26` años, jornalero, n. `ca. 1907–1908`) y *Obdulia González Fernández* (`23`/`25` años, n. `ca. 1908–1909`).
+- **Corrección respecto a `1951`:** El *Alfredo González Fernández* de 38 años en [[Censo_Electoral_Medina_de_Rioseco_BOP_1951]] (`L. Alonso, 12`, metalúrgico) encaja cronológicamente mejor con el **homónimo joven** de 22 años (`Nueva, 12`) de `1934` y 33 años (`General Mola`, tornero) de [[Censo_Electoral_Medina_de_Rioseco_BOP_1946]], no con el Alfredo de `Nueva, 20`.
+- **Descarte por edad:** Separar del *Alfredo González Gutiérrez* de Valladolid (50 años, albañil, `Canterac, 10`, censo catalogado `1945`), cuya edad es incompatible con haber tenido 45 años en `1917`.
+- **Cautela:** Aunque el domicilio `Nueva, 20` y la combinación de apellidos forman una hipótesis muy sólida de que [[Alfredo_Gonzalez]] era *González Gutiérrez* y [[Patricia_Madre_de_Marciana]] era *Fernández Valdés/Valdeón*, ni el matrimonio ni la filiación ni la defunción de Alfredo antes de `1932` están demostrados documentalmente sin actas.

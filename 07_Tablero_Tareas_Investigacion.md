@@ -1,7 +1,7 @@
 ---
 tipo: tablero-tareas
 titulo: Tablero Priorizado de Tareas de Investigación Genealógica
-ultima_actualizacion: 2027-01-01
+ultima_actualizacion: 2027-01-02
 tags:
   - tareas
   - prioridades
@@ -40,7 +40,7 @@ Este tablero concentra las **tareas activas pendientes**, una vez separadas las 
 | **6** | **8.5/10** | Materna (de Andrés Herranz) | [ ] **Rastrear a [[Jenaro_de_Andres]], [[Micaela_Herranz]] y sus hijos** (*Francisca, Mariano, Fermín, Tecla y Francisco*) en los censos de Carbonero el Mayor (`1902`, `1924`), FamilySearch (Segovia) y Archivo Diocesano de Segovia | Geneanet + [[Signaturas_Archivo_Municipal_Valladolid_y_FamilySearch]] + `archivodiocesanodesegovia@gmail.com` | **Abre 2–4 generaciones nuevas (G4–G7)** de los *de Andrés* y *Herranz* en Carbonero el Mayor y permite evaluar después la línea *de Andrés Bueno*. |
 | **7** | **8/10** | Materna (Montoya) | [ ] **Enviar correo a NEVASA** solicitando el historial completo de la sepultura **`054 A / 148`** y los **traslados de `1965`** (procedencia, fechas reales de defunción, solicitante y datos de [[Jacinta_Montoya_de_Andres]]) | `informacion@nevasa.es` · `983 360 405` | Aclara la **filiación de Jacinta Montoya**, la procedencia de los restos de Nicolás/Julio y si merece retomar la pista del cementerio de Tariego. |
 | **8** | **7.5/10** | Materna (Tariego) | [ ] **Enviar correo al Ayuntamiento de Tariego de Cerrato** pidiendo padrones de `1890–1915` (`Mulas, 4` y `Barrio del Castillo, 8`) + quintas de Julio (`1906–1909`) | `secretario@tariegodecerrato.es` · `979 770 984` *(plantilla n.º 4 en [[05_Plantillas_Correos_Archivos]])* | Prueba la convivencia familiar de Nicolás, Agustina y Julio en la misma casa y aclara el desfase de edades. |
-| **9** | **7/10** | Materna (Sánchez González) | [ ] **Explotar los censos electorales de Medina de Rioseco (`1917`, `1930s`, `1951`) y padrones de `Nueva, 20`:** buscar a [[Benito_Sanchez]] en `1917` y `1930s`, y contrastar los apellidos *Gutiérrez* ([[Censo_Electoral_Medina_de_Rioseco_BOP_1917]]) y *Fernández* ([[Censo_Electoral_Medina_de_Rioseco_BOP_1951]]) con la familia | `prensahistorica.mcu.es` ([[Pista_Origen_Medina_de_Rioseco]]) | Identifica si *Alfredo* y *Obdulia González Fernández* (`1951`) son el tío materno de Marciana y [[Tia_Obdulia_Medina_de_Rioseco]]. |
+| **9** | **7/10** | Materna (Sánchez González) | [ ] **Solicitar padrones municipales de `Nueva, 20` y `Ancha, 25` (`1917–1934`) + matrimonio [[Benito_Sanchez]]–[[Marciana_Madre_de_Marciana]] y partidas (`ca. 1897–1909`):** contrastar *Valdés* vs. *Valdeón*, confirmar a [[Tia_Obdulia_Medina_de_Rioseco]] y separar homónimos de `1934–1951` | Ayuntamiento / Registro Civil de Medina de Rioseco ([[Pista_Origen_Medina_de_Rioseco]]) | Confirma filiaciones del hogar `Nueva, 20`, fija el segundo apellido de [[Patricia_Madre_de_Marciana]] y prueba el matrimonio en `Ancha, 25`. |
 | **10** | **7/10** | Ambas ramas | [ ] **Entrevista familiar** ([[Ana_Maria_Montoya_Sanchez]], tías de Tudela y padre/tío Isidro): preguntar por **[[Julia_Maria_Aguilar_Montoya|Julia María]], [[Maria_Isabel_Aguilar_Montoya|María Isabel]] y [[Maria_Jesus_Aguilar_Montoya|María Jesús]]**, los apellidos *Aguilar / de la Calle / Vilardebo*, [[Jacinta_Montoya_de_Andres]], *Gutiérrez/Fernández* en Medina de Rioseco, [[Julio_Gutierrez_de_Prada]] y los hermanos de [[Isidro_de_Benito]] | Consulta familiar directa | Cierra huecos de memoria oral sin trámites de archivo. |
 
 ---
