@@ -6,14 +6,14 @@ sexo: M
 generacion: 3
 rama: materna
 fiabilidad_datos: 98
-fiabilidad_vinculo: 95
+fiabilidad_vinculo: 98
 estado_evidencia: documentado
 vivo: false
-resumen: "Industrial en Valladolid (Teresa Gil, 33; f. abril 1932); posible jornalero de Tariego (1912–1915)"
+resumen: "Industrial en Valladolid (Teresa Gil, 33, pral.; f. 27/04/1932); posible jornalero de Tariego (1912–1915)"
 fecha_nacimiento: "ca. 1885-1886"
 lugar_nacimiento: ""
 lugar_nacimiento_id: ""
-fecha_defuncion: "ca. 1932-04-28"
+fecha_defuncion: 1932-04-27
 lugar_defuncion: Valladolid
 lugar_defuncion_id: "Valladolid_Capital"
 relaciones:
@@ -56,13 +56,17 @@ tags:
 > [!IMPORTANT] Separación de pruebas (actualizada el `01/01/2027`)
 > El facsímil de *El Norte de Castilla* (`29/04/1932`, p. 2) **documenta directamente** la identidad de **Julio Montoya Fernández**, industrial en Valladolid (`Teresa Gil, 33`), esposo de **Francisca de Andrés Herranz**, fallecido con **46 años** (entierro `28/04/1932`). La edad (`1885–1886`) es muy compatible con el candidato de Tariego (`1912–1915`, `ca. 1886–1887`), pero la **identidad formal Tariego–Valladolid** y la **filiación respecto a [[Nicolas_Montoya_Gutierrez]] y [[Agustina_Fernandez_Concejo]]** siguen requiriendo el acta de defunción (`1932`), matrimonio o partida de bautismo (Libro 7, ID `2412`).
 
-## Datos documentados en Valladolid (`D`, *El Norte de Castilla*, `29/04/1932`, p. 2)
-- **Nombre completo:** **Julio Montoya Fernández** ([[Hemeroteca_Montoya_y_Pension_Viuda_de_Montoya_1922_1968]]).
+## Datos documentados en Valladolid (`D`, *El Norte de Castilla*, `28/04/1932` y `29/04/1932`, p. 2)
+- **Nombre completo:** **Don Julio Montoya Fernández** ([[Hemeroteca_Montoya_y_Pension_Viuda_de_Montoya_1922_1968]]).
 - **Profesión:** **Industrial**.
-- **Edad al fallecer:** **46 años** *(nacimiento estimado: **`1885–1886`**)*.
-- **Enterramiento / conducción al cementerio:** **`28/04/1932` por la tarde**. La fecha exacta de defunción fue antes del entierro o ese mismo día (pendiente del acta civil de defunción).
-- **Dirección consignada (Distrito de la Plaza):** **`Teresa Gil, 33`**, [[Valladolid_Capital|Valladolid]] *(dirección histórica; candidata prioritaria para la pensión familiar)*.
-- **Esposa documentada:** **[[Francisca_de_Andres_Herranz|Francisca de Andrés Herranz]]**. La necrológica cita también hijos, padres, hermanos políticos y otros familiares, sin individualizarlos.
+- **Defunción (`D`):** **`27/04/1932`**, en [[Valladolid_Capital|Valladolid]], a los **46 años** *(nacimiento estimado: **`28/04/1885 – 27/04/1886`**)*.
+- **Conducción al cementerio (`D`):** Jueves **`28/04/1932` a las `16:30`** al Cementerio municipal.
+- **Casa mortuoria (`D`, Distrito de la Plaza):** **`Teresa Gil, 33, principal`**, Valladolid *(dirección histórica; candidata prioritaria para la pensión familiar)*.
+- **Familia explícita en la esquela (`28/04/1932`, `D`):**
+  - **Esposa:** doña **[[Francisca_de_Andres_Herranz|Francisca de Andrés Herránz]]**.
+  - **Hijos (`4`):** **[[Julia_Montoya_de_Andres|Julia]]**, **[[Francisco_Montoya_de_Andres|Francisco]]**, **[[Margarita_Montoya_de_Andres|Margarita]]** y **[[Josefa_Montoya_de_Andres|Josefa]]** *(prueba documental directa de la filiación de Francisco; [[Jacinta_Montoya_de_Andres|Jacinta]] no consta como hija viva en abril de `1932`)*.
+  - **Padres políticos:** don [[Jenaro_de_Andres|Genaro de Andrés]] y doña [[Micaela_Herranz|Micaela Herránz]].
+  - **Hermanos políticos:** don [[Fermin_de_Andres_Herranz|Fermín]], doña [[Tecla_de_Andres_Herranz|Tecla]], don [[Francisco_de_Andres_Herranz|Francisco]] y don [[Mariano_de_Andres_Herranz|Mariano de Andrés]] *(industrial de esta plaza)*.
 - **Corrección cronológica:** Queda **descartada** la ventana de fallecimiento `1936–1943` propuesta anteriormente. Las menciones en índice posteriores a abril de `1932` no pueden corresponder a Julio vivo.
 - **Sepultura:** Consta con asiento `1965` junto a Nicolás, Francisca, Jacinta, Julia, Margarita y Josefa en la sepultura `054 A / 148` de El Carmen ([[Pista_Sepultura_El_Carmen_054A_148]]). Su entierro en `1932` demuestra que el asiento de `1965` es muy posterior a su fallecimiento (posible traslado de restos).
 

@@ -89,17 +89,17 @@ adjuntos:
 
 ---
 
-## 2. Resultados de índice pendientes de cotejo (`I`)
+## 2. Otras referencias de «Aguilar Montoya» cotejadas (`01/01/2027`)
 
-Búsqueda exacta **«Aguilar Montoya»** en la hemeroteca (14 páginas con duplicados por ediciones; verificadas `1998` y `2008`). Otras referencias de la edición Valladolid pendientes de lectura:
+Búsqueda exacta **«Aguilar Montoya»** en la hemeroteca (14 páginas con duplicados por ediciones). Además de las esquelas de `1998` y `2008`, se descargaron y verificaron las otras 6 páginas de la edición Valladolid — **ninguna es esquela** (todas corresponden a listados de sorteos/premios):
 
-| Fecha | Página | Enlace |
-| :--- | :---: | :--- |
-| `13/05/1994` | 27 | [Hemeroteca](https://hemeroteca.elnortedecastilla.es/13/05/1994/27/a11a51f8f8b6d7f0d6fe3861a809f608.html?subedition=VAL) |
-| `21/02/1999` | 14 | [Hemeroteca](https://hemeroteca.elnortedecastilla.es/21/02/1999/14/aaad58f518a4f02c06cea275048d6909.html?subedition=VAL) |
-| `30/11/1999` | 44 | [Hemeroteca](https://hemeroteca.elnortedecastilla.es/30/11/1999/44/acef3d1900bda0e9c0da0fc01b34f6c0.html?subedition=VAL) |
-| `30/04/2003` | 16 | [Hemeroteca](https://hemeroteca.elnortedecastilla.es/30/04/2003/16/6926a6724628c25ef10b0e16b58f6cd8.html?subedition=VAL) |
-| `01/10/2003` | 15 | [Hemeroteca](https://hemeroteca.elnortedecastilla.es/01/10/2003/15/ab67a950c3ab9a8a57307579da2c8f23.html?subedition=VAL) |
-| `03/04/2004` | 17 | [Hemeroteca](https://hemeroteca.elnortedecastilla.es/03/04/2004/17/055afe1b2fccc7593b2d082cb3d1e821.html?subedition=VAL) |
+| Fecha | Página | Contenido verificado | Enlace |
+| :--- | :---: | :--- | :--- |
+| `13/05/1994` | 27 | *AGUILAR MONTOYA MARÍA JESÚS* — sorteo Superlibreta Banco Santander | [Hemeroteca](https://hemeroteca.elnortedecastilla.es/13/05/1994/27/a11a51f8f8b6d7f0d6fe3861a809f608.html?subedition=VAL) |
+| `21/02/1999` | 14 | *M. ISABEL AGUILAR MONTOYA* — premiados Club Lector 10 | [Hemeroteca](https://hemeroteca.elnortedecastilla.es/21/02/1999/14/aaad58f518a4f02c06cea275048d6909.html?subedition=VAL) |
+| `30/11/1999` | 44 | *M. ISABEL AGUILAR MONTOYA* — premiados Club Lector 10 | [Hemeroteca](https://hemeroteca.elnortedecastilla.es/30/11/1999/44/acef3d1900bda0e9c0da0fc01b34f6c0.html?subedition=VAL) |
+| `30/04/2003` | 16 | *M. ISABEL AGUILAR MONTOYA* — premiados Club Lector 10 | [Hemeroteca](https://hemeroteca.elnortedecastilla.es/30/04/2003/16/6926a6724628c25ef10b0e16b58f6cd8.html?subedition=VAL) |
+| `01/10/2003` | 15 | *M. ISABEL AGUILAR MONTOYA* — premiados Club Lector 10 | [Hemeroteca](https://hemeroteca.elnortedecastilla.es/01/10/2003/15/ab67a950c3ab9a8a57307579da2c8f23.html?subedition=VAL) |
+| `03/04/2004` | 17 | *M. ISABEL AGUILAR MONTOYA* — premiados Club Lector 10 | [Hemeroteca](https://hemeroteca.elnortedecastilla.es/03/04/2004/17/055afe1b2fccc7593b2d082cb3d1e821.html?subedition=VAL) |
 
 - **Búsqueda negativa en OCR (`01/01/2027`):** La búsqueda exacta por `«Ginés Aguilar Miralles»` devolvió **0 resultados**, pese a que el nombre consta en las esquelas verificadas de `1966` y `1967`. Demuestra limitaciones del OCR y no ausencia de documentos; probar `Aguilar Miralles`, `Gines Aguilar`, variantes sin tildes y búsquedas por nombres de hijas.

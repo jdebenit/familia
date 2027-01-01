@@ -5,7 +5,7 @@ apellidos: "García Sánchez"
 sexo: F
 generacion: 4
 rama: paterna
-fiabilidad_datos: 95
+fiabilidad_datos: 98
 fiabilidad_vinculo: 98
 estado_evidencia: documentado
 vivo: false
@@ -29,7 +29,8 @@ relaciones:
     - Juan_Rodriguez_Garcia
     - Isabel_Rodriguez_Garcia
     - Roberto_Rodriguez_Garcia
-  hermanos: []
+  hermanos:
+    - Juana_Garcia_Sanchez
 ultima_actualizacion: 2027-01-01
 tags:
   - persona
@@ -51,5 +52,5 @@ tags:
 - **Padres:** [[Pedro_Garcia_Izquierdo]] y [[Juliana_Sanchez_Asenjo]] (`85%` — Puente del Congosto, Salamanca)
 
 ## Fuentes y evidencias
-- [[Necrologica_Sabas_Rodriguez_Jares_1929]] *(consta como «Concepción García»; el segundo apellido «Sánchez» procede del árbol familiar, pendiente de corroboración registral)*
+- [[Necrologica_Sabas_Rodriguez_Jares_1929]] *(consta explícitamente con ambos apellidos —«Concepción García Sánchez»— tanto en la esquela como en la necrológica del `15/06/1929`, p. 2, junto a su hermana [[Juana_Garcia_Sanchez]])*
 - [[Arbol_Manuscrito_Rama_Paterna_Ines]]

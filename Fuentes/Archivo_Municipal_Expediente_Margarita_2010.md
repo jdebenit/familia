@@ -34,6 +34,7 @@ tags:
 
 ## Análisis crítico y series adicionales identificadas
 - **Cautela:** `08/01/2010` es la fecha del registro archivístico de la unidad de inhumaciones, no debe asumirse automáticamente como fecha exacta de defunción (acota la búsqueda de esquela en *El Norte de Castilla* al rango **`05–10/01/2010`**: [Hemeroteca 5–10 enero 2010](https://hemeroteca.elnortedecastilla.es/buscador?start_day=5&start_month=1&start_year=2010&end_day=10&end_month=1&end_year=2010&exactly=&some=&no_contains=)).
+- **Búsqueda negativa en hemeroteca (`01/01/2027`):** Revisadas íntegras las **9 páginas de esquelas** de *El Norte de Castilla* (edición Valladolid) del **`05/01/2010` al `10/01/2010`** (`05/01 p. 13`, `06/01 p. 13`, `07/01 pp. 12–13`, `08/01 pp. 12–13`, `09/01 pp. 12–13`, `10/01 p. 19`): **no consta ninguna esquela ni necrológica** de [[Margarita_Montoya_de_Andres]]. La vía directa para conocer su fecha exacta de defunción y posibles herederos pasa por solicitar el expediente `AMV 45988-8 / 1000043` o su certificado de defunción civil.
 - **Series municipales útiles identificadas en la misma consulta:**
   - `C050301 — Reconocimiento de derechos de sepulturas` *(para localizar el expediente histórico de concesión de la sepultura `054 A / 148`)*.
   - `C010209 — Licencias de actividades no clasificadas` y `C010210 — Licencias de apertura y actividades clasificadas o ambientales` *(para la panadería de [[Josefa_Montoya_de_Andres]] en C/ Gamazo)*.

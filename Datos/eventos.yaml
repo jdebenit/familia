@@ -142,20 +142,20 @@ eventos:
     lugar: "[[Valladolid_Capital]]"
     fuente: "[[Arbol_Manuscrito_Rama_Paterna_Ines]] + [[Esquela_Maria_Teresa_Gutierrez_2013]]"
     fiabilidad: 98% / 100%
-  - fecha: 15/06/1929
+  - fecha: 14/06/1929
     anio: 1929
-    suceso: Conducción al cementerio con honores militares (Reg. Isabel II; Capitán de Carabineros retirado; necrológica 16/06/1929, p. 5)
+    suceso: Fallecimiento a los 75 años (Prado, 5, 2.º; Capitán de Carabineros retirado; entierro 15/06/1929 con honores del Reg. Isabel II; funeral 17/06 en San Martín)
     personas: "[[Sabas_Rodriguez_Jares]], [[Concepcion_Garcia_Sanchez]]"
     lugar: "[[Valladolid_Capital]]"
     fuente: "[[Necrologica_Sabas_Rodriguez_Jares_1929]]"
     fiabilidad: 98% / 98%
-  - fecha: 28/04/1932
+  - fecha: 27/04/1932
     anio: 1932
-    suceso: Conducción al cementerio (46 años, industrial, Teresa Gil 33; esposa Francisca de Andrés Herranz; publicado el 29/04/1932, p. 2)
-    personas: "[[Julio_Montoya_Fernandez]], [[Francisca_de_Andres_Herranz]]"
+    suceso: Fallecimiento a los 46 años (industrial, Teresa Gil 33, pral.; esposa Francisca de Andrés Herranz; hijos Julia, Francisco, Margarita y Josefa; entierro 28/04/1932)
+    personas: "[[Julio_Montoya_Fernandez]], [[Francisca_de_Andres_Herranz]], [[Francisco_Montoya_de_Andres]]"
     lugar: "[[Valladolid_Capital]]"
     fuente: "[[Hemeroteca_Montoya_y_Pension_Viuda_de_Montoya_1922_1968]]"
-    fiabilidad: 98% / 95%
+    fiabilidad: 98% / 98%
   - fecha: 23/06/1932
     anio: 1932
     suceso: Nacimiento
@@ -277,10 +277,10 @@ eventos:
     fiabilidad: 98% / 100%
   - fecha: 08/02/1965
     anio: 1965
-    suceso: Fallecimiento en Valladolid (viuda de Montoya, industrial; consta en aniversario del 21/04/1967, p. 3)
+    suceso: Fallecimiento en Valladolid (Juzgado Municipal n.º 2, *Movimiento demográfico* 09/02/1965 p. 2 y aniversario 21/04/1967 p. 3)
     personas: "[[Francisca_de_Andres_Herranz]]"
     lugar: "[[Valladolid_Capital]]"
-    fuente: "[[Esquelas_Rama_Aguilar_Montoya_1966_2008]]"
+    fuente: "[[Hemeroteca_Montoya_y_Pension_Viuda_de_Montoya_1922_1968]] + [[Esquelas_Rama_Aguilar_Montoya_1966_2008]]"
     fiabilidad: 98% / 98%
   - fecha: 1965–2020
     anio: 1965

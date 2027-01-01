@@ -23,8 +23,10 @@ relaciones:
   hijos:
     - id: Sabas_Rodriguez_Jares
       fiabilidad: 95
+    - id: Mercedes_Rodriguez_Jares
+      fiabilidad: 95
   hermanos: []
-ultima_actualizacion: 2026-12-30
+ultima_actualizacion: 2027-01-01
 tags:
   - persona
   - generacion-5

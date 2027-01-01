@@ -19,10 +19,25 @@ tags:
   - de-andres
   - pension-viuda-de-montoya
 adjuntos:
-  - titulo: "El Norte de Castilla (29/04/1932, p. 2) — Necrología y defunción de Julio Montoya Fernández"
+  - titulo: "El Norte de Castilla (28/04/1932, p. 2) — Esquela completa y necrológica de Julio Montoya Fernández"
+    archivo: "Adjuntos/Fuentes/1932_04_28_Norte_Julio_Montoya_Fernandez_Esquela.pdf"
+    personas:
+      - Julio_Montoya_Fernandez
+      - Francisca_de_Andres_Herranz
+      - Francisco_Montoya_de_Andres
+      - Julia_Montoya_de_Andres
+      - Margarita_Montoya_de_Andres
+      - Josefa_Montoya_de_Andres
+      - Jenaro_de_Andres
+      - Micaela_Herranz
+  - titulo: "El Norte de Castilla (29/04/1932, p. 2) — Necrología y Movimiento demográfico de Julio Montoya Fernández"
     archivo: "Adjuntos/Fuentes/1932_04_29_Norte_Julio_Montoya_Fernandez.pdf"
     personas:
       - Julio_Montoya_Fernandez
+      - Francisca_de_Andres_Herranz
+  - titulo: "El Norte de Castilla (09/02/1965, p. 2) — Movimiento demográfico (Juzgado Municipal n.º 2) de Francisca de Andrés Herranz"
+    archivo: "Adjuntos/Fuentes/1965_02_09_Norte_Francisca_de_Andres_Movimiento.pdf"
+    personas:
       - Francisca_de_Andres_Herranz
   - titulo: "El Norte de Castilla (15/04/1966, p. 4) — Anuncio Pensión Viuda de Montoya (Josefa Montoya)"
     archivo: "Adjuntos/Fuentes/1966_04_15_Norte_Pension_Viuda_de_Montoya.pdf"
@@ -48,15 +63,25 @@ adjuntos:
 
 ## 1. Facsímiles cotejados en *El Norte de Castilla* (edición Valladolid) (`D`)
 
-### 1.1. Necrología y Movimiento demográfico de Julio Montoya Fernández (`29/04/1932`, p. 2)
-- **Enlace:** [Facsímil original (`29/04/1932`, p. 2)](https://hemeroteca.elnortedecastilla.es/29/04/1932/2/ed1c7401bbf99be379f4c4ce66ee2722.html?subedition=VAL) · Fecha de consulta: `01/01/2027`.
+### 1.1. Esquela completa (`28/04/1932`, p. 2) y Movimiento demográfico (`29/04/1932`, p. 2) de Julio Montoya Fernández
+- **Facsímiles conservados (`D`, cotejados visualmente el `01/01/2027`):**
+  - **`28/04/1932`, p. 2** (`Adjuntos/Fuentes/1932_04_28_Norte_Julio_Montoya_Fernandez_Esquela.pdf`): contiene tanto la **esquela completa** como la **necrológica** de **Don Julio Montoya Fernández**.
+  - **`29/04/1932`, p. 2** ([Enlace](https://hemeroteca.elnortedecastilla.es/29/04/1932/2/ed1c7401bbf99be379f4c4ce66ee2722.html?subedition=VAL), `Adjuntos/Fuentes/1932_04_29_Norte_Julio_Montoya_Fernandez.pdf`): conducción al cementerio y *Movimiento demográfico* (Distrito de la Plaza).
 - **Datos explícitos (`D`):**
-  - **Necrología:** Identifica a **[[Julio_Montoya_Fernandez|Julio Montoya Fernández]]** como **industrial** y consigna como su esposa a **[[Francisca_de_Andres_Herranz|Francisca de Andrés Herranz]]**. Registra la conducción del cadáver al cementerio la **tarde del `28/04/1932`**. Menciona hijos, padres, hermanos políticos y otros familiares, sin individualizarlos.
-  - **Movimiento demográfico (Distrito de la Plaza):** Consigna la defunción de **Julio Montoya**, de **46 años**, con dirección **`Teresa Gil, 33`** (Valladolid).
+  - **Fallecido:** **[[Julio_Montoya_Fernandez|Julio Montoya Fernández]]**, **industrial**, fallecido el **`27/04/1932`** a los **46 años** (después de recibir los Santos Sacramentos).
+  - **Esposa:** **doña [[Francisca_de_Andres_Herranz|Francisca de Andrés Herránz]]**.
+  - **Hijos citados explícitamente (`4`):** **[[Julia_Montoya_de_Andres|Julia]]**, **[[Francisco_Montoya_de_Andres|Francisco]]**, **[[Margarita_Montoya_de_Andres|Margarita]]** y **[[Josefa_Montoya_de_Andres|Josefa]]** *(prueba documental directa de la filiación de Francisco respecto a Julio Montoya Fernández y Francisca de Andrés Herranz; [[Jacinta_Montoya_de_Andres|Jacinta]] no figura como hija viva en abril de 1932)*.
+  - **Padres políticos (con ambos apellidos explícitos):** **don [[Jenaro_de_Andres|Genaro de Andrés]]** y **doña [[Micaela_Herranz|Micaela Herránz]]**.
+  - **Hermanos políticos:** **don [[Fermin_de_Andres_Herranz|Fermín]]**, **doña [[Tecla_de_Andres_Herranz|Tecla]]**, **don [[Francisco_de_Andres_Herranz|Francisco]]** y **don [[Mariano_de_Andres_Herranz|Mariano de Andrés]] (industrial de esta plaza)**.
+  - **Casa mortuoria:** **`Teresa Gil, 33, principal`** (Valladolid, Distrito de la Plaza).
+  - **Conducción del cadáver:** Jueves **`28/04/1932`, a las `16:30`**, al Cementerio municipal.
 - **Análisis:**
-  - **Fecha exacta de fallecimiento:** Antes del entierro (`28/04/1932` tarde) o ese mismo día; pendiente de precisar con el acta civil de defunción.
-  - **Nacimiento estimado (`R`):** **`1885–1886`** (46 años en abril de 1932), muy compatible con la edad del candidato de Tariego (`ca. 1886–1887`), aunque la identidad y filiación formal Tariego–Valladolid siguen requiriendo acta civil o parroquial.
-  - **Correcciones:** Queda **descartada** la ventana de fallecimiento `1936–1943` propuesta anteriormente; las coincidencias de índice posteriores a `1932` no pueden corresponder a Julio vivo. Queda documentado el apellido **Herranz** de su esposa (conservar *Arranz* solo como variante de búsqueda).
+  - **Nacimiento estimado (`R`):** **`28/04/1885 – 27/04/1886`** (46 años al fallecer el 27/04/1932), plenamente compatible con el candidato de Tariego (`1912–1915`, `ca. 1886–1887`). Sigue pendiente el acta civil de defunción (`27/04/1932`, Distrito de la Plaza) o bautismo en Tariego para documentar a los padres de Julio.
+  - **Correcciones:** Queda descartada la ventana `1936–1943` y confirmada la fecha exacta de muerte (`27/04/1932`).
+
+### 1.2b. Movimiento demográfico de Francisca de Andrés Herranz (`09/02/1965`, p. 2)
+- **Facsímil conservado (`D`):** `Adjuntos/Fuentes/1965_02_09_Norte_Francisca_de_Andres_Movimiento.pdf` (`09/02/1965`, p. 2, sección *Movimiento demográfico*).
+- **Dato explícito (`D`):** Consigna la defunción de **[[Francisca_de_Andres_Herranz|Francisca de Andrés Herranz]]** *(tipografía/OCR borrosa «Herrara»)* en el **Juzgado Municipal número 2** de Valladolid. *(El lunes `08/02/1965` no hubo edición; en los ejemplares del `09/02/1965` y `10/02/1965` no consta esquela ni necrológica separada).*
 
 ### 1.2. Esquela de Mariano de Andrés Herranz (`17/03/1943`, p. 8)
 - Ver ficha atómica completa en **[[Esquela_Mariano_de_Andres_Herranz_1943]]** ([Facsímil](https://hemeroteca.elnortedecastilla.es/17/03/1943/8/faaa9324d73fde304d02921b00cda86b.html?subedition=VAL)). Cita explícitamente a **Francisca (viuda de Montoya)** como hermana del fallecido, revelando a sus padres **[[Jenaro_de_Andres|Jenaro]]** y **[[Micaela_Herranz|Micaela]]** y a sus hermanos **Fermín, Tecla, Francisco y Mariano**.

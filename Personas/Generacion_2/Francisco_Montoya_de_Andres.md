@@ -19,7 +19,7 @@ lugar_defuncion_id: "Valladolid_Capital"
 relaciones:
   padres:
     - id: Julio_Montoya_Fernandez
-      fiabilidad: 95
+      fiabilidad: 98
     - id: Francisca_de_Andres_Herranz
       fiabilidad: 98
   conyuges:
@@ -51,7 +51,7 @@ tags:
 
 > **Base de datos:** esquela 2008 + censo electoral 1955 + esquelas familiares 1966–1967 + testimonio familiar
 > **Vínculo en el árbol:** abuelo materno confirmado por testimonio y esquelas
-> **Filiación:** hijo de [[Julio_Montoya_Fernandez]] y [[Francisca_de_Andres_Herranz]] *(matrimonio de los padres y hermandad Francisco–Julia–Margarita–Pepita documentados en prensa `1932–1967`; pendiente de partida literal civil/sacramental para prueba directa y lugar de nacimiento)*
+> **Filiación:** hijo documentado de [[Julio_Montoya_Fernandez]] y [[Francisca_de_Andres_Herranz]] *(consta explícitamente junto a sus hermanas Julia, Margarita y Josefa en la esquela de su padre del `28/04/1932`, p. 2; pendiente solo de partida literal para lugar de nacimiento y conexión formal Tariego–Valladolid)*
 
 ## Datos vitales y biográficos
 - **Nombre completo:** Francisco Montoya de Andrés (conocido como *«Paco»*)

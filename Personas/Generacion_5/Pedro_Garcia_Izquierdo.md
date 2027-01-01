@@ -22,9 +22,11 @@ relaciones:
     - Juliana_Sanchez_Asenjo
   hijos:
     - id: Concepcion_Garcia_Sanchez
-      fiabilidad: 88
+      fiabilidad: 95
+    - id: Juana_Garcia_Sanchez
+      fiabilidad: 95
   hermanos: []
-ultima_actualizacion: 2026-12-30
+ultima_actualizacion: 2027-01-01
 tags:
   - persona
   - generacion-5
