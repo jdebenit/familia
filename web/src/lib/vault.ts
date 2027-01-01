@@ -16,6 +16,7 @@ import {
   extractTitle,
   formatDateValue,
   makeShortName,
+  parseResearchData,
   parseTimeline,
   renderObsidianMarkdown,
   toSlug,
@@ -259,6 +260,7 @@ export function getVaultData(): VaultData {
   });
 
   const timeline = parseTimeline(VAULT_ROOT, linkMap, validPersonIds);
+  const research = parseResearchData(VAULT_ROOT, linkMap);
 
   const boardFile = path.join(VAULT_ROOT, '07_Tablero_Tareas_Investigacion.md');
   const researchBoardHtml = fs.existsSync(boardFile)
@@ -278,6 +280,7 @@ export function getVaultData(): VaultData {
     pistas,
     notesById,
     timeline,
+    research,
     researchBoardHtml,
     searchIndex,
     stats: {

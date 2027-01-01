@@ -1,0 +1,352 @@
+# Estado estructurado de la investigación genealógica (/investigacion/)
+# Fuente única de verdad para las 5 secciones del panel web:
+# activas, resueltas, en_espera, descartadas y busquedas_negativas.
+
+ultima_actualizacion: "2027-01-01"
+
+activas:
+  - id: act-julio-tariego
+    titulo: "Parentesco de Julio Montoya Fernández con Nicolás Montoya Gutiérrez y Agustina Fernández Concejo"
+    rama: materna
+    prioridad: critica
+    estado: "Hipótesis fuerte (70%)"
+    resumen: >-
+      [[Nicolas_Montoya_Gutierrez]] comparte la sepultura `054 A / 148` con [[Julio_Montoya_Fernandez]] y los censos de Tariego
+      sitúan la salida de Julio tras `1915`, pero existe un pequeño desfase entre las edades del Julio de Tariego y los 46 años
+      declarados al morir en Valladolid el `27/04/1932`. Es suficiente para mantener la hipótesis, pero no para darla por probada.
+    accion: >-
+      Solicitar el bautismo de Julio (`Libro 7`, `ID 2412`, Archivo Diocesano de Palencia) y el acta literal de defunción de `1932`
+      (Registro Civil de Valladolid, Distrito de la Plaza).
+    referencias:
+      - "[[Hipotesis_Cadena_Tariego_Nicolas_Julio]]"
+      - "[[Pista_Sepultura_El_Carmen_054A_148]]"
+
+  - id: act-cesarea-maria
+    titulo: "Identidad de María y Cesárea Gutiérrez Martín (Tariego, 1843–1875)"
+    rama: materna
+    prioridad: alta
+    estado: "Discrepancia abierta"
+    resumen: >-
+      En las transcripciones parroquiales de Tariego la madre de [[Nicolas_Montoya_Gutierrez]] aparece con la variante nominal
+      `María` vs. `Cesárea` Gutiérrez Martín. Requiere cotejo paleográfico directo de las partidas originales.
+    accion: "Pedir copias literales de las partidas de `1843`, `1845` y `1875` en el mismo correo al Archivo Diocesano de Palencia."
+    referencias:
+      - "[[Hipotesis_Discrepancia_Cesarea_Maria]]"
+      - "[[Partidas_Tariego_San_Miguel_1843_1875]]"
+
+  - id: act-jacinta-montoya
+    titulo: "Filiación de Jacinta Montoya de Andrés"
+    rama: materna
+    prioridad: alta
+    estado: "Hipótesis (70%)"
+    resumen: >-
+      [[Jacinta_Montoya_de_Andres]] figura en la sepultura `054 A / 148` de El Carmen (asiento `1965`), pero no aparece como hija viva
+      en la esquela de [[Julio_Montoya_Fernandez]] (`28/04/1932`) ni en las de `1966–1967`. Podría ser una hija fallecida antes de 1932
+      o una pariente colateral.
+    accion: "Solicitar a NEVASA el historial de movimientos y fecha real de defunción de Jacinta en la sepultura `054 A / 148`."
+    referencias:
+      - "[[Jacinta_Montoya_de_Andres]]"
+      - "[[Pista_Sepultura_El_Carmen_054A_148]]"
+
+  - id: act-rioseco-gonzalez
+    titulo: "Identificación de Alfredo y Obdulia González Fernández en los censos de Medina de Rioseco"
+    rama: materna
+    prioridad: alta
+    estado: "En investigación"
+    resumen: >-
+      Los censos electorales de [[Medina_de_Rioseco_Valladolid]] localizan a *Alfredo* y *Lorenzo González Gutiérrez* (`1917`) y a
+      *Alfredo* y *Obdulia González Fernández* (`1951`, `C/ Nueva, 20`). Falta verificar si corresponden al tatarabuelo [[Alfredo_Gonzalez]],
+      su hijo [[Alfredo_Gonzalez_Tio_de_Marciana]] y [[Tia_Obdulia_Medina_de_Rioseco]], además de obtener la partida literal de
+      [[Marciana_Sanchez_Gonzalez]].
+    accion: >-
+      Solicitar el certificado literal de nacimiento (`23/06/1932`, comprobando `1931`) en Medina de Rioseco, consultar el cementerio
+      municipal y contrastar los apellidos *Gutiérrez* y *Fernández* con la familia.
+    referencias:
+      - "[[Pista_Origen_Medina_de_Rioseco]]"
+      - "[[Censo_Electoral_Medina_de_Rioseco_BOP_1917]]"
+      - "[[Censo_Electoral_Medina_de_Rioseco_BOP_1951]]"
+
+  - id: act-nacimiento-francisco
+    titulo: "Lugar exacto de nacimiento de Francisco Montoya de Andrés (07/09/1923)"
+    rama: materna
+    prioridad: critica
+    estado: "Pendiente de partida"
+    resumen: >-
+      Probada ya la filiación de [[Francisco_Montoya_de_Andres]] por la esquela de `1932`, sigue sin constar en qué municipio nació
+      el `07/09/1923` tras las búsquedas negativas en los libros indexados de Tariego, Baños y Venta de Baños.
+    accion: >-
+      Solicitar su certificado literal de defunción (`09/10/2008`, Registro Civil de Valladolid) y los padrones de `C/ Teresa Gil, 33`
+      (`1931–1950`, Archivo Municipal de Valladolid).
+    referencias:
+      - "[[Francisco_Montoya_de_Andres]]"
+      - "[[Busquedas_Negativas_Palencia_Valladolid]]"
+
+resueltas:
+  - id: res-padres-francisco
+    investigacion: "Padres de Francisco Montoya de Andrés"
+    rama: materna
+    resultado: "[[Julio_Montoya_Fernandez]] y [[Francisca_de_Andres_Herranz]]. Acreditado en la esquela del `28/04/1932` (*El Norte de Castilla*, p. 2)."
+    evidencia: "[[Hemeroteca_Montoya_y_Pension_Viuda_de_Montoya_1922_1968]]"
+    corroboracion: "Solicitar certificado civil de defunción (`2008`) para corroboración oficial y municipio de nacimiento."
+
+  - id: res-defuncion-julio
+    investigacion: "Fecha de fallecimiento de Julio Montoya Fernández"
+    rama: materna
+    resultado: "**`27/04/1932`** en Valladolid (`C/ Teresa Gil, 33, principal`), a los 46 años."
+    evidencia: "[[Hemeroteca_Montoya_y_Pension_Viuda_de_Montoya_1922_1968]]"
+    corroboracion: "Pedir acta literal del `27/04/1932` (Distrito de la Plaza) para conocer sus padres y pueblo de nacimiento."
+
+  - id: res-padres-francisca
+    investigacion: "Padres de Francisca de Andrés Herranz"
+    rama: materna
+    resultado: "[[Jenaro_de_Andres]] y [[Micaela_Herranz]], confirmados junto a sus hermanos (*Mariano, Fermín, Tecla y Francisco*) en las esquelas de `1932` y `1943`."
+    evidencia: "[[Esquela_Mariano_de_Andres_Herranz_1943]]"
+    corroboracion: "Rastrear sus partidas en Carbonero el Mayor para abrir G5–G6."
+
+  - id: res-julia-montoya
+    investigacion: "Identificación de Julia Montoya de Andrés"
+    rama: materna
+    resultado: "Confirmada como hermana de [[Francisco_Montoya_de_Andres|Francisco]], [[Margarita_Montoya_de_Andres|Margarita]] y [[Josefa_Montoya_de_Andres|Josefa]] (fallecida el `22/04/1966` a los 44 años)."
+    evidencia: "[[Esquelas_Rama_Aguilar_Montoya_1966_2008]]"
+    corroboracion: "Documentada en esquelas de `1932`, `1966` y `1967`."
+
+  - id: res-rama-aguilar
+    investigacion: "Rama Aguilar Montoya"
+    rama: materna
+    resultado: "Identificados [[Gines_Aguilar_Miralles]] (marido de Julia), sus tres hijas ([[Julia_Maria_Aguilar_Montoya]], [[Maria_Isabel_Aguilar_Montoya]] y [[Maria_Jesus_Aguilar_Montoya]]) y parte de sus familias ([[Miguel_Angel_de_la_Calle_Rodrigo]], [[Sergio_de_la_Calle_Aguilar]], [[Isidro_Vilardebo_Alvarez]])."
+    evidencia: "[[Esquelas_Rama_Aguilar_Montoya_1966_2008]]"
+    corroboracion: "Contrastar recuerdos en entrevista familiar."
+
+  - id: res-julio-gutierrez
+    investigacion: "Identidad de Julio Gutiérrez de Prada"
+    rama: paterna
+    resultado: "[[Julio_Gutierrez_de_Prada]] era **hermano** de [[Maria_Teresa_Gutierrez_de_Prada]] (tío abuelo), no su padre."
+    evidencia: "[[Esquela_Maximino_Gutierrez_1940]]"
+    corroboracion: "Resuelto; pendiente ampliar datos biográficos en prensa."
+
+  - id: res-bisabuelo-musico
+    investigacion: "Identificación del bisabuelo músico"
+    rama: paterna
+    resultado: "[[Maximino_Gutierrez_Gutierrez]], brigada músico del Regimiento de Infantería n.º 25 (primer clarinete)."
+    evidencia: "[[Esquela_Maximino_Gutierrez_1940]] + [[Prensa_Historica_Maximino_Gutierrez_1938]]"
+    corroboracion: "Pedir hoja de servicios al AGM Segovia para ampliar trayectoria."
+
+  - id: res-defuncion-maximino
+    investigacion: "Fallecimiento de Maximino Gutiérrez Gutiérrez"
+    rama: paterna
+    resultado: "**`15/03/1940`** en Valladolid (`Plazuela de la Trinidad, 1, pral. izq.`), no durante la Guerra Civil."
+    evidencia: "[[Esquela_Maximino_Gutierrez_1940]]"
+    corroboracion: "Documentado mediante facsímil de esquela (`16/03/1940`)."
+
+  - id: res-defuncion-leopoldo
+    investigacion: "Fallecimiento de Leopoldo Benito Sánchez"
+    rama: paterna
+    resultado: "**`18/07/1937`** en el frente de Brunete (Capitán / Comandante del Regimiento San Quintín n.º 25)."
+    evidencia: "[[Esquela_Leopoldo_Benito_Sanchez_1937]] + [[BOE_y_Gaceta_Leopoldo_Benito_e_Isidra_1915_1943]]"
+    corroboracion: "Pedir expediente al AGM Segovia para corroborar ascenso y partidas."
+
+  - id: res-defuncion-sabas
+    investigacion: "Fallecimiento de Sabas Rodríguez Jares"
+    rama: paterna
+    resultado: "**`14/06/1929`** en Valladolid (`C/ Prado, 5, 2.º`; Capitán de Carabineros)."
+    evidencia: "[[Necrologica_Sabas_Rodriguez_Jares_1929]] + [[Gaceta_y_DOMG_Sabas_Rodriguez_Jares_1899_1923]]"
+    corroboracion: "Pedir expediente al AGM Segovia."
+
+  - id: res-pension-viuda-montoya
+    investigacion: "Existencia y titularidad de la Pensión «Viuda de Montoya»"
+    rama: materna
+    resultado: "Documentada en `C/ Teresa Gil` bajo [[Francisca_de_Andres_Herranz]] (f. `08/02/1965`) y continuada por sus hijas bajo la dirección de [[Josefa_Montoya_de_Andres]] (`15/04/1966`)."
+    evidencia: "[[Hemeroteca_Montoya_y_Pension_Viuda_de_Montoya_1922_1968]]"
+    corroboracion: "Confirmar numeración exacta histórica en padrones municipales (`AMV`)."
+
+  - id: res-isidro-de-benito
+    investigacion: "Identidad completa y ascendencia de Isidro de Benito Rodríguez"
+    rama: paterna
+    resultado: "Resuelta mediante el árbol familiar aportado por [[Ines_de_Benito]] (`12` trastatarabuelos identificados en G5) y corroborada en prensa/BOE."
+    evidencia: "[[Arbol_Manuscrito_Rama_Paterna_Ines]]"
+    corroboracion: "Solicitar expediente militar y partidas para respaldar documentalmente G4–G5."
+
+en_espera:
+  - id: esp-hoteleros-andres-bueno
+    investigacion: "Parentesco con los hoteleros de Andrés Bueno (C/ Teresa Gil)"
+    rama: materna
+    condicion: "Identificar primero la ascendencia de [[Jenaro_de_Andres]] y [[Micaela_Herranz]] en Carbonero el Mayor."
+    referencia: "[[Pista_Hoteleros_de_Andres_Teresa_Gil]]"
+
+  - id: esp-vicente-andres-bueno
+    investigacion: "Expediente universitario de Vicente de Andrés Bueno (UVa, Caja 1261)"
+    rama: materna
+    condicion: "Obtener indicios adicionales de parentesco entre los *de Andrés Bueno* y [[Francisca_de_Andres_Herranz]]."
+    referencia: "[[Pista_Hoteleros_de_Andres_Teresa_Gil]]"
+
+  - id: esp-cevico-s18
+    investigacion: "Montoya de Cevico de la Torre del siglo XVIII"
+    rama: materna
+    condicion: "Confirmar primero la cadena genealógica de Tariego (`Julio → Nicolás → Tiburcio`)."
+    referencia: "[[Pista_Ramas_Montoya_Tariego_y_Cevico]]"
+
+  - id: esp-ramas-tariego
+    investigacion: "Casimiro, Félix y otras ramas Montoya del censo de Tariego (1914 y 1937–1955)"
+    rama: materna
+    condicion: "Confirmar quiénes eran los padres de [[Julio_Montoya_Fernandez]]."
+    referencia: "[[Pista_Montoya_Tariego_1914_Otros]]"
+
+  - id: esp-cementerio-tariego
+    investigacion: "Clausura del antiguo cementerio de Tariego por los hundimientos"
+    rama: materna
+    condicion: "Localizar primero el historial de traslados de `1965` en NEVASA (`054 A / 148`)."
+    referencia: "[[Pista_Sepultura_El_Carmen_054A_148]]"
+
+  - id: esp-gregorio-herranz
+    investigacion: "Posible parentesco con Gregorio Herranz de Andrés"
+    rama: materna
+    condicion: "No existe por ahora ningún indicio independiente que lo relacione con la familia."
+    referencia: "[[Pista_Carbonero_el_Mayor]]"
+
+  - id: esp-julio-prensa-post1932
+    investigacion: "Referencias de «Julio Montoya» en prensa posteriores a 1932"
+    rama: materna
+    condicion: "Solo retomarlas si aportan datos póstumos, sucesorios o familiares directos."
+    referencia: "[[Hemeroteca_Montoya_y_Pension_Viuda_de_Montoya_1922_1968]]"
+
+descartadas:
+  - id: desc-julio-gutierrez-bisabuelo
+    pista: "Julio Gutiérrez de Prada como bisabuelo paterno"
+    tipo: documental
+    fecha: "2027-01-01"
+    motivo: "Era hermano de [[Maria_Teresa_Gutierrez_de_Prada]] (tío abuelo), no su padre."
+    fuente: "[[Esquela_Maximino_Gutierrez_1940]]"
+
+  - id: desc-maximino-ortega
+    pista: "Maximino Gutiérrez Ortega"
+    tipo: documental
+    fecha: "2027-01-01"
+    motivo: "Interventor bancario fallecido en `1936` a los 85 años; persona distinta a [[Maximino_Gutierrez_Gutierrez]]."
+    fuente: "[[Esquela_Maximino_Gutierrez_1940]]"
+
+  - id: desc-maximino-guerra-civil
+    pista: "Maximino Gutiérrez como bisabuelo fallecido durante la Guerra Civil"
+    tipo: documental
+    fecha: "2027-01-01"
+    motivo: "Falleció en Valladolid el `15/03/1940`."
+    fuente: "[[Esquela_Maximino_Gutierrez_1940]]"
+
+  - id: desc-julio-1936-1943
+    pista: "Julio Montoya fallecido entre 1936 y 1943"
+    tipo: documental
+    fecha: "2027-01-01"
+    motivo: "Falleció el `27/04/1932` en Valladolid."
+    fuente: "[[Hemeroteca_Montoya_y_Pension_Viuda_de_Montoya_1922_1968]]"
+
+  - id: desc-julio-1965
+    pista: "Julio Montoya fallecido en 1965"
+    tipo: documental
+    fecha: "2027-01-01"
+    motivo: "El asiento funerario de `1965` en El Carmen (`054 A / 148`) corresponde a un traslado/movimiento posterior a su muerte en `1932`."
+    fuente: "[[Pista_Sepultura_El_Carmen_054A_148]]"
+
+  - id: desc-viuda-antonino
+    pista: "Francisca de Andrés como la viuda de Antonino de Andrés"
+    tipo: documental
+    fecha: "2027-01-01"
+    motivo: "La viuda de Antonino de Andrés era **Martina Garzón Martín**, no [[Francisca_de_Andres_Herranz]]."
+    fuente: "[[Pista_Hoteleros_de_Andres_Teresa_Gil]]"
+
+  - id: desc-esquela-2009
+    pista: "Familia Montoya Andrés de la esquela de junio de 2009"
+    tipo: documental
+    fecha: "2026-12-30"
+    motivo: "Corresponde a Rafael Montoya y Vicenta Andrés Blanco; no pertenece al núcleo familiar investigado."
+    fuente: "[[Hemeroteca_Montoya_y_Pension_Viuda_de_Montoya_1922_1968]]"
+
+  - id: desc-sabas-1943
+    pista: "Sabas Rodríguez del anuncio ganadero de 1943"
+    tipo: documental
+    fecha: "2027-01-01"
+    motivo: "[[Sabas_Rodriguez_Jares]] había fallecido el `14/06/1929`."
+    fuente: "[[Necrologica_Sabas_Rodriguez_Jares_1929]]"
+
+  - id: desc-marciana-mexico
+    pista: "Marciana Sánchez González de Nuevo León (México, 1912)"
+    tipo: documental
+    fecha: "2026-12-29"
+    motivo: "Homónima ajena a la investigación."
+    fuente: "[[Marciana_Sanchez_Gonzalez]]"
+
+  - id: desc-marciano-palencia
+    pista: "Marciano Sánchez González de Palencia (1935)"
+    tipo: documental
+    fecha: "2026-12-30"
+    motivo: "No corresponde a [[Marciana_Sanchez_Gonzalez]]."
+    fuente: "[[Marciana_Sanchez_Gonzalez]]"
+
+  - id: desc-obdulio-1999
+    pista: "Obdulio González Alonso de la esquela de 1999"
+    tipo: documental
+    fecha: "2027-01-01"
+    motivo: "No corresponde a [[Tia_Obdulia_Medina_de_Rioseco]]."
+    fuente: "[[Pista_Origen_Medina_de_Rioseco]]"
+
+  - id: desc-julio-medico-albacete
+    pista: "Médico contemporáneo Julio Montoya Fernández de Albacete"
+    tipo: documental
+    fecha: "2026-12-30"
+    motivo: "Homónimo contemporáneo sin relación acreditada."
+    fuente: "[[Julio_Montoya_Fernandez]]"
+
+  - id: desc-viuda-montoya-1929
+    pista: "Anuncios de «Viuda de Montoya» de noviembre de 1929 atribuidos a Francisca como viuda de Julio"
+    tipo: documental
+    fecha: "2027-01-01"
+    motivo: "[[Julio_Montoya_Fernandez]] todavía vivía en `1929` (falleció en abril de `1932`)."
+    fuente: "[[Hemeroteca_Montoya_y_Pension_Viuda_de_Montoya_1922_1968]]"
+
+  - id: desc-alfonso-gonzalez
+    pista: "«Alfonso González» como nombre del tatarabuelo materno"
+    tipo: correccion-familiar
+    fecha: "2027-01-01"
+    motivo: "Retirada por corrección directa de [[Ana_Maria_Montoya_Sanchez]], que confirmó que se llamaba **[[Alfredo_Gonzalez|Alfredo González]]**."
+    fuente: "[[Alfredo_Gonzalez]]"
+
+  - id: desc-carbonero-julio
+    pista: "Carbonero el Mayor como origen de Julio Montoya"
+    tipo: correccion-familiar
+    fecha: "2026-12-30"
+    motivo: "Retirada por aclaración familiar: el origen segoviano corresponde a la rama **de Andrés Herranz** ([[Francisca_de_Andres_Herranz]]), no a los Montoya."
+    fuente: "[[Pista_Carbonero_el_Mayor]]"
+
+busquedas_negativas:
+  - id: neg-bautismo-francisco
+    consulta: "Bautismo de Francisco Montoya de Andrés en índices de Tariego, Baños de Cerrato y Venta de Baños (ADDO Palencia) y buscador parcial de Valladolid"
+    fecha: "2026-12-29"
+    cobertura: "Baños (1905–1930, Libro 10), Tariego (1913–1939, Libro 9), Venta de Baños (1905–1929, Libro 3); buscador digital parcial de Valladolid (`1922–1923`)"
+    nota: "No repetir en esos mismos índices; resolver mediante acta civil de defunción (`2008`), padrones de `C/ Teresa Gil` o parroquias no indexadas."
+    fuente: "[[Busquedas_Negativas_Palencia_Valladolid]]"
+
+  - id: neg-esquela-margarita
+    consulta: "Esquela de Margarita Montoya de Andrés entre el 5 y el 10 de enero de 2010"
+    fecha: "2027-01-01"
+    cobertura: "*El Norte de Castilla*, `05/01/2010` – `10/01/2010`"
+    nota: "Sin resultado en ese rango; retomar solo consultando el expediente AMV `45988-8 / 1000043` para obtener fecha exacta de defunción."
+    fuente: "[[Archivo_Municipal_Expediente_Margarita_2010]]"
+
+  - id: neg-aguilar-sorteos
+    consulta: "Seis páginas adicionales de prensa sobre «Aguilar Montoya»"
+    fecha: "2027-01-01"
+    cobertura: "Hemeroteca de *El Norte de Castilla* (6 páginas revisadas)"
+    nota: "Todas correspondían a listados de sorteos sin valor genealógico; no volver a revisar esas páginas."
+    fuente: "[[Esquelas_Rama_Aguilar_Montoya_1966_2008]]"
+
+  - id: neg-guia-hotelera-1962
+    consulta: "Pensión «Viuda de Montoya» en la guía hotelera de 1962–1963"
+    fecha: "2027-01-01"
+    cobertura: "Guía hotelera nacional `1962–1963`"
+    nota: "Ausente en esa guía; la existencia y continuidad de la pensión ya están probadas por anuncios de `1966` en *El Norte de Castilla*."
+    fuente: "[[Hemeroteca_Montoya_y_Pension_Viuda_de_Montoya_1922_1968]]"
+
+  - id: neg-gines-ocr
+    consulta: "Búsqueda exacta de «Ginés Aguilar Miralles» mediante OCR"
+    fecha: "2027-01-01"
+    cobertura: "Buscador OCR de *El Norte de Castilla*"
+    nota: "No repetir la búsqueda exacta con tilde; probar variantes sin tilde (`Aguilar Miralles` o `Gines Aguilar`)."
+    fuente: "[[Esquelas_Rama_Aguilar_Montoya_1966_2008]]"

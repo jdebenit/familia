@@ -6,6 +6,7 @@ import {
   extractAllWikiLinks,
   extractSubtitle,
   makeShortName,
+  parseResearchData,
   parseTimeline,
   toSlug,
 } from '../src/lib/vault/markdown.ts';
@@ -67,6 +68,14 @@ function makeVault(persons: PersonRecord[]): VaultData {
     pistas: [],
     notesById: {},
     timeline: [],
+    research: {
+      ultimaActualizacion: '',
+      activas: [],
+      resueltas: [],
+      enEspera: [],
+      descartadas: [],
+      busquedasNegativas: [],
+    },
     researchBoardHtml: '',
     searchIndex: [],
     stats: {
@@ -296,7 +305,7 @@ test('computeTreeLayout positions nodes and connects parent-child edges', () => 
   assert.ok(layout.nodesById['Padre'].y < layout.nodesById['Hijo'].y);
 });
 
-test('Datos/rutas_mapa.yaml and Datos/eventos.yaml load cleanly from vault', () => {
+test('Datos/rutas_mapa.yaml, Datos/eventos.yaml and Datos/investigacion.yaml load cleanly from vault', () => {
   const routes = loadFamilyRoutes();
   assert.ok(routes.length >= 16);
   assert.ok(routes.every((r) => r.id && r.fromId && r.toId && r.label));
@@ -304,4 +313,11 @@ test('Datos/rutas_mapa.yaml and Datos/eventos.yaml load cleanly from vault', () 
   const events = parseTimeline('..', new Map(), new Set());
   assert.ok(events.length >= 70);
   assert.ok(events.every((e) => e.dateText && e.eventHtml));
+
+  const research = parseResearchData('..', new Map());
+  assert.ok(research.activas.length >= 5);
+  assert.ok(research.resueltas.length >= 12);
+  assert.ok(research.enEspera.length >= 7);
+  assert.ok(research.descartadas.length >= 15);
+  assert.ok(research.busquedasNegativas.length >= 5);
 });

@@ -123,6 +123,61 @@ export interface SearchItem {
   tags: string[];
 }
 
+export interface ResearchActiveItem {
+  id: string;
+  titulo: string;
+  rama: string;
+  prioridad: string;
+  estado: string;
+  resumenHtml: string;
+  accionHtml: string;
+  referenciasHtml: string[];
+}
+
+export interface ResearchResolvedItem {
+  id: string;
+  investigacion: string;
+  rama: string;
+  resultadoHtml: string;
+  evidenciaHtml: string;
+  corroboracionHtml: string;
+}
+
+export interface ResearchWaitingItem {
+  id: string;
+  investigacion: string;
+  rama: string;
+  condicionHtml: string;
+  referenciaHtml: string;
+}
+
+export interface ResearchDiscardedItem {
+  id: string;
+  pista: string;
+  tipo: string;
+  fecha: string;
+  motivoHtml: string;
+  fuenteHtml: string;
+}
+
+export interface ResearchNegativeSearchItem {
+  id: string;
+  consulta: string;
+  fecha: string;
+  coberturaHtml: string;
+  notaHtml: string;
+  fuenteHtml: string;
+}
+
+export interface ResearchData {
+  ultimaActualizacion: string;
+  activas: ResearchActiveItem[];
+  resueltas: ResearchResolvedItem[];
+  enEspera: ResearchWaitingItem[];
+  descartadas: ResearchDiscardedItem[];
+  busquedasNegativas: ResearchNegativeSearchItem[];
+}
+
 export interface VaultData {
   persons: PersonRecord[];
   personsById: Record<string, PersonRecord>;
@@ -131,6 +186,7 @@ export interface VaultData {
   pistas: VaultNote[];
   notesById: Record<string, VaultNote>;
   timeline: TimelineEvent[];
+  research: ResearchData;
   researchBoardHtml: string;
   searchIndex: SearchItem[];
   stats: {

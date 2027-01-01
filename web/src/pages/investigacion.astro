@@ -9,19 +9,22 @@ const vault = getVaultData();
 const {
   genStats,
   totalWithBirth,
-  totalWithPhoto,
   totalWithPdf,
   openHypotheses,
   directMissingBirth,
 } = computeResearchAnalytics(vault);
+
+const { research } = vault;
+const descartadasDoc = research.descartadas.filter((d) => d.tipo !== 'correccion-familiar');
+const descartadasFam = research.descartadas.filter((d) => d.tipo === 'correccion-familiar');
 ---
 
-<Layout title="Panel de Investigación y Pendientes">
+<Layout title="Panel de Investigación">
   <header class="inv-header">
     <div>
-      <h1>Panel de Investigación y Pendientes</h1>
+      <h1>Panel de Investigación</h1>
       <p>
-        Progreso del árbol directo (G1–G5), hipótesis abiertas y tablero priorizado de tareas de investigación.
+        Progreso del árbol directo (G1–G5), investigaciones activas, resueltas, en espera, pistas descartadas e historial de búsquedas.
       </p>
     </div>
     <button
@@ -44,20 +47,20 @@ const {
       <span class="inv-kpi__label">Con fecha de nacimiento</span>
     </div>
     <div class="card inv-kpi">
-      <span class="inv-kpi__num">{vault.stats.totalFuentes}</span>
-      <span class="inv-kpi__label">Fuentes documentales</span>
+      <span class="inv-kpi__num">{research.activas.length}</span>
+      <span class="inv-kpi__label">Investigaciones activas</span>
     </div>
     <div class="card inv-kpi">
-      <span class="inv-kpi__num">{openHypotheses.length}</span>
-      <span class="inv-kpi__label">Hipótesis / candidatos</span>
+      <span class="inv-kpi__num">{research.resueltas.length}</span>
+      <span class="inv-kpi__label">Resueltas</span>
+    </div>
+    <div class="card inv-kpi">
+      <span class="inv-kpi__num">{research.descartadas.length}</span>
+      <span class="inv-kpi__label">Pistas descartadas</span>
     </div>
     <div class="card inv-kpi">
       <span class="inv-kpi__num">{totalWithPdf}</span>
       <span class="inv-kpi__label">Fichas con PDF oficial</span>
-    </div>
-    <div class="card inv-kpi">
-      <span class="inv-kpi__num">{totalWithPhoto}</span>
-      <span class="inv-kpi__label">Fichas con fotografía</span>
     </div>
   </section>
 
@@ -89,57 +92,322 @@ const {
     </div>
   </section>
 
-  <div class="inv-two-col">
+  <nav class="inv-tabs print-hide" role="tablist" aria-label="Categorías de investigación">
+    <button type="button" role="tab" class="inv-tab is-active" data-tab="activas" aria-selected="true">
+      Activas <span class="inv-tab__count">{research.activas.length}</span>
+    </button>
+    <button type="button" role="tab" class="inv-tab" data-tab="resueltas" aria-selected="false">
+      Resueltas <span class="inv-tab__count">{research.resueltas.length}</span>
+    </button>
+    <button type="button" role="tab" class="inv-tab" data-tab="espera" aria-selected="false">
+      En espera <span class="inv-tab__count">{research.enEspera.length}</span>
+    </button>
+    <button type="button" role="tab" class="inv-tab" data-tab="descartadas" aria-selected="false">
+      Descartadas <span class="inv-tab__count">{research.descartadas.length}</span>
+    </button>
+    <button type="button" role="tab" class="inv-tab" data-tab="busquedas" aria-selected="false">
+      Historial de búsquedas <span class="inv-tab__count">{research.busquedasNegativas.length}</span>
+    </button>
+  </nav>
+
+  <!-- 1. INVESTIGACIONES ACTIVAS -->
+  <div class="inv-panel is-active" data-panel="activas" id="activas">
     <section class="card inv-section">
-      <h2>Hipótesis y candidatos abiertos ({openHypotheses.length})</h2>
-      <ul class="inv-list">
+      <h2>Investigaciones activas ({research.activas.length})</h2>
+      <p class="inv-lead">
+        Preguntas abiertas prioritarias sobre las que conviene trabajar ahora.
+      </p>
+      <div class="inv-cards">
         {
-          openHypotheses.map((p) => (
-            <li>
-              <a href={withBase(`/persona/${p.slug}/`)} class="inv-list__name">
-                {p.shortName}
-              </a>
-              <span class="inv-list__badges">
-                <span class={`badge badge--${normalizeRama(p.rama)}`}>{getRamaLabel(p.rama)}</span>
-                <span class="badge badge--mono">{p.generacion !== null ? `G${p.generacion}` : 'Cand.'}</span>
-                <span class="badge badge--mono badge--rel-med">{p.fiabilidadVinculo}%</span>
-              </span>
-            </li>
+          research.activas.map((item) => (
+            <article class="inv-item-card">
+              <div class="inv-item-card__head">
+                <h3>{item.titulo}</h3>
+                <div class="inv-list__badges">
+                  <span class={`badge badge--${normalizeRama(item.rama)}`}>{getRamaLabel(item.rama)}</span>
+                  <span class={`badge badge--prio-${item.prioridad}`}>
+                    {item.prioridad === 'critica' ? 'Crítica' : 'Alta'}
+                  </span>
+                  {item.estado && <span class="badge badge--mono">{item.estado}</span>}
+                </div>
+              </div>
+              <p class="inv-item-card__body" set:html={item.resumenHtml} />
+              <p class="inv-item-card__action">
+                <strong>Siguiente paso:</strong> <span set:html={item.accionHtml} />
+              </p>
+              {item.referenciasHtml.length > 0 && (
+                <div class="inv-item-card__refs">
+                  {item.referenciasHtml.map((refHtml) => (
+                    <span class="inv-ref-pill" set:html={refHtml} />
+                  ))}
+                </div>
+              )}
+            </article>
           ))
         }
-      </ul>
+      </div>
     </section>
 
-    <section class="card inv-section">
-      <h2>Ancestros directos con fecha o lugar pendiente ({directMissingBirth.length})</h2>
-      <ul class="inv-list">
+    <div class="inv-two-col">
+      <section class="card inv-section">
+        <h2>Hipótesis y candidatos abiertos ({openHypotheses.length})</h2>
+        <ul class="inv-list">
+          {
+            openHypotheses.map((p) => (
+              <li>
+                <a href={withBase(`/persona/${p.slug}/`)} class="inv-list__name">
+                  {p.shortName}
+                </a>
+                <span class="inv-list__badges">
+                  <span class={`badge badge--${normalizeRama(p.rama)}`}>{getRamaLabel(p.rama)}</span>
+                  <span class="badge badge--mono">{p.generacion !== null ? `G${p.generacion}` : 'Cand.'}</span>
+                  <span class="badge badge--mono badge--rel-med">{p.fiabilidadVinculo}%</span>
+                </span>
+              </li>
+            ))
+          }
+        </ul>
+      </section>
+
+      <section class="card inv-section">
+        <h2>Ancestros directos con fecha o lugar pendiente ({directMissingBirth.length})</h2>
+        <ul class="inv-list">
+          {
+            directMissingBirth.slice(0, 18).map(({ person: p, gen }) => (
+              <li>
+                <a href={withBase(`/persona/${p.slug}/`)} class="inv-list__name">
+                  {p.shortName}
+                </a>
+                <span class="inv-list__badges">
+                  <span class="badge badge--mono">G{gen}</span>
+                  {!p.fechaNacimiento && <span class="badge">Sin fecha nac.</span>}
+                  {!p.lugarNacimiento && <span class="badge">Sin lugar nac.</span>}
+                </span>
+              </li>
+            ))
+          }
+        </ul>
         {
-          directMissingBirth.slice(0, 18).map(({ person: p, gen }) => (
-            <li>
-              <a href={withBase(`/persona/${p.slug}/`)} class="inv-list__name">
-                {p.shortName}
-              </a>
-              <span class="inv-list__badges">
-                <span class="badge badge--mono">G{gen}</span>
-                {!p.fechaNacimiento && <span class="badge">Sin fecha nac.</span>}
-                {!p.lugarNacimiento && <span class="badge">Sin lugar nac.</span>}
-              </span>
-            </li>
-          ))
+          directMissingBirth.length > 18 && (
+            <p class="inv-more">… y {directMissingBirth.length - 18} ancestros más en G4–G5.</p>
+          )
         }
-      </ul>
-      {
-        directMissingBirth.length > 18 && (
-          <p class="inv-more">… y {directMissingBirth.length - 18} ancestros más en G4–G5.</p>
-        )
-      }
+      </section>
+    </div>
+
+    <article class="card inv-section inv-board">
+      <div class="prose" set:html={vault.researchBoardHtml} />
+    </article>
+  </div>
+
+  <!-- 2. INVESTIGACIONES RESUELTAS -->
+  <div class="inv-panel" data-panel="resueltas" id="resueltas">
+    <section class="card inv-section">
+      <h2>Investigaciones resueltas ({research.resueltas.length})</h2>
+      <p class="inv-lead">
+        Descubrimientos acreditados y sus evidencias. Las partidas y certificados oficiales siguen siendo útiles para corroborar y ampliar datos, pero ya no para descubrir estos hechos.
+      </p>
+      <div class="inv-table-wrap">
+        <table class="inv-table">
+          <thead>
+            <tr>
+              <th>Investigación</th>
+              <th>Resultado acreditado</th>
+              <th>Evidencia</th>
+              <th>Corroboración / ampliación</th>
+            </tr>
+          </thead>
+          <tbody>
+            {
+              research.resueltas.map((item) => (
+                <tr>
+                  <td>
+                    <strong>{item.investigacion}</strong>
+                    <div class="inv-cell-badge">
+                      <span class={`badge badge--${normalizeRama(item.rama)}`}>{getRamaLabel(item.rama)}</span>
+                    </div>
+                  </td>
+                  <td set:html={item.resultadoHtml} />
+                  <td set:html={item.evidenciaHtml} />
+                  <td class="inv-muted" set:html={item.corroboracionHtml} />
+                </tr>
+              ))
+            }
+          </tbody>
+        </table>
+      </div>
     </section>
   </div>
 
-  <article class="card inv-section inv-board">
-    <div class="prose" set:html={vault.researchBoardHtml} />
-  </article>
+  <!-- 3. INVESTIGACIONES EN ESPERA -->
+  <div class="inv-panel" data-panel="espera" id="espera">
+    <section class="card inv-section">
+      <h2>Investigaciones en espera ({research.enEspera.length})</h2>
+      <p class="inv-lead">
+        Líneas no descartadas, pero pospuestas en segundo plano hasta cumplir una condición previa para evitar esfuerzo con escaso rendimiento.
+      </p>
+      <div class="inv-table-wrap">
+        <table class="inv-table">
+          <thead>
+            <tr>
+              <th>Investigación</th>
+              <th>Condición para retomarla</th>
+              <th>Ficha relacionada</th>
+            </tr>
+          </thead>
+          <tbody>
+            {
+              research.enEspera.map((item) => (
+                <tr>
+                  <td><strong>{item.investigacion}</strong></td>
+                  <td set:html={item.condicionHtml} />
+                  <td set:html={item.referenciaHtml} />
+                </tr>
+              ))
+            }
+          </tbody>
+        </table>
+      </div>
+    </section>
+  </div>
+
+  <!-- 4. PISTAS DESCARTADAS -->
+  <div class="inv-panel" data-panel="descartadas" id="descartadas">
+    <section class="card inv-section">
+      <h2>Pistas descartadas ({descartadasDoc.length})</h2>
+      <p class="inv-lead">
+        Homónimos, parentescos incorrectos e hipótesis refutadas. Se conservan con fecha, motivo y fuente para evitar repetir búsquedas ya cerradas.
+      </p>
+      <div class="inv-table-wrap">
+        <table class="inv-table">
+          <thead>
+            <tr>
+              <th>Pista descartada</th>
+              <th>Motivo del descarte</th>
+              <th>Fecha</th>
+              <th>Fuente</th>
+            </tr>
+          </thead>
+          <tbody>
+            {
+              descartadasDoc.map((item) => (
+                <tr>
+                  <td><strong>{item.pista}</strong></td>
+                  <td set:html={item.motivoHtml} />
+                  <td class="inv-mono">{item.fecha}</td>
+                  <td set:html={item.fuenteHtml} />
+                </tr>
+              ))
+            }
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    {
+      descartadasFam.length > 0 && (
+        <section class="card inv-section">
+          <h2>Hipótesis retiradas por corrección del testimonio familiar ({descartadasFam.length})</h2>
+          <p class="inv-lead">
+            Archivadas conservando su procedencia para dejar trazabilidad de los ajustes respecto a recuerdos iniciales.
+          </p>
+          <div class="inv-table-wrap">
+            <table class="inv-table">
+              <thead>
+                <tr>
+                  <th>Hipótesis retirada</th>
+                  <th>Corrección familiar</th>
+                  <th>Fecha</th>
+                  <th>Ficha</th>
+                </tr>
+              </thead>
+              <tbody>
+                {
+                  descartadasFam.map((item) => (
+                    <tr>
+                      <td><strong>{item.pista}</strong></td>
+                      <td set:html={item.motivoHtml} />
+                      <td class="inv-mono">{item.fecha}</td>
+                      <td set:html={item.fuenteHtml} />
+                    </tr>
+                  ))
+                }
+              </tbody>
+            </table>
+          </div>
+        </section>
+      )
+    }
+  </div>
+
+  <!-- 5. HISTORIAL DE BÚSQUEDAS NEGATIVAS -->
+  <div class="inv-panel" data-panel="busquedas" id="busquedas">
+    <section class="card inv-section">
+      <h2>Historial de búsquedas sin resultado ({research.busquedasNegativas.length})</h2>
+      <p class="inv-lead">
+        Consultas efectuadas que no arrojaron resultado. Una ausencia en OCR o en índices parciales no prueba inexistencia, pero evita repetir la misma búsqueda sin cambiar de fuente o método.
+      </p>
+      <div class="inv-table-wrap">
+        <table class="inv-table">
+          <thead>
+            <tr>
+              <th>Búsqueda realizada</th>
+              <th>Cobertura consultada</th>
+              <th>Criterio para no repetir / alternativa</th>
+              <th>Fecha y ficha</th>
+            </tr>
+          </thead>
+          <tbody>
+            {
+              research.busquedasNegativas.map((item) => (
+                <tr>
+                  <td><strong>{item.consulta}</strong></td>
+                  <td set:html={item.coberturaHtml} />
+                  <td set:html={item.notaHtml} />
+                  <td>
+                    <div class="inv-mono">{item.fecha}</div>
+                    <div set:html={item.fuenteHtml} />
+                  </td>
+                </tr>
+              ))
+            }
+          </tbody>
+        </table>
+      </div>
+    </section>
+  </div>
 </Layout>
+
+<script>
+  const tabs = Array.from(document.querySelectorAll<HTMLButtonElement>('.inv-tab'));
+  const panels = Array.from(document.querySelectorAll<HTMLElement>('.inv-panel'));
+
+  function activateTab(key: string, pushHash = false) {
+    const valid = tabs.some((t) => t.dataset.tab === key) ? key : 'activas';
+    for (const tab of tabs) {
+      const active = tab.dataset.tab === valid;
+      tab.classList.toggle('is-active', active);
+      tab.setAttribute('aria-selected', active ? 'true' : 'false');
+    }
+    for (const panel of panels) {
+      panel.classList.toggle('is-active', panel.dataset.panel === valid);
+    }
+    if (pushHash) {
+      history.replaceState(null, '', `#${valid}`);
+    }
+  }
+
+  for (const tab of tabs) {
+    tab.addEventListener('click', () => {
+      if (tab.dataset.tab) activateTab(tab.dataset.tab, true);
+    });
+  }
+
+  const initialHash = window.location.hash.replace(/^#/, '');
+  if (initialHash) {
+    activateTab(initialHash, false);
+  }
+</script>
 
 <style>
   .inv-header {
@@ -193,9 +461,182 @@ const {
 
   .inv-section h2 {
     font-size: 1.2rem;
-    margin: 0 0 0.9rem;
+    margin: 0 0 0.75rem;
     padding-bottom: 0.35rem;
     border-bottom: 1px solid var(--border-subtle);
+  }
+
+  .inv-lead {
+    margin: 0 0 1rem;
+    font-size: 0.9rem;
+    color: var(--text-secondary);
+  }
+
+  .inv-tabs {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.45rem;
+    margin-bottom: 1.15rem;
+    padding: 0.4rem;
+    border-radius: var(--radius-md);
+    background: var(--bg-surface);
+    border: 1px solid var(--border-subtle);
+  }
+
+  .inv-tab {
+    appearance: none;
+    border: 1px solid transparent;
+    background: transparent;
+    color: var(--text-secondary);
+    font: inherit;
+    font-size: 0.88rem;
+    font-weight: 600;
+    padding: 0.5rem 0.85rem;
+    border-radius: var(--radius-sm);
+    cursor: pointer;
+    display: inline-flex;
+    align-items: center;
+    gap: 0.45rem;
+    transition: background-color 0.15s ease, color 0.15s ease, border-color 0.15s ease;
+  }
+
+  .inv-tab:hover {
+    background: var(--bg-surface-alt);
+    color: var(--text-primary);
+  }
+
+  .inv-tab.is-active {
+    background: var(--accent-primary);
+    color: #fff;
+  }
+
+  .inv-tab__count {
+    font-family: var(--font-mono);
+    font-size: 0.76rem;
+    padding: 0.1rem 0.42rem;
+    border-radius: var(--radius-pill);
+    background: rgba(0, 0, 0, 0.08);
+  }
+
+  .inv-tab.is-active .inv-tab__count {
+    background: rgba(255, 255, 255, 0.22);
+    color: #fff;
+  }
+
+  .inv-panel {
+    display: none;
+  }
+
+  .inv-panel.is-active {
+    display: block;
+  }
+
+  .inv-cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(310px, 1fr));
+    gap: 0.9rem;
+  }
+
+  .inv-item-card {
+    padding: 1rem 1.05rem;
+    border-radius: var(--radius-sm);
+    background: var(--bg-page);
+    border: 1px solid var(--border-subtle);
+    display: flex;
+    flex-direction: column;
+    gap: 0.55rem;
+  }
+
+  .inv-item-card__head {
+    display: flex;
+    flex-direction: column;
+    gap: 0.4rem;
+  }
+
+  .inv-item-card__head h3 {
+    margin: 0;
+    font-size: 0.98rem;
+    line-height: 1.35;
+  }
+
+  .inv-item-card__body,
+  .inv-item-card__action {
+    margin: 0;
+    font-size: 0.87rem;
+    line-height: 1.5;
+  }
+
+  .inv-item-card__action {
+    padding-top: 0.45rem;
+    border-top: 1px dashed var(--border-subtle);
+    color: var(--text-secondary);
+  }
+
+  .inv-item-card__refs {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.35rem;
+    margin-top: auto;
+  }
+
+  .inv-ref-pill {
+    font-size: 0.78rem;
+    padding: 0.15rem 0.5rem;
+    border-radius: var(--radius-pill);
+    background: var(--bg-surface);
+    border: 1px solid var(--border-subtle);
+  }
+
+  .badge--prio-critica {
+    background: rgba(185, 28, 28, 0.12);
+    color: #991b1b;
+    border-color: rgba(185, 28, 28, 0.25);
+  }
+
+  .badge--prio-alta {
+    background: rgba(180, 83, 9, 0.12);
+    color: #92400e;
+    border-color: rgba(180, 83, 9, 0.25);
+  }
+
+  .inv-table-wrap {
+    overflow-x: auto;
+  }
+
+  .inv-table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 0.86rem;
+  }
+
+  .inv-table th,
+  .inv-table td {
+    text-align: left;
+    vertical-align: top;
+    padding: 0.62rem 0.7rem;
+    border-bottom: 1px solid var(--border-subtle);
+  }
+
+  .inv-table th {
+    font-size: 0.78rem;
+    text-transform: uppercase;
+    letter-spacing: 0.03em;
+    color: var(--text-secondary);
+    background: var(--bg-page);
+  }
+
+  .inv-cell-badge {
+    margin-top: 0.3rem;
+  }
+
+  .inv-muted {
+    color: var(--text-secondary);
+  }
+
+  .inv-mono {
+    font-family: var(--font-mono);
+    font-size: 0.8rem;
+    white-space: nowrap;
   }
 
   .inv-bars {
@@ -296,6 +737,12 @@ const {
   .inv-board :global(.prose td),
   .inv-board :global(.prose th) {
     vertical-align: top;
+  }
+
+  @media print {
+    .inv-panel {
+      display: block !important;
+    }
   }
 
   @media (max-width: 768px) {

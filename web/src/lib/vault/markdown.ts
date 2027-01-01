@@ -2,7 +2,7 @@ import fs from 'node:fs';
 import path from 'node:path';
 import matter from 'gray-matter';
 import MarkdownIt from 'markdown-it';
-import type { LinkEntry, TimelineEvent } from './types';
+import type { LinkEntry, ResearchData, TimelineEvent } from './types';
 
 const md = new MarkdownIt({
   html: true,
@@ -200,4 +200,68 @@ export function parseTimeline(
   }
 
   return events;
+}
+
+export function parseResearchData(vaultRoot: string, linkMap: Map<string, LinkEntry>): ResearchData {
+  const empty: ResearchData = {
+    ultimaActualizacion: '',
+    activas: [],
+    resueltas: [],
+    enEspera: [],
+    descartadas: [],
+    busquedasNegativas: [],
+  };
+  const yamlFile = path.join(vaultRoot, 'Datos', 'investigacion.yaml');
+  if (!fs.existsSync(yamlFile)) return empty;
+  const raw = fs.readFileSync(yamlFile, 'utf8');
+  const parsed = matter(`---\n${raw}\n---`).data as Record<string, unknown>;
+
+  const toInline = (val: unknown) => renderInlineObsidianMarkdown(String(val ?? '').trim(), linkMap);
+  const asArr = (val: unknown): Record<string, unknown>[] =>
+    Array.isArray(val) ? val.filter((x): x is Record<string, unknown> => Boolean(x && typeof x === 'object')) : [];
+
+  return {
+    ultimaActualizacion: String(parsed.ultima_actualizacion ?? '').trim(),
+    activas: asArr(parsed.activas).map((o, i) => ({
+      id: String(o.id ?? `act-${i}`),
+      titulo: String(o.titulo ?? '').trim(),
+      rama: String(o.rama ?? 'materna').trim().toLowerCase(),
+      prioridad: String(o.prioridad ?? 'alta').trim().toLowerCase(),
+      estado: String(o.estado ?? '').trim(),
+      resumenHtml: toInline(o.resumen),
+      accionHtml: toInline(o.accion),
+      referenciasHtml: Array.isArray(o.referencias) ? o.referencias.map((r) => toInline(r)) : [],
+    })),
+    resueltas: asArr(parsed.resueltas).map((o, i) => ({
+      id: String(o.id ?? `res-${i}`),
+      investigacion: String(o.investigacion ?? '').trim(),
+      rama: String(o.rama ?? 'materna').trim().toLowerCase(),
+      resultadoHtml: toInline(o.resultado),
+      evidenciaHtml: toInline(o.evidencia),
+      corroboracionHtml: toInline(o.corroboracion),
+    })),
+    enEspera: asArr(parsed.en_espera).map((o, i) => ({
+      id: String(o.id ?? `esp-${i}`),
+      investigacion: String(o.investigacion ?? '').trim(),
+      rama: String(o.rama ?? 'materna').trim().toLowerCase(),
+      condicionHtml: toInline(o.condicion),
+      referenciaHtml: toInline(o.referencia),
+    })),
+    descartadas: asArr(parsed.descartadas).map((o, i) => ({
+      id: String(o.id ?? `desc-${i}`),
+      pista: String(o.pista ?? '').trim(),
+      tipo: String(o.tipo ?? 'documental').trim().toLowerCase(),
+      fecha: String(o.fecha ?? '').trim(),
+      motivoHtml: toInline(o.motivo),
+      fuenteHtml: toInline(o.fuente),
+    })),
+    busquedasNegativas: asArr(parsed.busquedas_negativas).map((o, i) => ({
+      id: String(o.id ?? `neg-${i}`),
+      consulta: String(o.consulta ?? '').trim(),
+      fecha: String(o.fecha ?? '').trim(),
+      coberturaHtml: toInline(o.cobertura),
+      notaHtml: toInline(o.nota),
+      fuenteHtml: toInline(o.fuente),
+    })),
+  };
 }
