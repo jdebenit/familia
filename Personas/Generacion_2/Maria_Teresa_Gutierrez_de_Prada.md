@@ -32,9 +32,8 @@ relaciones:
     - Isidro_de_Benito_Gutierrez
     - Isabel_de_Benito_Gutierrez
   hermanos:
-    - id: Julio_Gutierrez_de_Prada
-      fiabilidad: 35
-ultima_actualizacion: 2026-12-30
+    - Julio_Gutierrez_de_Prada
+ultima_actualizacion: 2027-01-01
 tags:
   - persona
   - generacion-2
@@ -57,7 +56,7 @@ tags:
 ## Relaciones familiares
 - **Padre:** [[Maximino_Gutierrez_Gutierrez]] (`92%` — Arroba de los Montes, Ciudad Real; músico militar y civil, 1º clarinete).
 - **Madre:** [[Pilar_de_Prada_Gallego]] (`92%` — Valladolid; ama de casa).
-- **Posible hermano (por verificar):** [[Julio_Gutierrez_de_Prada]] (`35%` — pendiente confirmar con [[Isidro_de_Benito_Gutierrez]] o [[Ines_de_Benito]]).
+- **Hermano documentado (`D`):** [[Julio_Gutierrez_de_Prada]] (confirmado como hijo de Maximino y Pilar en [[Esquela_Maximino_Gutierrez_1940]], `16/03/1940`, p. 2).
 - **Hijos (esquela 2013 y testimonio familiar — `100%` confirmados):**
   - [[Justina_de_Benito_Gutierrez|Justina («Justi») de Benito Gutiérrez]] (`100%`, *primogénita; religiosa*)
   - [[Julio_Francisco_de_Benito_Gutierrez]] (`100%`, *casado con [[Ana_Maria_Montoya_Sanchez]]*)

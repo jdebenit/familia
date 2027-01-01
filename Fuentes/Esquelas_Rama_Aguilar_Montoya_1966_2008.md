@@ -19,6 +19,29 @@ tags:
   - montoya
   - vilardebo
   - de-la-calle
+adjuntos:
+  - titulo: "El Norte de Castilla (23/04/1966, p. 2) — Esquela y necrológica de Julia Montoya de Andrés"
+    archivo: "Adjuntos/Fuentes/1966_04_23_Norte_Julia_Montoya_de_Andres.pdf"
+    personas:
+      - Julia_Montoya_de_Andres
+      - Gines_Aguilar_Miralles
+      - Francisco_Montoya_de_Andres
+  - titulo: "El Norte de Castilla (21/04/1967, p. 3) — Aniversario conjunto de Julia y Francisca"
+    archivo: "Adjuntos/Fuentes/1967_04_21_Norte_Aniversario_Julia_y_Francisca.pdf"
+    personas:
+      - Julia_Montoya_de_Andres
+      - Francisca_de_Andres_Herranz
+  - titulo: "El Norte de Castilla (04/07/1998, p. 50) — Esquela de Isidro Vilardebo Álvarez"
+    archivo: "Adjuntos/Fuentes/1998_07_04_Norte_Isidro_Vilardebo_Alvarez.pdf"
+    personas:
+      - Isidro_Vilardebo_Alvarez
+      - Maria_Jesus_Aguilar_Montoya
+  - titulo: "El Norte de Castilla (07/09/2008, p. 59) — Esquela de Miguel Ángel de la Calle Rodrigo"
+    archivo: "Adjuntos/Fuentes/2008_09_07_Norte_Miguel_Angel_de_la_Calle_Rodrigo.pdf"
+    personas:
+      - Miguel_Angel_de_la_Calle_Rodrigo
+      - Maria_Isabel_Aguilar_Montoya
+      - Sergio_de_la_Calle_Aguilar
 ---
 
 # Fuente: Esquelas y necrológicas de la rama Aguilar Montoya (*El Norte de Castilla*, 1966–2008)

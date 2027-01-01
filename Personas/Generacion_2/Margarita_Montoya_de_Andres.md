@@ -50,6 +50,7 @@ tags:
 - **Nombre completo:** Margarita Montoya de Andrés
 - **Registro funerario verificado (`100%`):** Enterrada en la sepultura `054 A / 148` del Cementerio de El Carmen ([[Pista_Sepultura_El_Carmen_054A_148]]).
 - **Expediente archivístico localizado (`30/12/2026`):** Archivo Municipal de Valladolid, unidad `Cementerio El Carmen 08/01/2010`, signatura **`45988 - 8`**, expediente individual **`1000043`**, serie `C050305` ([[Archivo_Municipal_Expediente_Margarita_2010]]). *Nota: `08/01/2010` es fecha de asiento archivístico; acota la defunción a principios de enero de 2010.*
+- **Pista comercial en prensa (`03/07/1977`, p. 8 — hipótesis `H`):** Una noticia de *El Norte de Castilla* ([[Hemeroteca_Montoya_y_Pension_Viuda_de_Montoya_1922_1968]]) identifica a **Margarita Montoya Andrés** (sin preposición «de») como propietaria de una tienda donde se sustrajeron comestibles valorados en `10.000 pesetas`. No consta dirección ni parentesco; **mantener como hipótesis** hasta contrastar con [[Ana_Maria_Montoya_Sanchez]] o licencias municipales.
 
 ## Relaciones familiares
 - Citada explícitamente como hermana junto a [[Francisco_Montoya_de_Andres]] y «Pepita» ([[Josefa_Montoya_de_Andres]]) en la esquela (`23/04/1966`) y aniversario (`21/04/1967`) de [[Julia_Montoya_de_Andres]] y [[Francisca_de_Andres_Herranz]].

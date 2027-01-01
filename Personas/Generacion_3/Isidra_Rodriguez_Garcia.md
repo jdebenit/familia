@@ -25,8 +25,16 @@ relaciones:
     - Leopoldo_Benito_Sanchez
   hijos:
     - Isidro_de_Benito
-  hermanos: []
-ultima_actualizacion: 2026-12-30
+    - Justina_Benito_Rodriguez
+    - Carmen_Benito_Rodriguez
+    - Leopoldo_Benito_Rodriguez
+  hermanos:
+    - Leovigildo_Rodriguez_Garcia
+    - Tomas_Rodriguez_Garcia
+    - Juan_Rodriguez_Garcia
+    - Isabel_Rodriguez_Garcia
+    - Roberto_Rodriguez_Garcia
+ultima_actualizacion: 2027-01-01
 tags:
   - persona
   - generacion-3
@@ -53,4 +61,7 @@ tags:
 - **Hijo conocido:** [[Isidro_de_Benito|Isidro de Benito Rodríguez]] (`25/07/1921` – `28/04/2004`) (`98%`)
 
 ## Fuentes y evidencias
+- [[BOE_y_Gaceta_Leopoldo_Benito_e_Isidra_1915_1943]]
+- [[Esquela_Leopoldo_Benito_Sanchez_1937]]
+- [[Necrologica_Sabas_Rodriguez_Jares_1929]]
 - [[Arbol_Manuscrito_Rama_Paterna_Ines]]

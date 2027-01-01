@@ -17,6 +17,14 @@ tags:
   - valladolid
   - de-andres
   - herranz
+adjuntos:
+  - titulo: "El Norte de Castilla (17/03/1943, p. 8) — Esquela de Mariano de Andrés Herranz"
+    archivo: "Adjuntos/Fuentes/1943_03_17_Norte_Mariano_de_Andres_Herranz.pdf"
+    personas:
+      - Mariano_de_Andres_Herranz
+      - Francisca_de_Andres_Herranz
+      - Jenaro_de_Andres
+      - Micaela_Herranz
 ---
 
 # Fuente: Esquela de Mariano de Andrés Herranz (*El Norte de Castilla*, 17/03/1943)

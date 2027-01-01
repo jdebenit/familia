@@ -41,7 +41,12 @@ personas:
   - Agustina_Martin_Arribas
   - Isidro_Vilardebo_Alvarez
   - Miguel_Angel_de_la_Calle_Rodrigo
+  - Maximino_Gutierrez_Gutierrez
   - Pilar_de_Prada_Gallego
+  - Julio_Gutierrez_de_Prada
+  - Leopoldo_Benito_Sanchez
+  - Isidra_Rodriguez_Garcia
+  - Sabas_Rodriguez_Jares
 ultima_actualizacion: 2027-01-01
 tags:
   - lugar
@@ -66,7 +71,8 @@ tags:
   - **C/ Muro, 25 (dirección histórica, `1943`):** Domicilio mortuorio de [[Mariano_de_Andres_Herranz]] (`17/03/1943`, [[Esquela_Mariano_de_Andres_Herranz_1943]]).
   - **C/ Juan de Austria, 15, 4 de Marzo (dirección histórica, `1966`):** Casa mortuoria de [[Julia_Montoya_de_Andres]] (`22/04/1966`, esposa de [[Gines_Aguilar_Miralles]]; funeral en Santo Domingo de Guzmán — [[Esquelas_Rama_Aguilar_Montoya_1966_2008]]).
   - **C/ Zapico:** Nacimiento de [[Maria_Teresa_Gutierrez_de_Prada]] (`21/09/1925`).
-  - **C/ Marina Escobar, 2 / Casa Mantilla:** Residencia de la familia De Benito Gutiérrez; nacimiento de [[Isidro_de_Benito_Gutierrez]] (`01/08/1960`) y [[Julio_Francisco_de_Benito_Gutierrez]].
+  - **Plazuela de la Trinidad, 1, principal izquierda (dirección histórica, `1940`):** Casa mortuoria de [[Maximino_Gutierrez_Gutierrez]] (`15/03/1940`, [[Esquela_Maximino_Gutierrez_1940]]).
+  - **C/ Marina Escobar, 2 / Casa Mantilla:** Casa familiar de [[Leopoldo_Benito_Sanchez]] e [[Isidra_Rodriguez_Garcia]] (`Marina de Escobar, 2, tercero` en `1937`, [[Esquela_Leopoldo_Benito_Sanchez_1937]]) y residencia posterior de la familia De Benito Gutiérrez; nacimiento de [[Isidro_de_Benito_Gutierrez]] (`01/08/1960`) y [[Julio_Francisco_de_Benito_Gutierrez]].
   - **Panadería en Valladolid** de [[Josefa_Montoya_de_Andres]].
   - Sepultura `054 A / 148` en el Cementerio de El Carmen ([[Pista_Sepultura_El_Carmen_054A_148]]).
   - Esquela de [[Mariano_Gonzalez_de_Prada]] (`16/04/2020`, *El Norte de Castilla*).

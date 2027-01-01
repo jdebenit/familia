@@ -5,11 +5,11 @@ apellidos: "García Sánchez"
 sexo: F
 generacion: 4
 rama: paterna
-fiabilidad_datos: 88
-fiabilidad_vinculo: 88
-estado_evidencia: documentado-familiar
+fiabilidad_datos: 95
+fiabilidad_vinculo: 98
+estado_evidencia: documentado
 vivo: false
-resumen: "Béjar (Salamanca)"
+resumen: "Esposa de Sabas Rodríguez Jares (Béjar, Salamanca / Valladolid)"
 fecha_nacimiento: ""
 lugar_nacimiento: "Béjar (Salamanca)"
 lugar_nacimiento_id: ""
@@ -23,10 +23,14 @@ relaciones:
   conyuges:
     - Sabas_Rodriguez_Jares
   hijos:
-    - id: Isidra_Rodriguez_Garcia
-      fiabilidad: 92
+    - Isidra_Rodriguez_Garcia
+    - Leovigildo_Rodriguez_Garcia
+    - Tomas_Rodriguez_Garcia
+    - Juan_Rodriguez_Garcia
+    - Isabel_Rodriguez_Garcia
+    - Roberto_Rodriguez_Garcia
   hermanos: []
-ultima_actualizacion: 2026-12-30
+ultima_actualizacion: 2027-01-01
 tags:
   - persona
   - generacion-4
@@ -47,4 +51,5 @@ tags:
 - **Padres:** [[Pedro_Garcia_Izquierdo]] y [[Juliana_Sanchez_Asenjo]] (`85%` — Puente del Congosto, Salamanca)
 
 ## Fuentes y evidencias
+- [[Necrologica_Sabas_Rodriguez_Jares_1929]] *(consta como «Concepción García»; el segundo apellido «Sánchez» procede del árbol familiar, pendiente de corroboración registral)*
 - [[Arbol_Manuscrito_Rama_Paterna_Ines]]

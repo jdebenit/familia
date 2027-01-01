@@ -5,11 +5,11 @@ apellidos: "de Prada Gallego"
 sexo: F
 generacion: 3
 rama: paterna
-fiabilidad_datos: 92
-fiabilidad_vinculo: 92
-estado_evidencia: documentado-familiar
+fiabilidad_datos: 98
+fiabilidad_vinculo: 98
+estado_evidencia: documentado
 vivo: false
-resumen: "Valladolid (92%)."
+resumen: "Natural de Valladolid; esposa de Maximino Gutiérrez Gutiérrez"
 fecha_nacimiento: ""
 lugar_nacimiento: Valladolid
 lugar_nacimiento_id: "Valladolid_Capital"
@@ -23,10 +23,10 @@ relaciones:
   conyuges:
     - Maximino_Gutierrez_Gutierrez
   hijos:
-    - id: Maria_Teresa_Gutierrez_de_Prada
-      fiabilidad: 98
+    - Maria_Teresa_Gutierrez_de_Prada
+    - Julio_Gutierrez_de_Prada
   hermanos: []
-ultima_actualizacion: 2026-12-30
+ultima_actualizacion: 2027-01-01
 tags:
   - persona
   - generacion-3
@@ -37,18 +37,14 @@ tags:
 
 # Pilar de Prada Gallego
 
-> **Base de datos:** [[Arbol_Manuscrito_Rama_Paterna_Ines]]
-> **Vínculo en el árbol:** bisabuela paterna de Jorge, madre de María Teresa Gutiérrez de Prada
+> **Base de datos:** esquela de su esposo en *El Norte de Castilla* (`16/03/1940`, p. 2) + [[Arbol_Manuscrito_Rama_Paterna_Ines]]
+> **Vínculo en el árbol:** bisabuela paterna, madre de [[Maria_Teresa_Gutierrez_de_Prada]] y [[Julio_Gutierrez_de_Prada]]
 
-## Datos vitales y biográficos
-- **Nombre completo:** Pilar de Prada Gallego
-- **Origen:** **[[Valladolid_Capital|Valladolid]]** (`92%`).
-- **Ocupación:** Ama de casa (`92%`).
+## Datos vitales y pistas
+- **Origen y ocupación:** Natural de **[[Valladolid_Capital|Valladolid]]**; ama de casa (árbol familiar).
+- **Domicilio histórico (`1940`):** **`Plazuela de la Trinidad, 1, principal izquierda`**, Valladolid ([[Esquela_Maximino_Gutierrez_1940]]).
+- **Posibles familiares *de Prada* (`1940`):** La esquela de Maximino cita entre los familiares políticos a **Quintín** (empleado del Banco Castellano), **Áurea, Clemencia, Bonifacio y Luciana de Prada** — nueva vía de investigación sobre la familia de Pilar (pendiente confirmar si son sus hermanos).
 
-## Relaciones familiares
-- **Padre:** [[Severiano_de_Prada_Aparicio]] (`88%` — Villalpando, Zamora; agricultor)
-- **Madre:** [[Juliana_Gallego_Miranda]] (`88%` — Cerecinos de Campos, Zamora)
-- **Hija conocida:** [[Maria_Teresa_Gutierrez_de_Prada]] (`21/09/1925` – `10/05/2013`) (`98%`)
-
-## Fuentes y evidencias
+## Fuentes
+- [[Esquela_Maximino_Gutierrez_1940]]
 - [[Arbol_Manuscrito_Rama_Paterna_Ines]]

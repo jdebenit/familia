@@ -25,8 +25,20 @@ relaciones:
   hijos:
     - id: Maximino_Gutierrez_Gutierrez
       fiabilidad: 92
+    - id: Facunda_Gutierrez_Gutierrez
+      fiabilidad: 88
+    - id: Lucia_Gutierrez_Gutierrez
+      fiabilidad: 88
+    - id: Felicidad_Gutierrez_Gutierrez
+      fiabilidad: 88
+    - id: Prudencio_Gutierrez_Gutierrez
+      fiabilidad: 88
+    - id: Ascension_Gutierrez_Gutierrez
+      fiabilidad: 88
+    - id: Gregoria_Gutierrez_Gutierrez
+      fiabilidad: 88
   hermanos: []
-ultima_actualizacion: 2026-12-30
+ultima_actualizacion: 2027-01-01
 tags:
   - persona
   - generacion-4

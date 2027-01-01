@@ -31,8 +31,11 @@ relaciones:
     - Maria_Teresa_de_Benito_Gutierrez
     - Isidro_de_Benito_Gutierrez
     - Isabel_de_Benito_Gutierrez
-  hermanos: []
-ultima_actualizacion: 2026-12-30
+  hermanos:
+    - Justina_Benito_Rodriguez
+    - Carmen_Benito_Rodriguez
+    - Leopoldo_Benito_Rodriguez
+ultima_actualizacion: 2027-01-01
 tags:
   - persona
   - generacion-2
@@ -73,4 +76,5 @@ Según [[Arbol_Manuscrito_Rama_Paterna_Ines]] y testimonio familiar:
 
 ## Fuentes y evidencias
 - [[Arbol_Manuscrito_Rama_Paterna_Ines]]
+- [[Esquela_Leopoldo_Benito_Sanchez_1937]]
 - Testimonio familiar directo ([[Jorge_Francisco_de_Benito_Montoya|J. F. de Benito Montoya]]).

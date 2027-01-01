@@ -23,8 +23,14 @@ relaciones:
   hijos:
     - id: Leopoldo_Benito_Sanchez
       fiabilidad: 92
+    - id: Abelardo_Benito_Sanchez
+      fiabilidad: 88
+    - id: Mercedes_Benito_Sanchez
+      fiabilidad: 88
+    - id: Eloisa_Benito_Sanchez
+      fiabilidad: 88
   hermanos: []
-ultima_actualizacion: 2026-12-30
+ultima_actualizacion: 2027-01-01
 tags:
   - persona
   - generacion-4

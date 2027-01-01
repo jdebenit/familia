@@ -19,6 +19,20 @@ tags:
   - de-andres
   - pension-viuda-de-montoya
 adjuntos:
+  - titulo: "El Norte de Castilla (29/04/1932, p. 2) — Necrología y defunción de Julio Montoya Fernández"
+    archivo: "Adjuntos/Fuentes/1932_04_29_Norte_Julio_Montoya_Fernandez.pdf"
+    personas:
+      - Julio_Montoya_Fernandez
+      - Francisca_de_Andres_Herranz
+  - titulo: "El Norte de Castilla (15/04/1966, p. 4) — Anuncio Pensión Viuda de Montoya (Josefa Montoya)"
+    archivo: "Adjuntos/Fuentes/1966_04_15_Norte_Pension_Viuda_de_Montoya.pdf"
+    personas:
+      - Francisca_de_Andres_Herranz
+      - Josefa_Montoya_de_Andres
+  - titulo: "El Norte de Castilla (03/07/1977, p. 8) — Noticia tienda de Margarita Montoya Andrés (hipótesis)"
+    archivo: "Adjuntos/Fuentes/1977_07_03_Norte_Margarita_Montoya_Andres.pdf"
+    personas:
+      - Margarita_Montoya_de_Andres
   - titulo: "Guía de hoteles de España 1962–1963 (CDTE, GHC-2) — Provincia de Valladolid"
     archivo: "Adjuntos/Fuentes/1962_1963_Guia_Hoteles_Espana_CDTE.pdf"
     pagina: 351
@@ -60,7 +74,14 @@ adjuntos:
 
 ---
 
-## 2. Coincidencias pendientes de cotejo en *El Norte de Castilla* (`I`)
+## 2. Otras menciones, pistas de Margarita y control de homónimos de Josefa (`01/01/2027`)
+
+- **Posible tienda de Margarita Montoya (`03/07/1977`, p. 8 — `D` hecho / `H` identidad):** [Facsímil](https://hemeroteca.elnortedecastilla.es/03/07/1977/8/8a04b8d474bcec60039a0ba62cc7bb40.html?subedition=VAL) — noticia de robos que identifica como propietaria de una tienda a **Margarita Montoya Andrés**, donde se sustrajeron comestibles valorados en `10.000 pesetas`. Podría tratarse de [[Margarita_Montoya_de_Andres]] (hermana de Francisco), pero se omite la preposición «de» y no constan dirección, nombre comercial ni parentesco; mantener como hipótesis (`H`) sin atribuir el establecimiento automáticamente.
+- **Control de homónimos de «Josefa Montoya» (10 resultados en hemeroteca):**
+  - `05/03/1939`, p. 2 ([Facsímil](https://hemeroteca.elnortedecastilla.es/05/03/1939/2/72e64c15f058da9753a2a5d21830181a.html?subedition=VAL)): necrológica de *José Ramón Cabeza Montoya*, hijo de Julián Cabeza y *Josefa Montoya*. Al ser el hijo adulto en `1939`, parece otra persona de distinta generación (sin segundo apellido); **no incorporar** a [[Josefa_Montoya_de_Andres]].
+  - Pendientes de cotejo (`I`): [04/03/1939, p. 2](https://hemeroteca.elnortedecastilla.es/04/03/1939/2/c5992dbe4e2bfe91a119dedf69aec1ec.html?subedition=VAL) y [22/08/1987, p. 27](https://hemeroteca.elnortedecastilla.es/22/08/1987/27/f8b96a34e19b1f07f0e87448ce80c127.html?subedition=VAL).
+
+## 2b. Coincidencias pendientes de cotejo en *El Norte de Castilla* (`I`)
 
 | Fecha | Página | Búsqueda | Enlace | Observación |
 | :--- | :---: | :--- | :--- | :--- |

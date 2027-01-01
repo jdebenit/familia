@@ -142,6 +142,13 @@ eventos:
     lugar: "[[Valladolid_Capital]]"
     fuente: "[[Arbol_Manuscrito_Rama_Paterna_Ines]] + [[Esquela_Maria_Teresa_Gutierrez_2013]]"
     fiabilidad: 98% / 100%
+  - fecha: 15/06/1929
+    anio: 1929
+    suceso: Conducción al cementerio con honores militares (Reg. Isabel II; Capitán de Carabineros retirado; necrológica 16/06/1929, p. 5)
+    personas: "[[Sabas_Rodriguez_Jares]], [[Concepcion_Garcia_Sanchez]]"
+    lugar: "[[Valladolid_Capital]]"
+    fuente: "[[Necrologica_Sabas_Rodriguez_Jares_1929]]"
+    fiabilidad: 98% / 98%
   - fecha: 28/04/1932
     anio: 1932
     suceso: Conducción al cementerio (46 años, industrial, Teresa Gil 33; esposa Francisca de Andrés Herranz; publicado el 29/04/1932, p. 2)
@@ -163,6 +170,13 @@ eventos:
     lugar: "[[Valladolid_Capital]]"
     fuente: "[[BOE_y_Gaceta_Leopoldo_Benito_e_Isidra_1915_1943]]"
     fiabilidad: 100% / 98%
+  - fecha: 18/07/1937
+    anio: 1937
+    suceso: Fallecimiento en el Frente de Brunete (Capitán de Infantería, Reg. San Quintín n.º 25; funeral en San Ildefonso el 26/07/1937; esquela 22/07/1937, p. 2)
+    personas: "[[Leopoldo_Benito_Sanchez]], [[Isidra_Rodriguez_Garcia]]"
+    lugar: Frente de Brunete / [[Valladolid_Capital]]
+    fuente: "[[Esquela_Leopoldo_Benito_Sanchez_1937]]"
+    fiabilidad: 98% / 98%
   - fecha: 19/07/1937
     anio: 1937
     suceso: Fecha de efectos administrativos del ascenso póstumo a Comandante (orden `12/03/1938`)
@@ -184,6 +198,13 @@ eventos:
     lugar: —
     fuente: "[[BOE_y_Gaceta_Leopoldo_Benito_e_Isidra_1915_1943]]"
     fiabilidad: 100% / 98%
+  - fecha: 15/03/1940
+    anio: 1940
+    suceso: Fallecimiento a los 45 años (Brigada músico, Reg. Infantería n.º 25; Plazuela de la Trinidad, 1; esquela 16/03/1940, p. 2)
+    personas: "[[Maximino_Gutierrez_Gutierrez]], [[Pilar_de_Prada_Gallego]], [[Maria_Teresa_Gutierrez_de_Prada]], [[Julio_Gutierrez_de_Prada]]"
+    lugar: "[[Valladolid_Capital]]"
+    fuente: "[[Esquela_Maximino_Gutierrez_1940]]"
+    fiabilidad: 98% / 98%
   - fecha: 27/02/1941
     anio: 1941
     suceso: BOE identifica a Isidra Rodríguez García como viuda (Reg. San Quintín n.º 25)
