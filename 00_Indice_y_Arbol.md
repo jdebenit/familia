@@ -15,7 +15,7 @@ tags:
 # Árbol Genealógico e Investigación Familiar De Benito Montoya
 
 **Titular de la investigación:** [[Jorge_Francisco_de_Benito_Montoya|Jorge Francisco de Benito Montoya]]  
-**Última actualización:** 1 de enero de 2027 · **Total de notas atómicas:** 170  
+**Última actualización:** 1 de enero de 2027 · **Total de notas atómicas:** 202  
 **Ámbito:** Familias De Benito, Gutiérrez de Prada, Montoya de Andrés, Sánchez González, rama política Egarmin (Rusia) y líneas ascendientes asociadas.
 
 > [!CAUTION] Privacidad
@@ -97,7 +97,7 @@ flowchart TB
         TM -.->|70% enlace| NM
         MG -.->|70% enlace| NM
 
-        JM["Julio Montoya Fernández<br/>(ca. 1885/86 – 28/04/1932, Valladolid · Industrial) · 95%"]
+        JM["Julio Montoya Fernández<br/>(ca. 1885/86 – 27/04/1932, Valladolid · Industrial) · 98%"]
         JA_MI["Jenaro de Andrés & Micaela Herranz<br/>(Esquela 1943) · 95%"]
         FA["Francisca de Andrés Herranz<br/>(f. 08/02/1965 · Pensión Viuda de Montoya) · 98%"]
 
@@ -297,7 +297,7 @@ GENERACIÓN 5 (Trastatarabuelos)
 | G3 | Paterna | [[Maximino_Gutierrez_Gutierrez]] | ca. 1894/95 – 15/03/1940 (Valladolid) · Brigada músico Reg. 25 | **98%** | **98%** | Documentado (esquela `16/03/1940` + árbol Inés) |
 | G3 | Paterna | [[Pilar_de_Prada_Gallego]] | Valladolid · Plazuela de la Trinidad, 1 | **98%** | **98%** | Documentado (esquela `16/03/1940` + árbol Inés) |
 | G3 | Materna | [[Francisca_de_Andres_Herranz]] | f. 08/02/1965 (Valladolid) · Pensión Viuda de Montoya (C/ Teresa Gil) | **98%** | **98%** | Documentado (prensa 1932–1967 + sepultura `054 A / 148`) |
-| G3 | Materna | [[Julio_Montoya_Fernandez]] | ca. 1885/86 – entierro 28/04/1932 (Valladolid · Teresa Gil 33) | **98%** | **95%** | Documentado en Valladolid (conexión Tariego pendiente de acta) |
+| G3 | Materna | [[Julio_Montoya_Fernandez]] | ca. 1885/86 – 27/04/1932 (Valladolid · Teresa Gil 33, pral.) | **98%** | **98%** | Documentado (esquela `28/04/1932`; conexión Tariego pendiente de acta) |
 | G3 | Materna | [[Benito_Sanchez\|Benito Sánchez Sánchez]] | Padre de Marciana Sánchez González | **95%** | **95%** | Confirmado (testimonio familiar) |
 | G3 | Materna | [[Marciana_Madre_de_Marciana\|Marciana González]] | Madre de Marciana Sánchez González | **95%** | **95%** | Confirmado (enterrada en Medina de Rioseco) |
 | G4 | Paterna | [[Julian_Benito_Corral]], [[Cristina_Sanchez_Arroyo]], [[Sabas_Rodriguez_Jares]], [[Concepcion_Garcia_Sanchez]], [[Petronilo_Gutierrez_Fernandez]], [[Anastasia_Gutierrez_Vito]], [[Severiano_de_Prada_Aparicio]], [[Juliana_Gallego_Miranda]] | Salamanca, Orense, Ciudad Real, Zamora | **88%–95%** | **88%–95%** | Documentado (árbol Inés + BOE Sabas) |

@@ -16,6 +16,11 @@ tags:
   - medina-de-rioseco
   - gonzalez
   - alfredo-gonzalez
+adjuntos:
+  - titulo: "BOP Valladolid extraordinario (14/08/1917, pos. 405) — Medina de Rioseco: Alfredo y Lorenzo González Gutiérrez"
+    archivo: "Adjuntos/Fuentes/1917_08_14_BOP_Valladolid_Medina_de_Rioseco_Pos405.jpg"
+    personas:
+      - Alfredo_Gonzalez
 ---
 
 # Fuente: Censo electoral de Medina de Rioseco (*BOP de Valladolid*, 14/08/1917)
