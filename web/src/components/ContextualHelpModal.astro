@@ -39,6 +39,7 @@ const sections: Array<{
     title: 'Cómo usar el Árbol Interactivo',
     intro: 'Explora las generaciones desde G-1 (sobrinos) hasta G5 (trastatarabuelos) de forma visual.',
     tips: [
+      { label: 'Identificación y ficha inicial', text: 'Al entrar eliges qué familiar vivo eres (obligatorio junto con la clave). El árbol se centra automáticamente en ti, abre tu ficha rápida y muestra tu nombre junto al candado 🔒 (púlsalo para bloquear o cambiar de familiar).' },
       { label: 'Moverse y hacer zoom', text: 'Arrastra con un dedo o el ratón para desplazarte. Usa dos dedos (pellizco), la rueda del ratón o los botones + / − de abajo a la derecha. Pulsa «0» o el botón de encuadre para ver todo el árbol.' },
       { label: 'Ver detalles rápidos', text: 'Toca cualquier tarjeta para abrir su ficha rápida con fechas, relaciones directas y documentos. Desde ahí puedes pulsar «Centrar árbol aquí» (Vista focalizada) o «Ver ficha completa».' },
       { label: 'Colores y líneas', text: 'Dorado: Titular · Azul: Paterna · Terracota: Materna · Verde: Política · Morado: Colateral. Las líneas continuas indican vínculo consolidado (≥75%) y las discontinuas, hipótesis en estudio (<75%). La cruz ✝ señala personas fallecidas.' },
@@ -65,7 +66,7 @@ const sections: Array<{
     tips: [
       { label: 'Datos % vs. Vínculo %', text: '«Datos %» refleja la solidez de fechas y hechos biográficos; «Vínculo %» indica el grado de certeza del parentesco con el titular del árbol.' },
       { label: 'Panel lateral', text: 'Muestra la red familiar directa (padres, cónyuges, hijos y hermanos), documentos PDF descargados, enlaces a fuentes originales online y otras notas de la bóveda que citan a esta persona.' },
-      { label: 'Imprimir y colaborar', text: 'Usa «🖨 Imprimir ficha» para obtener una versión limpia en papel o PDF (sin menús ni fondos oscuros). Con «Corregir o aportar dato» puedes enviar un aviso ya redactado por correo o WhatsApp.' },
+      { label: 'Imprimir y colaborar', text: 'Usa «🖨 Imprimir ficha» para obtener una versión limpia en papel o PDF (sin menús ni fondos oscuros). Con «Corregir o aportar dato» el formulario ya se rellena con el familiar con el que entraste y te permite enviar el aviso por correo o WhatsApp para acreditarlo en el ranking.' },
     ],
   },
   {
@@ -107,7 +108,7 @@ const sections: Array<{
     intro: 'Seguimiento del avance real de la genealogía y prioridades de trabajo.',
     tips: [
       { label: 'Completitud G1–G5', text: 'Las barras miden cuántos ancestros directos están cubiertos frente al máximo teórico (2, 4, 8, 16 y 32): verde = confirmados, ámbar = hipótesis, gris = huecos pendientes.' },
-      { label: 'Tablero priorizado', text: 'Agrupa las tareas pendientes del Nivel 1 (crítico, mayor impacto) al Nivel 4 (exploratorio), con casillas ☐ y acceso directo a las personas y fuentes implicadas.' },
+      { label: 'Pestañas de seguimiento', text: 'Navega entre Activas (prioritarias), Resueltas (con evidencia), En espera (pendientes de partidas o archivos), Descartadas (hipótesis cerradas o correcciones familiares) e Historial de búsquedas negativas.' },
       { label: 'Plan imprimible', text: 'Usa «🖨 Imprimir plan» para llevar la lista de tareas y signaturas en papel a visitas a archivos o entrevistas familiares.' },
     ],
   },
@@ -119,7 +120,8 @@ const sections: Array<{
     tips: [
       { label: 'Colaboradores vs. titular', text: 'Por defecto el podio destaca a los colaboradores familiares y externos. Activa la casilla superior para incluir también al titular (Jorge) en las estadísticas y el ranking.' },
       { label: 'Puntos y medallas', text: 'Cada aportación incorporada o verificada suma puntos según su impacto (personas nuevas, correcciones, documentos y fotos) y desbloquea medallas como Archivista, Constructor de rama o Detective familiar.' },
-      { label: 'Control de estado', text: 'Filtra el registro por estado (Verificadas, Incorporadas, Pendientes o Descartadas), colaborador, rama o texto libre, o pulsa «Aportar dato o foto» para enviar una nueva contribución.' },
+      { label: 'Control de estado', text: 'Filtra el registro por estado (Verificadas, Incorporadas, Pendientes o Descartadas), colaborador, rama o texto libre. También puedes hacer clic en cualquier fila de la tabla del ranking para filtrar solo sus aportaciones.' },
+      { label: 'Aportar dato o foto', text: 'El botón «+ Aportar dato o foto» abre el formulario con tu nombre ya rellenado según el familiar con el que entraste, listo para enviar por correo o WhatsApp.' },
     ],
   },
 ];
@@ -184,7 +186,7 @@ const sections: Array<{
     </div>
 
     <div class="help-modal__footer">
-      <span>Consejo: en cualquier página puedes usar el buscador superior sin necesidad de tildes.</span>
+      <span>Consejo: usa el buscador superior sin tildes, o pulsa 🔒 para bloquear el acceso y cambiar de familiar.</span>
       <button type="button" id="help-modal-ok" class="btn btn--primary">Entendido</button>
     </div>
   </div>

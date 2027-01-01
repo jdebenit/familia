@@ -1,5 +1,6 @@
-import { useState } from 'react';
+import { useEffect, useState } from 'react';
 import { X, Mail, Copy, Check, MessageCircle, ExternalLink } from 'lucide-react';
+import { getActiveFamilyMember } from '../lib/accessConfig';
 import './SuggestCorrectionModal.css';
 
 interface Props {
@@ -13,19 +14,33 @@ const TARGET_EMAIL = ['jf.benito', 'gmail.com'].join('@');
 export default function SuggestCorrectionModal({ personId, personName, onClose }: Props) {
   const [kind, setKind] = useState('Corregir un dato existente');
   const [senderName, setSenderName] = useState('');
+  const [senderId, setSenderId] = useState('');
   const [details, setDetails] = useState('');
   const [sourceNote, setSourceNote] = useState('');
   const [copied, setCopied] = useState(false);
   const [validationMsg, setValidationMsg] = useState('');
 
+  useEffect(() => {
+    const active = getActiveFamilyMember();
+    if (active) {
+      setSenderName((prev) => prev || active.name);
+      setSenderId(active.id);
+    }
+  }, []);
+
   const buildSubject = () => `[Genealogía] ${kind}: ${personName}`;
 
   const buildPlainBody = () => {
     const pageUrl = typeof window !== 'undefined' ? window.location.href : '';
+    const senderLabel = senderName.trim()
+      ? senderId
+        ? `${senderName.trim()} (${senderId})`
+        : senderName.trim()
+      : 'Familiar';
     return [
       `Persona: ${personName} (${personId})`,
       `Tipo: ${kind}`,
-      `Enviado por: ${senderName.trim() || 'Familiar'}`,
+      `Enviado por: ${senderLabel}`,
       '',
       'Detalle / corrección:',
       details.trim(),

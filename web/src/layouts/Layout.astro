@@ -3,7 +3,11 @@ import '../styles/global.css';
 import AccessGate from '../components/AccessGate.astro';
 import Navbar from '../components/Navbar.astro';
 import { getVaultData } from '../lib/vault';
-import { ACCESS_EXPECTED_HASH, ACCESS_STORAGE_KEY } from '../lib/accessConfig';
+import {
+  ACCESS_EXPECTED_HASH,
+  ACCESS_MEMBER_STORAGE_KEY,
+  ACCESS_STORAGE_KEY,
+} from '../lib/accessConfig';
 import { withBase } from '../lib/url';
 
 interface Props {
@@ -15,6 +19,10 @@ interface Props {
 const { title, description = 'Archivo genealógico interactivo De Benito Montoya', fullBleed = false } = Astro.props;
 const vault = getVaultData();
 const currentPath = Astro.url.pathname;
+const livingMembers = vault.persons
+  .filter((p) => p.isLiving)
+  .map((p) => ({ id: p.id, name: p.shortName, slug: p.slug }))
+  .sort((a, b) => a.name.localeCompare(b.name, 'es'));
 ---
 
 <!doctype html>
@@ -27,23 +35,27 @@ const currentPath = Astro.url.pathname;
     <link rel="icon" type="image/svg+xml" href={withBase('/favicon.svg')} />
     <link rel="apple-touch-icon" href={withBase('/favicon.svg')} />
     <title>{title} · Genealogía De Benito Montoya</title>
-    <script is:inline define:vars={{ ACCESS_STORAGE_KEY, ACCESS_EXPECTED_HASH }}>
+    <script is:inline define:vars={{ ACCESS_STORAGE_KEY, ACCESS_MEMBER_STORAGE_KEY, ACCESS_EXPECTED_HASH }}>
       (function () {
         const saved = localStorage.getItem('familia-theme');
         if (saved === 'dark') {
           document.documentElement.setAttribute('data-theme', 'dark');
         }
-        if (
-          localStorage.getItem(ACCESS_STORAGE_KEY) !== ACCESS_EXPECTED_HASH &&
-          sessionStorage.getItem(ACCESS_STORAGE_KEY) !== ACCESS_EXPECTED_HASH
-        ) {
+        const hasHash =
+          localStorage.getItem(ACCESS_STORAGE_KEY) === ACCESS_EXPECTED_HASH ||
+          sessionStorage.getItem(ACCESS_STORAGE_KEY) === ACCESS_EXPECTED_HASH;
+        const hasMember = Boolean(
+          localStorage.getItem(ACCESS_MEMBER_STORAGE_KEY) ||
+            sessionStorage.getItem(ACCESS_MEMBER_STORAGE_KEY)
+        );
+        if (!hasHash || !hasMember) {
           document.documentElement.setAttribute('data-locked', 'true');
         }
       })();
     </script>
   </head>
   <body>
-    <AccessGate />
+    <AccessGate livingMembers={livingMembers} />
     <Navbar
       totalPersons={vault.stats.totalPersons}
       searchIndex={vault.searchIndex}

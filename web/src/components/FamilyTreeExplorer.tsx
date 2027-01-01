@@ -1,6 +1,7 @@
 import { useCallback, useEffect, useMemo, useRef, useState } from 'react';
 import { computeTreeLayout, type TreePersonDTO } from '../lib/treeLayout';
 import { TITULAR_ID } from '../lib/config';
+import { getActiveFamilyMember, type ActiveFamilyMember } from '../lib/accessConfig';
 import { normalizeSearchText } from '../lib/text';
 import TreeToolbar from './tree/TreeToolbar';
 import TreeNodeCard from './tree/TreeNodeCard';
@@ -108,16 +109,37 @@ export default function FamilyTreeExplorer({ persons, initialFocusId = TITULAR_I
   }, [selectedId, personsById]);
 
   useEffect(() => {
-    if (typeof window !== 'undefined') {
-      const qFocus = new URLSearchParams(window.location.search).get('focus');
-      if (qFocus && personsById[qFocus]) {
-        setFocusId(qFocus);
-        setSelectedId(qFocus);
-      } else if (window.innerWidth <= 768) {
-        setSelectedId(null);
-      }
+    if (typeof window === 'undefined') return;
+    const qFocus = new URLSearchParams(window.location.search).get('focus');
+    if (qFocus && personsById[qFocus]) {
+      setFocusId(qFocus);
+      setSelectedId(qFocus);
+      return;
+    }
+    const active = getActiveFamilyMember();
+    if (active && personsById[active.id]) {
+      setFocusId(active.id);
+      setSelectedId(active.id);
+    } else if (window.innerWidth <= 768) {
+      setSelectedId(null);
     }
   }, [personsById]);
+
+  useEffect(() => {
+    if (typeof window === 'undefined') return;
+    const onMemberSelected = (ev: Event) => {
+      const detail = (ev as CustomEvent<ActiveFamilyMember>).detail;
+      if (detail?.id && personsById[detail.id]) {
+        setFocusId(detail.id);
+        setSelectedId(detail.id);
+        if (layout.nodesById[detail.id]) {
+          centerOnNode(detail.id, 0.78);
+        }
+      }
+    };
+    window.addEventListener('familia:member-selected', onMemberSelected);
+    return () => window.removeEventListener('familia:member-selected', onMemberSelected);
+  }, [personsById, layout.nodesById, centerOnNode]);
 
   useEffect(() => {
     const el = containerRef.current;
@@ -128,7 +150,10 @@ export default function FamilyTreeExplorer({ persons, initialFocusId = TITULAR_I
       const rect = el.getBoundingClientRect();
       if (rect.width <= 0 || rect.height <= 0) return;
       hasAutoCenteredRef.current = true;
-      if (layout.nodesById[focusId]) centerOnNode(focusId, 0.78);
+      const activeId = getActiveFamilyMember()?.id;
+      const targetId =
+        activeId && layout.nodesById[activeId] ? activeId : focusId;
+      if (layout.nodesById[targetId]) centerOnNode(targetId, 0.78);
       else fitToView();
     };
 

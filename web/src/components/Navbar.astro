@@ -73,12 +73,13 @@ const isActive = (href: string) => {
       >
         ?
       </button>
+      <span id="active-member-badge" class="site-member-badge" hidden></span>
       <button
         type="button"
         id="lock-gate-btn"
         class="btn btn--icon"
-        title="Bloquear acceso"
-        aria-label="Bloquear acceso"
+        title="Bloquear acceso o cambiar de familiar"
+        aria-label="Bloquear acceso o cambiar de familiar"
       >
         🔒
       </button>
@@ -121,6 +122,7 @@ const isActive = (href: string) => {
         ))
       }
     </nav>
+    <div id="mobile-active-member" class="mobile-drawer__member" hidden></div>
     <div class="mobile-drawer__version">
       Versión {APP_VERSION} · compilado {BUILD_STAMP}
     </div>
@@ -266,6 +268,36 @@ const isActive = (href: string) => {
     flex-shrink: 0;
   }
 
+  .site-member-badge {
+    font-size: 0.76rem;
+    font-weight: 600;
+    color: var(--text-secondary);
+    background: var(--bg-surface-alt);
+    border: 1px solid var(--border-subtle);
+    border-radius: var(--radius-pill);
+    padding: 0.2rem 0.55rem;
+    white-space: nowrap;
+    max-width: 135px;
+    overflow: hidden;
+    text-overflow: ellipsis;
+  }
+
+  .site-member-badge[hidden],
+  .mobile-drawer__member[hidden] {
+    display: none;
+  }
+
+  .mobile-drawer__member {
+    margin-top: 0.6rem;
+    padding: 0.45rem 0.65rem;
+    border-radius: var(--radius-sm);
+    background: var(--bg-surface-alt);
+    font-size: 0.8rem;
+    font-weight: 600;
+    color: var(--text-secondary);
+    text-align: center;
+  }
+
   .site-header__search-desktop {
     flex: 1 1 200px;
     min-width: 0;
@@ -349,7 +381,8 @@ const isActive = (href: string) => {
 
   @media (max-width: 1060px) {
     .site-nav,
-    .site-header__search-desktop {
+    .site-header__search-desktop,
+    .site-member-badge {
       display: none;
     }
     .site-header__actions {
