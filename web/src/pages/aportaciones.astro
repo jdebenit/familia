@@ -1,0 +1,28 @@
+---
+import Layout from '../layouts/Layout.astro';
+import ContributionsDashboard from '../components/ContributionsDashboard';
+import { getVaultData } from '../lib/vault';
+import { computeContributorRanking } from '../lib/contributions';
+import { withBase } from '../lib/url';
+
+const vault = getVaultData();
+const personBaseHref = withBase('/persona/');
+const rankingExternal = computeContributorRanking(vault.contributions.aportaciones, vault.personsById, {
+  includeTitular: false,
+  personBaseHref,
+});
+const rankingAll = computeContributorRanking(vault.contributions.aportaciones, vault.personsById, {
+  includeTitular: true,
+  personBaseHref,
+});
+---
+
+<Layout title="Aportaciones y Ranking Familiar">
+  <ContributionsDashboard
+    client:load
+    aportaciones={vault.contributions.aportaciones}
+    rankingExternal={rankingExternal}
+    rankingAll={rankingAll}
+    ultimaActualizacion={vault.contributions.ultimaActualizacion}
+  />
+</Layout>

@@ -178,6 +178,45 @@ export interface ResearchData {
   busquedasNegativas: ResearchNegativeSearchItem[];
 }
 
+export type ContributionKind =
+  | 'nuevas_personas'
+  | 'correccion'
+  | 'dato_biografico'
+  | 'documento'
+  | 'foto'
+  | 'historia'
+  | 'pista';
+
+export type ContributionStatus = 'pendiente' | 'incorporada' | 'verificada' | 'descartada';
+
+export type ContributionChannel = 'correo' | 'whatsapp' | 'presencial' | 'documento' | 'investigacion' | 'otro';
+
+export interface ContributionRecord {
+  id: string;
+  fecha: string;
+  colaboradorId: string;
+  colaboradorNombre: string;
+  relacion: string;
+  esTitular: boolean;
+  canal: ContributionChannel;
+  tipo: ContributionKind;
+  estado: ContributionStatus;
+  rama: string;
+  titulo: string;
+  resumenText: string;
+  resumenHtml: string;
+  personasNuevas: number;
+  datosCorregidos: number;
+  documentosAportados: number;
+  fotosAportadas: number;
+  referenciasHtml: string[];
+}
+
+export interface ContributionsData {
+  ultimaActualizacion: string;
+  aportaciones: ContributionRecord[];
+}
+
 export interface VaultData {
   persons: PersonRecord[];
   personsById: Record<string, PersonRecord>;
@@ -187,6 +226,7 @@ export interface VaultData {
   notesById: Record<string, VaultNote>;
   timeline: TimelineEvent[];
   research: ResearchData;
+  contributions: ContributionsData;
   researchBoardHtml: string;
   searchIndex: SearchItem[];
   stats: {

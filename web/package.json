@@ -6,6 +6,7 @@
   "scripts": {
     "validate:vault": "node scripts/validate-vault.mjs",
     "sync:cronologia": "node scripts/sync-cronologia.mjs",
+    "sync:aportaciones": "node scripts/sync-aportaciones.mjs",
     "test": "node --import ./tests/register-loader.mjs --test tests/*.test.ts",
     "sync:adjuntos": "node scripts/sync-adjuntos.mjs",
     "predev": "node scripts/sync-adjuntos.mjs",

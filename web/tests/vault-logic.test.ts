@@ -6,10 +6,15 @@ import {
   extractAllWikiLinks,
   extractSubtitle,
   makeShortName,
+  parseContributionsData,
   parseResearchData,
   parseTimeline,
   toSlug,
 } from '../src/lib/vault/markdown.ts';
+import {
+  calculateContributionPoints,
+  computeContributorRanking,
+} from '../src/lib/contributions.ts';
 import { loadFamilyRoutes } from '../src/lib/placeCoords.ts';
 import { generateGedcom } from '../src/lib/gedcom.ts';
 import { classifyCertainty, stripHtml } from '../src/lib/timeline.ts';
@@ -75,6 +80,10 @@ function makeVault(persons: PersonRecord[]): VaultData {
       enEspera: [],
       descartadas: [],
       busquedasNegativas: [],
+    },
+    contributions: {
+      ultimaActualizacion: '',
+      aportaciones: [],
     },
     researchBoardHtml: '',
     searchIndex: [],
@@ -320,4 +329,44 @@ test('Datos/rutas_mapa.yaml, Datos/eventos.yaml and Datos/investigacion.yaml loa
   assert.ok(research.enEspera.length >= 7);
   assert.ok(research.descartadas.length >= 15);
   assert.ok(research.busquedasNegativas.length >= 5);
+
+  const contributions = parseContributionsData('..', new Map());
+  assert.ok(contributions.aportaciones.length >= 5);
+  assert.ok(contributions.aportaciones.every((a) => a.id && a.titulo && a.colaboradorNombre));
+});
+
+test('calculateContributionPoints and computeContributorRanking separate titular and score accurately', () => {
+  const contribs = parseContributionsData('..', new Map()).aportaciones;
+  assert.equal(
+    calculateContributionPoints({
+      estado: 'pendiente',
+      personasNuevas: 5,
+      datosCorregidos: 2,
+      documentosAportados: 1,
+      fotosAportadas: 1,
+    }),
+    0
+  );
+  assert.equal(
+    calculateContributionPoints({
+      estado: 'verificada',
+      personasNuevas: 2,
+      datosCorregidos: 1,
+      documentosAportados: 1,
+      fotosAportadas: 0,
+    }),
+    5 + 6 + 2 + 5 + 2
+  );
+
+  const ext = computeContributorRanking(contribs, {}, { includeTitular: false });
+  const all = computeContributorRanking(contribs, {}, { includeTitular: true });
+
+  assert.ok(ext.length >= 4);
+  assert.ok(ext.every((c) => !c.esTitular));
+  assert.ok(all.length > ext.length);
+  assert.ok(all.some((c) => c.esTitular && c.badges.some((b) => b.id === 'titular')));
+  // Verify descending order by points
+  for (let i = 1; i < ext.length; i++) {
+    assert.ok(ext[i - 1].puntos >= ext[i].puntos);
+  }
 });

@@ -9,12 +9,13 @@ const { currentPath } = Astro.props;
 const base = getBasePath();
 const relPath = currentPath.startsWith(base) ? '/' + currentPath.slice(base.length) : currentPath;
 
-type SectionId = 'arbol' | 'personas' | 'persona' | 'mapa' | 'cronologia' | 'archivo' | 'investigacion';
+type SectionId = 'arbol' | 'personas' | 'persona' | 'mapa' | 'cronologia' | 'archivo' | 'investigacion' | 'aportaciones';
 
 function detectSection(p: string): SectionId {
   if (p.startsWith('/mapa')) return 'mapa';
   if (p.startsWith('/cronologia')) return 'cronologia';
   if (p.startsWith('/investigacion')) return 'investigacion';
+  if (p.startsWith('/aportaciones')) return 'aportaciones';
   if (p.startsWith('/persona/')) return 'persona';
   if (p.startsWith('/personas')) return 'personas';
   if (p.startsWith('/archivo') || p.startsWith('/fuente/') || p.startsWith('/lugar/') || p.startsWith('/pista/')) {
@@ -108,6 +109,17 @@ const sections: Array<{
       { label: 'Completitud G1–G5', text: 'Las barras miden cuántos ancestros directos están cubiertos frente al máximo teórico (2, 4, 8, 16 y 32): verde = confirmados, ámbar = hipótesis, gris = huecos pendientes.' },
       { label: 'Tablero priorizado', text: 'Agrupa las tareas pendientes del Nivel 1 (crítico, mayor impacto) al Nivel 4 (exploratorio), con casillas ☐ y acceso directo a las personas y fuentes implicadas.' },
       { label: 'Plan imprimible', text: 'Usa «🖨 Imprimir plan» para llevar la lista de tareas y signaturas en papel a visitas a archivos o entrevistas familiares.' },
+    ],
+  },
+  {
+    id: 'aportaciones',
+    tabLabel: 'Aportaciones',
+    title: 'Aportaciones y Ranking Familiar',
+    intro: 'Control y reconocimiento de todos los datos, correcciones, documentos y fotos aportados por la familia.',
+    tips: [
+      { label: 'Colaboradores vs. titular', text: 'Por defecto el podio destaca a los colaboradores familiares y externos. Activa la casilla superior para incluir también al titular (Jorge) en las estadísticas y el ranking.' },
+      { label: 'Puntos y medallas', text: 'Cada aportación incorporada o verificada suma puntos según su impacto (personas nuevas, correcciones, documentos y fotos) y desbloquea medallas como Archivista, Constructor de rama o Detective familiar.' },
+      { label: 'Control de estado', text: 'Filtra el registro por estado (Verificadas, Incorporadas, Pendientes o Descartadas), colaborador, rama o texto libre, o pulsa «Aportar dato o foto» para enviar una nueva contribución.' },
     ],
   },
 ];

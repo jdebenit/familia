@@ -2,7 +2,15 @@ import fs from 'node:fs';
 import path from 'node:path';
 import matter from 'gray-matter';
 import MarkdownIt from 'markdown-it';
-import type { LinkEntry, ResearchData, TimelineEvent } from './types';
+import type {
+  ContributionChannel,
+  ContributionKind,
+  ContributionsData,
+  ContributionStatus,
+  LinkEntry,
+  ResearchData,
+  TimelineEvent,
+} from './types';
 
 const md = new MarkdownIt({
   html: true,
@@ -263,5 +271,82 @@ export function parseResearchData(vaultRoot: string, linkMap: Map<string, LinkEn
       notaHtml: toInline(o.nota),
       fuenteHtml: toInline(o.fuente),
     })),
+  };
+}
+
+const VALID_CONTRIB_KINDS = new Set<ContributionKind>([
+  'nuevas_personas',
+  'correccion',
+  'dato_biografico',
+  'documento',
+  'foto',
+  'historia',
+  'pista',
+]);
+
+const VALID_CONTRIB_STATUS = new Set<ContributionStatus>([
+  'pendiente',
+  'incorporada',
+  'verificada',
+  'descartada',
+]);
+
+const VALID_CONTRIB_CHANNELS = new Set<ContributionChannel>([
+  'correo',
+  'whatsapp',
+  'presencial',
+  'documento',
+  'investigacion',
+  'otro',
+]);
+
+export function parseContributionsData(
+  vaultRoot: string,
+  linkMap: Map<string, LinkEntry>
+): ContributionsData {
+  const empty: ContributionsData = {
+    ultimaActualizacion: '',
+    aportaciones: [],
+  };
+  const yamlFile = path.join(vaultRoot, 'Datos', 'aportaciones.yaml');
+  if (!fs.existsSync(yamlFile)) return empty;
+  const raw = fs.readFileSync(yamlFile, 'utf8');
+  const parsed = matter(`---\n${raw}\n---`).data as Record<string, unknown>;
+
+  const toInline = (val: unknown) => renderInlineObsidianMarkdown(String(val ?? '').trim(), linkMap);
+  const items = Array.isArray(parsed.aportaciones)
+    ? parsed.aportaciones.filter((x): x is Record<string, unknown> => Boolean(x && typeof x === 'object'))
+    : [];
+
+  return {
+    ultimaActualizacion: String(parsed.ultima_actualizacion ?? '').trim(),
+    aportaciones: items
+      .map((o, i) => {
+        const rawTipo = String(o.tipo ?? 'dato_biografico').trim().toLowerCase() as ContributionKind;
+        const rawEstado = String(o.estado ?? 'incorporada').trim().toLowerCase() as ContributionStatus;
+        const rawCanal = String(o.canal ?? 'otro').trim().toLowerCase() as ContributionChannel;
+        const resumenText = String(o.resumen ?? '').trim();
+        return {
+          id: String(o.id ?? `ap-${i}`),
+          fecha: formatDateValue(o.fecha),
+          colaboradorId: String(o.colaborador_id ?? '').trim(),
+          colaboradorNombre: String(o.colaborador_nombre ?? '').trim(),
+          relacion: String(o.relacion ?? '').trim(),
+          esTitular: Boolean(o.es_titular),
+          canal: VALID_CONTRIB_CHANNELS.has(rawCanal) ? rawCanal : 'otro',
+          tipo: VALID_CONTRIB_KINDS.has(rawTipo) ? rawTipo : 'dato_biografico',
+          estado: VALID_CONTRIB_STATUS.has(rawEstado) ? rawEstado : 'incorporada',
+          rama: String(o.rama ?? 'general').trim().toLowerCase(),
+          titulo: String(o.titulo ?? '').trim(),
+          resumenText,
+          resumenHtml: toInline(resumenText),
+          personasNuevas: Number(o.personas_nuevas ?? 0) || 0,
+          datosCorregidos: Number(o.datos_corregidos ?? 0) || 0,
+          documentosAportados: Number(o.documentos_aportados ?? 0) || 0,
+          fotosAportadas: Number(o.fotos_aportadas ?? 0) || 0,
+          referenciasHtml: Array.isArray(o.referencias) ? o.referencias.map((r) => toInline(r)) : [],
+        };
+      })
+      .sort((a, b) => b.fecha.localeCompare(a.fecha) || a.id.localeCompare(b.id)),
   };
 }

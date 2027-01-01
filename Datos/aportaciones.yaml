@@ -1,0 +1,184 @@
+# Registro estructurado de aportaciones familiares y externas (/aportaciones/)
+# Fuente única de verdad para el ranking de colaboradores, el control de aportes
+# en la web y la vista generada en Obsidian (08_Registro_Aportaciones.md).
+#
+# Tipos válidos: nuevas_personas | correccion | dato_biografico | documento | foto | historia | pista
+# Estados válidos: pendiente | incorporada | verificada | descartada
+# Canales válidos: correo | whatsapp | presencial | documento | investigacion | otro
+
+ultima_actualizacion: "2027-01-01"
+
+aportaciones:
+  - id: ap-2026-12-29-ines-arbol-paterno
+    fecha: "2026-12-29"
+    colaborador_id: "Ines_de_Benito"
+    colaborador_nombre: "Inés de Benito"
+    relacion: "Prima hermana (rama paterna)"
+    es_titular: false
+    canal: "documento"
+    tipo: "documento"
+    estado: "verificada"
+    rama: "paterna"
+    titulo: "Fotografía del árbol manuscrito de la rama paterna (G2–G5)"
+    resumen: >-
+      Aportó la fotografía del [[Arbol_Manuscrito_Rama_Paterna_Ines|árbol manuscrito familiar]] conservado por la rama de
+      [[Isidro_de_Benito_Gutierrez]]. Reconstruyó 4 bisabuelos, 8 tatarabuelos y 12 trastatarabuelos (24 ancestros directos hasta G5),
+      descartó a [[Julio_Gutierrez_de_Prada]] como bisabuelo y resolvió la fusión oral entre [[Leopoldo_Benito_Sanchez]] y
+      [[Maximino_Gutierrez_Gutierrez]], posteriormente corroborados con BOE, Gaceta y esquelas.
+    personas_nuevas: 24
+    datos_corregidos: 3
+    documentos_aportados: 1
+    fotos_aportadas: 0
+    referencias:
+      - "[[Arbol_Manuscrito_Rama_Paterna_Ines]]"
+      - "[[Isidro_de_Benito_Gutierrez]]"
+      - "[[Leopoldo_Benito_Sanchez]]"
+      - "[[Maximino_Gutierrez_Gutierrez]]"
+
+  - id: ap-2026-12-29-ana-maria-pistas-maternas
+    fecha: "2026-12-29"
+    colaborador_id: "Ana_Maria_Montoya_Sanchez"
+    colaborador_nombre: "Ana María Montoya Sánchez"
+    relacion: "Madre del titular (rama materna)"
+    es_titular: false
+    canal: "presencial"
+    tipo: "pista"
+    estado: "incorporada"
+    rama: "materna"
+    titulo: "Pistas clave de Carbonero el Mayor, Medina de Rioseco y Valladolid"
+    resumen: >-
+      Aportó la pista de [[Carbonero_el_Mayor_Segovia|Carbonero el Mayor (Segovia)]] (negocio de embutidos de la familia de
+      [[Francisca_de_Andres_Herranz]]), los recuerdos sobre el origen en [[Medina_de_Rioseco_Valladolid|Medina de Rioseco]],
+      la panadería de [[Josefa_Montoya_de_Andres]] en la calle Gamazo y la vinculación familiar con Casa Mantilla.
+    personas_nuevas: 0
+    datos_corregidos: 2
+    documentos_aportados: 0
+    fotos_aportadas: 0
+    referencias:
+      - "[[Pista_Carbonero_el_Mayor]]"
+      - "[[Pista_Origen_Medina_de_Rioseco]]"
+      - "[[Pista_Panaderia_Josefa_Calle_Gamazo]]"
+      - "[[Pista_Casa_Mantilla_Valladolid]]"
+
+  - id: ap-2026-12-30-ana-de-benito-prudencia
+    fecha: "2026-12-30"
+    colaborador_id: "Ana_de_Benito_Montoya"
+    colaborador_nombre: "Ana María de Benito Montoya"
+    relacion: "Hermana del titular"
+    es_titular: false
+    canal: "correo"
+    tipo: "nuevas_personas"
+    estado: "incorporada"
+    rama: "materna-colateral"
+    titulo: "Identificación de Prudencia Sánchez González (tía abuela materna)"
+    resumen: >-
+      Remitió por correo electrónico la existencia de [[Prudencia_Sanchez_Gonzalez|Prudencia Sánchez González]] como tercera
+      hermana conocida de [[Marciana_Sanchez_Gonzalez]] («Nanucha») y [[Pilar_Sanchez_Gonzalez]], ampliando la fratría Sánchez González.
+    personas_nuevas: 1
+    datos_corregidos: 0
+    documentos_aportados: 0
+    fotos_aportadas: 0
+    referencias:
+      - "[[Prudencia_Sanchez_Gonzalez]]"
+      - "[[Marciana_Sanchez_Gonzalez]]"
+
+  - id: ap-2027-01-01-ana-maria-rioseco-barcelona
+    fecha: "2027-01-01"
+    colaborador_id: "Ana_Maria_Montoya_Sanchez"
+    colaborador_nombre: "Ana María Montoya Sánchez"
+    relacion: "Madre del titular (rama materna)"
+    es_titular: false
+    canal: "presencial"
+    tipo: "correccion"
+    estado: "incorporada"
+    rama: "materna"
+    titulo: "Segundo apellido de Benito Sánchez, tío abuelo Alfredo y etapa en Barcelona"
+    resumen: >-
+      Confirmó el segundo apellido de [[Benito_Sanchez|Benito Sánchez Sánchez]], corrigió «Alfonso» por
+      [[Alfredo_Gonzalez|Alfredo González]], identificó a su hijo [[Alfredo_Gonzalez_Tio_de_Marciana|Alfredo González (tío de Marciana)]]
+      y detalló la estancia familiar en [[Sant_Feliu_de_Llobregat_Barcelona|Sant Feliu de Llobregat (Barcelona)]] hacia `1957`.
+    personas_nuevas: 1
+    datos_corregidos: 3
+    documentos_aportados: 0
+    fotos_aportadas: 0
+    referencias:
+      - "[[Benito_Sanchez]]"
+      - "[[Alfredo_Gonzalez]]"
+      - "[[Alfredo_Gonzalez_Tio_de_Marciana]]"
+      - "[[Sant_Feliu_de_Llobregat_Barcelona]]"
+
+  - id: ap-2027-01-01-nikos-rodriguez-rivas
+    fecha: "2027-01-01"
+    colaborador_id: "Nikos_Rodriguez_de_Benito"
+    colaborador_nombre: "Nikos Rodríguez de Benito"
+    relacion: "Sobrino del titular"
+    es_titular: false
+    canal: "presencial"
+    tipo: "nuevas_personas"
+    estado: "incorporada"
+    rama: "colateral-politica"
+    titulo: "Reconstrucción completa de la rama paterna Rodríguez Rivas"
+    resumen: >-
+      Corrigió el nombre completo de su abuelo paterno [[Mariano_Antolin_Rodriguez_Martin|Mariano Antolín Rodríguez Martín]]
+      (antes «Antonio Rodríguez») junto con su cumpleaños (`27 de junio`), confirmó el segundo apellido de
+      [[Cecilia_Rivas_Vidal|Cecilia Rivas Vidal]] y aportó a sus tías [[Marta_Rodriguez_Rivas|Marta]] y
+      [[Marina_Rodriguez_Rivas|Marina]], sus parejas ([[Antonio_Garcia]] y [[Javier_Andres]]) y sus cuatro primos hermanos
+      ([[Mario_Fermin_Garcia_Rodriguez]], [[Francisco_Javier_Andres_Rodriguez]], [[Alejandra_Andres_Rodriguez]] y
+      [[Manuel_Andres_Rodriguez]]).
+    personas_nuevas: 8
+    datos_corregidos: 3
+    documentos_aportados: 0
+    fotos_aportadas: 0
+    referencias:
+      - "[[Mariano_Antolin_Rodriguez_Martin]]"
+      - "[[Cecilia_Rivas_Vidal]]"
+      - "[[Marta_Rodriguez_Rivas]]"
+      - "[[Marina_Rodriguez_Rivas]]"
+
+  - id: ap-2026-12-30-jorge-base-familiar-y-egarmin
+    fecha: "2026-12-30"
+    colaborador_id: "Jorge_Francisco_de_Benito_Montoya"
+    colaborador_nombre: "Jorge Francisco de Benito Montoya"
+    relacion: "Titular e investigador principal"
+    es_titular: true
+    canal: "investigacion"
+    tipo: "nuevas_personas"
+    estado: "incorporada"
+    rama: "titular"
+    titulo: "Censo familiar directo (G0–G2), rama política Egarmin y retratos"
+    resumen: >-
+      Estructuró la bóveda inicial con las generaciones G-1 a G2 de las ramas paterna, materna y política
+      ([[Anna_Egarmina|rama Egarmin]]), incorporando fechas familiares, domicilios, migraciones (Madrid, Benidorm, Lardero,
+      Reggio nell'Emilia, Kyshtym) y los 5 retratos fotográficos actuales.
+    personas_nuevas: 55
+    datos_corregidos: 8
+    documentos_aportados: 0
+    fotos_aportadas: 5
+    referencias:
+      - "[[00_Indice_y_Arbol]]"
+      - "[[Anna_Egarmina]]"
+
+  - id: ap-2027-01-01-jorge-hemeroteca-y-archivos
+    fecha: "2027-01-01"
+    colaborador_id: "Jorge_Francisco_de_Benito_Montoya"
+    colaborador_nombre: "Jorge Francisco de Benito Montoya"
+    relacion: "Titular e investigador principal"
+    es_titular: true
+    canal: "investigacion"
+    tipo: "documento"
+    estado: "verificada"
+    rama: "materna"
+    titulo: "Investigación documental en BOE, Gaceta, censos y El Norte de Castilla"
+    resumen: >-
+      Localizó, descargó y vinculó más de 50 facsímiles oficiales (BOE, Gaceta de Madrid, censos de Tariego y Baños de Cerrato,
+      BOP de Valladolid y esquelas de *El Norte de Castilla* `1929–2008`), documentando a [[Julio_Montoya_Fernandez]],
+      [[Francisca_de_Andres_Herranz]], [[Jenaro_de_Andres]], [[Micaela_Herranz]], la rama Aguilar Montoya y las fratrías de
+      [[Leopoldo_Benito_Sanchez]], [[Maximino_Gutierrez_Gutierrez]] y [[Sabas_Rodriguez_Jares]].
+    personas_nuevas: 42
+    datos_corregidos: 12
+    documentos_aportados: 24
+    fotos_aportadas: 0
+    referencias:
+      - "[[Hemeroteca_Montoya_y_Pension_Viuda_de_Montoya_1922_1968]]"
+      - "[[Esquelas_Rama_Aguilar_Montoya_1966_2008]]"
+      - "[[BOE_y_Gaceta_Leopoldo_Benito_e_Isidra_1915_1943]]"

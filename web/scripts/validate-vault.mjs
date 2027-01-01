@@ -300,6 +300,56 @@ if (fs.existsSync(eventsFile)) {
   }
 }
 
+const contribFile = path.join(VAULT_ROOT, 'Datos', 'aportaciones.yaml');
+if (fs.existsSync(contribFile)) {
+  const VALID_CONTRIB_TIPOS = new Set([
+    'nuevas_personas',
+    'correccion',
+    'dato_biografico',
+    'documento',
+    'foto',
+    'historia',
+    'pista',
+  ]);
+  const VALID_CONTRIB_ESTADOS = new Set(['pendiente', 'incorporada', 'verificada', 'descartada']);
+  const VALID_CONTRIB_CANALES = new Set(['correo', 'whatsapp', 'presencial', 'documento', 'investigacion', 'otro']);
+  try {
+    const parsed = matter(`---\n${fs.readFileSync(contribFile, 'utf8')}\n---`).data;
+    const aportaciones = Array.isArray(parsed.aportaciones) ? parsed.aportaciones : [];
+    const seenIds = new Set();
+    for (let i = 0; i < aportaciones.length; i++) {
+      const a = aportaciones[i];
+      if (!a || typeof a !== 'object') continue;
+      const label = `Datos/aportaciones.yaml[${a.id || `#${i + 1}`}]`;
+      if (a.id) {
+        if (seenIds.has(String(a.id))) errors.push(`${label}: id duplicado -> ${a.id}`);
+        seenIds.add(String(a.id));
+      }
+      const colId = String(a.colaborador_id || '').trim();
+      if (colId && !validPersonIds.has(colId)) {
+        errors.push(`${label}: colaborador_id apunta a persona inexistente -> ${colId}`);
+      }
+      if (!VALID_CONTRIB_TIPOS.has(String(a.tipo || '').toLowerCase().trim())) {
+        errors.push(`${label}: tipo inválido -> ${a.tipo}`);
+      }
+      if (!VALID_CONTRIB_ESTADOS.has(String(a.estado || '').toLowerCase().trim())) {
+        errors.push(`${label}: estado inválido -> ${a.estado}`);
+      }
+      if (!VALID_CONTRIB_CANALES.has(String(a.canal || '').toLowerCase().trim())) {
+        errors.push(`${label}: canal inválido -> ${a.canal}`);
+      }
+      const rama = String(a.rama || '').toLowerCase().trim();
+      if (rama && rama !== 'general' && !VALID_RAMAS.has(rama)) {
+        errors.push(`${label}: rama fuera de catálogo -> ${a.rama}`);
+      }
+      const refs = Array.isArray(a.referencias) ? a.referencias.map(String).join(' ') : '';
+      checkWikiLinks(label, `${String(a.resumen || '')} ${refs}`);
+    }
+  } catch (err) {
+    errors.push(`Datos/aportaciones.yaml: error de sintaxis YAML -> ${err.message}`);
+  }
+}
+
 console.log(
   `[validate-vault] Revisadas ${personFiles.length} personas, ${fuenteFiles.length} fuentes, ${lugarFiles.length} lugares y ${pistaFiles.length} pistas.`
 );
