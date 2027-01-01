@@ -26,7 +26,7 @@ relaciones:
     - Giorgio_Da_Bonis_Gonzalez
     - Laura_Da_Bonis_Gonzalez
     - Enrico_Da_Bonis_Gonzalez
-    - Roberto_Da_Bonis_Gonzalez
+    - Ricardo_Da_Bonis_Gonzalez
   hermanos:
     - Elisa_Gonzalez_de_Benito
     - Eva_Gonzalez_de_Benito

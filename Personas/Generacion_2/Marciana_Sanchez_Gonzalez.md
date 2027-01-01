@@ -54,7 +54,7 @@ tags:
 - **Origen familiar:** [[Medina_de_Rioseco_Valladolid|Medina de Rioseco (Valladolid)]] *(confirmado por testimonio familiar directo el `31/12/2026` que ella y sus hermanas nacieron allí; ver [[Pista_Origen_Medina_de_Rioseco]])*.
 
 ## Domicilio y ocupación documentados
-- **Trayectoria residencial (testimonio familiar, `31/12/2026` y `01/01/2027`):** Nacida en [[Medina_de_Rioseco_Valladolid|Medina de Rioseco]], se trasladó durante una etapa a [[Sant_Feliu_de_Llobregat_Barcelona|Barcelona]] junto con [[Francisco_Montoya_de_Andres]] por trabajo (cuando su hija [[Ana_Maria_Montoya_Sanchez]] era adolescente; su hermana [[Pilar_Sanchez_Gonzalez]] también vivía en Barcelona) y la familia regresó después a [[Valladolid_Capital|Valladolid]] *(años exactos y dirección en Barcelona pendientes)*.
+- **Trayectoria residencial (testimonio familiar, `31/12/2026` y `01/01/2027`):** Nacida en [[Medina_de_Rioseco_Valladolid|Medina de Rioseco]], cuando su hija [[Ana_Maria_Montoya_Sanchez]] tenía **dos años** (**`ca. 1957`**) se mudó a [[Sant_Feliu_de_Llobregat_Barcelona|Barcelona]] junto con [[Francisco_Montoya_de_Andres]] y sus tres hijas ([[Belen_Montoya_Sanchez|Belén]], [[Ana_Maria_Montoya_Sanchez|Ana María]] y [[Maria_del_Carmen_Montoya_Sanchez|Mari Carmen]]) por trabajo de Francisco (su hermana [[Pilar_Sanchez_Gonzalez]] también vivía en Barcelona), regresando después la familia a [[Valladolid_Capital|Valladolid]] *(año exacto de regreso y dirección en Barcelona pendientes)*.
 - **31/12/1955:** Casada, 24 años, ocupación «sus labores», domiciliada en G. RENFE, 4, [[Banos_y_Venta_de_Banos_Palencia|Baños de Cerrato (Palencia)]] (orden 499, [[Censo_Banos_de_Cerrato_1955]]).
 
 ## Relaciones familiares

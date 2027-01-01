@@ -47,8 +47,8 @@ tags:
 ## Datos vitales y biográficos
 - **Nombre completo:** Ana María Montoya Sánchez
 - **Nacimiento:** **26 de julio de 1955** *(día y mes confirmados — `100%`; año `1955` según información familiar (perfil biográfico personal, aportado por [[Jorge_Francisco_de_Benito_Montoya|J. F. de Benito Montoya]] el `30/12/2026`) — `90%`)*
-- **Origen:** [[Valladolid_Capital|Valladolid]] *(testimonio familiar — 90%)*
-- **Etapa juvenil en Barcelona (testimonio familiar, `01/01/2027`):** Durante su adolescencia vivió una etapa en [[Sant_Feliu_de_Llobregat_Barcelona|Barcelona]] al trasladarse allí sus padres [[Francisco_Montoya_de_Andres]] y [[Marciana_Sanchez_Gonzalez]] por trabajo; durante esa estancia **trabajó en Galerías Preciados**, antes de regresar la familia a Valladolid *(años exactos, dirección y sucursal pendientes)*.
+- **Lugar de nacimiento:** [[Valladolid_Capital|Valladolid]] *(confirmado por testimonio familiar directo de [[Jorge_Francisco_de_Benito_Montoya|J. F. de Benito Montoya]], `01/01/2027`)*.
+- **Infancia y adolescencia en Barcelona (testimonio familiar, `01/01/2027`):** Cuando Ana María tenía **dos años** (**`ca. 1957`**, estimación a partir de su nacimiento en `1955`), se mudó a [[Sant_Feliu_de_Llobregat_Barcelona|Barcelona]] junto con sus padres [[Francisco_Montoya_de_Andres]] y [[Marciana_Sanchez_Gonzalez]] y sus hermanas [[Belen_Montoya_Sanchez|Belén]] y [[Maria_del_Carmen_Montoya_Sanchez|Mari Carmen]] por trabajo de su padre; durante su adolescencia allí **trabajó en Galerías Preciados**, antes de regresar la familia a Valladolid *(año exacto de regreso, dirección y sucursal pendientes)*.
 - **Profesión / trayectoria documentada ([[Trayectoria_Profesional_Ana_Maria_Montoya_SACYL_2020]]):**
   - **Enfermera** en el **Hospital Clínico Universitario de Valladolid** (SACYL).
   - **2020 (`22/09/2020` y `17/11/2020`):** Evaluación favorable de méritos y reconocimiento del **Grado IV de carrera profesional** en SACYL (convocatoria de `2011`).

@@ -9,8 +9,9 @@ fiabilidad_vinculo_familiar: 95
 personas:
   - Francisco_Montoya_de_Andres
   - Marciana_Sanchez_Gonzalez
+  - Maria_del_Carmen_Montoya_Sanchez
   - Nicolas_Montoya_Gutierrez
-ultima_actualizacion: 2026-12-30
+ultima_actualizacion: 2027-01-01
 tags:
   - lugar
   - palencia
@@ -25,6 +26,7 @@ tags:
 
 ## Hechos documentados
 - **31/12/1955:** [[Francisco_Montoya_de_Andres]] (33 años, empleado, Casas RENFE 4) y [[Marciana_Sanchez_Gonzalez]] (24 años, G. RENFE 4) constan como matrimonio residente en Baños de Cerrato ([[Censo_Banos_de_Cerrato_1955]]).
+- **Nacimiento (`ca. 1955–1957`):** Lugar de nacimiento de [[Maria_del_Carmen_Montoya_Sanchez|María del Carmen («Mari Carmen») Montoya Sánchez]], hija menor de Francisco y Marciana *(testimonio familiar directo de [[Jorge_Francisco_de_Benito_Montoya|J. F. de Benito Montoya]], `01/01/2027`; sus hermanas Belén y Ana María nacieron en Valladolid)*.
 - **1911:** [[Nicolas_Montoya_Gutierrez]] (candidato a tatarabuelo, `25%` vínculo global) consta en el censo electoral de Baños de Cerrato (San Justo, 3) ([[Censos_Nicolas_Montoya_1899_1922]]).
 
 ## Nota de interpretación

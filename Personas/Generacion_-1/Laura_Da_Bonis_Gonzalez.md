@@ -25,7 +25,7 @@ relaciones:
   hermanos:
     - Giorgio_Da_Bonis_Gonzalez
     - Enrico_Da_Bonis_Gonzalez
-    - Roberto_Da_Bonis_Gonzalez
+    - Ricardo_Da_Bonis_Gonzalez
 ultima_actualizacion: 2027-01-01
 tags:
   - persona

@@ -11,8 +11,16 @@ personas:
   - Anna_Egarmina
   - Ana_de_Benito_Montoya
   - Luis_Francisco_Rodriguez_Rivas
-  - Antonio_Rodriguez
+  - Mariano_Antolin_Rodriguez_Martin
   - Cecilia_Rivas
+  - Marta_Rodriguez_Rivas
+  - Antonio_Garcia
+  - Mario_Fermin_Garcia_Rodriguez
+  - Marina_Rodriguez_Rivas
+  - Javier_Andres
+  - Francisco_Javier_Andres_Rodriguez
+  - Alejandra_Andres_Rodriguez
+  - Manuel_Andres_Rodriguez
   - Nikos_Rodriguez_de_Benito
   - David_Perello_Duarte
   - Laura_Santamaria_Montoya
@@ -23,6 +31,7 @@ personas:
   - Jose_Luis_Gonzalez
   - Julio_Francisco_de_Benito_Gutierrez
   - Ana_Maria_Montoya_Sanchez
+  - Belen_Montoya_Sanchez
   - Isidro_de_Benito_Gutierrez
   - Concepcion_Esposa_de_Isidro
   - Isabel_de_Benito_Gutierrez

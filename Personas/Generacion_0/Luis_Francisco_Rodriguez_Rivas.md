@@ -18,14 +18,16 @@ lugar_defuncion: ""
 lugar_defuncion_id: ""
 relaciones:
   padres:
-    - Antonio_Rodriguez
+    - Mariano_Antolin_Rodriguez_Martin
     - Cecilia_Rivas
   conyuges:
     - Ana_de_Benito_Montoya
   hijos:
     - Nikos_Rodriguez_de_Benito
-  hermanos: []
-ultima_actualizacion: 2026-12-31
+  hermanos:
+    - Marta_Rodriguez_Rivas
+    - Marina_Rodriguez_Rivas
+ultima_actualizacion: 2027-01-01
 tags:
   - persona
   - generacion-0
@@ -45,8 +47,10 @@ tags:
 
 ## Relaciones familiares
 - **Hijo:** [[Nikos_Rodriguez_de_Benito|Nikos]] (`27/06/2013`) (`100%`)
-- **Cuñado:** [[Jorge_Francisco_de_Benito_Montoya]] (`100%`)
-- **Suegros:** [[Julio_Francisco_de_Benito_Gutierrez]] y [[Ana_Maria_Montoya_Sanchez]] (`100%`)
+- **Cuñados:** [[Jorge_Francisco_de_Benito_Montoya]], [[Antonio_Garcia|Antonio García]] y [[Javier_Andres|Javier Andrés]]
+- **Sobrinos (por sus hermanas):** [[Mario_Fermin_Garcia_Rodriguez|Mario Fermín García Rodríguez]], [[Francisco_Javier_Andres_Rodriguez|Francisco Javier]], [[Alejandra_Andres_Rodriguez|Alejandra]] y [[Manuel_Andres_Rodriguez|Manuel Andrés Rodríguez]]
+- **Suegros:** [[Julio_Francisco_de_Benito_Gutierrez]] y [[Ana_Maria_Montoya_Sanchez]]
 
 ## Fuentes y evidencias
 - Testimonio familiar directo ([[Jorge_Francisco_de_Benito_Montoya|J. F. de Benito Montoya]], 29/12/2026, 30/12/2026 y 31/12/2026).
+- Testimonio familiar directo de [[Nikos_Rodriguez_de_Benito|Nikos Rodríguez de Benito]] (`01/01/2027`, rama paterna).

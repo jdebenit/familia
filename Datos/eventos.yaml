@@ -258,9 +258,23 @@ eventos:
     anio: null
     suceso: Nacimiento (la mayor de las Montoya Sánchez)
     personas: "[[Belen_Montoya_Sanchez]]"
-    lugar: —
-    fuente: Testimonio directo
-    fiabilidad: 100% (día) / 100%
+    lugar: "[[Valladolid_Capital]]"
+    fuente: Testimonio directo ([[Jorge_Francisco_de_Benito_Montoya|J. F. de Benito Montoya]], `29/12/2026` y `01/01/2027`)
+    fiabilidad: 100% (día/lugar) / 100%
+  - fecha: ca. 1955–1957
+    anio: 1956
+    suceso: Nacimiento (la menor de las Montoya Sánchez; fecha estimada por orden de nacimiento y mudanza a Barcelona en ca. 1957)
+    personas: "[[Maria_del_Carmen_Montoya_Sanchez]]"
+    lugar: "[[Banos_y_Venta_de_Banos_Palencia]]"
+    fuente: Testimonio directo ([[Jorge_Francisco_de_Benito_Montoya|J. F. de Benito Montoya]], `01/01/2027`)
+    fiabilidad: 100% (lugar) / 100%
+  - fecha: ca. 1957
+    anio: 1957
+    suceso: Mudanza familiar a Barcelona por trabajo (cuando Ana María tenía 2 años)
+    personas: "[[Francisco_Montoya_de_Andres]], [[Marciana_Sanchez_Gonzalez]], [[Belen_Montoya_Sanchez]], [[Ana_Maria_Montoya_Sanchez]], [[Maria_del_Carmen_Montoya_Sanchez]]"
+    lugar: "[[Sant_Feliu_de_Llobregat_Barcelona]]"
+    fuente: Testimonio directo ([[Jorge_Francisco_de_Benito_Montoya|J. F. de Benito Montoya]], `01/01/2027`)
+    fiabilidad: 95% (año est.) / 100%
   - fecha: 22/12/1959
     anio: 1959
     suceso: Posible mención en prensa hostelera (*Libertad*, p. 2, Sindicato Provincial de Hostelería; OCR defectuoso, facsímil pendiente)

@@ -102,3 +102,8 @@ rutas:
     toId: Valladolid_Capital
     branch: politica
     label: "Cecilia Rivas (Sevilla → Valladolid)"
+  - id: pol-campaspero-vall
+    fromId: Campaspero_Valladolid
+    toId: Valladolid_Capital
+    branch: politica
+    label: "Antonio García (Campaspero → Valladolid)"

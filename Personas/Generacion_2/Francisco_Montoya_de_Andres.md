@@ -67,7 +67,7 @@ tags:
 ## Profesión y domicilios
 - **Profesión:** Trabajó en **RENFE / Correos** *(testimonio familiar — 85%; precisar si fue empleado de RENFE, de Correos o servicio postal ferroviario)*. En 1955 figura como «empleado».
 - **Domicilio documentado (31/12/1955):** Casas RENFE, 4, [[Banos_y_Venta_de_Banos_Palencia|Baños de Cerrato (Palencia)]] (`95%`).
-- **Estancia en Barcelona (testimonio familiar, `01/01/2027`):** Se trasladó durante una etapa a [[Sant_Feliu_de_Llobregat_Barcelona|Barcelona]] por trabajo junto con [[Marciana_Sanchez_Gonzalez]] y sus hijas (cuando [[Ana_Maria_Montoya_Sanchez]] era adolescente), regresando posteriormente la familia a Valladolid *(años exactos y dirección pendientes)*.
+- **Estancia en Barcelona (testimonio familiar, `01/01/2027`):** Cuando [[Ana_Maria_Montoya_Sanchez]] tenía **dos años** (**`ca. 1957`**), se mudó a [[Sant_Feliu_de_Llobregat_Barcelona|Barcelona]] por trabajo junto con [[Marciana_Sanchez_Gonzalez]] y sus tres hijas ([[Belen_Montoya_Sanchez|Belén]], [[Ana_Maria_Montoya_Sanchez|Ana María]] y [[Maria_del_Carmen_Montoya_Sanchez|Mari Carmen]]), regresando posteriormente la familia a Valladolid *(año exacto de regreso y dirección pendientes)*.
 - **Domicilio posterior:** [[Valladolid_Capital|Valladolid]].
 
 ## Relaciones familiares
