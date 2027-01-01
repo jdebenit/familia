@@ -15,6 +15,17 @@ tags:
   - enfermeria
   - ana-maria-montoya
   - valladolid
+adjuntos:
+  - titulo: "SACYL (17/11/2020) — Reconocimiento Grado IV Carrera Profesional (Anexo I)"
+    archivo: "Adjuntos/Fuentes/2020_SACYL_Grado_IV_Ana_Maria_Montoya_Anexo_I.pdf"
+    pagina: 140
+    personas:
+      - Ana_Maria_Montoya_Sanchez
+  - titulo: "SACYL (22/09/2020) — Evaluación favorable de méritos Grado IV"
+    archivo: "Adjuntos/Fuentes/2020_SACYL_Grado_IV_Ana_Maria_Montoya_Evaluacion.pdf"
+    pagina: 165
+    personas:
+      - Ana_Maria_Montoya_Sanchez
 ---
 
 # Fuente: Trayectoria profesional de Ana María Montoya Sánchez (SACYL, 2020)

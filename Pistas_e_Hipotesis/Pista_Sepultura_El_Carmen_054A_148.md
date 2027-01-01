@@ -12,6 +12,13 @@ tags:
   - nevasa
   - valladolid
   - montoya
+adjuntos:
+  - titulo: "BOE (25/05/1963) — Construcción de 231 sepulturas en el cuadro 54 de El Carmen"
+    archivo: "Adjuntos/Fuentes/1963_05_25_BOE_El_Carmen_Cuadro_54.pdf"
+  - titulo: "BOE (18/06/1964) — Expropiación urgente 110 viviendas por hundimientos en Tariego"
+    archivo: "Adjuntos/Fuentes/1964_06_18_BOE_Tariego_Hundimientos_110_Viviendas.pdf"
+  - titulo: "BOE (27/07/1964) — Expropiación 70 alojamientos provisionales en Tariego"
+    archivo: "Adjuntos/Fuentes/1964_07_27_BOE_Tariego_Hundimientos_70_Alojamientos.pdf"
 ---
 
 # Pista: Sepultura 054 A / 148 del Cementerio de El Carmen (Valladolid)
@@ -27,18 +34,18 @@ tags:
 | Nombre completo en NEVASA | Año registrado | Parentesco y análisis *(sepultura = indicio fuerte, NO prueba directa de filiación)* |
 | :--- | :---: | :--- |
 | **[[Nicolas_Montoya_Gutierrez\|Nicolás Montoya Gutiérrez]]** | `1965` | **Probable tatarabuelo (`70%`)** — fuerte indicio con Tariego de Cerrato (baut. 1845); requiere partida de bautismo de Julio para demostrar filiación. |
-| **[[Julio_Montoya_Fernandez\|Julio Montoya Fernández]]** | `1965` | **Probable bisabuelo (`85%`)** — fuerte indicio por nombre confirmado y sepultura compartida; requiere partida literal de Francisco/Julio. |
-| **[[Francisca_de_Andres_Herranz\|Francisca de Andrés Herranz]]** | `1965` | **Bisabuela (`95%`)** — confirmada en la documentación de la sepultura; pendiente partida literal. |
-| **[[Jacinta_Montoya_de_Andres\|Jacinta Montoya Andrés]]** | `1965` | **Posible tía abuela (`75%`)** — al menos una entre Jacinta y Julia era hermana de Francisco; pendiente determinar si lo eran ambas. |
-| **[[Julia_Montoya_de_Andres\|Julia Montoya de Andrés]]** | `1966` | **Posible tía abuela (`75%`)** — al menos una entre Jacinta y Julia era hermana de Francisco; pendiente determinar si lo eran ambas. |
+| **[[Julio_Montoya_Fernandez\|Julio Montoya Fernández]]** | `1965` | **Bisabuelo (`95%`)** — necrológica del `29/04/1932` confirma matrimonio con Francisca y entierro el **`28/04/1932`** (46 años, Teresa Gil 33); demuestra que el asiento de `1965` es muy posterior a su muerte. |
+| **[[Francisca_de_Andres_Herranz\|Francisca de Andrés Herranz]]** | `1965` | **Bisabuela (`98%`)** — fallecida en Valladolid el **`08/02/1965`** (aniversario `21/04/1967`); coincide con el año de asiento `1965` en el panteón. |
+| **[[Jacinta_Montoya_de_Andres\|Jacinta Montoya Andrés]]** | `1965` | **Posible tía abuela (`70%`)** — ausente en las esquelas de `1966–1967` (compatible con fallecimiento anterior, sin demostrar fecha ni filiación). |
+| **[[Julia_Montoya_de_Andres\|Julia Montoya de Andrés]]** | `1966` | **Tía abuela documentada (`98%`)** — fallecida el **`22/04/1966`** (44 años, c.c. [[Gines_Aguilar_Miralles]]); confirmada como hermana de Francisco, Margarita y Pepita/Josefa. |
 | **[[Margarita_Montoya_de_Andres\|Margarita Montoya de Andrés]]** | `2010` | **Tía abuela confirmada (`100%`)** — hermana de Francisco (expediente AMV `45988-8 / 1000043`). |
 | **[[Josefa_Montoya_de_Andres\|Josefa Montoya de Andrés]]** | `2020` | **Tía abuela confirmada (`100%`)** — hermana de Francisco (panadería en C/ Gamazo). |
 
 - **Tradición familiar asociada:** Existió un distanciamiento entre [[Francisco_Montoya_de_Andres]] y sus hermanos (`75%`, testimonio familiar), aunque en su esquela de `2008` se menciona genéricamente a «hermanos, hermanos políticos».
 
 > [!WARNING] Cautela metodológica (actualizada el `01/01/2027`)
-> 1. Los años mostrados en NEVASA representan la **fecha de registro del movimiento/enterramiento**, NO necesariamente el año de fallecimiento. El `01/01/2027`, [[Jorge_Francisco_de_Benito_Montoya|J. F. de Benito Montoya]] confirmó por memoria familiar que **en 1965 hubo un traslado de restos** en la tumba donde figuran Nicolás, Francisca y Julio *(falta todavía la documentación original que indique procedencia exacta, fechas de defunción y si Jacinta entró también por traslado)*.
-> 2. Conviene revisar también las coincidencias de prensa del `15/04/1966` (p. 4, «Francisca de Andrés» + «Viuda de Montoya») y `21/04/1967` (p. 3, «Julio Montoya» + «Francisca de Andrés») recogidas en [[Hemeroteca_Montoya_y_Pension_Viuda_de_Montoya_1922_1968]] como vías para esclarecer fechas y parentescos de las hermanas, sin atribuir fechas de defunción sin leer los facsímiles.
+> 1. Los años mostrados en NEVASA representan la **fecha de registro del movimiento/enterramiento**, NO necesariamente el año de fallecimiento. El facsímil de *El Norte de Castilla* (`29/04/1932`, p. 2) **demuestra** que el entierro de Julio tuvo lugar el **`28/04/1932`**, por lo que su asiento en **`1965`** es **muy posterior a su fallecimiento** (confirmando el recuerdo familiar de [[Jorge_Francisco_de_Benito_Montoya|J. F. de Benito Montoya]] sobre un traslado de restos en `1965`).
+> 2. Por su parte, [[Francisca_de_Andres_Herranz]] falleció el **`08/02/1965`** y [[Julia_Montoya_de_Andres]] el **`22/04/1966`** ([[Esquelas_Rama_Aguilar_Montoya_1966_2008]]). Esto refuerza la hipótesis de una **reorganización del panteón a raíz de la muerte de Francisca en febrero de `1965`**, con traslado de restos de otros familiares, aunque todavía faltan las actas de NEVASA que acrediten origen, fecha exacta de los movimientos, adquisición del panteón y relación causal. La posibilidad de otro cementerio sigue abierta, sin prueba de clausura.
 
 ## Contexto histórico documentado (hallazgos del 30/12/2026)
 
@@ -68,7 +75,7 @@ tags:
 | :--- | :--- |
 | Adquisición de una nueva sepultura familiar aprovechando la ampliación del cuadro 54 (`1963`) | **Hipótesis principal (muy plausible)** |
 | Reagrupación en Valladolid de familiares fallecidos anteriormente | **Plausible** |
-| Fallecimiento de Francisca en `1965` como detonante de la adquisición/reagrupación | **Por comprobar** |
+| Fallecimiento de Francisca (`08/02/1965`, documentado) como detonante de la adquisición/reagrupación | **Hipótesis muy reforzada (pendiente de acta de traslado)** |
 | Traslado motivado por los hundimientos de Tariego | **Posible, sin prueba directa** |
 | Clausura del antiguo cementerio de Tariego | **Sin evidencia localizada** |
 

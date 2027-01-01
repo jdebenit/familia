@@ -41,6 +41,11 @@ adjuntos:
     pagina: 20
     personas:
       - Isidra_Rodriguez_Garcia
+  - titulo: "Listado nominal Valle de los Caídos / Cuelgamuros — Leopoldo de Benito Sánchez"
+    archivo: "Adjuntos/Fuentes/2015_Censo_Valle_de_los_Caidos_Leopoldo_Benito.pdf"
+    pagina: 386
+    personas:
+      - Leopoldo_Benito_Sanchez
 ---
 
 # Fuente: BOE y Gaceta de Madrid — Leopoldo Benito Sánchez e Isidra Rodríguez García (1915–1943)

@@ -5,7 +5,7 @@ fiabilidad_hecho: 70
 fiabilidad_vinculo: 70
 estado_evidencia: hipotesis
 fecha_registro: 2026-12-29
-ultima_actualizacion: 2026-12-30
+ultima_actualizacion: 2027-01-01
 tags:
   - hipotesis
   - tariego-de-cerrato
@@ -20,7 +20,7 @@ tags:
 ## Argumentos a favor del enlace `Nicolás + Agustina → Julio`
 1. **Coincidencia exacta de los dos apellidos:** [[Nicolas_Montoya_Gutierrez]] casó con [[Agustina_Fernandez_Concejo]] el 03/07/1875 en Tariego de Cerrato; el candidato [[Julio_Montoya_Fernandez]] lleva exactamente los apellidos *Montoya Fernández*.
 2. **Coincidencia geográfica y vecinal:** Tanto Nicolás (censos 1899, 1905, 1917, 1918, 1919, 1922) como Julio (censos 1912–1915, *Barrio del Castillo, 8* en 1913–1914) residían en [[Tariego_de_Cerrato_Palencia]] y compartían profesión (*jornalero*).
-3. **Coincidencia cronológica:** Matrimonio en 1875; nacimiento estimado de Julio en `ca. 1886–1887` (cuando Nicolás tenía ~41 años).
+3. **Coincidencia cronológica (reforzada el `01/01/2027`):** Matrimonio en `1875`; nacimiento estimado de Julio en Tariego `ca. 1886–1887` (cuando Nicolás tenía ~41 años). El facsímil de *El Norte de Castilla* (`29/04/1932`, p. 2) documenta que el Julio Montoya Fernández fallecido en Valladolid tenía **46 años** (nacimiento estimado **`1885–1886`**), plenamente compatible con el candidato de Tariego, aunque la identidad formal Tariego–Valladolid sigue requiriendo el acta de defunción (`1932`), matrimonio o nacimiento.
 4. **Indicio funerario (no concluyente por sí solo):** En [[Pista_Sepultura_El_Carmen_054A_148]] figuran juntos *Nicolás Montoya Gutiérrez* y *Julio Montoya Fernández* (asiento `1965`). La sepultura compartida refuerza la hipótesis, pero **no sustituye a la partida de bautismo ni demuestra convivencia o filiación directa**.
 
 ## Qué falta para demostrarlo

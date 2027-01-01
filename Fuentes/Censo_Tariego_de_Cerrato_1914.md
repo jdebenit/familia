@@ -15,9 +15,42 @@ tags:
   - tariego-de-cerrato
   - julio-montoya
 adjuntos:
+  - titulo: "Censo Electoral de Tariego de Cerrato (1912) — Julio Montoya Fernández"
+    archivo: "Adjuntos/Fuentes/1912_Censo_Tariego_Julio_Montoya.pdf"
+    pagina: 2
+    personas:
+      - Julio_Montoya_Fernandez
+  - titulo: "Censo Electoral de Tariego de Cerrato (1913) — Julio Montoya Fernández"
+    archivo: "Adjuntos/Fuentes/1913_Censo_Tariego_Julio_Montoya.pdf"
+    pagina: 2
+    personas:
+      - Julio_Montoya_Fernandez
   - titulo: "Censo Electoral de Tariego de Cerrato (1914) — Julio Montoya Fernández"
     archivo: "Adjuntos/Fuentes/1914_Censo_Tariego_Julio_Montoya.pdf"
     pagina: 2
+    personas:
+      - Julio_Montoya_Fernandez
+  - titulo: "Censo Electoral de Tariego de Cerrato (1915) — Julio Montoya Fernández"
+    archivo: "Adjuntos/Fuentes/1915_Censo_Tariego_Julio_Montoya.pdf"
+    pagina: 2
+    personas:
+      - Julio_Montoya_Fernandez
+  - titulo: "Censo Electoral de Tariego de Cerrato (1916) — Comprobación ausencia de Julio"
+    archivo: "Adjuntos/Fuentes/1916_Censo_Tariego_Montoya.pdf"
+    pagina: 2
+    personas:
+      - Julio_Montoya_Fernandez
+  - titulo: "Censo Electoral de Tariego de Cerrato (1924) — Comprobación ausencia de Julio"
+    archivo: "Adjuntos/Fuentes/1924_Censo_Tariego_Montoya.pdf"
+    pagina: 2
+    personas:
+      - Julio_Montoya_Fernandez
+  - titulo: "Censo Electoral de Tariego de Cerrato (1934) — Serie histórica Tariego"
+    archivo: "Adjuntos/Fuentes/1934_Censo_Tariego_Montoya.pdf"
+    personas:
+      - Julio_Montoya_Fernandez
+  - titulo: "Censo Electoral de Tariego de Cerrato (1935) — Serie histórica Tariego"
+    archivo: "Adjuntos/Fuentes/1935_Censo_Tariego_Montoya.pdf"
     personas:
       - Julio_Montoya_Fernandez
 ---

@@ -19,20 +19,18 @@ lugar_defuncion_id: ""
 relaciones:
   padres:
     - id: Julio_Montoya_Fernandez
-      fiabilidad: 70
+      fiabilidad: 95
     - Francisca_de_Andres_Herranz
   conyuges: []
   hijos: []
   hermanos:
     - Francisco_Montoya_de_Andres
+    - Julia_Montoya_de_Andres
     - Josefa_Montoya_de_Andres
     - id: Jacinta_Montoya_de_Andres
-      fiabilidad: 75
+      fiabilidad: 70
       hipotesis: true
-    - id: Julia_Montoya_de_Andres
-      fiabilidad: 75
-      hipotesis: true
-ultima_actualizacion: 2026-12-30
+ultima_actualizacion: 2027-01-01
 tags:
   - persona
   - generacion-2
@@ -54,10 +52,11 @@ tags:
 - **Expediente archivístico localizado (`30/12/2026`):** Archivo Municipal de Valladolid, unidad `Cementerio El Carmen 08/01/2010`, signatura **`45988 - 8`**, expediente individual **`1000043`**, serie `C050305` ([[Archivo_Municipal_Expediente_Margarita_2010]]). *Nota: `08/01/2010` es fecha de asiento archivístico; acota la defunción a principios de enero de 2010.*
 
 ## Relaciones familiares
-- **Padres:** **Julio Montoya** (`85%` / [[Julio_Montoya_Fernandez]] `70%`) y [[Francisca_de_Andres_Herranz]] (`100%` nombre).
-- **Hermanos confirmados (`100%`):** [[Francisco_Montoya_de_Andres]] (`07/09/1923` – `09/10/2008`) y [[Josefa_Montoya_de_Andres]].
-- **Otras posibles hermanas (sepultura `054 A / 148`):** [[Jacinta_Montoya_de_Andres|Jacinta]] (`75%`) y [[Julia_Montoya_de_Andres|Julia]] (`75%`) (ver [[Pista_Sepultura_El_Carmen_054A_148]]).
+- Citada explícitamente como hermana junto a [[Francisco_Montoya_de_Andres]] y «Pepita» ([[Josefa_Montoya_de_Andres]]) en la esquela (`23/04/1966`) y aniversario (`21/04/1967`) de [[Julia_Montoya_de_Andres]] y [[Francisca_de_Andres_Herranz]].
+- [[Jacinta_Montoya_de_Andres]] (sepultura `054 A / 148`, reg. `1965`) no aparece en esas esquelas y permanece pendiente de confirmación.
 
 ## Fuentes y evidencias
 - Testimonio familiar directo ([[Jorge_Francisco_de_Benito_Montoya|J. F. de Benito Montoya]], 29/12/2026).
+- [[Esquelas_Rama_Aguilar_Montoya_1966_2008]]
+- [[Archivo_Municipal_Expediente_Margarita_2010]]
 - [[Pista_Sepultura_El_Carmen_054A_148]].

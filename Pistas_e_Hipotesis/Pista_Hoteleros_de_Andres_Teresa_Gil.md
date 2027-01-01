@@ -14,6 +14,13 @@ tags:
   - teresa-gil
   - valladolid
   - hoteleria
+adjuntos:
+  - titulo: "Guía de Valladolid (1938) — Fundación Joaquín Díaz (hoteles y fondas)"
+    archivo: "Adjuntos/Fuentes/1938_Guia_Valladolid_Fundacion_Joaquin_Diaz.pdf"
+    pagina: 12
+  - titulo: "Revista Unión, Colegio de Lourdes (1946) — Necrológica Dr. Vicente de Andrés Bueno"
+    archivo: "Adjuntos/Fuentes/1946_Revista_Union_Colegio_Lourdes_Vicente_de_Andres.pdf"
+    pagina: 14
 ---
 
 # Pista: Familia hotelera «de Andrés» (Carbonero el Mayor → C/ Teresa Gil, Valladolid)
@@ -40,10 +47,12 @@ Documentado por el historiador y genealogista **Eduardo Gay Guerrero** (*«Dos n
   - Abrieron en `1889` la casa de viajeros / fonda de **Acera de Recoletos, 23** (en la Guía de 1938: *Avda. General Franco, 23*, tel. `1917`, «Viuda de Antonino de Andrés»). Continuó su hija **Felisa de Andrés Garzón** (después *Hostal Avenida*).
   - **Aclaración crítica (`01/01/2027`):** El negocio familiar de [[Francisca_de_Andres_Herranz]] en C/ Teresa Gil era la **Pensión «Viuda de Montoya»** (denominación adoptada tras enviudar de Julio; antes tuvo otro nombre comercial aún desconocido). No debe confundirse con la fonda «Viuda de Antonino de Andrés» de Recoletos 23 (que era de **Martina Garzón**) ni con el *Hotel Fernando e Isabel* (Teresa Gil 23 histórico) mientras no se demuestre lo contrario.
 
-## 3. Otros establecimientos y signaturas en C/ Teresa Gil (sin equivalencia actual demostrada para n.º 25/31/33)
+## 3. Otros establecimientos y signaturas en C/ Teresa Gil (`Teresa Gil, 33` como candidata prioritaria)
+- **Teresa Gil 33 (abril `1932`, `D` — candidata prioritaria `H`):** El Movimiento demográfico de *El Norte de Castilla* (`29/04/1932`, p. 2) consigna **`Teresa Gil, 33`** (Distrito de la Plaza) como dirección de [[Julio_Montoya_Fernandez]] (industrial, esposo de [[Francisca_de_Andres_Herranz]]). Según memoria familiar, la pensión ya existía antes de la muerte de Julio con otro nombre comercial y Francisca pasó a llamarla *Viuda de Montoya* tras enviudar. **`Teresa Gil, 33`** pasa a ser la **dirección candidata prioritaria** para la pensión, pero no debe convertirse todavía en dirección comercial confirmada sin padrón o licencia (pendiente también averiguar el nombre comercial previo a abril de `1932` y la equivalencia con la numeración actual).
+- **Continuidad confirmada (`15/04/1966`, `D`):** Un anuncio clasificado en *El Norte de Castilla* (`15/04/1966`, p. 4) confirma que, tras fallecer Francisca (`08/02/1965`), sus hijas pasan a ser propietarias de la *pensión Viuda de Montoya* y [[Josefa_Montoya_de_Andres]] dirige el establecimiento (sin indicar dirección).
 - **Teresa Gil 31 (`1913`):** Casa de huéspedes de Juana Rodero *(ficha histórica en [Fundación Joaquín Díaz](https://funjdiaz.net/comercio1.php); sin continuidad demostrada)*.
 - **Teresa Gil 33 (`1915`):** Alojamiento de Simón Presa *(ficha histórica; sin continuidad demostrada)*.
-- **Teresa Gil 33, 2.º piso (`1948–1949`):** Traspaso de una pensión a Balbino Villanueva Palacios — AMV `629 - 5` (antigua `817`) *(interesa identificar al titular anterior)*.
+- **Teresa Gil 33, 2.º piso (`1948–1949`, `I`):** Traspaso de una pensión a Balbino Villanueva Palacios — AMV `629 - 5` (antigua `817`) *(no se conoce el transmitente ni si era el mismo alojamiento; prioritario contrastar)*.
 - **Teresa Gil 25 (`1961`):** Expediente de casa de huéspedes sin licencia — AMV `2117 - 54 (6)` *(sin vinculación demostrada con Francisca)*.
 - **Padrones municipales de Valladolid (`1931–1950`):** ver signaturas exactas en [[Signaturas_Archivo_Municipal_Valladolid_y_FamilySearch]].
 

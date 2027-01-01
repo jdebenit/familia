@@ -15,16 +15,16 @@ tags:
 # Árbol Genealógico e Investigación Familiar De Benito Montoya
 
 **Titular de la investigación:** [[Jorge_Francisco_de_Benito_Montoya|Jorge Francisco de Benito Montoya]]  
-**Última actualización:** 1 de enero de 2027 · **Total de notas atómicas:** 152  
+**Última actualización:** 1 de enero de 2027 · **Total de notas atómicas:** 170  
 **Ámbito:** Familias De Benito, Gutiérrez de Prada, Montoya de Andrés, Sánchez González, rama política Egarmin (Rusia) y líneas ascendientes asociadas.
 
 > [!CAUTION] Privacidad
 > Esta bóveda de Obsidian contiene datos personales de personas vivas. No publicar ni compartir externamente sin anonimizar o revisar previamente los datos sensibles.
 
-> [!IMPORTANT] Novedades clave (29/12/2026)
-> - **Origen en Carbonero el Mayor (Segovia):** [[Ana_Maria_Montoya_Sanchez]] indica que la familia de [[Francisco_Montoya_de_Andres]] era de [[Carbonero_el_Mayor_Segovia]] ([[Pista_Carbonero_el_Mayor]]).
-> - **Fechas de nacimiento aportadas por la familia (`29/12/2026`):** [[Francisco_Montoya_de_Andres]] (`07/09/1923`) y [[Marciana_Sanchez_Gonzalez]] (`23/06/1932`). Existe una discrepancia de 1 año respecto a las edades del censo electoral de 1955 (`33` y `24`), pendiente de verificar documentalmente con las partidas literales.
-> - **Rama paterna desbloqueada hasta Generación 5 (trastatarabuelos):** [[Ines_de_Benito]] (hija de [[Isidro_de_Benito_Gutierrez]]) aportó [[Arbol_Manuscrito_Rama_Paterna_Ines]], revelando a **Isidro de Benito Rodríguez** (`25/07/1921 – 28/04/2004`), **Mª Teresa Gutiérrez de Prada** (`21/09/1925 – 10/05/2013`), los **4 bisabuelos** (resolviendo el relato guerra+banda en **Leopoldo Benito Sánchez** y **Maximino Gutiérrez Gutiérrez**), **8 tatarabuelos** y **12 trastatarabuelos**.
+> [!IMPORTANT] Novedades clave (`01/01/2027` — Facsímiles de *El Norte de Castilla*)
+> - **Bisabuelos Montoya–de Andrés documentados:** [[Julio_Montoya_Fernandez]] (industrial, 46 años, `Teresa Gil, 33`, entierro **`28/04/1932`**) y [[Francisca_de_Andres_Herranz]] (f. **`08/02/1965`**, Pensión Viuda de Montoya continuada por sus hijas bajo dirección de [[Josefa_Montoya_de_Andres]] en `15/04/1966`).
+> - **Nuevos tatarabuelos maternos (G4):** La esquela de [[Mariano_de_Andres_Herranz]] (`17/03/1943`) revela a **[[Jenaro_de_Andres|Jenaro de Andrés]]** y **[[Micaela_Herranz|Micaela Herranz]]** y a los hermanos de Francisca (**Mariano, Fermín, Tecla y Francisco**).
+> - **Rama Aguilar Montoya descubierta:** [[Julia_Montoya_de_Andres]] (f. `22/04/1966`, confirmada como hermana de Francisco, Margarita y Pepita/Josefa) casó con [[Gines_Aguilar_Miralles]] (Standard Eléctrica) y tuvo tres hijas (**[[Julia_Maria_Aguilar_Montoya|Julia María]]**, **[[Maria_Isabel_Aguilar_Montoya|María Isabel]]** c.c. [[Miguel_Angel_de_la_Calle_Rodrigo]] → [[Sergio_de_la_Calle_Aguilar|Sergio]], y **[[Maria_Jesus_Aguilar_Montoya|María Jesús]]** c.c. [[Isidro_Vilardebo_Alvarez]]).
 
 ---
 
@@ -97,11 +97,13 @@ flowchart TB
         TM -.->|70% enlace| NM
         MG -.->|70% enlace| NM
 
-        JM["Julio Montoya Fernández<br/>(ca. 1886/87, Tariego · NEVASA 1965) · 85%"]
-        FA["Francisca de Andrés Herranz<br/>(Carbonero el Mayor · Embutidos · Pensión C/ Teresa Gil) · 95%"]
+        JM["Julio Montoya Fernández<br/>(ca. 1885/86 – 28/04/1932, Valladolid · Industrial) · 95%"]
+        JA_MI["Jenaro de Andrés & Micaela Herranz<br/>(Esquela 1943) · 95%"]
+        FA["Francisca de Andrés Herranz<br/>(f. 08/02/1965 · Pensión Viuda de Montoya) · 98%"]
 
         NM -.->|70% enlace| JM
         AF -.->|70% enlace| JM
+        JA_MI --> FA
 
         ALF_PAT["Alfredo González & Patricia<br/>(Estraperlo mantones de Manila de Portugal) · 95%"]
         B_BEN["Benito Sánchez Sánchez<br/>(Bisabuelo materno) · 95%"]
@@ -111,8 +113,8 @@ flowchart TB
         FM["Francisco Montoya de Andrés «Paco»<br/>(07/09/1923 – 09/10/2008) · 100%"]
         MS["Marciana Sánchez González «Nanucha»<br/>(23/06/1932 Medina de Rioseco – 2025) · 100%"]
 
-        JM -->|85% nombre / 65% Tariego| FM
-        FA -->|75% enlace| FM
+        JM -->|95% prensa 1932–67| FM
+        FA -->|98% enlace| FM
         B_BEN -->|90% enlace| MS
         B_MARC -->|90% enlace| MS
 
@@ -221,8 +223,8 @@ GENERACIÓN 3 (Bisabuelos)
 ├── Paterno-Paterna: Isidra Rodríguez García (Villanueva del Fresno, Badajoz; Rpte. Singer en Béjar) [92%]
 ├── Paterno-Materno: Maximino Gutiérrez Gutiérrez (Arroba de los Montes, Ciudad Real; 1º clarinete, músico militar/civil) [92%]
 ├── Paterno-Materna: Pilar de Prada Gallego (Valladolid; ama de casa) [92%]
-├── Materna (por Paco): Francisca de Andrés Herranz — familia con negocio de embutidos en Carbonero el Mayor; Pensión Viuda de Montoya (C/ Teresa Gil) [100%]
-├── Materno (por Paco): Julio Montoya (? Fernández, ca. 1886/87, Tariego) [85% nombre / 65% Tariego]
+├── Materna (por Paco): Francisca de Andrés Herranz (f. 08/02/1965, Valladolid) — Pensión Viuda de Montoya (C/ Teresa Gil) [98%]
+├── Materno (por Paco): Julio Montoya Fernández (ca. 1885/86 – entierro 28/04/1932, Valladolid; industrial, Teresa Gil 33; posible Tariego) [95%]
 ├── Materno (por Marciana): Benito Sánchez Sánchez — esposo de Marciana González [95%]
 └── Materna (por Marciana): Marciana González — madre de Marciana Sánchez González [95%]
 
@@ -233,6 +235,7 @@ GENERACIÓN 4 (Tatarabuelos)
 │   ├── Petronilo Gutiérrez Fernández & Anastasia Gutiérrez Vito (Arroba de los Montes, Ciudad Real)
 │   └── Severiano de Prada Aparicio (Villalpando, Zamora) & Juliana Gallego Miranda (Cerecinos de Campos, Zamora)
 └── Rama Materna:
+    ├── Jenaro de Andrés & Micaela Herranz — padres de Francisca, Mariano (f. 17/03/1943), Fermín, Tecla y Francisco de Andrés Herranz [95%]
     ├── Alfredo González & Patricia — padres de Marciana González y de Alfredo González (tío materno de Marciana Sánchez); Alfredo padre traía de estraperlo mantones de Manila de Portugal [95%]
     ├── ? Nicolás Montoya Gutiérrez (baut. 13/09/1845, Tariego; censos 1899–1922) [36% compuesta]
     └── ? Agustina Fernández Concejo (matr. 03/07/1875, Tariego; padres: Mariano y María) [36% compuesta]
@@ -293,11 +296,12 @@ GENERACIÓN 5 (Trastatarabuelos)
 | G3 | Paterna | [[Isidra_Rodriguez_Garcia]] | Viuda BOE 1941/43 · Singer Béjar | **98%** | **98%** | Documentado (BOE 1941/43 + árbol Inés) |
 | G3 | Paterna | [[Maximino_Gutierrez_Gutierrez]] | Arroba de los Montes · 1º Clarinete | **92%** | **92%** | Documentado (árbol familiar Inés) |
 | G3 | Paterna | [[Pilar_de_Prada_Gallego]] | Valladolid · Ama de casa | **92%** | **92%** | Documentado (árbol familiar Inés) |
-| G3 | Materna | [[Francisca_de_Andres_Herranz]] | Carbonero el Mayor (embutidos) · Pensión C/ Teresa Gil | **95%** | **95%** | Documentado en sepultura 054 A / 148 (falta partida) |
-| G3 | Materna | [[Julio_Montoya_Fernandez]] | ca. 1886/87 (Tariego · NEVASA 1965) | **95%** | **85%** | Muy probable (sepultura + censos; falta partida) |
+| G3 | Materna | [[Francisca_de_Andres_Herranz]] | f. 08/02/1965 (Valladolid) · Pensión Viuda de Montoya (C/ Teresa Gil) | **98%** | **98%** | Documentado (prensa 1932–1967 + sepultura `054 A / 148`) |
+| G3 | Materna | [[Julio_Montoya_Fernandez]] | ca. 1885/86 – entierro 28/04/1932 (Valladolid · Teresa Gil 33) | **98%** | **95%** | Documentado en Valladolid (conexión Tariego pendiente de acta) |
 | G3 | Materna | [[Benito_Sanchez\|Benito Sánchez Sánchez]] | Padre de Marciana Sánchez González | **95%** | **95%** | Confirmado (testimonio familiar) |
 | G3 | Materna | [[Marciana_Madre_de_Marciana\|Marciana González]] | Madre de Marciana Sánchez González | **95%** | **95%** | Confirmado (enterrada en Medina de Rioseco) |
 | G4 | Paterna | [[Julian_Benito_Corral]], [[Cristina_Sanchez_Arroyo]], [[Sabas_Rodriguez_Jares]], [[Concepcion_Garcia_Sanchez]], [[Petronilo_Gutierrez_Fernandez]], [[Anastasia_Gutierrez_Vito]], [[Severiano_de_Prada_Aparicio]], [[Juliana_Gallego_Miranda]] | Salamanca, Orense, Ciudad Real, Zamora | **88%–95%** | **88%–95%** | Documentado (árbol Inés + BOE Sabas) |
+| G4 | Materna | [[Jenaro_de_Andres]], [[Micaela_Herranz]] | Padres de Francisca y Mariano de Andrés Herranz (esquela `17/03/1943`) | **90%** | **95%** | Documentado (esquela 1943; segundos apellidos pendientes) |
 | G4 | Materna | [[Alfredo_Gonzalez]], [[Patricia_Madre_de_Marciana\|Patricia]] | Estraperlo mantones de Manila (Portugal) · hijos: [[Marciana_Madre_de_Marciana\|Marciana]] y [[Alfredo_Gonzalez_Tio_de_Marciana\|Alfredo González]] | **95%** | **95%** | Confirmado (testimonio familiar) |
 | G4 | Materna | [[Nicolas_Montoya_Gutierrez]] | baut. 13/09/1845 (Tariego · NEVASA 1965) | **98%** | **70%** | Hipótesis fuerte (sepultura no prueba filiación; falta bautismo Julio) |
 | G4 | Materna | [[Agustina_Fernandez_Concejo]] | matr. 03/07/1875 (Tariego) | **95%** | **70%** | Hipótesis fuerte (falta bautismo de Julio en Libro 7) |
@@ -333,8 +337,8 @@ GENERACIÓN 5 (Trastatarabuelos)
 - [[Pista_Origen_Medina_de_Rioseco]] — Nacimiento de Marciana Sánchez González y sus hermanas en Medina de Rioseco (**95%** testimonio familiar; madre enterrada allí; pendiente de partida).
 
 ### Fuentes documentales, colaterales y lugares
-- **Fuentes:** [[Hemeroteca_Montoya_y_Pension_Viuda_de_Montoya_1922_1968]], [[BOE_y_Gaceta_Leopoldo_Benito_e_Isidra_1915_1943]], [[Gaceta_y_DOMG_Sabas_Rodriguez_Jares_1899_1923]], [[Prensa_Historica_Maximino_Gutierrez_1938]], [[Trayectoria_Profesional_Julio_Francisco_de_Benito_1977_2016]], [[Trayectoria_Profesional_Ana_Maria_Montoya_SACYL_2020]], [[Gaceta_Casimiro_Montoya_Correos_1920]], [[Archivo_Municipal_Expediente_Margarita_2010]], [[Signaturas_Archivo_Municipal_Valladolid_y_FamilySearch]], [[Arbol_Manuscrito_Rama_Paterna_Ines]], [[Esquela_Francisco_Montoya_2008]], [[Esquela_Maria_Teresa_Gutierrez_2013]], [[Esquela_Concepcion_Rodriguez_Mayor_2022]], [[Archivos_Kyshtym_y_Rama_Egarmin]], [[Censo_Banos_de_Cerrato_1955]], [[Censo_Tariego_de_Cerrato_1914]], [[Censos_Nicolas_Montoya_1899_1922]], [[Partidas_Tariego_San_Miguel_1843_1875]], [[Busquedas_Negativas_Palencia_Valladolid]], [[Directorio_Archivos_y_Fuentes]].
-- **Colaterales añadidos (G2–G1 materna):** [[Jacinta_Montoya_de_Andres]], [[Julia_Montoya_de_Andres]], [[Margarita_Montoya_de_Andres]], [[Josefa_Montoya_de_Andres]], [[Pilar_Sanchez_Gonzalez]] (c.c. [[Blas_Modrono]] → [[Belen_Modrono_Sanchez]], [[Blas_Modrono_Sanchez]], [[Oscar_Modrono_Sanchez]], [[Pilar_Modrono_Sanchez]], [[Mario_Modrono_Sanchez]]), [[Prudencia_Sanchez_Gonzalez]], [[Tia_Obdulia_Medina_de_Rioseco]].
+- **Fuentes:** [[Hemeroteca_Montoya_y_Pension_Viuda_de_Montoya_1922_1968]], [[Esquela_Mariano_de_Andres_Herranz_1943]], [[Esquelas_Rama_Aguilar_Montoya_1966_2008]], [[BOE_y_Gaceta_Leopoldo_Benito_e_Isidra_1915_1943]], [[Gaceta_y_DOMG_Sabas_Rodriguez_Jares_1899_1923]], [[Prensa_Historica_Maximino_Gutierrez_1938]], [[Trayectoria_Profesional_Julio_Francisco_de_Benito_1977_2016]], [[Trayectoria_Profesional_Ana_Maria_Montoya_SACYL_2020]], [[Gaceta_Casimiro_Montoya_Correos_1920]], [[Archivo_Municipal_Expediente_Margarita_2010]], [[Signaturas_Archivo_Municipal_Valladolid_y_FamilySearch]], [[Arbol_Manuscrito_Rama_Paterna_Ines]], [[Esquela_Francisco_Montoya_2008]], [[Esquela_Maria_Teresa_Gutierrez_2013]], [[Esquela_Concepcion_Rodriguez_Mayor_2022]], [[Archivos_Kyshtym_y_Rama_Egarmin]], [[Censo_Banos_de_Cerrato_1955]], [[Censo_Tariego_de_Cerrato_1914]], [[Censos_Nicolas_Montoya_1899_1922]], [[Partidas_Tariego_San_Miguel_1843_1875]], [[Busquedas_Negativas_Palencia_Valladolid]], [[Directorio_Archivos_y_Fuentes]].
+- **Colaterales añadidos (G3–G0 materna):** [[Mariano_de_Andres_Herranz]] (c.c. [[Agustina_Martin_Arribas]] → [[Angelina_de_Andres_Martin]], [[Mariano_de_Andres_Martin]]), [[Fermin_de_Andres_Herranz]], [[Tecla_de_Andres_Herranz]], [[Francisco_de_Andres_Herranz]], [[Jacinta_Montoya_de_Andres]], [[Julia_Montoya_de_Andres]] (c.c. [[Gines_Aguilar_Miralles]] → [[Julia_Maria_Aguilar_Montoya]], [[Maria_Isabel_Aguilar_Montoya]] c.c. [[Miguel_Angel_de_la_Calle_Rodrigo]] → [[Sergio_de_la_Calle_Aguilar]], [[Maria_Jesus_Aguilar_Montoya]] c.c. [[Isidro_Vilardebo_Alvarez]]), [[Margarita_Montoya_de_Andres]], [[Josefa_Montoya_de_Andres]], [[Pilar_Sanchez_Gonzalez]] (c.c. [[Blas_Modrono]] → [[Belen_Modrono_Sanchez]], [[Blas_Modrono_Sanchez]], [[Oscar_Modrono_Sanchez]], [[Pilar_Modrono_Sanchez]], [[Mario_Modrono_Sanchez]]), [[Prudencia_Sanchez_Gonzalez]], [[Tia_Obdulia_Medina_de_Rioseco]].
 - **Cónyuges con ficha propia:** [[Luis_Francisco_Rodriguez_Rivas]], [[Fernando_Alonso_Asensio]], [[Davide_Da_Bonis]], [[Phil_Abramson]], [[Anna_Vadimovna_Tsvirenko]], [[Andres_Blanco_Cantero]], [[David_Perello_Duarte]], [[Diego_Esposo_de_Marina]], [[Mariano_Gonzalez_de_Prada]], [[Jose_Luis_Gonzalez]], [[Concepcion_Esposa_de_Isidro]], [[Miguel_Angel_Pagola]], [[Jose_Angel_Santamaria_Suso]].
 - **Candidatos / colaterales por verificar:** [[Julio_Gutierrez_de_Prada]] *(posible hermano de Mª Teresa, 35%)*, [[Casimiro_Montoya_Gutierrez]], [[Felix_Montoya_Gutierrez]], [[Maria_Jesus_Montoya_Guaza]] *(ver también pistas censales [[Pista_Montoya_Tariego_1914_Otros]] y [[Pista_Montoya_Tariego_1937_1955]])*.
 - **Lugares:** [[Carbonero_el_Mayor_Segovia]], [[Valladolid_Capital]], [[Madrid_Capital]], [[Sevilla_Capital]], [[Banos_y_Venta_de_Banos_Palencia]], [[Tariego_de_Cerrato_Palencia]], [[Cevico_de_la_Torre_Palencia]], [[Medina_de_Rioseco_Valladolid]], [[Tudela_Navarra]], [[Lardero_Logrono_La_Rioja]], [[Benidorm_Alicante]], [[Reggio_nell_Emilia_Italia]], [[A_Coruna_Galicia]], [[Sant_Feliu_de_Llobregat_Barcelona]], [[Lumbrales_Salamanca]], [[Arroba_de_los_Montes_Ciudad_Real]], [[Viana_do_Bolo_Orense]], [[Villalpando_y_Cerecinos_Zamora]], [[Kyshtym_Cheliabinsk_Rusia]].
@@ -348,6 +352,6 @@ GENERACIÓN 5 (Trastatarabuelos)
 | Padres (G1) | **2** | 2 |
 | Abuelos (G2) | **4** | 4 |
 | Bisabuelos (G3) | **8** | 8 |
-| Tatarabuelos (G4) | **10** *(+2 hipótesis fuerte 70% en Tariego)* | 16 |
+| Tatarabuelos (G4) | **12** *(+2 hipótesis fuerte 70% en Tariego)* | 16 |
 | Trastatarabuelos (G5) | **12** *(+2 hipótesis 50% en Tariego)* | 32 |
-| **Total directo fiable (≥85%)** | **36** *(+4 en Tariego al 50%–70%)* | **62** |
+| **Total directo fiable (≥85%)** | **38** *(+4 en Tariego al 50%–70%)* | **62** |

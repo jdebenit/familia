@@ -1,11 +1,11 @@
 ---
 tipo: hipotesis
 rama: materna
-fiabilidad_hecho: 85
-fiabilidad_vinculo: 85
+fiabilidad_hecho: 95
+fiabilidad_vinculo: 95
 estado_evidencia: pendiente-partida
 fecha_registro: 2026-12-29
-ultima_actualizacion: 2026-12-30
+ultima_actualizacion: 2027-01-01
 tags:
   - hipotesis
   - prioridad-1
@@ -18,8 +18,12 @@ tags:
 > **Fiabilidad de [[Julio_Montoya_Fernandez]] como padre de Francisco:** **`85%`** *(indicio muy fuerte por coincidencia del nombre familiar `Julio Montoya`, la sepultura `054 A / 148` de El Carmen y los censos de Tariego, pero pendiente de partida directa que demuestre la filiación)*  
 > **Fiabilidad de [[Francisca_de_Andres_Herranz]] como madre:** **`95%`** *(confirmada por testimonio familiar y con sus dos apellidos en la sepultura `054 A / 148`, pendiente de partida civil o sacramental)*
 
-## El problema central
-A fecha 30/12/2026, está confirmado por testimonio familiar que el padre de [[Francisco_Montoya_de_Andres]] se llamaba **Julio Montoya** (**Regino Montoya** queda expresamente **descartado, `0%`**) y su madre **Francisca**, pero **no existe aún documento registral directo** (partida de nacimiento, bautismo, defunción o matrimonio) que acredite documentalmente el segundo apellido de Julio, los apellidos completos de Francisca ni el municipio exacto de nacimiento de Francisco. La sepultura compartida de El Carmen (`054 A / 148`) es un indicio muy sólido, pero **no sustituye a una partida de filiación**. Por tanto, su filiación documental sigue siendo la **prioridad absoluta n.º 1**.
+## El problema central (actualizado el `01/01/2027`)
+Los facsímiles de *El Norte de Castilla* (`29/04/1932`, `23/04/1966` y `21/04/1967`) han **documentado directamente**:
+1. El matrimonio de **Julio Montoya Fernández** (industrial, 46 años, `Teresa Gil, 33`, entierro `28/04/1932`) con **Francisca de Andrés Herranz** (f. `08/02/1965`).
+2. La hermandad de **Francisco**, **Julia**, **Margarita** y **Pepita (Josefa)** como hijos de Francisca de Andrés Herranz, viuda de Montoya.
+
+Sin embargo, **no existe aún documento registral civil o sacramental directo** (partida de nacimiento, bautismo, defunción o matrimonio) que acredite jurídicamente el municipio exacto de nacimiento de Francisco ni la conexión formal entre el Julio Montoya Fernández de Valladolid (`1932`) y el Julio Montoya Fernández de los censos de Tariego (`1912–1915`). Por tanto, las partidas civiles/parroquiales siguen siendo prioritarias.
 
 ## Evidencias a favor de Julio Montoya Fernández (Tariego) + Francisca de Andrés Herranz
 1. **Sepultura compartida ([[Pista_Sepultura_El_Carmen_054A_148]]):** En El Carmen (`054 A / 148`) constan juntos *Nicolás Montoya Gutiérrez, Julio Montoya Fernández, Francisca de Andrés Herranz, Jacinta Montoya Andrés, Julia Montoya de Andrés, Margarita Montoya de Andrés y Josefa Montoya de Andrés*.

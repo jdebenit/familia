@@ -16,6 +16,62 @@ tags:
   - ats
   - julio-francisco-de-benito
   - valladolid
+adjuntos:
+  - titulo: "BOE (30/01/1978, disp. 2858) — Nombramiento vocal suplente tribunal ATS"
+    archivo: "Adjuntos/Fuentes/1978_01_30_BOE_Julio_Francisco_de_Benito_ATS.pdf"
+    pagina: 1
+    personas:
+      - Julio_Francisco_de_Benito_Gutierrez
+  - titulo: "Revista CODEM (1977-10) — Vicepresidencia segunda Comisión Nacional ATS"
+    archivo: "Adjuntos/Fuentes/1977_10_CODEM_RA_Julio_Francisco_de_Benito.pdf"
+    pagina: 7
+    personas:
+      - Julio_Francisco_de_Benito_Gutierrez
+  - titulo: "Revista CODEM (1977-11) — Resultados electorales Comisión Nacional ATS"
+    archivo: "Adjuntos/Fuentes/1977_11_CODEM_RA_Julio_Francisco_de_Benito.pdf"
+    pagina: 18
+    personas:
+      - Julio_Francisco_de_Benito_Gutierrez
+  - titulo: "Revista CODEM (1977-12 / 1978-1) — Asamblea Nacional de Rurales"
+    archivo: "Adjuntos/Fuentes/1977_12_CODEM_RA_Julio_Francisco_de_Benito.pdf"
+    pagina: 16
+    personas:
+      - Julio_Francisco_de_Benito_Gutierrez
+  - titulo: "Revista CODEM (1978-3) — Acta colegial de Madrid"
+    archivo: "Adjuntos/Fuentes/1978_03_CODEM_RA_Julio_Francisco_de_Benito.pdf"
+    pagina: 21
+    personas:
+      - Julio_Francisco_de_Benito_Gutierrez
+  - titulo: "Revista CODEM (1978-7) — Crónica colegial personal docente"
+    archivo: "Adjuntos/Fuentes/1978_07_CODEM_RA_Julio_Francisco_de_Benito.pdf"
+    pagina: 11
+    personas:
+      - Julio_Francisco_de_Benito_Gutierrez
+  - titulo: "SACYL (2011) — Resolución acreditación de tutores en Enfermería del Trabajo"
+    archivo: "Adjuntos/Fuentes/2011_SACYL_Acreditacion_Tutores_Julio_Francisco_de_Benito.pdf"
+    pagina: 95
+    personas:
+      - Julio_Francisco_de_Benito_Gutierrez
+  - titulo: "SACYL (2016) — Resolución reacreditación de tutores en Enfermería del Trabajo"
+    archivo: "Adjuntos/Fuentes/2016_SACYL_Reacreditacion_Tutores_Julio_Francisco_de_Benito.pdf"
+    pagina: 49
+    personas:
+      - Julio_Francisco_de_Benito_Gutierrez
+  - titulo: "SACYL (2016) — Tríptico IV Jornadas Nacionales de Enfermedades Profesionales"
+    archivo: "Adjuntos/Fuentes/2016_SACYL_Jornadas_Enfermedades_Profesionales_Triptico.pdf"
+    pagina: 2
+    personas:
+      - Julio_Francisco_de_Benito_Gutierrez
+  - titulo: "UGT Servicios Públicos Valladolid (2014) — Libro 30 aniversario"
+    archivo: "Adjuntos/Fuentes/2014_UGT_Valladolid_Libro_30_Aniversario.pdf"
+    pagina: 48
+    personas:
+      - Julio_Francisco_de_Benito_Gutierrez
+  - titulo: "UVa / AETCYL — Programa provisional I Jornada AETCYL"
+    archivo: "Adjuntos/Fuentes/UVa_Programa_Provisional_Julio_Francisco_de_Benito.pdf"
+    pagina: 1
+    personas:
+      - Julio_Francisco_de_Benito_Gutierrez
 ---
 
 # Fuente: Trayectoria profesional y colegial de Julio Francisco de Benito Gutiérrez (1977–2016)

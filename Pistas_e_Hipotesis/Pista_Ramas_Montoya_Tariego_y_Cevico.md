@@ -13,6 +13,10 @@ tags:
   - tariego-de-cerrato
   - cevico-de-la-torre
   - barrio-del-castillo
+adjuntos:
+  - titulo: "Programa Fiestas de San Miguel de Tariego de Cerrato (2017)"
+    archivo: "Adjuntos/Fuentes/2017_Programa_Fiestas_San_Miguel_Tariego.pdf"
+    pagina: 3
 ---
 
 # Pista: Ramas colaterales Montoya en Tariego de Cerrato (1914–2017) y Cevico de la Torre (s. XVIII)

@@ -19,9 +19,9 @@ lugar_defuncion_id: "Valladolid_Capital"
 relaciones:
   padres:
     - id: Julio_Montoya_Fernandez
-      fiabilidad: 85
-    - id: Francisca_de_Andres_Herranz
       fiabilidad: 95
+    - id: Francisca_de_Andres_Herranz
+      fiabilidad: 98
   conyuges:
     - Marciana_Sanchez_Gonzalez
   hijos:
@@ -29,13 +29,11 @@ relaciones:
     - Ana_Maria_Montoya_Sanchez
     - Maria_del_Carmen_Montoya_Sanchez
   hermanos:
+    - Julia_Montoya_de_Andres
     - Margarita_Montoya_de_Andres
     - Josefa_Montoya_de_Andres
     - id: Jacinta_Montoya_de_Andres
-      fiabilidad: 100
-      hipotesis: true
-    - id: Julia_Montoya_de_Andres
-      fiabilidad: 100
+      fiabilidad: 70
       hipotesis: true
 ultima_actualizacion: 2027-01-01
 tags:
@@ -51,9 +49,9 @@ tags:
 
 # Francisco Montoya de Andrés («Paco»)
 
-> **Base de datos:** esquela 2008 + censo electoral 1955 + testimonio familiar
-> **Vínculo en el árbol:** abuelo materno confirmado por testimonio y esquela
-> **Fiabilidad de su filiación (padres):** **`85%`** [[Julio_Montoya_Fernandez]] / **`95%`** [[Francisca_de_Andres_Herranz]] *(fuerte indicio por sepultura El Carmen `054 A / 148`, pero pendiente de partida literal de nacimiento/matrimonio para prueba documental directa)*
+> **Base de datos:** esquela 2008 + censo electoral 1955 + esquelas familiares 1966–1967 + testimonio familiar
+> **Vínculo en el árbol:** abuelo materno confirmado por testimonio y esquelas
+> **Filiación:** hijo de [[Julio_Montoya_Fernandez]] y [[Francisca_de_Andres_Herranz]] *(matrimonio de los padres y hermandad Francisco–Julia–Margarita–Pepita documentados en prensa `1932–1967`; pendiente de partida literal civil/sacramental para prueba directa y lugar de nacimiento)*
 
 ## Datos vitales y biográficos
 - **Nombre completo:** Francisco Montoya de Andrés (conocido como *«Paco»*)
@@ -82,12 +80,14 @@ tags:
   3. [[Maria_del_Carmen_Montoya_Sanchez|María del Carmen («Mari Carmen») Montoya Sánchez]] *(la pequeña)*
 - **Hijos políticos citados:** [[Miguel_Angel_Pagola|Miguel Ángel Pagola Vidaurre]] (esposo de Belén — `100%`), [[Julio_Francisco_de_Benito_Gutierrez|Julio]] (esposo de Ana María — `100%`) y [[Jose_Angel_Santamaria_Suso|José Ángel Santamaría Suso]] (esposo de Mari Carmen — `100%`).
 - **Nietos citados:** [[Irene_Pagola_Montoya|Irene]] (22/09/1980, hija de Belén — `100%`), [[Jorge_Francisco_de_Benito_Montoya|Jorge]], [[Ana_de_Benito_Montoya|Ana María]], [[Laura_Santamaria_Montoya|Laura]] y [[Marina_Santamaria_Montoya|Marina]] (hijas de Mari Carmen — `100%`).
-- **Hermanos:** La esquela cita «hermanos, hermanos políticos». Tradición familiar: existió un distanciamiento con sus hermanos (`75%` testimonio).
-  - **Hermanas confirmadas (`100%`):** [[Margarita_Montoya_de_Andres]] (expediente AMV `45988-8 / 1000043`) y [[Josefa_Montoya_de_Andres]] (`2020`, panadería en C/ Gamazo).
-  - **Posibles hermanas en la sepultura `054 A / 148` (`75%`):** [[Jacinta_Montoya_de_Andres]] (`1965`) y [[Julia_Montoya_de_Andres]] (`1966`) — el testimonio familiar confirma que **al menos una** de las dos era hermana de Francisco, pendiente determinar documentalmente cuál y si lo eran ambas.
+- **Hermanos:** La esquela de `2008` cita «hermanos, hermanos políticos». Tradición familiar: existió un distanciamiento con sus hermanos (testimonio).
+  - **Hermanas confirmadas y documentadas (`1966–1967` y testimonio):** [[Julia_Montoya_de_Andres]] (f. `22/04/1966`, casada con [[Gines_Aguilar_Miralles]]), [[Margarita_Montoya_de_Andres]] (expediente AMV `45988-8 / 1000043`) y [[Josefa_Montoya_de_Andres]] («Pepita», dirigió la Pensión Viuda de Montoya en `1966` y tuvo panadería en C/ Gamazo; reg. `2020`).
+  - **Posible hermana pendiente (sepultura `054 A / 148`):** [[Jacinta_Montoya_de_Andres]] (reg. `1965`, no citada en las esquelas de `1966–1967`; compatible con fallecimiento anterior, sin prueba directa de filiación).
 
 ## Fuentes y evidencias
 - [[Esquela_Francisco_Montoya_2008]]
+- [[Esquelas_Rama_Aguilar_Montoya_1966_2008]]
+- [[Hemeroteca_Montoya_y_Pension_Viuda_de_Montoya_1922_1968]]
 - [[Censo_Banos_de_Cerrato_1955]]
 - [[Signaturas_Archivo_Municipal_Valladolid_y_FamilySearch]] *(expediente AMV `44956-6 / 0802005`)*
 - [[Pista_Carbonero_el_Mayor]]

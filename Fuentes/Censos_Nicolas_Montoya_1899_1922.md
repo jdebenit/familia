@@ -32,6 +32,26 @@ adjuntos:
     pagina: 2
     personas:
       - Nicolas_Montoya_Gutierrez
+  - titulo: "Censo Electoral de Tariego de Cerrato (1917) — Nicolás Montoya Gutiérrez"
+    archivo: "Adjuntos/Fuentes/1917_Censo_Tariego_Nicolas_Montoya.pdf"
+    pagina: 2
+    personas:
+      - Nicolas_Montoya_Gutierrez
+  - titulo: "Censo Electoral de Tariego de Cerrato (1918) — Nicolás Montoya Gutiérrez"
+    archivo: "Adjuntos/Fuentes/1918_Censo_Tariego_Nicolas_Montoya.pdf"
+    pagina: 2
+    personas:
+      - Nicolas_Montoya_Gutierrez
+  - titulo: "Censo Electoral de Tariego de Cerrato (1919) — Nicolás Montoya Gutiérrez"
+    archivo: "Adjuntos/Fuentes/1919_Censo_Tariego_Nicolas_Montoya.pdf"
+    pagina: 2
+    personas:
+      - Nicolas_Montoya_Gutierrez
+  - titulo: "Censo Electoral de Tariego de Cerrato (1922) — Nicolás Montoya Gutiérrez"
+    archivo: "Adjuntos/Fuentes/1922_Censo_Tariego_Nicolas_Montoya.pdf"
+    pagina: 2
+    personas:
+      - Nicolas_Montoya_Gutierrez
 ---
 
 # Fuente: Censos Electorales de Nicolás Montoya Gutiérrez (1899–1922)

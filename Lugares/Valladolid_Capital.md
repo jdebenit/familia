@@ -31,9 +31,16 @@ personas:
   - Maria_Teresa_Gutierrez_de_Prada
   - Francisco_Montoya_de_Andres
   - Marciana_Sanchez_Gonzalez
+  - Julio_Montoya_Fernandez
   - Francisca_de_Andres_Herranz
+  - Julia_Montoya_de_Andres
+  - Gines_Aguilar_Miralles
   - Josefa_Montoya_de_Andres
   - Margarita_Montoya_de_Andres
+  - Mariano_de_Andres_Herranz
+  - Agustina_Martin_Arribas
+  - Isidro_Vilardebo_Alvarez
+  - Miguel_Angel_de_la_Calle_Rodrigo
   - Pilar_de_Prada_Gallego
 ultima_actualizacion: 2027-01-01
 tags:
@@ -54,8 +61,10 @@ tags:
 - **Residencia y fallecimiento (G2):**
   - [[Francisco_Montoya_de_Andres]] falleció en Valladolid el `09/10/2008` y fue enterrado en el **Cementerio de Las Contiendas** ([[Esquela_Francisco_Montoya_2008]]).
   - [[Maria_Teresa_Gutierrez_de_Prada]] falleció en Valladolid el `10/05/2013` y fue enterrada en el **Cementerio de El Carmen** ([[Esquela_Maria_Teresa_Gutierrez_2013]]).
-- **Pistas y domicilios familiares en Valladolid:**
-  - **C/ Teresa Gil:** **Pensión «Viuda de Montoya»** *(antes con otro nombre comercial aún desconocido)*, regentada por [[Francisca_de_Andres_Herranz]] tras enviudar joven de Julio Montoya (`95%` testimonio familiar `01/01/2027` — ver [[Pista_Hoteleros_de_Andres_Teresa_Gil]] y [[Hemeroteca_Montoya_y_Pension_Viuda_de_Montoya_1922_1968]]).
+- **Pistas y domicilios familiares históricos en Valladolid:**
+  - **C/ Teresa Gil, 33 (dirección histórica):** Domicilio consignado en la defunción de [[Julio_Montoya_Fernandez]] (abril `1932`, Distrito de la Plaza); dirección candidata prioritaria para la **Pensión «Viuda de Montoya»** regentada por [[Francisca_de_Andres_Herranz]] (f. `08/02/1965`) y continuada por sus hijas bajo dirección de [[Josefa_Montoya_de_Andres]] (`15/04/1966` — ver [[Pista_Hoteleros_de_Andres_Teresa_Gil]] y [[Hemeroteca_Montoya_y_Pension_Viuda_de_Montoya_1922_1968]]).
+  - **C/ Muro, 25 (dirección histórica, `1943`):** Domicilio mortuorio de [[Mariano_de_Andres_Herranz]] (`17/03/1943`, [[Esquela_Mariano_de_Andres_Herranz_1943]]).
+  - **C/ Juan de Austria, 15, 4 de Marzo (dirección histórica, `1966`):** Casa mortuoria de [[Julia_Montoya_de_Andres]] (`22/04/1966`, esposa de [[Gines_Aguilar_Miralles]]; funeral en Santo Domingo de Guzmán — [[Esquelas_Rama_Aguilar_Montoya_1966_2008]]).
   - **C/ Zapico:** Nacimiento de [[Maria_Teresa_Gutierrez_de_Prada]] (`21/09/1925`).
   - **C/ Marina Escobar, 2 / Casa Mantilla:** Residencia de la familia De Benito Gutiérrez; nacimiento de [[Isidro_de_Benito_Gutierrez]] (`01/08/1960`) y [[Julio_Francisco_de_Benito_Gutierrez]].
   - **Panadería en Valladolid** de [[Josefa_Montoya_de_Andres]].

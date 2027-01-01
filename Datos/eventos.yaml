@@ -142,13 +142,13 @@ eventos:
     lugar: "[[Valladolid_Capital]]"
     fuente: "[[Arbol_Manuscrito_Rama_Paterna_Ines]] + [[Esquela_Maria_Teresa_Gutierrez_2013]]"
     fiabilidad: 98% / 100%
-  - fecha: 29/04/1932
+  - fecha: 28/04/1932
     anio: 1932
-    suceso: Coincidencia exacta en índice de prensa («Julio Montoya Fernández», *El Norte de Castilla*, p. 2; facsímil pendiente de lectura)
-    personas: "[[Julio_Montoya_Fernandez]]"
+    suceso: Conducción al cementerio (46 años, industrial, Teresa Gil 33; esposa Francisca de Andrés Herranz; publicado el 29/04/1932, p. 2)
+    personas: "[[Julio_Montoya_Fernandez]], [[Francisca_de_Andres_Herranz]]"
     lugar: "[[Valladolid_Capital]]"
     fuente: "[[Hemeroteca_Montoya_y_Pension_Viuda_de_Montoya_1922_1968]]"
-    fiabilidad: 95% (índice) / 65%
+    fiabilidad: 98% / 95%
   - fecha: 23/06/1932
     anio: 1932
     suceso: Nacimiento
@@ -193,11 +193,11 @@ eventos:
     fiabilidad: 100% / 98%
   - fecha: 17/03/1943
     anio: 1943
-    suceso: Coincidencia en índice de prensa («Viuda de Montoya», *El Norte de Castilla*, p. 8; facsímil pendiente de lectura)
-    personas: "[[Francisca_de_Andres_Herranz]]"
+    suceso: Fallecimiento a los 44 años (Muro, 25); esquela cita a padres Jenaro y Micaela y hermana Francisca (viuda de Montoya)
+    personas: "[[Mariano_de_Andres_Herranz]], [[Agustina_Martin_Arribas]], [[Francisca_de_Andres_Herranz]]"
     lugar: "[[Valladolid_Capital]]"
-    fuente: "[[Hemeroteca_Montoya_y_Pension_Viuda_de_Montoya_1922_1968]]"
-    fiabilidad: 95% (índice) / 60%
+    fuente: "[[Esquela_Mariano_de_Andres_Herranz_1943]]"
+    fiabilidad: 98% / 95%
   - fecha: 14/07/1943
     anio: 1943
     suceso: "BOE: documentación oficial de pensiones de guerra"
@@ -254,20 +254,41 @@ eventos:
     lugar: "[[Valladolid_Capital]]"
     fuente: "[[Arbol_Manuscrito_Rama_Paterna_Ines]]"
     fiabilidad: 98% / 100%
+  - fecha: 08/02/1965
+    anio: 1965
+    suceso: Fallecimiento en Valladolid (viuda de Montoya, industrial; consta en aniversario del 21/04/1967, p. 3)
+    personas: "[[Francisca_de_Andres_Herranz]]"
+    lugar: "[[Valladolid_Capital]]"
+    fuente: "[[Esquelas_Rama_Aguilar_Montoya_1966_2008]]"
+    fiabilidad: 98% / 98%
   - fecha: 1965–2020
     anio: 1965
-    suceso: Registros de movimientos/asientos y traslado de restos (1965, testimonio familiar) en sepultura `054 A / 148`
+    suceso: Registros de movimientos/asientos y traslado de restos (1965, confirmado por entierro de Julio en 1932) en sepultura `054 A / 148`
     personas: Nicolás, Julio, Francisca, Jacinta, Julia, Margarita, Josefa
     lugar: "[[Valladolid_Capital]] (El Carmen)"
     fuente: "[[Pista_Sepultura_El_Carmen_054A_148]]"
     fiabilidad: 95% (registro) / 70–100%
   - fecha: 15/04/1966
     anio: 1966
-    suceso: Coincidencia doble en índice de prensa («Francisca de Andrés» y «Viuda de Montoya», *El Norte de Castilla*, p. 4; sin leer)
-    personas: "[[Francisca_de_Andres_Herranz]]"
+    suceso: Anuncio clasificado de continuidad de la Pensión Viuda de Montoya (hijas copropietarias; dirección a cargo de Josefa Montoya de Andrés)
+    personas: "[[Francisca_de_Andres_Herranz]], [[Josefa_Montoya_de_Andres]]"
     lugar: "[[Valladolid_Capital]]"
     fuente: "[[Hemeroteca_Montoya_y_Pension_Viuda_de_Montoya_1922_1968]]"
-    fiabilidad: 95% (índice) / 70%
+    fiabilidad: 98% / 98%
+  - fecha: 22/04/1966
+    anio: 1966
+    suceso: Fallecimiento a los 44 años (Juan de Austria, 15, 4 de Marzo; funeral 23/04/1966 en Santo Domingo de Guzmán; cita a esposo, 3 hijas y hermanos)
+    personas: "[[Julia_Montoya_de_Andres]], [[Gines_Aguilar_Miralles]]"
+    lugar: "[[Valladolid_Capital]]"
+    fuente: "[[Esquelas_Rama_Aguilar_Montoya_1966_2008]]"
+    fiabilidad: 98% / 98%
+  - fecha: 21/04/1967
+    anio: 1967
+    suceso: Aniversario conjunto (1.º de Julia Montoya de Andrés y 2.º de Francisca de Andrés Herranz, *El Norte de Castilla*, p. 3)
+    personas: "[[Julia_Montoya_de_Andres]], [[Francisca_de_Andres_Herranz]]"
+    lugar: "[[Valladolid_Capital]]"
+    fuente: "[[Esquelas_Rama_Aguilar_Montoya_1966_2008]]"
+    fiabilidad: 98% / 98%
   - fecha: "1977"
     anio: 1977
     suceso: Matrimonio
@@ -384,6 +405,13 @@ eventos:
     lugar: "[[Valladolid_Capital]]"
     fuente: Registro funerario verificado
     fiabilidad: 100% / 100%
+  - fecha: 03/07/1998
+    anio: 1998
+    suceso: Fallecimiento a los 46 años (esposo de María Jesús Aguilar Montoya; esquela 04/07/1998, p. 50)
+    personas: "[[Isidro_Vilardebo_Alvarez]], [[Maria_Jesus_Aguilar_Montoya]]"
+    lugar: "[[Valladolid_Capital]]"
+    fuente: "[[Esquelas_Rama_Aguilar_Montoya_1966_2008]]"
+    fiabilidad: 98% / 98%
   - fecha: 28/04/2004
     anio: 2004
     suceso: Fallecimiento
@@ -398,6 +426,13 @@ eventos:
     lugar: —
     fuente: Información familiar (perfil personal, `30/12/2026`)
     fiabilidad: 90% / 95%
+  - fecha: 06/09/2008
+    anio: 2008
+    suceso: Fallecimiento a los 56 años (M.&J. Publicidad; esposo de María Isabel Aguilar Montoya, hijo Sergio; esquela 07/09/2008, p. 59)
+    personas: "[[Miguel_Angel_de_la_Calle_Rodrigo]], [[Maria_Isabel_Aguilar_Montoya]], [[Sergio_de_la_Calle_Aguilar]]"
+    lugar: "[[Valladolid_Capital]]"
+    fuente: "[[Esquelas_Rama_Aguilar_Montoya_1966_2008]]"
+    fiabilidad: 98% / 98%
   - fecha: 09/10/2008
     anio: 2008
     suceso: Fallecimiento a los 85 años
