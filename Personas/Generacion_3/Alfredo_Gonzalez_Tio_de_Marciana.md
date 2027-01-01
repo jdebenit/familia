@@ -50,5 +50,8 @@ tags:
 ## Fuentes y evidencias
 - Testimonio familiar directo de [[Ana_Maria_Montoya_Sanchez|Ana María Montoya Sánchez]] (transmitido por [[Jorge_Francisco_de_Benito_Montoya|J. F. de Benito Montoya]], `01/01/2027`).
 
+## Pistas en el Censo Electoral de 1951 ([[Censo_Electoral_Medina_de_Rioseco_BOP_1951]])
+- En el *BOP de Valladolid* (`15/10/1951`, pos. `127`, Medina de Rioseco, Distrito 1.º Sec. 2.ª, orden `321`) figura **Alfredo González Fernández** (38 años, nacido hacia `1912–1913`, casado, metalúrgico, `L. Alonso, 12`, cabeza de familia `135`), inmediatamente encima de **Obdulia González Fernández** (40 años, casada, mismo domicilio). **Hipótesis prioritaria (`H`)** pendiente de confirmación documental y contraste familiar.
+
 ## Discrepancias y pendientes
 - [ ] Localizar segundo apellido, fechas vitales, residencia y posible descendencia.

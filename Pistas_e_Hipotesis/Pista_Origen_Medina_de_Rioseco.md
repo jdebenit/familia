@@ -32,6 +32,13 @@ tags:
   - `geneanet.org` (`"Medina de Rioseco"` + `"Marciana González"` / `"Alfonso González"` y censos electorales): **0 coincidencias directas** *(pendiente repetir con `"Alfredo González"`; en Geneanet no hay censos electorales digitalizados de Medina de Rioseco, solo actas sacramentales parciales de Santa María y Santa Cruz)*.
   - Búsqueda web de apodos (`"La Maña"`, `"La Mona"`, `"La Maja"` + `"Medina de Rioseco"` + `Sánchez`/`González`): **0 coincidencias familiares** *(el topónimo «Camino de la Mona» del Canal de Castilla es ajeno)*.
 
+- **Censo electoral de Medina de Rioseco en *BOP de Valladolid* (`15/10/1951`, `path=784160`, ver [[Censo_Electoral_Medina_de_Rioseco_BOP_1951]]):**
+  - **Registro A (pos. `127`, Distrito 1.º Sec. 2.ª, orden `322`):** **Obdulia González Fernández** (40 años, casada, `L. Alonso, 12`, sus labores), inmediatamente debajo de **Alfredo González Fernández** (38 años, casado, metalúrgico, `L. Alonso, 12`, cabeza de familia `135`). El censo no declara parentesco entre ambos, pero la coincidencia con [[Tia_Obdulia_Medina_de_Rioseco]] y [[Alfredo_Gonzalez_Tio_de_Marciana]] abre la **hipótesis (`H`)** del segundo apellido **Fernández** para la rama González *(pendiente de prueba independiente)*.
+  - **Registro B (pos. `147`, Distrito 2.º Sec. 2.ª, orden `326`):** **Obdulia González Fernández** (43 años, casada, `P. Magarzo`), junto a *Francisco* (30 años, panadero) y *Timoteo González Fernández* (28 años, ganadero).
+  - **Otras candidatas OCR (`I`):** *Obdulia Arias Godón* (pos. `143`) y *Obdulia Peláez San José* (pos. `150`).
+  - **Descartados en *El Norte de Castilla* (`0%`):** *Marciano Sánchez González* (`12/04/1935`, Palencia) y *Obdulio González Alonso* (`12/10/1999`, Palencia/Cevico).
+- **Nuevas vías archivísticas (`01/01/2027`):** *BOP* extraordinario `14/08/1917`; AHP Valladolid fondo Ayuntamiento de Medina de Rioseco (`ES.47186.AHPVLL/.125`, elecciones `1873–1957`); Archivo Histórico Municipal de Medina de Rioseco.
+
 ## Próximos pasos
 1. **Vía más rápida (100% online):** Solicitar el **certificado literal de nacimiento** en la [Sede Electrónica del Ministerio de Justicia](https://sede.mjusticia.gob.es/es/tramites/certificado-nacimiento) (Registro Civil de Medina de Rioseco, fecha familiar `23/06/1932`, comprobando `1931`).
 2. **Búsqueda online en el BOP de Valladolid (`1915, 1917, 1919, 1920` en `prensahistorica.mcu.es`):** Buscar por secciones de *Medina de Rioseco* (reemplazos/quintas, listas fiscales, edictos) con variantes de *Benito Sánchez Sánchez*, *Alfredo González* y *Marciana González*.

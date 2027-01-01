@@ -38,5 +38,11 @@ tags:
 - **Relación:** Tía de [[Marciana_Sanchez_Gonzalez]] (es decir, posible hermana de [[Benito_Sanchez|Benito Sánchez]] o de [[Marciana_Madre_de_Marciana|Marciana González]], o tía política).
 - **Localidad:** [[Medina_de_Rioseco_Valladolid|Medina de Rioseco (Valladolid)]].
 
+## Pistas en el Censo Electoral de 1951 ([[Censo_Electoral_Medina_de_Rioseco_BOP_1951]])
+- **Registro A (pos. `127`, `L. Alonso, 12`):** *Obdulia González Fernández* (40 años, casada), en el renglón siguiente a *Alfredo González Fernández* (38 años, metalúrgico).
+- **Registro B (pos. `147`, `P. Magarzo`):** *Obdulia González Fernández* (43 años, casada).
+- **Otras candidatas OCR sin cotejar:** *Obdulia Arias Godón* (pos. `143`) y *Obdulia Peláez San José* (pos. `150`).
+- *Cautela:* Ninguna de estas inscripciones prueba todavía la identidad ni el parentesco con [[Marciana_Sanchez_Gonzalez]]; el censo no declara relaciones familiares. Descartado *Obdulio González Alonso* (`12/10/1999`, Palencia).
+
 ## Discrepancias y pendientes
-- No asignar rama paterna o materna hasta localizar documentación en Medina de Rioseco (padrones, cementerio o partidas).
+- No asignar rama paterna o materna hasta localizar documentación en Medina de Rioseco (padrones, cementerio o partidas) y contrastar con la familia si les suenan el apellido *Fernández*, *Alfredo/Francisco/Timoteo González Fernández* y las calles `L. Alonso, 12` o `P. Magarzo`.
