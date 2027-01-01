@@ -54,5 +54,9 @@ tags:
 - Testimonio familiar directo de [[Ana_Maria_Montoya_Sanchez|Ana María Montoya Sánchez]] (transmitido por [[Jorge_Francisco_de_Benito_Montoya|J. F. de Benito Montoya]], `01/01/2027`).
 - Testimonio familiar previo ([[Jorge_Francisco_de_Benito_Montoya|J. F. de Benito Montoya]], `29/12/2026`).
 
+## Pista en el Censo Electoral de 1917 ([[Censo_Electoral_Medina_de_Rioseco_BOP_1917]])
+- En el *BOP de Valladolid* extraordinario del **`14/08/1917`** (Medina de Rioseco, Distrito 2.º Santa María, Sec. 2.ª, imagen `405`, orden `104`) figura **Alfredo González Gutiérrez**, **45 años** *(nacimiento orientativo `1871–1872`)*, jornalero, domicilio **`Nueva, 20`** — seguido en el orden `105` por *Lorenzo González Gutiérrez* (48 años, propietario, `Rúa, 33`, posible pariente `H`).
+- Por edades, encaja generacionalmente como posible padre de *Alfredo González Fernández* (38 años en `1951`, [[Censo_Electoral_Medina_de_Rioseco_BOP_1951]]), lo que abre la hipótesis (`H`, no demostrada) de que Alfredo fuera *González Gutiérrez* y [[Patricia_Madre_de_Marciana]] llevara el apellido *Fernández*.
+
 ## Discrepancias y pendientes
 - [ ] Localizar segundo apellido y fechas mediante la partida de nacimiento de [[Marciana_Sanchez_Gonzalez]] (`1932`/`1931`) o el cementerio de [[Medina_de_Rioseco_Valladolid]].

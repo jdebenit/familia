@@ -17,6 +17,16 @@ tags:
   - gonzalez
   - sanchez-gonzalez
   - obdulia
+adjuntos:
+  - titulo: "BOP Valladolid (15/10/1951, pos. 127) — Medina de Rioseco: Alfredo y Obdulia González Fernández (L. Alonso, 12)"
+    archivo: "Adjuntos/Fuentes/1951_10_15_BOP_Valladolid_Medina_de_Rioseco_Pos127.pdf"
+    personas:
+      - Alfredo_Gonzalez_Tio_de_Marciana
+      - Tia_Obdulia_Medina_de_Rioseco
+  - titulo: "BOP Valladolid (15/10/1951, pos. 147) — Medina de Rioseco: Obdulia, Francisco y Timoteo González Fernández"
+    archivo: "Adjuntos/Fuentes/1951_10_15_BOP_Valladolid_Medina_de_Rioseco_Pos147.jpg"
+    personas:
+      - Tia_Obdulia_Medina_de_Rioseco
 ---
 
 # Fuente: Censo electoral de Medina de Rioseco (*BOP de Valladolid*, 15/10/1951)
