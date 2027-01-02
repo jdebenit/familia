@@ -55,11 +55,11 @@ activas:
     estado: "Hipótesis muy sólida"
     resumen: >-
       Los censos electorales de [[Medina_de_Rioseco_Valladolid]] (`1917`, `1918`, `1932`, `1934`, `1946` y `1951`) sitúan con gran
-      solidez a [[Benito_Sanchez|Benito Sánchez Sánchez]] (`36` años en `1934`, jornalero) y
-      [[Marciana_Madre_de_Marciana|Marciana/Mariana González Fernández]] (`34`/`36`) en **`Ancha, 25`**, y a
-      [[Alfredo_Gonzalez|Alfredo González Gutiérrez]] (`1917–1918`), [[Patricia_Madre_de_Marciana|Patricia Fernández Valdés/Valdeón]]
-      (`60`/`62`), [[Alfredo_Gonzalez_Tio_de_Marciana|Alfredo]] (`24`/`26`, jornalero) y
-      [[Tia_Obdulia_Medina_de_Rioseco|Obdulia González Fernández]] (`23`/`25`) en **`Nueva, 20`**, manteniendo separados los homónimos
+      solidez a [[Benito_Sanchez_Sanchez|Benito Sánchez Sánchez]] (`36` años en `1934`, jornalero) y
+      [[Marciana_Gonzalez_Fernandez|Marciana/Mariana González Fernández]] (`34`/`36`) en **`Ancha, 25`**, y a
+      [[Alfredo_Gonzalez_Gutierrez|Alfredo González Gutiérrez]] (`1917–1918`), [[Patricia_Fernandez_Valdes_Valdeon|Patricia Fernández Valdés/Valdeón]]
+      (`60`/`62`), [[Alfredo_Gonzalez_Fernandez|Alfredo]] (`24`/`26`, jornalero) y
+      [[Obdulia_Gonzalez_Fernandez|Obdulia González Fernández]] (`23`/`25`) en **`Nueva, 20`**, manteniendo separados los homónimos
       más jóvenes de `Nueva, 12` (`1934`), `General Mola` (`1946`) y `L. Alonso, 12` (`1951`). Falta probar filiación, matrimonio y
       el segundo apellido definitivo de Patricia (*Valdés* vs. *Valdeón*).
     accion: >-
@@ -292,7 +292,7 @@ descartadas:
     pista: "Obdulio González Alonso de la esquela de 1999"
     tipo: documental
     fecha: "2027-01-01"
-    motivo: "No corresponde a [[Tia_Obdulia_Medina_de_Rioseco]]."
+    motivo: "No corresponde a [[Obdulia_Gonzalez_Fernandez]]."
     fuente: "[[Pista_Origen_Medina_de_Rioseco]]"
 
   - id: desc-julio-medico-albacete
@@ -320,8 +320,8 @@ descartadas:
     pista: "«Alfonso González» como nombre del tatarabuelo materno"
     tipo: correccion-familiar
     fecha: "2027-01-01"
-    motivo: "Retirada por corrección directa de [[Ana_Maria_Montoya_Sanchez]], que confirmó que se llamaba **[[Alfredo_Gonzalez|Alfredo González]]**."
-    fuente: "[[Alfredo_Gonzalez]]"
+    motivo: "Retirada por corrección directa de [[Ana_Maria_Montoya_Sanchez]], que confirmó que se llamaba **[[Alfredo_Gonzalez_Gutierrez|Alfredo González]]**."
+    fuente: "[[Alfredo_Gonzalez_Gutierrez]]"
 
   - id: desc-carbonero-julio
     pista: "Carbonero el Mayor como origen de Julio Montoya"

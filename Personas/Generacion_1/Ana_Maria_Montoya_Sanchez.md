@@ -62,7 +62,7 @@ tags:
 
 ## Aportaciones clave a la investigación
 - **29/12/2026:** Aporta el testimonio oral clave de que **la familia de su padre, Francisco Montoya de Andrés, era de [[Carbonero_el_Mayor_Segovia|Carbonero el Mayor (Segovia)]]** (ver [[Pista_Carbonero_el_Mayor]]).
-- **01/01/2027:** Corrige el nombre del abuelo materno de Marciana a **[[Alfredo_Gonzalez|Alfredo González]]** (no Alfonso), señala un tío materno homónimo (**[[Alfredo_Gonzalez_Tio_de_Marciana|Alfredo González]]**) y confirma que el segundo apellido de **[[Benito_Sanchez|Benito Sánchez Sánchez]]** también era Sánchez.
+- **01/01/2027:** Corrige el nombre del abuelo materno de Marciana a **[[Alfredo_Gonzalez_Gutierrez|Alfredo González]]** (no Alfonso), señala un tío materno homónimo (**[[Alfredo_Gonzalez_Fernandez|Alfredo González]]**) y confirma que el segundo apellido de **[[Benito_Sanchez_Sanchez|Benito Sánchez Sánchez]]** también era Sánchez.
 
 ## Fuentes y evidencias
 - [[Trayectoria_Profesional_Ana_Maria_Montoya_SACYL_2020]] *(SACYL 2020 y Manual de Procedimientos de Enfermería)*.
@@ -71,4 +71,4 @@ tags:
 - Testimonio familiar directo ([[Jorge_Francisco_de_Benito_Montoya|J. F. de Benito Montoya]]).
 
 ## Discrepancias y pendientes
-- Preguntar detalles sobre [[Pista_Carbonero_el_Mayor]], [[Prudencia_Sanchez_Gonzalez]], [[Jacinta_Montoya_de_Andres]] / [[Julia_Montoya_de_Andres]] y segundos apellidos de [[Benito_Sanchez]] y [[Marciana_Madre_de_Marciana]].
+- Preguntar detalles sobre [[Pista_Carbonero_el_Mayor]], [[Prudencia_Sanchez_Gonzalez]], [[Jacinta_Montoya_de_Andres]] / [[Julia_Montoya_de_Andres]] y segundos apellidos de [[Benito_Sanchez_Sanchez]] y [[Marciana_Gonzalez_Fernandez]].

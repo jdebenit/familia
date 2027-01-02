@@ -20,7 +20,7 @@ tags:
 
 # Fuente: Lista de electores que no votaron en Medina de Rioseco (*BOP de Valladolid*, 15/05/1918)
 
-> **Nivel de evidencia:** **Documentado (`D`)** para la inscripción de *Alfredo González Gutiérrez* (cotejado visualmente en el visor de BVPH, `02/01/2027`); **inferido/hipótesis fuerte (`H`)** para su identificación con [[Alfredo_Gonzalez]] (tatarabuelo materno).
+> **Nivel de evidencia:** **Documentado (`D`)** para la inscripción de *Alfredo González Gutiérrez* (cotejado visualmente en el visor de BVPH, `02/01/2027`); **inferido/hipótesis fuerte (`H`)** para su identificación con [[Alfredo_Gonzalez_Gutierrez]] (tatarabuelo materno).
 
 ## 1. Referencia documental
 - **Publicación:** *Boletín Oficial de la Provincia de Valladolid*, extraordinario del **miércoles `15 de mayo de 1918`** (cabecera impresa verificada en imagen `1`), lista de electores que no tomaron parte en la elección del `24 de febrero de 1918`.
@@ -36,4 +36,4 @@ tags:
 
 ## 3. Valoración genealógica
 - La coincidencia exacta de nombre completo (*Alfredo González Gutiérrez*), municipio y demarcación (`Santa María, 2.ª Sección`) con [[Censo_Electoral_Medina_de_Rioseco_BOP_1917]] (`14/08/1917`, `Nueva, 20`) confirma su continuidad local en Medina de Rioseco en 1918.
-- No demuestra por sí sola la filiación respecto de [[Marciana_Madre_de_Marciana|Marciana González]] ni el matrimonio con [[Patricia_Madre_de_Marciana|Patricia]], aunque encaja con la continuidad del hogar de `Nueva, 20` en [[Censo_Electoral_Medina_de_Rioseco_BOP_1932]] y [[Censo_Electoral_Medina_de_Rioseco_BOP_1934]].
+- No demuestra por sí sola la filiación respecto de [[Marciana_Gonzalez_Fernandez|Marciana González]] ni el matrimonio con [[Patricia_Fernandez_Valdes_Valdeon|Patricia]], aunque encaja con la continuidad del hogar de `Nueva, 20` en [[Censo_Electoral_Medina_de_Rioseco_BOP_1932]] y [[Censo_Electoral_Medina_de_Rioseco_BOP_1934]].

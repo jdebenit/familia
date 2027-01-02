@@ -18,8 +18,8 @@ lugar_defuncion: ""
 lugar_defuncion_id: ""
 relaciones:
   padres:
-    - Benito_Sanchez
-    - id: Marciana_Madre_de_Marciana
+    - Benito_Sanchez_Sanchez
+    - id: Marciana_Gonzalez_Fernandez
       fiabilidad: 95
   conyuges:
     - Blas_Modrono
@@ -55,7 +55,7 @@ tags:
 - **Residencia:** Se trasladó a vivir a [[Sant_Feliu_de_Llobregat_Barcelona|Barcelona]] tras casarse con [[Blas_Modrono|Blas Modroño]] *(testimonio familiar directo, `29/12/2026` y `31/12/2026`)*.
 
 ## Relaciones familiares
-- **Abuelos maternos:** [[Alfredo_Gonzalez]] y [[Patricia_Madre_de_Marciana|Patricia]] (`95%`).
+- **Abuelos maternos:** [[Alfredo_Gonzalez_Gutierrez]] y [[Patricia_Fernandez_Valdes_Valdeon|Patricia]] (`95%`).
 - **Hermanas:** [[Marciana_Sanchez_Gonzalez]] («Nanucha», `23/06/1932` – `2025`) (`100%`) y [[Prudencia_Sanchez_Gonzalez|Prudencia Sánchez González]] (`85%`, testimonio familiar del `30/12/2026`).
 - **Hijos (5 hijos — primos hermanos de [[Ana_Maria_Montoya_Sanchez]], G1):**
   1. [[Belen_Modrono_Sanchez]] — peluquera (experiencia previa con Luis Llongueras / L'Oréal; co-directora de *Modroño Creative* en [[Sant_Feliu_de_Llobregat_Barcelona|Sant Feliu de Llobregat]], fundado en `1993` — `100%`).

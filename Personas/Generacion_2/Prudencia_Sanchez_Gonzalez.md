@@ -18,8 +18,8 @@ lugar_defuncion: ""
 lugar_defuncion_id: ""
 relaciones:
   padres:
-    - Benito_Sanchez
-    - Marciana_Madre_de_Marciana
+    - Benito_Sanchez_Sanchez
+    - Marciana_Gonzalez_Fernandez
   conyuges: []
   hijos: []
   hermanos:
@@ -45,7 +45,7 @@ tags:
 - **Fecha de defunción:** Pendiente de documentar.
 
 ## Relaciones familiares
-- **Abuelos maternos:** [[Alfredo_Gonzalez]] y [[Patricia_Madre_de_Marciana|Patricia]] (`95%`).
+- **Abuelos maternos:** [[Alfredo_Gonzalez_Gutierrez]] y [[Patricia_Fernandez_Valdes_Valdeon|Patricia]] (`95%`).
 - **Hermanas:** [[Marciana_Sanchez_Gonzalez]] («Nanucha», `23/06/1932` – `2025`) (`85%`) y [[Pilar_Sanchez_Gonzalez]] (`85%`).
 
 ## Fuentes y evidencias

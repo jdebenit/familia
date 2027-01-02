@@ -116,17 +116,17 @@ aportaciones:
     rama: "materna"
     titulo: "Segundo apellido de Benito Sánchez, tío abuelo Alfredo y etapa en Barcelona"
     resumen: >-
-      Confirmó el segundo apellido de [[Benito_Sanchez|Benito Sánchez Sánchez]], corrigió «Alfonso» por
-      [[Alfredo_Gonzalez|Alfredo González]], identificó a su hijo [[Alfredo_Gonzalez_Tio_de_Marciana|Alfredo González (tío de Marciana)]]
+      Confirmó el segundo apellido de [[Benito_Sanchez_Sanchez|Benito Sánchez Sánchez]], corrigió «Alfonso» por
+      [[Alfredo_Gonzalez_Gutierrez|Alfredo González]], identificó a su hijo [[Alfredo_Gonzalez_Fernandez|Alfredo González (tío de Marciana)]]
       y detalló la estancia familiar en [[Sant_Feliu_de_Llobregat_Barcelona|Sant Feliu de Llobregat (Barcelona)]] hacia `1957`.
     personas_nuevas: 1
     datos_corregidos: 3
     documentos_aportados: 0
     fotos_aportadas: 0
     referencias:
-      - "[[Benito_Sanchez]]"
-      - "[[Alfredo_Gonzalez]]"
-      - "[[Alfredo_Gonzalez_Tio_de_Marciana]]"
+      - "[[Benito_Sanchez_Sanchez]]"
+      - "[[Alfredo_Gonzalez_Gutierrez]]"
+      - "[[Alfredo_Gonzalez_Fernandez]]"
       - "[[Sant_Feliu_de_Llobregat_Barcelona]]"
 
   - id: ap-2027-01-01-nikos-rodriguez-rivas
@@ -219,9 +219,9 @@ aportaciones:
     resumen: >-
       Aportó y cotejó visualmente en la Biblioteca Virtual de Prensa Histórica los censos del *BOP de Valladolid* de `1918`, `1932`,
       `1934` y `1946` para [[Medina_de_Rioseco_Valladolid|Medina de Rioseco]]. Identificó con gran solidez los núcleos familiares de
-      `Ancha, 25` ([[Benito_Sanchez|Benito Sánchez Sánchez]] y [[Marciana_Madre_de_Marciana|Marciana/Mariana González Fernández]]) y
-      `Nueva, 20` ([[Alfredo_Gonzalez|Alfredo González Gutiérrez]], [[Patricia_Madre_de_Marciana|Patricia Fernández Valdés/Valdeón]],
-      [[Alfredo_Gonzalez_Tio_de_Marciana|Alfredo]] y [[Tia_Obdulia_Medina_de_Rioseco|Obdulia González Fernández]]), separó los
+      `Ancha, 25` ([[Benito_Sanchez_Sanchez|Benito Sánchez Sánchez]] y [[Marciana_Gonzalez_Fernandez|Marciana/Mariana González Fernández]]) y
+      `Nueva, 20` ([[Alfredo_Gonzalez_Gutierrez|Alfredo González Gutiérrez]], [[Patricia_Fernandez_Valdes_Valdeon|Patricia Fernández Valdés/Valdeón]],
+      [[Alfredo_Gonzalez_Fernandez|Alfredo]] y [[Obdulia_Gonzalez_Fernandez|Obdulia González Fernández]]), separó los
       homónimos más jóvenes (`Nueva, 12`, `General Mola` y `L. Alonso, 12`) y descartó al homónimo de Valladolid (`Canterac, 10`).
     personas_nuevas: 0
     datos_corregidos: 6

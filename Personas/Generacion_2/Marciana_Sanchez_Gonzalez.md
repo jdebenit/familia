@@ -18,9 +18,9 @@ lugar_defuncion: ""
 lugar_defuncion_id: ""
 relaciones:
   padres:
-    - id: Benito_Sanchez
+    - id: Benito_Sanchez_Sanchez
       fiabilidad: 95
-    - id: Marciana_Madre_de_Marciana
+    - id: Marciana_Gonzalez_Fernandez
       fiabilidad: 95
   conyuges:
     - Francisco_Montoya_de_Andres
@@ -58,15 +58,15 @@ tags:
 - **31/12/1955:** Casada, 24 años, ocupación «sus labores», domiciliada en G. RENFE, 4, [[Banos_y_Venta_de_Banos_Palencia|Baños de Cerrato (Palencia)]] (orden 499, [[Censo_Banos_de_Cerrato_1955]]).
 
 ## Relaciones familiares
-- **Padre:** [[Benito_Sanchez|Benito Sánchez Sánchez]] (`95%` confirmado el 29/12/2026; segundo apellido «Sánchez» confirmado por [[Ana_Maria_Montoya_Sanchez]] el `01/01/2027`).
-- **Madre:** [[Marciana_Madre_de_Marciana|Marciana González]] (`95%` confirmado — llevaba el mismo nombre que su hija; enterrada en [[Medina_de_Rioseco_Valladolid]]).
-- **Abuelos maternos:** [[Alfredo_Gonzalez]] y [[Patricia_Madre_de_Marciana|Patricia]] (`95%` — Alfredo González traía de estraperlo mantones de Manila desde Portugal; nombre corregido desde «Alfonso» por [[Ana_Maria_Montoya_Sanchez]] el `01/01/2027`).
-- **Tío materno:** [[Alfredo_Gonzalez_Tio_de_Marciana|Alfredo González]] *(hermano de su madre [[Marciana_Madre_de_Marciana|Marciana González]]; testimonio de [[Ana_Maria_Montoya_Sanchez]], `01/01/2027`)*.
+- **Padre:** [[Benito_Sanchez_Sanchez|Benito Sánchez Sánchez]] (`95%` confirmado el 29/12/2026; segundo apellido «Sánchez» confirmado por [[Ana_Maria_Montoya_Sanchez]] el `01/01/2027`).
+- **Madre:** [[Marciana_Gonzalez_Fernandez|Marciana González]] (`95%` confirmado — llevaba el mismo nombre que su hija; enterrada en [[Medina_de_Rioseco_Valladolid]]).
+- **Abuelos maternos:** [[Alfredo_Gonzalez_Gutierrez]] y [[Patricia_Fernandez_Valdes_Valdeon|Patricia]] (`95%` — Alfredo González traía de estraperlo mantones de Manila desde Portugal; nombre corregido desde «Alfonso» por [[Ana_Maria_Montoya_Sanchez]] el `01/01/2027`).
+- **Tío materno:** [[Alfredo_Gonzalez_Fernandez|Alfredo González]] *(hermano de su madre [[Marciana_Gonzalez_Fernandez|Marciana González]]; testimonio de [[Ana_Maria_Montoya_Sanchez]], `01/01/2027`)*.
 - **Hermanas:**
   - [[Pilar_Sanchez_Gonzalez|Pilar Sánchez González]] (`100%` — casada con Blas Modroño, trasladada a Barcelona; 5 hijos: Belén, Blas, Óscar, Pilar y Mario).
   - [[Prudencia_Sanchez_Gonzalez|Prudencia Sánchez González]] (`85%` — testimonio familiar de [[Ana_de_Benito_Montoya|Ana María de Benito Montoya]] remitido vía correo electrónico el `30/12/2026`; pendiente ampliar datos con [[Ana_Maria_Montoya_Sanchez]]).
-- **Tía en Medina de Rioseco:** [[Tia_Obdulia_Medina_de_Rioseco|Tía Obdulia]] (`80%` testimonio familiar; apellidos y rama pendientes).
-- **Sepultura familiar recordada en Medina de Rioseco:** La familia recuerda la sepultura de su madre [[Marciana_Madre_de_Marciana|Marciana González]] y una sepultura con *Alfredo y Marciana* (pendiente comprobar mediante foto o registro del cementerio).
+- **Tía en Medina de Rioseco:** [[Obdulia_Gonzalez_Fernandez|Tía Obdulia]] (`80%` testimonio familiar; apellidos y rama pendientes).
+- **Sepultura familiar recordada en Medina de Rioseco:** La familia recuerda la sepultura de su madre [[Marciana_Gonzalez_Fernandez|Marciana González]] y una sepultura con *Alfredo y Marciana* (pendiente comprobar mediante foto o registro del cementerio).
 - **Tradición oral familiar:** La familia era conocida en [[Medina_de_Rioseco_Valladolid]] por un apodo que podría ser **«La Mona»**, **«La Maja»** o **«La Maña»** (`70%`).
 - **Nota de cautela sobre 1931 vs. 1932:** Se conserva **`23/06/1932`** por testimonio familiar, manteniendo abierta la comprobación con la partida literal ya que los 24 años del censo de 31/12/1955 darían `23/06/1931` si no hubo desfase de +1 año.
 - **Hijas (por orden de nacimiento):** [[Belen_Montoya_Sanchez|Belén]] (mayor), [[Ana_Maria_Montoya_Sanchez|Ana María]] (mediana) y [[Maria_del_Carmen_Montoya_Sanchez|María del Carmen («Mari Carmen»)]] (pequeña) (`100%`).

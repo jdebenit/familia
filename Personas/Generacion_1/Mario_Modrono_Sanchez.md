@@ -45,4 +45,4 @@ tags:
 - **Profesión:** **Peluquero y co-director** del salón **Modroño Creative** en [[Sant_Feliu_de_Llobregat_Barcelona|Sant Feliu de Llobregat (Barcelona)]], fundado en `1993` junto a su hermana [[Belen_Modrono_Sanchez]] (`100%`).
 
 ## Relaciones familiares
-- **Abuelos maternos:** [[Benito_Sanchez|Benito Sánchez]] y [[Marciana_Madre_de_Marciana|Marciana González]] (`95%`)
+- **Abuelos maternos:** [[Benito_Sanchez_Sanchez|Benito Sánchez]] y [[Marciana_Gonzalez_Fernandez|Marciana González]] (`95%`)

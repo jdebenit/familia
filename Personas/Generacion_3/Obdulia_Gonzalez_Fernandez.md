@@ -1,7 +1,7 @@
 ---
 tipo: persona
 nombre: "Obdulia"
-apellidos: ""
+apellidos: "González Fernández"
 sexo: F
 generacion: 3
 rama: materna-colateral
@@ -17,10 +17,22 @@ fecha_defuncion: ""
 lugar_defuncion: ""
 lugar_defuncion_id: ""
 relaciones:
-  padres: []
+  padres:
+    - id: Alfredo_Gonzalez_Gutierrez
+      fiabilidad: 80
+      hipotesis: true
+    - id: Patricia_Fernandez_Valdes_Valdeon
+      fiabilidad: 80
+      hipotesis: true
   conyuges: []
   hijos: []
-  hermanos: []
+  hermanos:
+    - id: Marciana_Gonzalez_Fernandez
+      fiabilidad: 80
+      hipotesis: true
+    - id: Alfredo_Gonzalez_Fernandez
+      fiabilidad: 80
+      hipotesis: true
 ultima_actualizacion: 2027-01-02
 tags:
   - persona
@@ -29,17 +41,17 @@ tags:
   - sanchez-gonzalez
 ---
 
-# Tía Obdulia *(Medina de Rioseco)*
+# Obdulia González Fernández *(Tía Obdulia, Medina de Rioseco)*
 
-> **Base de datos:** testimonio familiar directo (tía de [[Marciana_Sanchez_Gonzalez]] vinculada a [[Medina_de_Rioseco_Valladolid]]) + candidatura censal preferente en [[Censo_Electoral_Medina_de_Rioseco_BOP_1932]] y [[Censo_Electoral_Medina_de_Rioseco_BOP_1934]] (`Nueva, 20`); parentesco exacto y apellidos en hipótesis hasta obtener partidas
-> **Vínculo en el árbol:** tía de [[Marciana_Sanchez_Gonzalez]] (candidata preferente como hermana materna de [[Marciana_Madre_de_Marciana|Marciana González]], en hipótesis `H`)
+> **Base de datos:** testimonio familiar directo (tía de [[Marciana_Sanchez_Gonzalez]] vinculada a [[Medina_de_Rioseco_Valladolid]]) + candidatura censal preferente en [[Censo_Electoral_Medina_de_Rioseco_BOP_1932]] y [[Censo_Electoral_Medina_de_Rioseco_BOP_1934]] (`Nueva, 20`); apellidos fijados provisionalmente por censo, parentesco exacto en hipótesis hasta obtener partidas
+> **Vínculo en el árbol:** tía de [[Marciana_Sanchez_Gonzalez]] (candidata preferente como hermana materna de [[Marciana_Gonzalez_Fernandez|Marciana González]], en hipótesis `H`)
 
 ## Datos conocidos y candidata preferente (`Nueva, 20`, 1932–1934)
 - **Nombre familiar:** Obdulia *(vinculada a [[Medina_de_Rioseco_Valladolid|Medina de Rioseco]])*.
 - **Candidata preferente en censos (`Nueva, 20`):**
   - [[Censo_Electoral_Medina_de_Rioseco_BOP_1932]] (pos. `787`, orden `261`): **`Gonzalez Fernández, Obdulia`**, hembra, **23 años**, **`Nueva, 20`**, `Su sexo`, `Sí` sabe leer y escribir.
   - [[Censo_Electoral_Medina_de_Rioseco_BOP_1934]] (pos. `1049`, orden `268`): **`González Fernández, Obdulia`**, hembra, **25 años**, **`Nueva, 20`**, `Su sexo`, `Sí`.
-  - Convive en `Nueva, 20` con *Patricia Fernández Valdés/Valdeón* y *Alfredo González Fernández* (`24`/`26` años), lo que la convierte en candidata preferente como **hermana de [[Marciana_Madre_de_Marciana|Marciana González]]** (nacida `ca. 1908–1909`). **Mantener el parentesco en hipótesis** hasta confirmarlo mediante partida o padrón.
+  - Convive en `Nueva, 20` con *Patricia Fernández Valdés/Valdeón* y *Alfredo González Fernández* (`24`/`26` años), lo que la convierte en candidata preferente como **hermana de [[Marciana_Gonzalez_Fernandez|Marciana González]]** (nacida `ca. 1908–1909`). **Mantener el parentesco en hipótesis** hasta confirmarlo mediante partida o padrón.
 
 ## Continuidad y separación de homónimas (`1946` y `1951`, NO fusionar)
 - **Línea cronológica compatible con `Nueva, 20` (`n. ca. 1907–1909`, hipótesis `H`):**
@@ -56,4 +68,4 @@ tags:
 - [[Censo_Electoral_Medina_de_Rioseco_BOP_1951]] *(pos. `127` y `147`)*.
 
 ## Discrepancias y pendientes
-- [ ] Localizar partida de nacimiento de *Obdulia González Fernández* (`ca. 1908–1909`) y padrones municipales de `Nueva, 20` (`1917–1934`) para confirmar su filiación y no asignar vínculo definitivo en YAML hasta entonces.
+- [ ] Localizar partida de nacimiento de *Obdulia González Fernández* (`ca. 1908–1909`) y padrones municipales de `Nueva, 20` (`1917–1934`) para confirmar su filiación (registrada actualmente como hipótesis en YAML).

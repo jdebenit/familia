@@ -47,7 +47,7 @@ tags:
 - **Residencia:** [[Sant_Feliu_de_Llobregat_Barcelona|Barcelona / Sant Feliu de Llobregat]] (`100%`), con **L'Hospitalet de Llobregat** recordado como posible municipio alternativo o vinculado al taller *(sin sustituir Sant Feliu hasta confirmación documental)*.
 
 ## Relaciones familiares
-- **Suegros:** [[Benito_Sanchez|Benito Sánchez Sánchez]] y [[Marciana_Madre_de_Marciana|Marciana González]] (`95%`)
+- **Suegros:** [[Benito_Sanchez_Sanchez|Benito Sánchez Sánchez]] y [[Marciana_Gonzalez_Fernandez|Marciana González]] (`95%`)
 
 ## Fuentes y evidencias
 - Testimonio familiar directo ([[Jorge_Francisco_de_Benito_Montoya|J. F. de Benito Montoya]], `29/12/2026` y `01/01/2027`).

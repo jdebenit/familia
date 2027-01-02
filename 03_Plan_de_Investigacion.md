@@ -36,11 +36,11 @@ Aunque la filiación de Francisco está documentada en prensa (`28/04/1932`), si
 
 ## Prioridad 2 — Rama materna Sánchez González: Medina de Rioseco
 
-Confirmado el nombre del tatarabuelo **[[Alfredo_Gonzalez]]** (no Alfonso) y el segundo apellido de **[[Benito_Sanchez|Benito Sánchez Sánchez]]**, falta verificar documentalmente el nacimiento/filiación de [[Marciana_Sanchez_Gonzalez]] y enlazar los hallazgos censales de `1917` y `1951` (*Alfredo/Lorenzo González Gutiérrez* y *Alfredo/Obdulia González Fernández*).
+Confirmado el nombre del tatarabuelo **[[Alfredo_Gonzalez_Gutierrez]]** (no Alfonso) y el segundo apellido de **[[Benito_Sanchez_Sanchez|Benito Sánchez Sánchez]]**, falta verificar documentalmente el nacimiento/filiación de [[Marciana_Sanchez_Gonzalez]] y enlazar los hallazgos censales de `1917` y `1951` (*Alfredo/Lorenzo González Gutiérrez* y *Alfredo/Obdulia González Fernández*).
 
 - [ ] **Registro Civil de [[Medina_de_Rioseco_Valladolid|Medina de Rioseco]]:** Solicitar certificado literal de nacimiento de [[Marciana_Sanchez_Gonzalez]] (`23/06/1932`, comprobando `1931` por el censo de `1955`) y/o su defunción (`2025`).
-- [ ] **Ayuntamiento de Medina de Rioseco (`hola@medinaderioseco.org`):** Consultar registros del cementerio municipal por [[Marciana_Madre_de_Marciana|Marciana González]], [[Benito_Sanchez|Benito Sánchez Sánchez]] y [[Alfredo_Gonzalez]].
-- [ ] **Hemeroteca / BOP Valladolid:** Buscar a [[Benito_Sanchez]] en censos de `1917` y `1930s`, y contrastar en familia los apellidos *Gutiérrez* y *Fernández* asociados a [[Alfredo_Gonzalez]] y [[Tia_Obdulia_Medina_de_Rioseco]].
+- [ ] **Ayuntamiento de Medina de Rioseco (`hola@medinaderioseco.org`):** Consultar registros del cementerio municipal por [[Marciana_Gonzalez_Fernandez|Marciana González]], [[Benito_Sanchez_Sanchez|Benito Sánchez Sánchez]] y [[Alfredo_Gonzalez_Gutierrez]].
+- [ ] **Hemeroteca / BOP Valladolid:** Buscar a [[Benito_Sanchez_Sanchez]] en censos de `1917` y `1930s`, y contrastar en familia los apellidos *Gutiérrez* y *Fernández* asociados a [[Alfredo_Gonzalez_Gutierrez]] y [[Obdulia_Gonzalez_Fernandez]].
 
 ---
 

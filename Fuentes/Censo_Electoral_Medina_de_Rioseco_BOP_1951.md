@@ -21,17 +21,17 @@ adjuntos:
   - titulo: "BOP Valladolid (15/10/1951, pos. 127) — Medina de Rioseco: Alfredo y Obdulia González Fernández (L. Alonso, 12)"
     archivo: "Adjuntos/Fuentes/1951_10_15_BOP_Valladolid_Medina_de_Rioseco_Pos127.pdf"
     personas:
-      - Alfredo_Gonzalez_Tio_de_Marciana
-      - Tia_Obdulia_Medina_de_Rioseco
+      - Alfredo_Gonzalez_Fernandez
+      - Obdulia_Gonzalez_Fernandez
   - titulo: "BOP Valladolid (15/10/1951, pos. 147) — Medina de Rioseco: Obdulia, Francisco y Timoteo González Fernández"
     archivo: "Adjuntos/Fuentes/1951_10_15_BOP_Valladolid_Medina_de_Rioseco_Pos147.jpg"
     personas:
-      - Tia_Obdulia_Medina_de_Rioseco
+      - Obdulia_Gonzalez_Fernandez
 ---
 
 # Fuente: Censo electoral de Medina de Rioseco (*BOP de Valladolid*, 15/10/1951)
 
-> **Nivel de evidencia:** **Documentado (`D`)** para la existencia de las inscripciones censales (contrastadas visualmente en los facsímiles de las posiciones `127` y `147`); **hipótesis (`H`)** para su identificación con [[Tia_Obdulia_Medina_de_Rioseco]] y [[Alfredo_Gonzalez_Tio_de_Marciana]].
+> **Nivel de evidencia:** **Documentado (`D`)** para la existencia de las inscripciones censales (contrastadas visualmente en los facsímiles de las posiciones `127` y `147`); **hipótesis (`H`)** para su identificación con [[Obdulia_Gonzalez_Fernandez]] y [[Alfredo_Gonzalez_Fernandez]].
 
 ## 1. Referencia documental
 - **Publicación:** *Boletín Oficial de la Provincia de Valladolid*, **`15/10/1951`**, censo electoral.
@@ -44,7 +44,7 @@ adjuntos:
 - **Sección:** Distrito primero, sección segunda, Medina de Rioseco.
 - **Orden `322`:** **Obdulia González Fernández**, mujer, **40 años cumplidos** *(nacimiento orientativo `1910–1911`, no fecha exacta)*, casada, domicilio `«Idem»` (referido al renglón anterior: **`L. Alonso, 12`**), sus labores; no figura como cabeza de familia.
 - **Renglón inmediatamente anterior (orden `321`, cabeza de familia `135`):** **Alfredo González Fernández**, varón, **38 años** *(nacimiento orientativo `1912–1913`)*, casado, metalúrgico, **`L. Alonso, 12`**.
-  - *Cautela metodológica (revisión `02/01/2027` — separación de homónimos):* El censo **no declara parentesco** entre Alfredo y Obdulia; no asignar matrimonio ni hermandad solo por compartir domicilio. Tras localizar [[Censo_Electoral_Medina_de_Rioseco_BOP_1932]], [[Censo_Electoral_Medina_de_Rioseco_BOP_1934]] y [[Censo_Electoral_Medina_de_Rioseco_BOP_1946]], este **Alfredo González Fernández de 38 años** (`n. ca. 1912–1913`, metalúrgico) encaja cronológicamente y por oficio mucho mejor con el **homónimo joven** de `1934` (`22` años, `Nueva, 12`, obrero, derecho de sufragio `07/03/1935`) y de `1946` (`33` años, soltero, tornero, `General Mola`) que con el *Alfredo González Fernández* de `Nueva, 20` (`24` en `1932`, `26` en `1934`, jornalero, candidato preferente a [[Alfredo_Gonzalez_Tio_de_Marciana]]). **No fusionar ambos Alfredos.**
+  - *Cautela metodológica (revisión `02/01/2027` — separación de homónimos):* El censo **no declara parentesco** entre Alfredo y Obdulia; no asignar matrimonio ni hermandad solo por compartir domicilio. Tras localizar [[Censo_Electoral_Medina_de_Rioseco_BOP_1932]], [[Censo_Electoral_Medina_de_Rioseco_BOP_1934]] y [[Censo_Electoral_Medina_de_Rioseco_BOP_1946]], este **Alfredo González Fernández de 38 años** (`n. ca. 1912–1913`, metalúrgico) encaja cronológicamente y por oficio mucho mejor con el **homónimo joven** de `1934` (`22` años, `Nueva, 12`, obrero, derecho de sufragio `07/03/1935`) y de `1946` (`33` años, soltero, tornero, `General Mola`) que con el *Alfredo González Fernández* de `Nueva, 20` (`24` en `1932`, `26` en `1934`, jornalero, candidato preferente a [[Alfredo_Gonzalez_Fernandez]]). **No fusionar ambos Alfredos.**
 
 ### Registro B — Obdulia González Fernández (pos. 147 de 715)
 - **Enlace:** [Facsímil posición 147](https://prensahistorica.mcu.es/es/catalogo_imagenes/grupo.do?path=784160&idBusqueda=510951&presentacion=pagina&posicion=147).
@@ -54,14 +54,14 @@ adjuntos:
 - *Revisión de homónimos (`02/01/2027`):* Esta **Obdulia de 43 años** encaja por edad de forma mucho más coherente con la *Obdulia González Fernández* de `Nueva, 20` (`23` en `1932`, `25` en `1934`) y con la de `38` años (`Escoba`, casada) en [[Censo_Electoral_Medina_de_Rioseco_BOP_1946]] que el Registro A (`40` años en `L. Alonso, 12`). **No fusionar ambas Obdulias** sin pruebas documentales.
 
 ## 3. Otros resultados OCR en el mismo tomo (`I`, pendientes de cotejo visual)
-- **Obdulia Arias Godón** (50 años, casada, `General Mola, 4`, pos. `143`) y **Obdulia Peláez San José** (27 años, casada, pos. `150`) — no descartar automáticamente por apellidos, pues [[Tia_Obdulia_Medina_de_Rioseco]] podría ser tía política.
-- **Marciana:** *Marciana Perol del Campo* (viuda, 70 años, pos. `120`) y *Marciana Torío del Río* (viuda, 75 años, pos. `122`) — no coinciden con [[Marciana_Madre_de_Marciana|Marciana González]].
+- **Obdulia Arias Godón** (50 años, casada, `General Mola, 4`, pos. `143`) y **Obdulia Peláez San José** (27 años, casada, pos. `150`) — no descartar automáticamente por apellidos, pues [[Obdulia_Gonzalez_Fernandez]] podría ser tía política.
+- **Marciana:** *Marciana Perol del Campo* (viuda, 70 años, pos. `120`) y *Marciana Torío del Río* (viuda, 75 años, pos. `122`) — no coinciden con [[Marciana_Gonzalez_Fernandez|Marciana González]].
 - **Benito / Alfredo / Alfonso:** Sin identificación positiva aún en revisiones parciales OCR (no exhaustivo; la ausencia en OCR no prueba ausencia del municipio).
 
 ## 4. Descartados en *El Norte de Castilla* y nuevas vías archivísticas
 - **Descartados (`0%` vínculo):**
   - `12/04/1935`, p. 4 ([Hemeroteca](https://hemeroteca.elnortedecastilla.es/12/04/1935/4/77977781011f3e50286d3e369e131455.html?subedition=VAL)): *Marciano Sánchez González*, varón (título de bachiller en Palencia; no es [[Marciana_Sanchez_Gonzalez]]).
-  - `12/10/1999`, p. 46 ([Hemeroteca Palencia](https://hemeroteca.elnortedecastilla.es/12/10/1999/46/17502df5580ef799916afc0222549a4f.html?subedition=PAL)): esquela de *Obdulio González Alonso*, varón fallecido en Palencia con funeral en Cevico de la Torre (no es [[Tia_Obdulia_Medina_de_Rioseco]]).
+  - `12/10/1999`, p. 46 ([Hemeroteca Palencia](https://hemeroteca.elnortedecastilla.es/12/10/1999/46/17502df5580ef799916afc0222549a4f.html?subedition=PAL)): esquela de *Obdulio González Alonso*, varón fallecido en Palencia con funeral en Cevico de la Torre (no es [[Obdulia_Gonzalez_Fernandez]]).
   - Búsqueda exacta `«Obdulia González Fernández»`: 0 resultados. Búsqueda `«Obdulia González»`: 30 páginas pendientes de examinar.
 - **Nuevas vías documentales identificadas:**
   - *BOP de Valladolid* extraordinario del **`14/08/1917`** (censo electoral anterior; pendiente localizar y revisar el original).

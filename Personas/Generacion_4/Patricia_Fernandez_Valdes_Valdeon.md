@@ -1,7 +1,7 @@
 ---
 tipo: persona
 nombre: "Patricia"
-apellidos: ""
+apellidos: "Fernández Valdés (o Valdeón)"
 sexo: F
 generacion: 4
 rama: materna
@@ -19,12 +19,15 @@ lugar_defuncion_id: ""
 relaciones:
   padres: []
   conyuges:
-    - Alfredo_Gonzalez
+    - Alfredo_Gonzalez_Gutierrez
   hijos:
-    - id: Marciana_Madre_de_Marciana
+    - id: Marciana_Gonzalez_Fernandez
       fiabilidad: 95
-    - id: Alfredo_Gonzalez_Tio_de_Marciana
+    - id: Alfredo_Gonzalez_Fernandez
       fiabilidad: 95
+    - id: Obdulia_Gonzalez_Fernandez
+      fiabilidad: 80
+      hipotesis: true
   hermanos: []
 ultima_actualizacion: 2027-01-02
 tags:
@@ -34,10 +37,10 @@ tags:
   - medina-de-rioseco
 ---
 
-# Patricia *(madre de Marciana González)*
+# Patricia Fernández Valdés (o Valdeón)
 
-> **Base de datos:** testimonio familiar directo ([[Jorge_Francisco_de_Benito_Montoya|J. F. de Benito Montoya]], `29/12/2026`) + candidatura censal muy sólida en [[Censo_Electoral_Medina_de_Rioseco_BOP_1932]] y [[Censo_Electoral_Medina_de_Rioseco_BOP_1934]] como *Patricia Fernández Valdés / Fernández Valdeón*; apellidos definitivos y fechas pendientes de partida
-> **Vínculo en el árbol:** tatarabuela materna de Jorge (madre de [[Marciana_Madre_de_Marciana|Marciana González]] y [[Alfredo_Gonzalez_Tio_de_Marciana|Alfredo González]])
+> **Base de datos:** testimonio familiar directo ([[Jorge_Francisco_de_Benito_Montoya|J. F. de Benito Montoya]], `29/12/2026`) + candidatura censal muy sólida en [[Censo_Electoral_Medina_de_Rioseco_BOP_1932]] y [[Censo_Electoral_Medina_de_Rioseco_BOP_1934]]; apellidos fijados provisionalmente por censo conservando ambas grafías (*Valdés* / *Valdeón*), pendientes de partida literal
+> **Vínculo en el árbol:** tatarabuela materna de Jorge (madre de [[Marciana_Gonzalez_Fernandez|Marciana González]] y [[Alfredo_Gonzalez_Fernandez|Alfredo González]])
 
 ## Datos vitales y biográficos
 - **Nombre conocido y candidatura censal:** Patricia. En los censos electorales de Medina de Rioseco (`Distrito 2.º Santa María, Sección 1.ª`), en el domicilio **`Nueva, 20`** *(mismo domicilio donde figuraba *Alfredo González Gutiérrez* en `1917`)*, consta:
@@ -47,7 +50,7 @@ tags:
 - **Discrepancia ortográfica del segundo apellido:** Conservar ambas formas (**Valdés** y **Valdeón**; en `1946` *Ruperto* figura incluso como *Valdrón*) sin escoger una forma definitiva hasta cotejar actas del Registro Civil o parroquiales.
 
 ## Relaciones familiares
-- **Yerno:** [[Benito_Sanchez|Benito Sánchez Sánchez]] (`95%`)
+- **Yerno:** [[Benito_Sanchez_Sanchez|Benito Sánchez Sánchez]] (`95%`)
 - **Nietas conocidas:** [[Marciana_Sanchez_Gonzalez]] («Nanucha»), [[Pilar_Sanchez_Gonzalez]] y [[Prudencia_Sanchez_Gonzalez]] (`95%` / `85%`)
 - **Posible pariente colateral en censos (`H`, no probado):** *Ruperto Fernández Valdés/Valdeón/Valdrón* (`47` años en `1932`, `49` en `1934`, `61` en `1946`; `Nueva, 46` en `1932–1934`, jornalero; `General Mola`, herrero en `1946`). Comparte ambos apellidos y sus variantes con Patricia, pero no debe atribuírsele hermandad ni incorporarse al árbol sin pruebas documentales.
 
@@ -57,4 +60,4 @@ tags:
 - Testimonio familiar directo ([[Jorge_Francisco_de_Benito_Montoya|J. F. de Benito Montoya]], `29/12/2026`).
 
 ## Discrepancias y pendientes
-- [ ] Confirmar apellidos completos (*Fernández Valdés* vs. *Fernández Valdeón*) mediante la partida de nacimiento de [[Marciana_Sanchez_Gonzalez]] (`1932`/`1931`), el matrimonio de [[Benito_Sanchez|Benito Sánchez Sánchez]] y [[Marciana_Madre_de_Marciana|Marciana González]], o los nacimientos de sus hijos (`ca. 1897–1909`).
+- [ ] Confirmar apellidos completos (*Fernández Valdés* vs. *Fernández Valdeón*) mediante la partida de nacimiento de [[Marciana_Sanchez_Gonzalez]] (`1932`/`1931`), el matrimonio de [[Benito_Sanchez_Sanchez|Benito Sánchez Sánchez]] y [[Marciana_Gonzalez_Fernandez|Marciana González]], o los nacimientos de sus hijos (`ca. 1897–1909`).

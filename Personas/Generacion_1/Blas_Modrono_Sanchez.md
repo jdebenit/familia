@@ -41,5 +41,5 @@ tags:
 > **Fiabilidad de datos y vínculo:** `100%` (primo hermano de [[Ana_Maria_Montoya_Sanchez]], testimonio familiar directo ([[Jorge_Francisco_de_Benito_Montoya|J. F. de Benito Montoya]]))
 
 ## Relaciones familiares
-- **Abuelos maternos:** [[Benito_Sanchez|Benito Sánchez]] y [[Marciana_Madre_de_Marciana|Marciana González]] (`95%`)
+- **Abuelos maternos:** [[Benito_Sanchez_Sanchez|Benito Sánchez]] y [[Marciana_Gonzalez_Fernandez|Marciana González]] (`95%`)
 - **Residencia familiar:** [[Sant_Feliu_de_Llobregat_Barcelona|Barcelona / Sant Feliu de Llobregat]]

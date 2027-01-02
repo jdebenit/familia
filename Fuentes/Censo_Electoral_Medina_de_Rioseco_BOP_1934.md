@@ -22,7 +22,7 @@ tags:
 
 # Fuente: Rectificación del censo electoral de Medina de Rioseco (*BOP de Valladolid*, 11/07/1934)
 
-> **Nivel de evidencia:** **Documentado (`D`)** para todas las inscripciones y el homónimo (cotejados visualmente en el visor de BVPH, `02/01/2027`); **inferido/hipótesis muy sólida (`H`)** para su identificación con [[Benito_Sanchez]], [[Marciana_Madre_de_Marciana]], [[Patricia_Madre_de_Marciana]], [[Alfredo_Gonzalez_Tio_de_Marciana]] y [[Tia_Obdulia_Medina_de_Rioseco]].
+> **Nivel de evidencia:** **Documentado (`D`)** para todas las inscripciones y el homónimo (cotejados visualmente en el visor de BVPH, `02/01/2027`); **inferido/hipótesis muy sólida (`H`)** para su identificación con [[Benito_Sanchez_Sanchez]], [[Marciana_Gonzalez_Fernandez]], [[Patricia_Fernandez_Valdes_Valdeon]], [[Alfredo_Gonzalez_Fernandez]] y [[Obdulia_Gonzalez_Fernandez]].
 
 ## 1. Referencia documental
 - **Publicación:** *Boletín Oficial de la Provincia de Valladolid*, catalogado `11/07/1934` — *Rectificación del censo electoral correspondiente al año 1934, ordenada por Decreto de `5 de noviembre de 1933`*.
@@ -54,6 +54,6 @@ En la *Lista adicional definitiva de los residentes en la demarcación de la exp
 - **Advertencia crítica de homonimia:** Es una persona **distinta** del `Alfredo González Fernández` de 26 años (`Nueva, 20`, jornalero, orden `266`). Si adquiría el sufragio al cumplir 23 años, su fecha de nacimiento inferida sería el **`07/03/1912`** (requiere partida para confirmarlo). Encaja cronológicamente con el *Alfredo González Fernández* de 33 años en [[Censo_Electoral_Medina_de_Rioseco_BOP_1946]] y 38 años en [[Censo_Electoral_Medina_de_Rioseco_BOP_1951]].
 
 ## 4. Análisis genealógico
-- **Co-residencia en `Ancha, 25`:** *Benito Sánchez Sánchez* (36 años, jornalero, n. `ca. 1897–1898`) y *Mariana* [= *Marciana* en `1932`] *González Fernández* (36 años, n. `ca. 1897–1898`) comparten el mismo domicilio. Se trata de una corroboración censal muy sólida de los bisabuelos [[Benito_Sanchez]] y [[Marciana_Madre_de_Marciana]], aunque la co-residencia no sustituye al acta de matrimonio ni de nacimiento de sus hijas.
+- **Co-residencia en `Ancha, 25`:** *Benito Sánchez Sánchez* (36 años, jornalero, n. `ca. 1897–1898`) y *Mariana* [= *Marciana* en `1932`] *González Fernández* (36 años, n. `ca. 1897–1898`) comparten el mismo domicilio. Se trata de una corroboración censal muy sólida de los bisabuelos [[Benito_Sanchez_Sanchez]] y [[Marciana_Gonzalez_Fernandez]], aunque la co-residencia no sustituye al acta de matrimonio ni de nacimiento de sus hijas.
 - **Continuidad exacta `1932` → `1934`:** Las cinco personas de `Nueva, 20`, `Nueva, 46` y `Ancha, 25` suman exactamente **+2 años** respecto a [[Censo_Electoral_Medina_de_Rioseco_BOP_1932]] (`60→62`, `47→49`, `24→26`, `34→36`, `23→25`), manteniendo idénticos domicilios y profesiones.
 - **Variantes a preservar:** `Marciana` (`1932`) / `Mariana` (`1934`); `Valdés` (`1932`) / `Valdeón` (`1934`).

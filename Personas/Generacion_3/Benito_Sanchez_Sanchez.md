@@ -19,7 +19,7 @@ lugar_defuncion_id: ""
 relaciones:
   padres: []
   conyuges:
-    - Marciana_Madre_de_Marciana
+    - Marciana_Gonzalez_Fernandez
   hijos:
     - Marciana_Sanchez_Gonzalez
     - id: Pilar_Sanchez_Gonzalez
@@ -39,7 +39,7 @@ tags:
 # Benito Sánchez Sánchez *(abuelo materno de Ana María / bisabuelo materno de Jorge)*
 
 > **Base de datos:** testimonio familiar directo ([[Jorge_Francisco_de_Benito_Montoya|J. F. de Benito Montoya]], `29/12/2026`; segundo apellido «Sánchez» confirmado por [[Ana_Maria_Montoya_Sanchez|Ana María Montoya Sánchez]], `01/01/2027`) + corroboración censal inferida en [[Censo_Electoral_Medina_de_Rioseco_BOP_1934]]; pendiente de partida literal
-> **Vínculo en el árbol:** bisabuelo materno de Jorge (padre de [[Marciana_Sanchez_Gonzalez]] y esposo de [[Marciana_Madre_de_Marciana|Marciana González]])
+> **Vínculo en el árbol:** bisabuelo materno de Jorge (padre de [[Marciana_Sanchez_Gonzalez]] y esposo de [[Marciana_Gonzalez_Fernandez|Marciana González]])
 
 ## Datos vitales y biográficos
 - **Nombre completo:** Benito Sánchez Sánchez *(segundo apellido aportado por [[Ana_Maria_Montoya_Sanchez|Ana María Montoya Sánchez]] el `01/01/2027` y corroborado en el censo electoral de `1934`)*.
@@ -48,9 +48,9 @@ tags:
 - **Censo de `1932` (búsqueda negativa parcial verificada):** No figura en la imagen `790` de [[Censo_Electoral_Medina_de_Rioseco_BOP_1932]] (la lista de la Sección 1 concluye allí en el orden `495`, *Sánchez Alvarez, Vicenta*); su ausencia en esa página no demuestra que no estuviera empadronado en el municipio.
 
 ## Relaciones familiares
-- **Suegros:** [[Alfredo_Gonzalez]] y [[Patricia_Madre_de_Marciana|Patricia]] (`95%`)
+- **Suegros:** [[Alfredo_Gonzalez_Gutierrez]] y [[Patricia_Fernandez_Valdes_Valdeon|Patricia]] (`95%`)
 - **Nieta:** [[Ana_Maria_Montoya_Sanchez]] (`100%`)
-- *Nota sobre evidencia censal:* La co-residencia con [[Marciana_Madre_de_Marciana|Marciana González]] en `Ancha, 25` (`1934`) refuerza enormemente la identificación, pero no sustituye a las partidas literales de matrimonio ni de nacimiento de sus hijas.
+- *Nota sobre evidencia censal:* La co-residencia con [[Marciana_Gonzalez_Fernandez|Marciana González]] en `Ancha, 25` (`1934`) refuerza enormemente la identificación, pero no sustituye a las partidas literales de matrimonio ni de nacimiento de sus hijas.
 
 ## Fuentes y evidencias
 - [[Censo_Electoral_Medina_de_Rioseco_BOP_1934]] *(pos. `1053`, orden `513`: `Sánchez Sánchez, Benito`, 36 años, `Ancha, 25`, jornalero; identificación inferida muy sólida)*.

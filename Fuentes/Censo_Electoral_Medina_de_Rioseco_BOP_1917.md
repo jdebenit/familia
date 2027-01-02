@@ -20,12 +20,12 @@ adjuntos:
   - titulo: "BOP Valladolid extraordinario (14/08/1917, pos. 405) — Medina de Rioseco: Alfredo y Lorenzo González Gutiérrez"
     archivo: "Adjuntos/Fuentes/1917_08_14_BOP_Valladolid_Medina_de_Rioseco_Pos405.jpg"
     personas:
-      - Alfredo_Gonzalez
+      - Alfredo_Gonzalez_Gutierrez
 ---
 
 # Fuente: Censo electoral de Medina de Rioseco (*BOP de Valladolid*, 14/08/1917)
 
-> **Nivel de evidencia:** **Documentado (`D`)** para la existencia de los electores *Alfredo González Gutiérrez* y *Lorenzo González Gutiérrez* (cotejados visualmente en facsímil); **hipótesis (`H`)** para la identificación de Alfredo con [[Alfredo_Gonzalez]] (tatarabuelo materno) y su relación con los registros de `1951`.
+> **Nivel de evidencia:** **Documentado (`D`)** para la existencia de los electores *Alfredo González Gutiérrez* y *Lorenzo González Gutiérrez* (cotejados visualmente en facsímil); **hipótesis (`H`)** para la identificación de Alfredo con [[Alfredo_Gonzalez_Gutierrez]] (tatarabuelo materno) y su relación con los registros de `1951`.
 
 ## 1. Referencia documental
 - **Publicación:** *Boletín Oficial de la Provincia de Valladolid*, extraordinario de **`14 de agosto de 1917`**, rectificación del censo electoral *(el catálogo digital atribuye erróneamente `14/01/1917`, pero la cabecera impresa dice `14 de agosto de 1917`)*.
@@ -52,4 +52,4 @@ adjuntos:
 - En [[Censo_Electoral_Medina_de_Rioseco_BOP_1932]] (`15/12/1932`) y [[Censo_Electoral_Medina_de_Rioseco_BOP_1934]] (`11/07/1934`), exactamente en el mismo domicilio **`Nueva, 20`**, residen *Patricia Fernández Valdés/Valdeón* (`60`/`62` años, n. orientativo `1871–1872`), *Alfredo González Fernández* (`24`/`26` años, jornalero, n. `ca. 1907–1908`) y *Obdulia González Fernández* (`23`/`25` años, n. `ca. 1908–1909`).
 - **Corrección respecto a `1951`:** El *Alfredo González Fernández* de 38 años en [[Censo_Electoral_Medina_de_Rioseco_BOP_1951]] (`L. Alonso, 12`, metalúrgico) encaja cronológicamente mejor con el **homónimo joven** de 22 años (`Nueva, 12`) de `1934` y 33 años (`General Mola`, tornero) de [[Censo_Electoral_Medina_de_Rioseco_BOP_1946]], no con el Alfredo de `Nueva, 20`.
 - **Descarte por edad:** Separar del *Alfredo González Gutiérrez* de Valladolid (50 años, albañil, `Canterac, 10`, censo catalogado `1945`), cuya edad es incompatible con haber tenido 45 años en `1917`.
-- **Cautela:** Aunque el domicilio `Nueva, 20` y la combinación de apellidos forman una hipótesis muy sólida de que [[Alfredo_Gonzalez]] era *González Gutiérrez* y [[Patricia_Madre_de_Marciana]] era *Fernández Valdés/Valdeón*, ni el matrimonio ni la filiación ni la defunción de Alfredo antes de `1932` están demostrados documentalmente sin actas.
+- **Cautela:** Aunque el domicilio `Nueva, 20` y la combinación de apellidos forman una hipótesis muy sólida de que [[Alfredo_Gonzalez_Gutierrez]] era *González Gutiérrez* y [[Patricia_Fernandez_Valdes_Valdeon]] era *Fernández Valdés/Valdeón*, ni el matrimonio ni la filiación ni la defunción de Alfredo antes de `1932` están demostrados documentalmente sin actas.

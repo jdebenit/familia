@@ -96,14 +96,14 @@ eventos:
   - fecha: 14/08/1917
     anio: 1917
     suceso: "Censo electoral (BOP): Alfredo González Gutiérrez (45 años, jornalero, Nueva 20) — candidato sólido al tatarabuelo"
-    personas: "[[Alfredo_Gonzalez]]"
+    personas: "[[Alfredo_Gonzalez_Gutierrez]]"
     lugar: "[[Medina_de_Rioseco_Valladolid]]"
     fuente: "[[Censo_Electoral_Medina_de_Rioseco_BOP_1917]]"
     fiabilidad: 98% / 70%
   - fecha: 15/05/1918
     anio: 1918
     suceso: "Lista de electores que no votaron (BOP): Alfredo González Gutiérrez en Santa María 2.ª Sección"
-    personas: "[[Alfredo_Gonzalez]]"
+    personas: "[[Alfredo_Gonzalez_Gutierrez]]"
     lugar: "[[Medina_de_Rioseco_Valladolid]]"
     fuente: "[[Censo_Electoral_Medina_de_Rioseco_BOP_1918]]"
     fiabilidad: 98% / 70%
@@ -180,14 +180,14 @@ eventos:
   - fecha: 15/12/1932
     anio: 1932
     suceso: "Renovación del censo electoral (BOP): Patricia Fernández Valdés (60), Alfredo (24) y Obdulia González Fernández (23) en Nueva, 20; Marciana González Fernández (34) en Ancha, 25 (identificación inferida)"
-    personas: "[[Patricia_Madre_de_Marciana]], [[Marciana_Madre_de_Marciana]], [[Alfredo_Gonzalez_Tio_de_Marciana]], [[Tia_Obdulia_Medina_de_Rioseco]]"
+    personas: "[[Patricia_Fernandez_Valdes_Valdeon]], [[Marciana_Gonzalez_Fernandez]], [[Alfredo_Gonzalez_Fernandez]], [[Obdulia_Gonzalez_Fernandez]]"
     lugar: "[[Medina_de_Rioseco_Valladolid]]"
     fuente: "[[Censo_Electoral_Medina_de_Rioseco_BOP_1932]]"
     fiabilidad: 98% / 80%
   - fecha: 11/07/1934
     anio: 1934
     suceso: "Rectificación del censo electoral (BOP): Benito Sánchez Sánchez (36, jornalero) y Mariana/Marciana González Fernández (36) en Ancha, 25; Patricia Fernández Valdeón (62), Alfredo (26) y Obdulia González Fernández (25) en Nueva, 20 (homónimo Alfredo, 22, en Nueva, 12)"
-    personas: "[[Benito_Sanchez]], [[Marciana_Madre_de_Marciana]], [[Patricia_Madre_de_Marciana]], [[Alfredo_Gonzalez_Tio_de_Marciana]], [[Tia_Obdulia_Medina_de_Rioseco]]"
+    personas: "[[Benito_Sanchez_Sanchez]], [[Marciana_Gonzalez_Fernandez]], [[Patricia_Fernandez_Valdes_Valdeon]], [[Alfredo_Gonzalez_Fernandez]], [[Obdulia_Gonzalez_Fernandez]]"
     lugar: "[[Medina_de_Rioseco_Valladolid]]"
     fuente: "[[Censo_Electoral_Medina_de_Rioseco_BOP_1934]]"
     fiabilidad: 98% / 85%
